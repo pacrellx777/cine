@@ -2911,28 +2911,11 @@
    "titulo": "Sirāt",
    "estado": "Imprescindible",
    "resumen": "Pon Sirāt primero en Movistar Plus+, con buenos altavoces o auriculares. Laxe abre con casi quince minutos sin apenas diálogo: los graves de una rave marroquí te meten en el viaje de un padre que busca a su hija.\nCalvo salió entusiasmado de Cannes, donde Sirāt compartió el Premio del Jurado.",
-   "sensacine": [
-    {
-     "video": "Zf17FeZ7HR4",
-     "tono": "entusiasta",
-     "opinion": "En la competición de Cannes, Calvo destaca cómo las raves del desierto llevan la aventura hacia lo fantástico: «No solo te entra por los ojos, te entra por los oídos»."
-    },
-    {
-     "video": "q0fXHbQbJqM",
-     "tono": "entusiasta",
-     "opinion": "Al cubrir la competición de Cannes, Calvo destaca el peso emocional de la búsqueda del padre en el sur de Marruecos."
-    },
-    {
-     "video": "vYcOOS8mZbA",
-     "tono": "entusiasta",
-     "opinion": "En la entrevista posterior a Cannes, Calvo celebra que Laxe se arriesgue tanto con el sonido y las imágenes como con los giros del relato."
-    },
-    {
-     "video": "Ltvq3a4vQZ4",
-     "tono": "mixto",
-     "opinion": "En la conversación con Javier Gutiérrez aparece un matiz meses después del visionado: «Yo sigo luchando con ella»."
-    }
-   ],
+   "sensacine": {
+    "video": "Zf17FeZ7HR4",
+    "tono": "entusiasta",
+    "linea": "En la competición de Cannes, Calvo destaca cómo las raves del desierto llevan la aventura hacia lo fantástico: «No solo te entra por los ojos, te entra por los oídos»."
+   },
    "consenso": {
     "filmaffinity": 6.1,
     "fa_votos": 27773,
@@ -3016,18 +2999,11 @@
    "titulo": "Sawt al-Hind Rajab",
    "estado": "Imprescindible",
    "resumen": "La pondría primera. Oyes la llamada real de Hind mientras los actores reconstruyen los intentos de la Media Luna Roja por enviarle una ambulancia. Esa espera es lo que más impactó a Calvo, y la película ganó el Gran Premio del Jurado en Venecia.",
-   "sensacine": [
-    {
-     "opinion": "En su estreno en Venecia, Calvo destacó la impotencia de quienes tienen a Hind al teléfono y dependen de una autorización para socorrerla.",
-     "tono": "positivo",
-     "video": "eKQLzFqZsVY"
-    },
-    {
-     "opinion": "Tras Venecia, Calvo elogió cómo se combinan la voz real y la reconstrucción en la central de emergencias, aunque le sobraron algunas imágenes finales.",
-     "tono": "positivo",
-     "video": "9Tllm7lr9R0"
-    }
-   ],
+   "sensacine": {
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY",
+    "linea": "En su estreno en Venecia, Calvo destacó la impotencia de quienes tienen a Hind al teléfono y dependen de una autorización para socorrerla."
+   },
    "consenso": {
     "filmaffinity": 7.3,
     "fa_votos": 5693,
@@ -3081,13 +3057,11 @@
    "titulo": "The Mastermind",
    "estado": "En observación",
    "resumen": "La guardaría para cuando te apetezca seguir el fracaso de un ladrón que consigue robar cuatro cuadros y luego no sabe qué hacer con ellos. Esa vuelta al atraco conquistó a Calvo y quedó tercera en Sight and Sound, pero en FilmAffinity tiene un 5,9 con 1.971 votos.",
-   "sensacine": [
-    {
-     "opinion": "En su selección de 2025, Calvo la llamó «una anti movie» de atracos por la forma en que Reichardt observa con humanidad el fracaso del ladrón.",
-     "tono": "positivo",
-     "video": "eKQLzFqZsVY"
-    }
-   ],
+   "sensacine": {
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY",
+    "linea": "En su selección de 2025, Calvo la llamó «una anti movie» de atracos por la forma en que Reichardt observa con humanidad el fracaso del ladrón."
+   },
    "consenso": {
     "filmaffinity": 5.9,
     "fa_votos": 1971,
@@ -3114,9 +3088,9 @@
    "estado": "Imprescindible",
    "resumen": "Documental radical de Albert Serra sobre el toreo y Andrés Roca Rey con un enfoque físico y sin filtro que encaja en el cine extremo. Respaldado por el top 10 de Cahiers du cinéma 2025, el #23 de Sight and Sound y el entusiasmo de Alejandro G. Calvo.",
    "sensacine": {
-    "opinion": "Obra de arte brutal e instalación artística abstracta sobre la barbarie y la sangre; vista en festivales y comparada con La suerte",
     "tono": "entusiasta",
-    "video": "4B08a8NfWvc"
+    "video": "4B08a8NfWvc",
+    "linea": "Obra de arte brutal e instalación artística abstracta sobre la barbarie y la sangre; vista en festivales y comparada con La suerte"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3124,9 +3098,9 @@
     "letterboxd": null,
     "critica": "Metacritic 85 (13 reseñas) y 89% en Rotten Tomatoes; elogiada por su inmersión cruda y sin discurso.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/afternoons-of-solitude/](https://www.metacritic.com/movie/afternoons-of-solitude/)",
-     "[https://www.rottentomatoes.com/m/afternoons_of_solitude](https://www.rottentomatoes.com/m/afternoons_of_solitude)",
-     "[https://www.espinof.com/criticas/tardes-soledad-pelicula-contundente-albert-serra-lamentablemente-asqueroso-que-he-visto-decadas](https://www.espinof.com/criticas/tardes-soledad-pelicula-contundente-albert-serra-lamentablemente-asqueroso-que-he-visto-decadas)"
+     "https://www.metacritic.com/movie/afternoons-of-solitude/",
+     "https://www.rottentomatoes.com/m/afternoons_of_solitude",
+     "https://www.espinof.com/criticas/tardes-soledad-pelicula-contundente-albert-serra-lamentablemente-asqueroso-que-he-visto-decadas"
     ]
    },
    "encaje": {
@@ -3153,8 +3127,8 @@
     "letterboxd": null,
     "critica": "Metacritic 66 (10 reseñas) y Oso de Oro en Berlín 2026; alabada por su tensión dramática pero tachada de difusa en lo político.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/yellow-letters/](https://www.metacritic.com/movie/yellow-letters/)",
-     "[https://m.filmaffinity.com/es/movieuserreviews.php?movie_id=487202](https://m.filmaffinity.com/es/movieuserreviews.php?movie_id=487202)"
+     "https://www.metacritic.com/movie/yellow-letters/",
+     "https://m.filmaffinity.com/es/movieuserreviews.php?movie_id=487202"
     ]
    },
    "encaje": {
@@ -3180,8 +3154,8 @@
     "letterboxd": null,
     "critica": "Concha de Plata en San Sebastián 2025 y reseñas de usuario en torno al 7-7,5; valorada por su compromiso y tensión.",
     "fuentes": [
-     "[https://m.filmaffinity.com/py/movieuserreviews.php?movie_id=936849](https://m.filmaffinity.com/py/movieuserreviews.php?movie_id=936849)",
-     "[https://www.metacritic.com/movie/belen/user-reviews/](https://www.metacritic.com/movie/belen/user-reviews/)"
+     "https://m.filmaffinity.com/py/movieuserreviews.php?movie_id=936849",
+     "https://www.metacritic.com/movie/belen/user-reviews/"
     ]
    },
    "encaje": {
@@ -3207,8 +3181,8 @@
     "letterboxd": null,
     "critica": "Metacritic 81-82 (11 reseñas, 100% positivas) y paso por Berlín 2026; elogiada por su atmósfera melancólica y musical.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/everybody-digs-bill-evans/](https://www.metacritic.com/movie/everybody-digs-bill-evans/)",
-     "[https://www.otroscines.com/post/festival-de-berlin-2026-critica-de-everybody-digs-bill-evans-pelicula-de-grant-gee-con-anders-danielsen-lie-bill-pullman-y-laurie-metcalf-competencia-oficial](https://www.otroscines.com/post/festival-de-berlin-2026-critica-de-everybody-digs-bill-evans-pelicula-de-grant-gee-con-anders-danielsen-lie-bill-pullman-y-laurie-metcalf-competencia-oficial)"
+     "https://www.metacritic.com/movie/everybody-digs-bill-evans/",
+     "https://www.otroscines.com/post/festival-de-berlin-2026-critica-de-everybody-digs-bill-evans-pelicula-de-grant-gee-con-anders-danielsen-lie-bill-pullman-y-laurie-metcalf-competencia-oficial"
     ]
    },
    "encaje": {
@@ -3228,9 +3202,9 @@
    "estado": "Pasa",
    "resumen": "Comedia dramática de Noah Baumbach sobre una estrella de cine y su representante, con George Clooney y Adam Sandler. Tiene recepción crítica tibia a moderada y no encaja con tus prioridades de autor o cine extremo.",
    "sensacine": {
-    "opinion": "Mencionada con George Clooney y Adam Sandler; vista en carteles del festival de Venecia",
     "tono": "sin opinion",
-    "video": "TwRKAJYJtpA"
+    "video": "TwRKAJYJtpA",
+    "linea": "Mencionada con George Clooney y Adam Sandler; vista en carteles del festival de Venecia"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3238,8 +3212,8 @@
     "letterboxd": null,
     "critica": "Metacritic alrededor de 64-66 y Rotten Tomatoes cerca del 84-86% en su estreno; críticas divididas sobre su mirada a la fama.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/jay-kelly/user-reviews/](https://www.metacritic.com/movie/jay-kelly/user-reviews/)",
-     "[https://www.reddit.com/r/oscarrace/comments/1n2lz0k/jay_kelly_review_thread/](https://www.reddit.com/r/oscarrace/comments/1n2lz0k/jay_kelly_review_thread/)"
+     "https://www.metacritic.com/movie/jay-kelly/user-reviews/",
+     "https://www.reddit.com/r/oscarrace/comments/1n2lz0k/jay_kelly_review_thread/"
     ]
    },
    "encaje": {
@@ -3265,7 +3239,7 @@
     "letterboxd": null,
     "critica": "Metacritic 84 (33 reseñas) y selección en Sundance y Berlín 2026.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/josephine-2026/](https://www.google.com/search?q=https://www.metacritic.com/movie/josephine-2026/)"
+     "https://www.metacritic.com/movie/josephine-2026/"
     ]
    },
    "encaje": {
@@ -3291,8 +3265,8 @@
     "letterboxd": null,
     "critica": "Metacritic 73 (31 reseñas); definida como farsa moderna de relaciones con opiniones dispares del público.",
     "fuentes": [
-     "[https://en.wikipedia.org/wiki/Splitsville_(film](https://en.wikipedia.org/wiki/Splitsville_(film))",
-     "[https://www.rottentomatoes.com/m/splitsville_2025/reviews/all-audience](https://www.rottentomatoes.com/m/splitsville_2025/reviews/all-audience)"
+     "https://en.wikipedia.org/wiki/Splitsville_(film",
+     "https://www.rottentomatoes.com/m/splitsville_2025/reviews/all-audience"
     ]
    },
    "encaje": {
@@ -3312,9 +3286,9 @@
    "estado": "Probable",
    "resumen": "Traslación al mundo del rap en Nueva York dirigida por Spike Lee y protagonizada por Denzel Washington a partir de El infierno del odio de Kurosawa. Calvo destaca su ritmo y Denzel, pero la recepción externa es irregular (IMDb 5.5).",
    "sensacine": {
-    "opinion": "Remake de El infierno del odio trasladado al rap en Nueva York, muy divertido y con Denzel Washington excelente; visto en Cannes 2025",
     "tono": "positivo",
-    "video": "RKFGJq7tq7E"
+    "video": "RKFGJq7tq7E",
+    "linea": "Remake de El infierno del odio trasladado al rap en Nueva York, muy divertido y con Denzel Washington excelente; visto en Cannes 2025"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3322,8 +3296,8 @@
     "letterboxd": null,
     "critica": "Rotten Tomatoes 88% temprano y Metacritic ~75, pero con IMDb 5.5 (36.496 votos) y críticas dispares sobre su tramo final.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/highest-2-lowest/user-reviews/](https://www.metacritic.com/movie/highest-2-lowest/user-reviews/)",
-     "[https://www.reddit.com/r/oscarrace/comments/1kqkfd0/spike_lees_highest_2_lowest_review_thread/](https://www.reddit.com/r/oscarrace/comments/1kqkfd0/spike_lees_highest_2_lowest_review_thread/)"
+     "https://www.metacritic.com/movie/highest-2-lowest/user-reviews/",
+     "https://www.reddit.com/r/oscarrace/comments/1kqkfd0/spike_lees_highest_2_lowest_review_thread/"
     ]
    },
    "encaje": {
@@ -3343,9 +3317,9 @@
    "estado": "Probable",
    "resumen": "Drama familiar de Alauda Ruiz de Azúa ganador de la Concha de Oro en San Sebastián 2025, con Calvo muy a favor. Encaja en cine español de alto nivel, aunque tu nota a la directora se sitúa en el umbral medio.",
    "sensacine": {
-    "opinion": "Drama familiar íntimo y realista sobre la vocación religiosa y las dudas vitales; ganadora de la Concha de Oro en San Sebastián",
     "tono": "entusiasta",
-    "video": "eKQLzFqZsVY"
+    "video": "eKQLzFqZsVY",
+    "linea": "Drama familiar íntimo y realista sobre la vocación religiosa y las dudas vitales; ganadora de la Concha de Oro en San Sebastián"
    },
    "consenso": {
     "filmaffinity": 7.2,
@@ -3353,9 +3327,9 @@
     "letterboxd": null,
     "critica": "FilmAffinity 7,2 (24.033 votos) y Concha de Oro en San Sebastián 2025; elogiada por su guion e intimidad, con algún reparo al tono.",
     "fuentes": [
-     "[https://www.filmaffinity.com/ar/film584300.html](https://www.filmaffinity.com/ar/film584300.html)",
-     "[https://www.filmaffinity.com/es/reviews/1/584300.html](https://www.filmaffinity.com/es/reviews/1/584300.html)",
-     "[https://www.otroscines.com/post/critica-de-los-domingos-pelicula-de-alauda-ruiz-de-azua](https://www.otroscines.com/post/critica-de-los-domingos-pelicula-de-alauda-ruiz-de-azua)"
+     "https://www.filmaffinity.com/ar/film584300.html",
+     "https://www.filmaffinity.com/es/reviews/1/584300.html",
+     "https://www.otroscines.com/post/critica-de-los-domingos-pelicula-de-alauda-ruiz-de-azua"
     ]
    },
    "encaje": {
@@ -3382,8 +3356,8 @@
     "letterboxd": null,
     "critica": "Premio a mejor actor en Cannes 2026 y seleccionada por Bélgica; reseñas divididas entre el elogio formal y el rechazo a su dramatismo.",
     "fuentes": [
-     "[https://therollingtape.com/review-lukas-dhonts-coward-finds-hope-through-the-arts/](https://therollingtape.com/review-lukas-dhonts-coward-finds-hope-through-the-arts/)",
-     "[https://www.micropsiacine.com/2026/05/cannes-2026-critica-de-coward-de-lukas-dhont-competicion/](https://www.micropsiacine.com/2026/05/cannes-2026-critica-de-coward-de-lukas-dhont-competicion/)"
+     "https://therollingtape.com/review-lukas-dhonts-coward-finds-hope-through-the-arts/",
+     "https://www.micropsiacine.com/2026/05/cannes-2026-critica-de-coward-de-lukas-dhont-competicion/"
     ]
    },
    "encaje": {
@@ -3409,9 +3383,9 @@
     "letterboxd": null,
     "critica": "Metacritic 69 (13 reseñas) y mejor guion en Cannes 2026; valorada por su puesta en escena y Swann Arlaud, pero desigual.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/a-man-of-his-time/](https://www.metacritic.com/movie/a-man-of-his-time/)",
-     "[https://www.filmaffinity.com/es/pro-reviews.php?movie-id=264455](https://www.filmaffinity.com/es/pro-reviews.php?movie-id=264455)",
-     "[https://www.otroscines.com/post/festival-de-cannes-2026-critica-de-notre-salut-a-man-of-his-time-pelicula-de-emmanuel-marre-con-swann-arlaud-competencia-oficial](https://www.otroscines.com/post/festival-de-cannes-2026-critica-de-notre-salut-a-man-of-his-time-pelicula-de-emmanuel-marre-con-swann-arlaud-competencia-oficial)"
+     "https://www.metacritic.com/movie/a-man-of-his-time/",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=264455",
+     "https://www.otroscines.com/post/festival-de-cannes-2026-critica-de-notre-salut-a-man-of-his-time-pelicula-de-emmanuel-marre-con-swann-arlaud-competencia-oficial"
     ]
    },
    "encaje": {
@@ -3431,9 +3405,9 @@
    "estado": "Imprescindible",
    "resumen": "Thriller político de Kleber Mendonça Filho con Wagner Moura ambientado en la dictadura brasileña, premiado en Cannes 2025 y muy alto en listas de fin de año. Combina consenso crítico contundente con el entusiasmo de Calvo.",
    "sensacine": {
-    "opinion": "Película fabulosa que retrata la resistencia frente a la dictadura; comentada en Cannes y en la carrera de premios",
     "tono": "entusiasta",
-    "video": "1Uvyhdp1kRQ"
+    "video": "1Uvyhdp1kRQ",
+    "linea": "Película fabulosa que retrata la resistencia frente a la dictadura; comentada en Cannes y en la carrera de premios"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3441,9 +3415,9 @@
     "letterboxd": null,
     "critica": "Metacritic 91 (40 reseñas), #5 en Sight and Sound 2025 y premios de dirección y actor en Cannes 2025.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/the-secret-agent-2025/user-reviews/](https://www.metacritic.com/movie/the-secret-agent-2025/user-reviews/)",
-     "[https://www.worldofreel.com/blog/2025/5/19/kleber-mendonca-filhos-the-secret-agent-earns-raves-86-on-metacritic](https://www.worldofreel.com/blog/2025/5/19/kleber-mendonca-filhos-the-secret-agent-earns-raves-86-on-metacritic)",
-     "[https://m.filmaffinity.com/es/movieuserreviews2.php?movie_id=457500](https://m.filmaffinity.com/es/movieuserreviews2.php?movie_id=457500)"
+     "https://www.metacritic.com/movie/the-secret-agent-2025/user-reviews/",
+     "https://www.worldofreel.com/blog/2025/5/19/kleber-mendonca-filhos-the-secret-agent-earns-raves-86-on-metacritic",
+     "https://m.filmaffinity.com/es/movieuserreviews2.php?movie_id=457500"
     ]
    },
    "encaje": {
@@ -3464,9 +3438,9 @@
    "estado": "Imprescindible",
    "resumen": "Drama generacional de Mascha Schilinski premiado con el Premio del Jurado en Cannes 2025 y destacado en las listas de lo mejor del año. Tiene consenso crítico muy alto y el respaldo entusiasta de Calvo, aunque su ritmo es exigente.",
    "sensacine": {
-    "opinion": "Obra maestra alucinante con gran huella estética y emocional; vista en Cannes 2025",
     "tono": "entusiasta",
-    "video": "G2QEqMOf6uM"
+    "video": "G2QEqMOf6uM",
+    "linea": "Obra maestra alucinante con gran huella estética y emocional; vista en Cannes 2025"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3474,9 +3448,9 @@
     "letterboxd": null,
     "critica": "Metacritic 90 (26 reseñas), #12 en Sight and Sound 2025 y Premio del Jurado en Cannes 2025; ritmo contemplativo polarizante.",
     "fuentes": [
-     "[https://www.metacritic.com/movie/sound-of-falling/user-reviews/](https://www.metacritic.com/movie/sound-of-falling/user-reviews/)",
-     "[https://www.reddit.com/r/oscarrace/comments/1kmi7lw/sound_of_falling_review_thread/](https://www.reddit.com/r/oscarrace/comments/1kmi7lw/sound_of_falling_review_thread/)",
-     "[https://www.filmaffinity.com/es/reviews/1/188033.html](https://www.filmaffinity.com/es/reviews/1/188033.html)"
+     "https://www.metacritic.com/movie/sound-of-falling/user-reviews/",
+     "https://www.reddit.com/r/oscarrace/comments/1kmi7lw/sound_of_falling_review_thread/",
+     "https://www.filmaffinity.com/es/reviews/1/188033.html"
     ]
    },
    "encaje": {
@@ -3497,9 +3471,9 @@
    "estado": "Probable",
    "resumen": "Terror corporal de Julia Ducournau con Tahar Rahim y Golshifteh Farahani que compitió en Cannes 2025. Encaja en el terror extremo y de autor que te atrae, pero la recepción crítica es mixta y tienes un precedente moderado con la directora.",
    "sensacine": {
-    "opinion": "Compleja, imprevisible y radical con enfoque de terror corporal, aunque con metáforas algo embarulladas; vista en Cannes 2025",
     "tono": "mixto",
-    "video": "-BcCndsWfhM"
+    "video": "-BcCndsWfhM",
+    "linea": "Compleja, imprevisible y radical con enfoque de terror corporal, aunque con metáforas algo embarulladas; vista en Cannes 2025"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3507,8 +3481,8 @@
     "letterboxd": null,
     "critica": "Competición oficial en Cannes 2025 e IMDb 5.9 (5.269 votos); críticas divididas entre el elogio a las actuaciones y reparos al guion.",
     "fuentes": [
-     "[https://en.wikipedia.org/wiki/Alpha_(2025_film](https://en.wikipedia.org/wiki/Alpha_(2025_film))",
-     "[https://www.rottentomatoes.com/m/alpha_2025/reviews/top-critics](https://www.rottentomatoes.com/m/alpha_2025/reviews/top-critics)"
+     "https://en.wikipedia.org/wiki/Alpha_(2025_film",
+     "https://www.rottentomatoes.com/m/alpha_2025/reviews/top-critics"
     ]
    },
    "encaje": {
@@ -3528,9 +3502,9 @@
    "estado": "Imprescindible",
    "resumen": "Adaptación de RaMell Ross rodada en primera persona subjetiva sobre un reformatorio en el sur de Estados Unidos, con gran respaldo crítico y entusiasmo de Calvo. Propuesta formal arriesgada y de alto nivel autoral.",
    "sensacine": {
-    "opinion": "Audaz y rigurosa propuesta formal en primera persona subjetiva, bellísima y emotiva; analizada en la carrera de los Óscar",
     "tono": "entusiasta",
-    "video": "-0kCW3A4cq0"
+    "video": "-0kCW3A4cq0",
+    "linea": "Audaz y rigurosa propuesta formal en primera persona subjetiva, bellísima y emotiva; analizada en la carrera de los Óscar"
    },
    "consenso": {
     "filmaffinity": null,
@@ -3538,8 +3512,8 @@
     "letterboxd": null,
     "critica": "Fuerte respaldo crítico y en listas de fin de año (#46 en Sight and Sound 2025; 92% en Rotten Tomatoes según ficha del director).",
     "fuentes": [
-     "[https://en.wikipedia.org/wiki/Nickel_Boys](https://en.wikipedia.org/wiki/Nickel_Boys)",
-     "[https://www.rottentomatoes.com/celebrity/ramell_ross](https://www.rottentomatoes.com/celebrity/ramell_ross)"
+     "https://en.wikipedia.org/wiki/Nickel_Boys",
+     "https://www.rottentomatoes.com/celebrity/ramell_ross"
     ]
    },
    "encaje": {
