@@ -99,7 +99,8 @@ def peliculas():
 
 # --top (5-dic-2026): las mejores de FilmAffinity de los últimos años, en general y en los géneros de Pablo.
 # El servidor (fuentes.py) las mete en la app como una fuente más: «FilmAffinity 7,8 (25.000 votos)».
-TOP_GENEROS = {"": "todas", "TE": "terror", "TH": "thriller", "DR": "drama", "CF": "ciencia ficción"}
+# 5-dic-2026: las páginas por género (genres=TE, TH, DR, CF) dan 404: FilmAffinity cambió el filtro. Solo el general.
+TOP_GENEROS = {"": "todas"}
 TOP_MIN_NOTA, TOP_MIN_VOTOS = 6.8, 1000
 
 
