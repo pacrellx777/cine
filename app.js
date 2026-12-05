@@ -81,7 +81,9 @@ function fechaCines(p) { const f = p.fechas_es || {}; return fecha(f.cines || f.
 /* Dónde se puede ver HOY: cines (si es estreno), sus plataformas o Stremio (ya hay copia digital) */
 function donde(p) {
   const fc = fechaCines(p);
-  const enCines = p.cines?.length && (reciente(p) || (fc && dias(fc) > -120)) && !(fc && dias(fc) > 0);
+  // Solo estrenos de verdad (5-dic-2026, Pablo): estrenada en España hace 5 meses o menos (incluye las que tardan en irse
+  // de algún cine). Más antiguas = reestrenos o sesiones sueltas: fuera. Sin fecha española, solo si es del año en curso.
+  const enCines = p.cines?.length && (fc ? dias(fc) > -150 && dias(fc) <= 0 : (p.anio || 0) >= AÑO);
   if (enCines) return { tipo: "cine", txt: "En cines", clase: "donde-cine" };
   if (p.mis_plataformas?.length) return { tipo: "casa", txt: "En " + p.mis_plataformas[0], clase: "donde-casa" };
   if (p.digital?.length) return { tipo: "stremio", txt: "Stremio · ya en digital", clase: "donde-stremio" };
