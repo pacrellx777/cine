@@ -2956,13 +2956,166 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:it will happen tonight:2026": {
+   "titulo": "Succederà questa notte",
+   "estado": "Pasa",
+   "resumen": "Le diste 4★ a Il sol dell’avvenire, pero dejaría esta de Moretti para más adelante. De las 10 críticas que recoge Rotten Tomatoes, solo 4 son favorables, y Variety encuentra predecibles los reencuentros amorosos de Garrel y Trinca.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 115,
+    "letterboxd": 3.1,
+    "critica": "40 % de críticas favorables en Rotten Tomatoes. En Venecia, Variety reprochó al romance sus situaciones repetidas y Screen Daily sí le encontró encanto al melodrama.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/topcat.php?id=upc_th_es&page=2",
+     "https://www.rottentomatoes.com/m/it_will_happen_tonight",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=822886",
+     "https://letterboxd.com/film/it-will-happen-tonight/",
+     "https://www.filmdraft.co/movies/it-will-happen-tonight?m=it-will-happen-tonight"
+    ]
+   },
+   "encaje": {
+    "texto": "Has puntuado una sola de Moretti, Il sol dell’avvenire, con 4★ frente a tu media de 3,76★.",
+    "a_favor": [
+     "Il sol dell’avvenire (4★), del mismo director."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the blue trail:2025": {
+   "titulo": "O Último Azul",
+   "estado": "Probable",
+   "resumen": "La apuntaría por su premisa. Una mujer se escapa por el Amazonas cuando el Estado pretende decidir dónde debe pasar su vejez. Ganó el Gran Premio del Jurado en Berlín y el 98 % de las críticas recogidas por Rotten Tomatoes son favorables.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 621,
+    "letterboxd": 3.7,
+    "critica": "La crítica destaca cómo Mascaro convierte una distopía sobre la vejez en una aventura fluvial. The Observer celebra su imaginación, aunque encuentra abrupto el desenlace.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film429153.html",
+     "https://static.rottentomatoes.com/m/the_blue_trail",
+     "https://letterboxd.com/film/the-blue-trail/",
+     "https://iff.day/film/the-blue-trail-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan en los datos de esta ficha.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the voice of hind:2024": {
+   "titulo": "Sawt al-Hind Rajab",
+   "estado": "Imprescindible",
+   "resumen": "La pondría primera. Oyes la llamada real de Hind mientras los actores reconstruyen los intentos de la Media Luna Roja por enviarle una ambulancia. Esa espera es lo que más impactó a Calvo, y la película ganó el Gran Premio del Jurado en Venecia.",
+   "sensacine": [
+    {
+     "opinion": "En su estreno en Venecia, Calvo destacó la impotencia de quienes tienen a Hind al teléfono y dependen de una autorización para socorrerla.",
+     "tono": "positivo",
+     "video": "eKQLzFqZsVY"
+    },
+    {
+     "opinion": "Tras Venecia, Calvo elogió cómo se combinan la voz real y la reconstrucción en la central de emergencias, aunque le sobraron algunas imágenes finales.",
+     "tono": "positivo",
+     "video": "9Tllm7lr9R0"
+    }
+   ],
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 5693,
+    "letterboxd": 4.4,
+    "critica": "93 % de 141 críticas favorables en Rotten Tomatoes. Las reseñas destacan la decisión de mantener la acción en la central mientras se escucha la grabación real de Hind.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film532248.html",
+     "https://www.rottentomatoes.com/m/the_voice_of_hind_rajab",
+     "https://www.metacritic.com/movie/the-voice-of-hind-rajab/critic-reviews/",
+     "https://letterboxd.com/film/the-voice-of-hind-rajab/",
+     "https://mdblist.com/movie/3z1o9-the-voice-of-hind-rajab"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan en los datos de esta ficha.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:minotaur": {
+   "titulo": "Minotaur",
+   "estado": "En observación",
+   "resumen": "La tendría muy presente por cómo Zvyagintsev convierte una infidelidad en un thriller sobre el poder empresarial en Rusia. Llega con el Gran Premio de Cannes y un 90 en Metacritic, aunque el 7,3 de FilmAffinity todavía se apoya en solo 375 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 375,
+    "letterboxd": 3.7,
+    "critica": "90/100 en Metacritic con 28 críticas. Se elogia la precisión con que Zvyagintsev sostiene la intriga, aunque a La Jornada le parece forzada la conexión con la guerra en Ucrania.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film979095.html",
+     "https://www.metacritic.com/movie/minotaur/",
+     "https://theweek.com/culture-life/film/minotaur-chilling-chabrol-remake-turns-the-lens-on-putins-russia",
+     "https://letterboxd.com/film/minotaur-2026/",
+     "https://iff.day/film/minotaur-2026"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan en los datos de esta ficha.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the mastermind:2025": {
+   "titulo": "The Mastermind",
+   "estado": "En observación",
+   "resumen": "La guardaría para cuando te apetezca seguir el fracaso de un ladrón que consigue robar cuatro cuadros y luego no sabe qué hacer con ellos. Esa vuelta al atraco conquistó a Calvo y quedó tercera en Sight and Sound, pero en FilmAffinity tiene un 5,9 con 1.971 votos.",
+   "sensacine": [
+    {
+     "opinion": "En su selección de 2025, Calvo la llamó «una anti movie» de atracos por la forma en que Reichardt observa con humanidad el fracaso del ladrón.",
+     "tono": "positivo",
+     "video": "eKQLzFqZsVY"
+    }
+   ],
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 1971,
+    "letterboxd": 3.2,
+    "critica": "89 % de 159 críticas favorables en Rotten Tomatoes. Se elogia el ritmo pausado que Reichardt impone al robo y la interpretación de Josh O’Connor, aunque El País echa en falta más desarrollo del protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film931290.html",
+     "https://www.rottentomatoes.com/m/the_mastermind",
+     "https://www.metacritic.com/movie/the-mastermind/critic-reviews/",
+     "https://letterboxd.com/film/the-mastermind-2025/",
+     "https://popcorngap.com/movie/the_mastermind"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan en los datos de esta ficha.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 00:29",
+ "actualizado": "2026-12-06 00:36",
  "cuenta": {
-  "Imprescindible": 14,
-  "Probable": 32,
-  "En observación": 32,
-  "Pasa": 23
+  "Imprescindible": 15,
+  "Probable": 33,
+  "En observación": 34,
+  "Pasa": 24
  }
 }
