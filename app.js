@@ -31,7 +31,7 @@ async function cargar(n) {
 }
 
 /* Une seguimiento + veredictos + Letterboxd en una lista de películas */
-function construir(seg, ver, lb, sc, fa) {
+function construir(seg, ver, lb, sc, fa, tit) {
   const vistasLB = new Set(), notaLB = {};
   const fich = {};
   (lb?.fichas || []).forEach(f => fich[f.slug] = f);
@@ -69,6 +69,15 @@ function construir(seg, ver, lb, sc, fa) {
     const d = FA[p.k], c = p.v?.consenso || {};
     p.fa = d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
       : c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos } : null;
+  }
+  // Título que se enseña (5-dic-2026, Pablo): el de la Wikipedia en inglés (el de consenso: «No Other Choice»,
+  // «La Haine»), salvo las españolas, que van con su título español. datos/titulos.json, por código de IMDb.
+  const T = tit || {};
+  for (const p of out.concat(YA_VISTAS)) {
+    const t = T[p.imdb];
+    if (!t) continue;
+    const nuevo = t.es_pais ? p.titulo_es : t.en;
+    if (nuevo && nuevo !== p.titulo) { p.titulo_orig = p.titulo; p.titulo = nuevo; }
   }
   return out;
 }
@@ -225,9 +234,9 @@ function vistaTodas() {
     "En observación": p => estadoDe(p) === "En observación", Pasa: p => estadoDe(p) === "Pasa", sin: p => !p.v, vistas: p => vistas[p.k] };
   const n = k => PELIS.filter(F[k]).length;
   const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && F[filtro](p) &&
-      (!busca || norm(p.titulo + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))).sort(orden);
+      (!busca || norm(p.titulo + " " + (p.titulo_orig || "") + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))).sort(orden);
   // Al buscar, también salen las que ya vio en Letterboxd (al final, marcadas)
-  if (busca) YA_VISTAS.filter(p => norm(p.titulo + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))
+  if (busca) YA_VISTAS.filter(p => norm(p.titulo + " " + (p.titulo_orig || "") + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))
     .forEach(p => lista.push(p));
   const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} ${n(k)}</button>`;
   $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off"></div>
@@ -385,10 +394,10 @@ document.addEventListener("error", async ev => {
 (async function () {
   const f = HOY.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
   $("#fecha").textContent = f[0].toUpperCase() + f.slice(1);
-  const [seg, ver, lb, sc, fa] = await Promise.all(["seguimiento", "veredictos", "letterboxd", "sensacine", "filmaffinity"].map(cargar));
+  const [seg, ver, lb, sc, fa, tit] = await Promise.all(["seguimiento", "veredictos", "letterboxd", "sensacine", "filmaffinity", "titulos"].map(cargar));
   if (!seg) { $("#vista").innerHTML = `<p class="vacio">No se han podido leer los datos. Comprueba la conexión y vuelve a abrir la app.</p>`; return; }
-  DATOS = { seg, ver, lb, sc, fa };
-  PELIS = construir(seg, ver, lb, sc, fa);
+  DATOS = { seg, ver, lb, sc, fa, tit };
+  PELIS = construir(seg, ver, lb, sc, fa, tit);
   const u = localStorage.getItem("cine:ultima"); ULTIMA = u ? fecha(u) : null;
   if (!ULTIMA || dias(ULTIMA) < 0) localStorage.setItem("cine:ultima", ISO(HOY));
   // Enlaces directos: ?vista=agenda|todo y ?ficha=<clave>
