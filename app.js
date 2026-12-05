@@ -334,6 +334,9 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape") cerrarFich
   PELIS = construir(seg, ver, lb, sc);
   const u = localStorage.getItem("cine:ultima"); ULTIMA = u ? fecha(u) : null;
   if (!ULTIMA || dias(ULTIMA) < 0) localStorage.setItem("cine:ultima", ISO(HOY));
-  pintar();
+  // Enlaces directos: ?vista=agenda|todo y ?ficha=<clave>
+  const q = new URLSearchParams(location.search);
+  const qv = q.get("vista"); if (TITULOS[qv]) { const b = $(`[data-vista="${qv}"]`); b && b.click(); } else pintar();
+  if (q.get("ficha")) abrirFicha(q.get("ficha"));
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
