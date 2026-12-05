@@ -945,72 +945,68 @@
    "tokens": 26507,
    "peliculas": [
     {
-     "habla": "Alejandro G. Calvo",
-     "resumen": "Alejandro G. Calvo analiza la serie 'Blade Runner 2099' de Prime Video, evaluando su respeto por la franquicia original, su apartado visual y sus fallos de ritmo y personalidad.",
-     "peliculas": [
-      {
-       "titulo_es": "Blade Runner 2099",
-       "titulo_original": "Blade Runner 2099",
-       "anio": 2026,
-       "director": "Silka Luisa",
-       "papel": "principal",
-       "opinion": "Valora su respetuosa ambientación, diseño de producción, banda sonora y el trabajo de sus actrices, aunque critica su excesiva solemnidad y falta de dinamismo que a veces ahoga la narrativa.",
-       "tono": "mixto",
-       "contexto": "Crítica rápida tras el visionado de los screeners en Prime Video.",
-       "estreno_espana": "Amazon Prime Video",
-       "cita": "Es bastante digno y no lo ves como una simple mercantilización, sino el intento de gente apasionada."
-      },
-      {
-       "titulo_es": "Blade Runner",
-       "titulo_original": "Blade Runner",
-       "anio": 1982,
-       "director": "Ridley Scott",
-       "papel": "mencion",
-       "opinion": "Considera que es una obra maestra del cine de ciencia ficción que cambió la vida a toda una generación y configuró la estética del género.",
-       "tono": "entusiasta",
-       "contexto": "Repaso al origen cinematográfico de la saga.",
-       "estreno_espana": null,
-       "cita": "Una película alucinante que entonces ya enganchaba muy bien."
-      },
-      {
-       "titulo_es": "Ghost in the Shell",
-       "titulo_original": "Ghost in the Shell",
-       "anio": 1995,
-       "director": "Mamoru Oshii",
-       "papel": "mencion",
-       "opinion": "Destaca su conexión temática con Blade Runner en torno al dilema del alma en las máquinas.",
-       "tono": "positivo",
-       "contexto": "Comparación temática sobre la ciencia ficción existencialista.",
-       "estreno_espana": null,
-       "cita": null
-      },
-      {
-       "titulo_es": "Blade Runner 2049",
-       "titulo_original": "Blade Runner 2049",
-       "anio": 2017,
-       "director": "Denis Villeneuve",
-       "papel": "mencion",
-       "opinion": "Elogia cómo Villeneuve heredó con respeto absoluto el legado original, explorando la distopía y el existencialismo artificial.",
-       "tono": "entusiasta",
-       "contexto": "Secuela cinematográfica de 2017.",
-       "estreno_espana": null,
-       "cita": "Hereda con un respeto absoluto el legado del Blade Runner original."
-      },
-      {
-       "titulo_es": "2001: Una odisea del espacio",
-       "titulo_original": "2001: A Space Odyssey",
-       "anio": 1968,
-       "director": "Stanley Kubrick",
-       "papel": "mencion",
-       "opinion": "La califica como una obra cumbre e insuperable de la historia de la ciencia ficción.",
-       "tono": "entusiasta",
-       "contexto": "Referencia de película clave del género junto a Blade Runner.",
-       "estreno_espana": null,
-       "cita": "Una odisea del espacio, que nunca ha sido superada."
-      }
-     ]
+     "titulo_es": "Blade Runner 2099",
+     "titulo_original": "Blade Runner 2099",
+     "anio": 2026,
+     "director": "Silka Luisa",
+     "papel": "principal",
+     "opinion": "Valora su respetuosa ambientación, diseño de producción, banda sonora y el trabajo de sus actrices, aunque critica su excesiva solemnidad y falta de dinamismo que a veces ahoga la narrativa.",
+     "tono": "mixto",
+     "contexto": "Crítica rápida tras el visionado de los screeners en Prime Video.",
+     "estreno_espana": "Amazon Prime Video",
+     "cita": "Es bastante digno y no lo ves como una simple mercantilización, sino el intento de gente apasionada."
+    },
+    {
+     "titulo_es": "Blade Runner",
+     "titulo_original": "Blade Runner",
+     "anio": 1982,
+     "director": "Ridley Scott",
+     "papel": "mencion",
+     "opinion": "Considera que es una obra maestra del cine de ciencia ficción que cambió la vida a toda una generación y configuró la estética del género.",
+     "tono": "entusiasta",
+     "contexto": "Repaso al origen cinematográfico de la saga.",
+     "estreno_espana": null,
+     "cita": "Una película alucinante que entonces ya enganchaba muy bien."
+    },
+    {
+     "titulo_es": "Ghost in the Shell",
+     "titulo_original": "Ghost in the Shell",
+     "anio": 1995,
+     "director": "Mamoru Oshii",
+     "papel": "mencion",
+     "opinion": "Destaca su conexión temática con Blade Runner en torno al dilema del alma en las máquinas.",
+     "tono": "positivo",
+     "contexto": "Comparación temática sobre la ciencia ficción existencialista.",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Blade Runner 2049",
+     "titulo_original": "Blade Runner 2049",
+     "anio": 2017,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "Elogia cómo Villeneuve heredó con respeto absoluto el legado original, explorando la distopía y el existencialismo artificial.",
+     "tono": "entusiasta",
+     "contexto": "Secuela cinematográfica de 2017.",
+     "estreno_espana": null,
+     "cita": "Hereda con un respeto absoluto el legado del Blade Runner original."
+    },
+    {
+     "titulo_es": "2001: Una odisea del espacio",
+     "titulo_original": "2001: A Space Odyssey",
+     "anio": 1968,
+     "director": "Stanley Kubrick",
+     "papel": "mencion",
+     "opinion": "La califica como una obra cumbre e insuperable de la historia de la ciencia ficción.",
+     "tono": "entusiasta",
+     "contexto": "Referencia de película clave del género junto a Blade Runner.",
+     "estreno_espana": null,
+     "cita": "Una odisea del espacio, que nunca ha sido superada."
     }
-   ]
+   ],
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo analiza la serie 'Blade Runner 2099' de Prime Video, evaluando su respeto por la franquicia original, su apartado visual y sus fallos de ritmo y personalidad."
   },
   "o_N6sXw3DNs": {
    "id": "o_N6sXw3DNs",
@@ -5269,6 +5265,188 @@
      "contexto": "Repaso a la filmografía de Craig Gillespie",
      "estreno_espana": null,
      "cita": "Ya pasó a ponerse al servicio de los grandes estudios y se olvidó de de cualquier pretensión artística."
+    }
+   ]
+  },
+  "Cu69fl7AzUw": {
+   "id": "Cu69fl7AzUw",
+   "titulo": "'Sense and Sensibility' Review",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 19377,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Crítica y análisis de la adaptación de Sentido y sensibilidad dirigida por Georgia Oakley (2026), comparándola con la versión de Ang Lee de 1995.",
+   "peliculas": [
+    {
+     "titulo_es": "Sentido y sensibilidad",
+     "titulo_original": "Sense and Sensibility",
+     "anio": 2026,
+     "director": "Georgia Oakley",
+     "papel": "principal",
+     "opinion": "Una revisión muy arti, preciosista y visualmente elegante, con excelentes interpretaciones (destacando CKMiles), aunque sin llegar al nivel de la de Ang Lee.",
+     "tono": "positivo",
+     "contexto": "nueva adaptación cinematográfica de la novela de Jane Austen",
+     "estreno_espana": "20 de octubre de 2026",
+     "cita": "Es una película que visualmente se se pata, es preciosa, every frame a picture."
+    },
+    {
+     "titulo_es": "Blue Jean",
+     "titulo_original": "Blue Jean",
+     "anio": 2022,
+     "director": "Georgia Oakley",
+     "papel": "mencion",
+     "opinion": "Ópera prima de Georgia Oakley de la que el crítico solo menciona su existencia y que no ha visto.",
+     "tono": "sin opinion",
+     "contexto": "película previa de la directora Georgia Oakley",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Sentido y sensibilidad",
+     "titulo_original": "Sense and Sensibility",
+     "anio": 1995,
+     "director": "Ang Lee",
+     "papel": "mencion",
+     "opinion": "Una versión maravillosa y una película perfecta, con un reparto en el pico de su carrera, que el crítico reivindica como cima del cineasta.",
+     "tono": "entusiasta",
+     "contexto": "comparación con la nueva versión de 2026",
+     "estreno_espana": null,
+     "cita": "Es una película perfecta, esa Sentido y sensibilidad."
+    }
+   ]
+  },
+  "u9F26QzEeCk": {
+   "id": "u9F26QzEeCk",
+   "titulo": "Why 90% of Movies Fail in the Script",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 27295,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Análisis de las tres partes de la escritura de una película, centrado en el guion, su estructura, subtexto, conflicto y golpes de efecto con numerosos ejemplos cinematográficos.",
+   "peliculas": [
+    {
+     "titulo_es": "Parque Jurásico",
+     "titulo_original": "Jurassic Park",
+     "anio": 1993,
+     "director": "Steven Spielberg",
+     "papel": "mencion",
+     "opinion": "Una obra maestra indiscutible, aunque su final es un clásico deus ex machina al salvar a los protagonistas por casualidad un tiranosaurio rex.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo de guion maestro con deus ex machina en el final",
+     "estreno_espana": null,
+     "cita": "Jurassic Park es una obra maestra, pero el final es un grande deus ex machina"
+    },
+    {
+     "titulo_es": "Matrix",
+     "titulo_original": "The Matrix",
+     "anio": 1999,
+     "director": "Lana Wachowski, Lilly Wachowski",
+     "papel": "principal",
+     "opinion": "Ejemplo paradigmático de estructura de tres actos según el modelo de Syd Field, con un primer acto que introduce el conflicto y cambia con la elección de las pastillas, y un segundo acto largo de aprendizaje y crisis.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo principal para explicar la estructura clásica de guion de tres actos",
+     "estreno_espana": null,
+     "cita": "El segundo acto es el punto más largo de toda la película"
+    },
+    {
+     "titulo_es": "La ventana indiscreta",
+     "titulo_original": "Rear Window",
+     "anio": 1954,
+     "director": "Alfred Hitchcock",
+     "papel": "principal",
+     "opinion": "Ejemplo perfecto de mostrar y no contar, donde sutilezas visuales introducen la trama y a los personajes sin diálogos explicativos innecesarios.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo clásico de la regla de oro 'muestra, no cuentes'",
+     "estreno_espana": null,
+     "cita": "Un ejemplo perfecto de mostrar y no contar es La ventana indiscreta"
+    },
+    {
+     "titulo_es": "Kill Bill: Volumen 2",
+     "titulo_original": "Kill Bill: Vol. 2",
+     "anio": 2004,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": "Utiliza un brillante subtexto en los diálogos, como cuando Bill le suelta un rollo a Beatriz sobre Superman para explicar su verdadera naturaleza.",
+     "tono": "positivo",
+     "contexto": "ejemplo de subtexto y diálogos cargados de tensión y significado oculto",
+     "estreno_espana": null,
+     "cita": "Bill le suelta un rollazo a Beatriz sobre que Superman es su superhéroe favorito"
+    },
+    {
+     "titulo_es": "Los odiosos ocho",
+     "titulo_original": "The Hateful Eight",
+     "anio": 2015,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": "Presenta una escena inicial en el restaurante donde ocho tíos trajeados debaten sobre dar propina, exponiendo mediante el subtexto quién es el líder, un psicópata o un egoísta.",
+     "tono": "positivo",
+     "contexto": "ejemplo de subtexto y presentación de personajes a través de diálogos aparentemente vacíos",
+     "estreno_espana": null,
+     "cita": "Parece una charla vacía, pero el guion te está presentando quién es el líder"
+    },
+    {
+     "titulo_es": "El ser querido",
+     "titulo_original": "El ser querido",
+     "anio": 2023,
+     "director": "Rodrigo Sorogoyen",
+     "papel": "mencion",
+     "opinion": "Una película con un conflicto llevado al límite gracias a una gran tensión generada al impedir que los actores protagonistas se vieran durante ocho meses previos al rodaje.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo actual y español de cómo llevar el conflicto del guion al límite en la realidad",
+     "estreno_espana": null,
+     "cita": "El director quería que la incomodidad... fuera tan real que hizo que Victoria Luengo y Javier Bardem no se vieran las caras"
+    },
+    {
+     "titulo_es": "El club de la lucha",
+     "titulo_original": "Fight Club",
+     "anio": 1999,
+     "director": "David Fincher",
+     "papel": "mencion",
+     "opinion": "Destaca por sus diálogos memorables en momentos de crisis y un magnífico golpe de efecto final que reescribe y cambia el significado de todo lo visto.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo de buen golpe de efecto y de diálogos que funcionan por la tensión y el subtexto",
+     "estreno_espana": null,
+     "cita": "Cuando people think you're dying man, they really really listen to you"
+    },
+    {
+     "titulo_es": "Blade Runner",
+     "titulo_original": "Blade Runner",
+     "anio": 1982,
+     "director": "Ridley Scott",
+     "papel": "mencion",
+     "opinion": "Ejemplo clásico de 'contar en lugar de mostrar' al inicio, donde los productores metieron un texto explicativo con voz en off porque pensaban que el público no la entendería.",
+     "tono": "mixto",
+     "contexto": "ejemplo de 'contar en lugar de mostrar' que los guionistas a veces usan por miedo al público",
+     "estreno_espana": null,
+     "cita": "Los productores pensaron que el público no sería capaz de entenderla y metieron un tochaco de información al principio"
+    },
+    {
+     "titulo_es": "El sexto sentido",
+     "titulo_original": "The Sixth Sense",
+     "anio": 1999,
+     "director": "M. Night Shyamalan",
+     "papel": "mencion",
+     "opinion": "Destaca por un golpe de efecto final excelente y memorable que hace que las pistas siempre estuvieran ahí y reescriba toda la historia en tu cabeza.",
+     "tono": "entusiasta",
+     "contexto": "ejemplo de golpe de efecto modélico que explota la cabeza del espectador",
+     "estreno_espana": null,
+     "cita": "Un buen golpe de efecto es aquel que te hace explotar la cabeza"
+    },
+    {
+     "titulo_es": "The Prestige: El truco final",
+     "titulo_original": "The Prestige",
+     "anio": 2006,
+     "director": "Christopher Nolan",
+     "papel": "mencion",
+     "opinion": "Tiene un gran golpe de efecto final que cambia por completo el significado de todo lo visto durante la película.",
+     "tono": "positivo",
+     "contexto": "ejemplo de película con un golpe de efecto que cambia el significado de la historia",
+     "estreno_espana": null,
+     "cita": "Un buen golpe de efecto no solo cambia el final de la historia, cambia el significado de todo lo que has visto"
     }
    ]
   }

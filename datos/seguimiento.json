@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 04:17",
+ "actualizado": "2026-12-05 06:36",
  "peliculas": {
   "lb:fermats-room": {
    "titulo": "Fermat's Room",
@@ -1883,7 +1883,7 @@
     "Elizabeth Marvel"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 189514,
+   "imdb_votos": 189688,
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-06-12"
@@ -2704,7 +2704,7 @@
     "Elliot Villar"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 46757,
+   "imdb_votos": 46760,
    "mirado": "2026-12-05",
    "fechas_es": {}
   },
@@ -2900,7 +2900,7 @@
     "Gian Piero Capretto"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 23870,
+   "imdb_votos": 23876,
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2023-10-26",
@@ -3916,7 +3916,7 @@
     "Jean-Pierre Bouyxou"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 11309,
+   "imdb_votos": 11312,
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2021-09-20",
@@ -5392,7 +5392,7 @@
     "Mason Gooding"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 143046,
+   "imdb_votos": 143054,
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-07-26"
@@ -6668,7 +6668,7 @@
     "Mackenzie Foy"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 639859,
+   "imdb_votos": 639905,
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2013-06-08",
@@ -10089,7 +10089,7 @@
     "Jacob Matschenz"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 123585,
+   "imdb_votos": 123593,
    "mirado": "2026-12-05",
    "fechas_es": {}
   },
@@ -10798,7 +10798,7 @@
     "Karl Urban"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 922802,
+   "imdb_votos": 922928,
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-10-27"
@@ -11784,7 +11784,7 @@
    ],
    "jw_titulo": "Spider-Man. De regreso a casa",
    "tmdb": "315635",
-   "imdb": "tt2250912",
+   "imdb": "tt2990104",
    "jw": "https://www.justwatch.com/es/pelicula/spider-man-de-regreso-a-casa",
    "cines": [],
    "mis_plataformas": [
@@ -12128,7 +12128,7 @@
     "Derek Jacobi"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 739315,
+   "imdb_votos": 739332,
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2010-12-16",
@@ -14694,6 +14694,7 @@
    "duracion": 99,
    "generos_jw": [
     "act",
+    "trl",
     "scf"
    ],
    "reparto": [
@@ -15297,7 +15298,7 @@
     "Emma Mackey"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 712235,
+   "imdb_votos": 712270,
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-07-20"
@@ -15409,8 +15410,41 @@
    "origen": [
     "sensacine"
    ],
-   "no_encontrada": true,
-   "mirado": "2026-12-05"
+   "jw_titulo": "Entre el amor y el juego",
+   "tmdb": "10390",
+   "imdb": "tt0126916",
+   "jw": "https://www.justwatch.com/es/pelicula/for-love-of-the-game",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store"
+   ],
+   "poster": "https://images.justwatch.com/poster/139467250/s332/for-love-of-the-game.webp",
+   "fondo": "https://images.justwatch.com/backdrop/298239505/s1440/for-love-of-the-game.webp",
+   "sinopsis": "Billy Chapel es una estrella del béisbol que ha jugado en los Tigres de Detroit durante veinte años. Cuando menos se lo espera, el club le anuncia sus planes de traspasarlo a otro equipo. Por si esto fuera poco, su mujer está punto de abandonarlo.",
+   "duracion": 138,
+   "generos_jw": [
+    "doc",
+    "drm",
+    "rma",
+    "spt"
+   ],
+   "reparto": [
+    "Kevin Costner",
+    "Kelly Preston",
+    "John C. Reilly",
+    "Jena Malone",
+    "Brian Cox",
+    "J.K. Simmons",
+    "Vin Scully",
+    "Steve Lyons"
+   ],
+   "imdb_nota": 6.6,
+   "imdb_votos": 40931,
+   "mirado": "2026-12-05",
+   "fechas_es": {}
   },
   "sc:popeye:1980": {
    "titulo": "Popeye",
@@ -17565,6 +17599,58 @@
     "cines": "2026-07-14"
    }
   },
+  "sc:supergirl:2026": {
+   "titulo": "Supergirl",
+   "anio": 2026,
+   "directores": [
+    "Craig Gillespie"
+   ],
+   "origen": [
+    "sensacine"
+   ],
+   "jw_titulo": "Supergirl",
+   "tmdb": "1081003",
+   "imdb": "tt8814476",
+   "jw": "https://www.justwatch.com/es/pelicula/supergirl-woman-of-tomorrow",
+   "cines": [],
+   "mis_plataformas": [
+    "HBO Max"
+   ],
+   "otras_plataformas": [
+    "HBO Max Amazon Channel",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Filmin Plus"
+   ],
+   "poster": "https://images.justwatch.com/poster/346161580/s332/supergirl-woman-of-tomorrow.webp",
+   "fondo": "https://images.justwatch.com/backdrop/346900695/s1440/supergirl-woman-of-tomorrow.webp",
+   "sinopsis": "Kara Zor-El es una heroína errabunda que decide aliarse a regañadientes con un compañero improbable para comenzar un viaje épico e interestelar de venganza y justicia, en el cual deberá decidir si su fuerza sirve para destruir o para proteger.",
+   "duracion": 108,
+   "generos_jw": [
+    "act",
+    "fnt",
+    "scf"
+   ],
+   "reparto": [
+    "Milly Alcock",
+    "Eve Ridley",
+    "Matthias Schoenaerts",
+    "Jason Momoa",
+    "David Krumholtz",
+    "Emily Beecham",
+    "David Corenswet",
+    "Kadiff Kirwan"
+   ],
+   "imdb_nota": 5.8,
+   "imdb_votos": 125222,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2026-06-26"
+   }
+  },
   "os:la bola negra": {
    "titulo": "La bola negra",
    "anio": 2026,
@@ -18316,7 +18402,7 @@
     "Michael Patrick Thornton"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 2428,
+   "imdb_votos": 2465,
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2026-11-13"
@@ -18373,39 +18459,8 @@
    ],
    "oscars": 33,
    "vista_segun_cerebro": false,
-   "jw_titulo": "Kill Tony: Once Upon a Time in Texas",
-   "tmdb": "1611487",
-   "imdb": "tt39307372",
-   "jw": "https://www.justwatch.com/es/pelicula/kill-tony-once-upon-a-time-in-texas",
-   "cines": [],
-   "mis_plataformas": [
-    "Netflix"
-   ],
-   "otras_plataformas": [
-    "Netflix Standard with Ads"
-   ],
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/340795195/s332/kill-tony-once-upon-a-time-in-texas.webp",
-   "fondo": "https://images.justwatch.com/backdrop/340699991/s1440/kill-tony-once-upon-a-time-in-texas.webp",
-   "sinopsis": "Un minuto. Un micrófono. Cero tapujos. Tony Hinchcliffe y un panel de invitados famosos evalúan sin piedad a un grupo de comediantes prometedores en Austin.",
-   "duracion": 138,
-   "generos_jw": [
-    "cmy"
-   ],
-   "reparto": [
-    "Tony Hinchcliffe",
-    "Brian Redban",
-    "Gabriel Iglesias",
-    "Harland Williams",
-    "Carrot Top",
-    "Rob Schneider",
-    "Roseanne Barr",
-    "Joe DeRosa"
-   ],
-   "imdb_nota": 4.1,
-   "imdb_votos": 479,
-   "mirado": "2026-12-05",
-   "fechas_es": {}
+   "no_encontrada": true,
+   "mirado": "2026-12-05"
   },
   "os:minotaur": {
    "titulo": "Minotaur",
@@ -19047,6 +19102,16 @@
    "campo": "mis_plataformas",
    "nuevo": [
     "Netflix"
+   ],
+   "fecha": "2026-12-05"
+  },
+  {
+   "pelicula": "sc:for the love of the game:1999",
+   "titulo": "For the Love of the Game",
+   "campo": "digital",
+   "nuevo": [
+    "Amazon Video",
+    "Apple TV Store"
    ],
    "fecha": "2026-12-05"
   }
