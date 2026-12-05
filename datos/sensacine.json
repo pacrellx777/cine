@@ -6211,6 +6211,153 @@
      "cita": "Una peli brutal."
     }
    ]
+  },
+  "wotb0bZ1fYc": {
+   "id": "wotb0bZ1fYc",
+   "titulo": "MYSTIC RIVER: When Revenge Destroys Everyone",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 21921,
+   "habla": "Lume",
+   "resumen": "Lume analiza las claves narrativas, temáticas y curiosidades de producción del thriller dramático 'Mystic River' dirigido por Clint Eastwood.",
+   "peliculas": [
+    {
+     "titulo_es": "Mystic River",
+     "titulo_original": "Mystic River",
+     "anio": 2003,
+     "director": "Clint Eastwood",
+     "papel": "principal",
+     "opinion": "La considera un ejemplo de película perfecta y un soberbio thriller policíaco que logra revolver el estómago a través de un guion brillante sin necesidad de mostrar violencia explícita.",
+     "tono": "entusiasta",
+     "contexto": "Análisis narrativo, temático y curiosidades de rodaje",
+     "estreno_espana": null,
+     "cita": "con un buen guion se puede hacer una gran película que te revuelve el estómago sin necesidad de enseñarte nada gráfico"
+    },
+    {
+     "titulo_es": "El bueno, el feo y el malo",
+     "titulo_original": "Il buono, il brutto, il cattivo",
+     "anio": 1966,
+     "director": "Sergio Leone",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Mención al reencuentro en 'Mystic River' de Clint Eastwood con el actor Eli Wallach casi 40 años después",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "KD7lmJGm9Tc": {
+   "id": "KD7lmJGm9Tc",
+   "titulo": "'Spider-Man: Brand New Day' Review [WITH SPOILERS!]",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 41045,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo analiza con spoilers la película 'Spider-Man: Brand New Day', destacando su tono ligero y la vibrante experiencia colectiva en salas de cine.",
+   "peliculas": [
+    {
+     "titulo_es": "Spider-Man: Brand New Day",
+     "titulo_original": "Spider-Man: Brand New Day",
+     "anio": 2026,
+     "director": "Destin Daniel Cretton",
+     "papel": "principal",
+     "opinion": "Le gusta mucho y la disfruta especialmente durante su primera mitad por su ligereza y tono de cómic de transición. Considera más floja la pelea con Hulk y formulaica la subtrama final con Jean Grey.",
+     "tono": "positivo",
+     "contexto": "Vista en cines durante el fin de semana de estreno en sus vacaciones",
+     "estreno_espana": null,
+     "cita": "Creo que Spider-Man: Brand New Day es una peli que funciona muy, muy bien."
+    },
+    {
+     "titulo_es": "Spider-Man: No Way Home",
+     "titulo_original": "Spider-Man: No Way Home",
+     "anio": 2021,
+     "director": "Jon Watts",
+     "papel": "mencion",
+     "opinion": "Le pareció una gran experiencia en cines que funcionaba como la cumbre del multiverso gracias a la espectacularidad de sus cameos.",
+     "tono": "positivo",
+     "contexto": "Comparación frente al reinicio a menor escala de la nueva entrega",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Shang-Chi y la leyenda de los diez anillos",
+     "titulo_original": "Shang-Chi and the Legend of the Ten Rings",
+     "anio": 2021,
+     "director": "Destin Daniel Cretton",
+     "papel": "mencion",
+     "opinion": "Le sorprendió gratamente que un realizador proveniente del drama independiente resolviera con tanta finura las peleas de artes marciales y la acción.",
+     "tono": "positivo",
+     "contexto": "Repaso de la trayectoria previa del director en Marvel",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Flash",
+     "titulo_original": "The Flash",
+     "anio": 2023,
+     "director": "Andy Muschietti",
+     "papel": "mencion",
+     "opinion": "La cita como el ejemplo perfecto de cómo plantear mal el concepto del multiverso cinematográfico.",
+     "tono": "negativo",
+     "contexto": "Contraste entre películas que utilizan bien o mal el multiverso",
+     "estreno_espana": null,
+     "cita": "El multiverso mal sería el de Flash."
+    }
+   ]
+  },
+  "Vhr6b0mvqa8": {
+   "id": "Vhr6b0mvqa8",
+   "titulo": "The Making of BACKROOMS",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 36972,
+   "habla": "AriO",
+   "resumen": "Análisis del diseño de producción y los efectos visuales empleados por Kane Parsons y A24 para adaptar el fenómeno de internet 'Backrooms' a la gran pantalla.",
+   "peliculas": [
+    {
+     "titulo_es": "Backrooms",
+     "titulo_original": "Backrooms",
+     "anio": 2026,
+     "director": "Kane Parsons",
+     "papel": "principal",
+     "opinion": "Elogia la película por demostrar que con una idea original y bajo presupuesto se puede triunfar en taquilla sin gastar 200 millones, destacando su brillante integración de CGI y decorados físicos.",
+     "tono": "entusiasta",
+     "contexto": "Análisis de producción y efectos visuales de la adaptación cinematográfica de A24",
+     "estreno_espana": null,
+     "cita": "no se necesita mucha parafernalia y 200 millones de dólares para arrastrar a las masas al cine"
+    },
+    {
+     "titulo_es": "Flow",
+     "titulo_original": "Flow",
+     "anio": 2024,
+     "director": "Gints Zilbalodis",
+     "papel": "mencion",
+     "opinion": "La destaca como un hito importantísimo en la historia del cine de animación al haber sido creada íntegramente con el programa gratuito Blender.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplo del auge del software Blender en la industria cinematográfica profesional",
+     "estreno_espana": null,
+     "cita": "marcando un hito importantísimo en la historia del cine de animación"
+    },
+    {
+     "titulo_es": "Todo a la vez en todas partes",
+     "titulo_original": "Everything Everywhere All at Once",
+     "anio": 2022,
+     "director": "Daniel Kwan, Daniel Scheinert",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Mención sobre cómo su equipo de efectos visuales utilizó Blender y homenajeó el famoso tutorial del donut con el bagel",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
   }
  }
 }
