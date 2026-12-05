@@ -6029,6 +6029,188 @@
      "cita": "Este aire indie de fantasía hecho con mucha imaginación recuerda a Los cronocrímenes."
     }
    ]
+  },
+  "gIr6DB7adgo": {
+   "id": "gIr6DB7adgo",
+   "titulo": "'POSSIBLE LOVE' Review by Lee Chang-dong | Venice Film Festival 2026",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 42563,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo comparte desde el Festival de Venecia su crónica sobre Possible Love de Lee Chang-dong y sus impresiones sobre el documental de Mariano Llinás sobre Borges.",
+   "peliculas": [
+    {
+     "titulo_es": "Possible Love",
+     "titulo_original": "Ganeunghan sarang",
+     "anio": 2026,
+     "director": "Lee Chang-dong",
+     "papel": "principal",
+     "opinion": "Considera que es una película muy buena, reflexiva y exigente, con una primera hora algo árida pero un tramo final de 45 minutos espectacular que culmina en un hermoso canto a la imperfección humana.",
+     "tono": "positivo",
+     "contexto": "Vista en la Sección Oficial a concurso del Festival de Venecia",
+     "estreno_espana": "Netflix",
+     "cita": "Es una peli muy buena, pero exigente, así que dedicadle vuestro tiempo."
+    },
+    {
+     "titulo_es": "Documental sobre Borges",
+     "titulo_original": "Documental sobre Borges",
+     "anio": 2024,
+     "director": "Mariano Llinás",
+     "papel": "mencion",
+     "opinion": "Le parece una barbaridad fascinante estructurada como un laberinto biográfico repleto de continuas sorpresas y correcciones, situándola de momento como la mejor obra del certamen.",
+     "tono": "entusiasta",
+     "contexto": "Vista a primera hora de la mañana en el Festival de Venecia",
+     "estreno_espana": null,
+     "cita": "Me ha parecido una barbaridad, una barbaridad la película de Llinás."
+    },
+    {
+     "titulo_es": "Oasis",
+     "titulo_original": "Oasiseu",
+     "anio": 2002,
+     "director": "Lee Chang-dong",
+     "papel": "mencion",
+     "opinion": "Le apasiona absolutamente y la sitúa entre las mejores películas del siglo XXI por narrar una historia dramática sin caer en ningún instante en el melodrama barato.",
+     "tono": "entusiasta",
+     "contexto": "Mencionada al repasar la filmografía de Lee Chang-dong",
+     "estreno_espana": null,
+     "cita": "Es una de las mejores películas para mí de la historia del cine, del siglo."
+    },
+    {
+     "titulo_es": "Secret Sunshine",
+     "titulo_original": "Milyang",
+     "anio": 2007,
+     "director": "Lee Chang-dong",
+     "papel": "mencion",
+     "opinion": "La califica de manera rotunda e indiscutible como una obra maestra.",
+     "tono": "entusiasta",
+     "contexto": "Mencionada en el repaso a la filmografía de Lee Chang-dong",
+     "estreno_espana": null,
+     "cita": "En 2007 hace Secret Sunshine, obra maestra."
+    },
+    {
+     "titulo_es": "Poetry",
+     "titulo_original": "Shi",
+     "anio": 2010,
+     "director": "Lee Chang-dong",
+     "papel": "mencion",
+     "opinion": "Afirma con entusiasmo que es una auténtica maravilla cinematográfica.",
+     "tono": "entusiasta",
+     "contexto": "Mencionada al repasar la carrera del director surcoreano",
+     "estreno_espana": null,
+     "cita": "En 2010 hace Poetry, que era una maravilla."
+    },
+    {
+     "titulo_es": "Peppermint Candy",
+     "titulo_original": "Bakha satang",
+     "anio": 1999,
+     "director": "Lee Chang-dong",
+     "papel": "mencion",
+     "opinion": "La señala como la primera gran obra maestra en la trayectoria de su autor.",
+     "tono": "entusiasta",
+     "contexto": "Mencionada repasando los inicios de Lee Chang-dong",
+     "estreno_espana": null,
+     "cita": "En 1999 Peppermint Candy, que es su primera gran obra maestra."
+    },
+    {
+     "titulo_es": "El decálogo",
+     "titulo_original": "Dekalog",
+     "anio": 1989,
+     "director": "Krzysztof Kieślowski",
+     "papel": "mencion",
+     "opinion": "Le parece, junto a Twin Peaks, la mejor serie de la historia del medio y ensalza especialmente el tratamiento ético de su octavo episodio sobre el mandamiento de no robar.",
+     "tono": "entusiasta",
+     "contexto": "Referenciada como influencia e intertexto moral de Possible Love",
+     "estreno_espana": null,
+     "cita": "Me parece con Twin Peaks la mejor serie de la historia del cine."
+    }
+   ]
+  },
+  "cqX9qC2YwrY": {
+   "id": "cqX9qC2YwrY",
+   "titulo": "'THE BASICS OF PHILOSOPHY' Review by Paul Schrader | Venice Film Festival 2026",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 39122,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Crónica desde el Festival de Venecia sobre 'Basics of Philosophy', la nueva y compleja película dirigida por Paul Schrader y protagonizada por Jack Huston.",
+   "peliculas": [
+    {
+     "titulo_es": "Basics of Philosophy",
+     "titulo_original": "Basics of Philosophy",
+     "anio": 2024,
+     "director": "Paul Schrader",
+     "papel": "principal",
+     "opinion": "Reconoce que es una película dificilísima, visualmente desganada e incómoda, pero valora enormemente su complejidad moral y existencial sobre la muerte y la culpa, manteniéndose fiel al cine de autor de Schrader.",
+     "tono": "positivo",
+     "contexto": "Vista en el Festival de Venecia",
+     "estreno_espana": null,
+     "cita": "Es una película dificilísima [...] pero con una complejidad y planteando unos temas que son súper interesantes."
+    },
+    {
+     "titulo_es": "Oh, Canada",
+     "titulo_original": "Oh, Canada",
+     "anio": 2024,
+     "director": "Paul Schrader",
+     "papel": "mencion",
+     "opinion": "Le gusta mucho la película, aunque ya mostraba esa estética desganada y deliberadamente fea que repite en su siguiente trabajo.",
+     "tono": "positivo",
+     "contexto": "Comparación con la etapa reciente y estilo visual de Paul Schrader",
+     "estreno_espana": null,
+     "cita": "A mí me gusta mucho 'Oh, Canada', pero de nuevo tenía esta parte tremendamente fea."
+    },
+    {
+     "titulo_es": "Como perros salvajes",
+     "titulo_original": "Dog Eat Dog",
+     "anio": 2016,
+     "director": "Paul Schrader",
+     "papel": "mencion",
+     "opinion": "La considera una película demasiado burra que casi prefiere no tener en cuenta dentro de su filmografía reciente.",
+     "tono": "negativo",
+     "contexto": "Repaso de la trayectoria festivalera reciente del director",
+     "estreno_espana": null,
+     "cita": "Esa peli era muy burra, esa peli no cuenta."
+    },
+    {
+     "titulo_es": "Posibilidad de escape",
+     "titulo_original": "Light Sleeper",
+     "anio": 1992,
+     "director": "Paul Schrader",
+     "papel": "mencion",
+     "opinion": "La califica sin reservas como una obra maestra absoluta de la filmografía de Schrader.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de las mejores obras de la carrera de Paul Schrader",
+     "estreno_espana": null,
+     "cita": "Me parece una obra maestra total."
+    },
+    {
+     "titulo_es": "Mishima: Una vida en cuatro capítulos",
+     "titulo_original": "Mishima: A Life in Four Chapters",
+     "anio": 1985,
+     "director": "Paul Schrader",
+     "papel": "mencion",
+     "opinion": "La considera uno de los mejores biopics cinematográficos que ha visto jamás, destacando su brutal nivel de abstracción.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de los grandes hitos como director de Paul Schrader",
+     "estreno_espana": null,
+     "cita": "Uno de los mejores biopics que he visto yo en mi vida, con una abstracción brutal."
+    },
+    {
+     "titulo_es": "Blue Collar",
+     "titulo_original": "Blue Collar",
+     "anio": 1978,
+     "director": "Paul Schrader",
+     "papel": "mencion",
+     "opinion": "Destaca la ópera prima de Schrader como una película brutal.",
+     "tono": "entusiasta",
+     "contexto": "Mención del debut como director de Paul Schrader",
+     "estreno_espana": null,
+     "cita": "Una peli brutal."
+    }
+   ]
   }
  }
 }
