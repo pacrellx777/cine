@@ -5932,6 +5932,103 @@
      "cita": null
     }
    ]
+  },
+  "isLraGq9I14": {
+   "id": "isLraGq9I14",
+   "titulo": "'FIVE MORE MINUTES' Review by Javier Ruiz Caldera | San Sebastian Festival 2026",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 33283,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo comenta desde el Festival de San Sebastián la película 'Cinco minutos más' de Javier Ruiz Caldera, repasando además la trayectoria del director en la comedia española.",
+   "peliculas": [
+    {
+     "titulo_es": "Cinco minutos más",
+     "titulo_original": "Cinco minutos más",
+     "anio": 2024,
+     "director": "Javier Ruiz Caldera",
+     "papel": "principal",
+     "opinion": "Le ha gustado mucho gracias al excelente guion de Berto Romero y el formato en plano secuencia. Destaca cómo equilibra momentos desternillantes con suspense y un giro hacia el terror violento de la 'España negra'.",
+     "tono": "entusiasta",
+     "contexto": "Vista en la Sección Oficial del Festival de San Sebastián 2024",
+     "estreno_espana": null,
+     "cita": "A veces sea pura comedia, a veces pasen cosas tremendamente dramáticas, de que se genere un suspense."
+    },
+    {
+     "titulo_es": "Promoción fantasma",
+     "titulo_original": "Promoción fantasma",
+     "anio": 2012,
+     "director": "Javier Ruiz Caldera",
+     "papel": "mencion",
+     "opinion": "La considera una de las mejores comedias españolas de este siglo, elogiando su ritmo vertiginoso, el talento para armar gags cómicos y un timing digno de Billy Wilder.",
+     "tono": "entusiasta",
+     "contexto": "Repaso a la filmografía de Javier Ruiz Caldera",
+     "estreno_espana": null,
+     "cita": "Son dos películas que me parecen de las mejores comedias españolas de este siglo."
+    },
+    {
+     "titulo_es": "3 bodas de más",
+     "titulo_original": "3 bodas de más",
+     "anio": 2013,
+     "director": "Javier Ruiz Caldera",
+     "papel": "mencion",
+     "opinion": "Le parece una obra cumbre de la comedia española contemporánea, destacando su rapidez y la maestría en el ritmo cómico.",
+     "tono": "entusiasta",
+     "contexto": "Repaso a la filmografía de Javier Ruiz Caldera",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Anacleto: Agente secreto",
+     "titulo_original": "Anacleto: Agente secreto",
+     "anio": 2015,
+     "director": "Javier Ruiz Caldera",
+     "papel": "mencion",
+     "opinion": "Aunque le parece interesante, no la considera una gran película porque las aparatosas secuencias de acción restan protagonismo a la comedia pura.",
+     "tono": "mixto",
+     "contexto": "Repaso a la filmografía de Javier Ruiz Caldera",
+     "estreno_espana": null,
+     "cita": "Me gustan, me interesan, pero no me parecen grandes películas."
+    },
+    {
+     "titulo_es": "Superlópez",
+     "titulo_original": "Superlópez",
+     "anio": 2018,
+     "director": "Javier Ruiz Caldera",
+     "papel": "mencion",
+     "opinion": "Le parece estimable pero irregular, al entrar en fórmulas de gran presupuesto y adaptaciones que se alejan de la brillantez cómica de sus primeros filmes.",
+     "tono": "mixto",
+     "contexto": "Repaso a la filmografía de Javier Ruiz Caldera",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Malnazidos",
+     "titulo_original": "Malnazidos",
+     "anio": 2021,
+     "director": "Javier Ruiz Caldera, Alberto de Toro",
+     "papel": "mencion",
+     "opinion": "Le despierta interés y cierta simpatía, pero no le parece una obra de primer nivel dentro del cine de su director.",
+     "tono": "mixto",
+     "contexto": "Repaso a la filmografía de Javier Ruiz Caldera",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Los cronocrímenes",
+     "titulo_original": "Los cronocrímenes",
+     "anio": 2007,
+     "director": "Nacho Vigalondo",
+     "papel": "mencion",
+     "opinion": "La evoca positivamente como referente de cine fantástico independiente creado con un enorme ingenio y creatividad narrativa.",
+     "tono": "positivo",
+     "contexto": "Comparación con la narrativa de bucle temporal y ciencia ficción de bajo presupuesto",
+     "estreno_espana": null,
+     "cita": "Este aire indie de fantasía hecho con mucha imaginación recuerda a Los cronocrímenes."
+    }
+   ]
   }
  }
 }
