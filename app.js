@@ -30,7 +30,7 @@ async function cargar(n) {
 }
 
 /* Une seguimiento + veredictos + Letterboxd en una lista de películas */
-function construir(seg, ver, lb, sc) {
+function construir(seg, ver, lb, sc, fa) {
   const vistasLB = new Set();
   const fich = {};
   (lb?.fichas || []).forEach(f => fich[f.slug] = f);
@@ -58,6 +58,14 @@ function construir(seg, ver, lb, sc) {
     out.push({ k, titulo: v.titulo, titulo_es: v.titulo_es || v.titulo, anio: v.anio, directores: v.directores || [],
       cines: [], mis_plataformas: [], digital: [], fechas_es: v.fecha_cines_es ? { cines: v.fecha_cines_es } : {}, v, lb: {}, sc: null });
   }
+  // Nota de FilmAffinity: la leída directamente de FilmAffinity (datos/filmaffinity.json, desde el PC) manda;
+  // si no hay, la que encontró la rutina de veredictos.
+  const FA = fa?.peliculas || {};
+  for (const p of out) {
+    const d = FA[p.k], c = p.v?.consenso || {};
+    p.fa = d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
+      : c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos } : null;
+  }
   return out;
 }
 
@@ -82,7 +90,7 @@ function semilla(str) { let h = 2166136261; for (const c of str) { h ^= c.charCo
 function sesionDeHoy() {
   const rnd = semilla(ISO(HOY));
   const vistas = local.vistas;
-  const nota = p => p.v?.consenso?.filmaffinity || 6;
+  const nota = p => p.fa?.nota || 6;
   const pool = PELIS.filter(p => !vistas[p.k] && donde(p) && PESO[estadoDe(p)] >= 8)
     .map(p => ({ p, s: PESO[estadoDe(p)] + (reciente(p) ? 25 : 0) + nota(p) * 1.5 + rnd() * 14 }))
     .sort((a, b) => b.s - a.s);
@@ -105,7 +113,7 @@ function imagenPoster(p, cls = "") {
     : `<div class="sin-poster">${esc(p.titulo)}</div>`;
 }
 const chipEstado = p => `<span class="estado ${claseEstado(estadoDe(p))}">${esc(estadoDe(p) || "Sin veredicto aún")}</span>`;
-const chipFA = p => p.v?.consenso?.filmaffinity ? `<span class="nota-fa">FA ${num(p.v.consenso.filmaffinity)}</span>` : "";
+const chipFA = p => p.fa?.nota ? `<span class="nota-fa">FA ${num(p.fa.nota)}</span>` : "";
 const dirs = p => (p.directores || []).slice(0, 2).join(" y ");
 function primeraFrase(t) { const m = String(t || "").match(/^.+?[.!?](\s|$)/); return m ? m[0].trim() : t || ""; }
 
@@ -138,7 +146,7 @@ function filaEstreno(p, d, extra = "") {
 }
 
 /* ---------- Vistas ---------- */
-const orden = (a, b) => (PESO[estadoDe(b)] ?? -1) - (PESO[estadoDe(a)] ?? -1) || (b.v?.consenso?.filmaffinity || 0) - (a.v?.consenso?.filmaffinity || 0);
+const orden = (a, b) => (PESO[estadoDe(b)] ?? -1) - (PESO[estadoDe(a)] ?? -1) || (b.fa?.nota || 0) - (a.fa?.nota || 0);
 
 function vistaHoy() {
   const ses = sesionDeHoy();
@@ -234,7 +242,7 @@ function abrirFicha(k) {
   const sc = v.sensacine || (p.sc ? { linea: p.sc.opinion, contexto: p.sc.contexto, video: p.sc.video } : null);
   const enl = [];
   if (p.jw) enl.push(`<a class="chip" href="${esc(p.jw)}" target="_blank" rel="noopener">JustWatch</a>`);
-  enl.push(`<a class="chip" href="https://www.filmaffinity.com/es/search.php?stext=${encodeURIComponent(p.titulo_es)}" target="_blank" rel="noopener">FilmAffinity</a>`);
+  enl.push(`<a class="chip" href="${p.fa?.url ? esc(p.fa.url) : "https://www.filmaffinity.com/es/search.php?stext=" + encodeURIComponent(p.titulo_es)}" target="_blank" rel="noopener">FilmAffinity</a>`);
   enl.push(`<a class="chip" href="${p.slug ? "https://letterboxd.com/film/" + esc(p.slug) + "/" : "https://letterboxd.com/search/" + encodeURIComponent(p.titulo) + "/"}" target="_blank" rel="noopener">Letterboxd</a>`);
   if (sc?.video) enl.push(`<a class="chip" href="https://www.youtube.com/watch?v=${esc(sc.video)}" target="_blank" rel="noopener">Vídeo de SensaCine</a>`);
   const casas = [];
@@ -258,7 +266,7 @@ function abrirFicha(k) {
     <section><h3>Dónde verla</h3><div class="donde">${casas.join("")}</div></section>
     ${sc ? `<section><h3>SensaCine</h3><div class="cita"><q>${esc(sc.linea)}</q>${sc.contexto ? `<p>${esc(sc.contexto)}</p>` : ""}</div></section>` : ""}
     <section><h3>Qué dicen</h3><div class="cifras">
-      <div class="cifra fa"><b>${num(c.filmaffinity)}</b><span>FilmAffinity${c.fa_votos ? `<br>${Number(c.fa_votos).toLocaleString("es-ES")} votos` : ""}</span></div>
+      <div class="cifra fa"><b>${num(p.fa?.nota)}</b><span>FilmAffinity${p.fa?.votos ? `<br>${Number(p.fa.votos).toLocaleString("es-ES")} votos` : ""}</span></div>
       <div class="cifra"><b>${num(lbMedia, 2)}</b><span>Letterboxd</span></div>
       <div class="cifra"><b>${num(p.imdb_nota)}</b><span>IMDb${p.imdb_votos ? `<br>${Number(p.imdb_votos).toLocaleString("es-ES")} votos` : ""}</span></div></div>
       ${c.critica ? `<p class="critica">${esc(c.critica)}</p>` : ""}</section>
@@ -328,10 +336,10 @@ document.addEventListener("keydown", ev => { if (ev.key === "Escape") cerrarFich
 (async function () {
   const f = HOY.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
   $("#fecha").textContent = f[0].toUpperCase() + f.slice(1);
-  const [seg, ver, lb, sc] = await Promise.all(["seguimiento", "veredictos", "letterboxd", "sensacine"].map(cargar));
+  const [seg, ver, lb, sc, fa] = await Promise.all(["seguimiento", "veredictos", "letterboxd", "sensacine", "filmaffinity"].map(cargar));
   if (!seg) { $("#vista").innerHTML = `<p class="vacio">No se han podido leer los datos. Comprueba la conexión y vuelve a abrir la app.</p>`; return; }
-  DATOS = { seg, ver, lb, sc };
-  PELIS = construir(seg, ver, lb, sc);
+  DATOS = { seg, ver, lb, sc, fa };
+  PELIS = construir(seg, ver, lb, sc, fa);
   const u = localStorage.getItem("cine:ultima"); ULTIMA = u ? fecha(u) : null;
   if (!ULTIMA || dias(ULTIMA) < 0) localStorage.setItem("cine:ultima", ISO(HOY));
   // Enlaces directos: ?vista=agenda|todo y ?ficha=<clave>

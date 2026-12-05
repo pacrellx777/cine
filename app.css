@@ -191,7 +191,7 @@ input { font: 500 16px var(--sans); }
 .ficha.arrastrando { transition: none; }
 .ficha .tirador { position: sticky; top: 0; z-index: 3; height: 0; }
 .ficha .tirador i { position: absolute; left: 50%; top: 8px; width: 40px; height: 5px; margin-left: -20px; border-radius: 9px; background: rgba(244,232,216,.45); }
-.ficha .cerrar { position: absolute; right: 12px; top: 12px; width: 36px; height: 36px; border-radius: 50%;
+.ficha .cerrar { position: absolute; z-index: 4; right: 12px; top: 12px; width: 36px; height: 36px; border-radius: 50%;
   background: rgba(30,18,22,.6); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); display: grid; place-items: center; }
 .ficha .cerrar svg { width: 16px; height: 16px; stroke: var(--pantalla); stroke-width: 2; fill: none; }
 .portada { position: relative; height: 300px; overflow: hidden; touch-action: pan-x; }

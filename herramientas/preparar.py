@@ -112,12 +112,16 @@ def prioridad(p, ops, fechas):
     return s, motivos
 
 
-def pendiente(v, s, ops):
+def pendiente(v, s, ops, fa=None):
     """¿Toca (re)hacer el veredicto? Sin veredicto, siempre; las activas cada semana; el resto, cada 60 días;
-    y siempre que haya un vídeo de SensaCine nuevo desde el último."""
+    siempre que haya un vídeo de SensaCine nuevo desde el último; y cuando aparece la nota de FilmAffinity
+    (filmaffinity.json, leída desde el PC) o pasa de < 500 a 500+ votos desde el último veredicto."""
     if not v: return True
     hecho = fecha(v.get("fecha")) or dt.date(2000, 1, 1)
     if any((fecha(o["analizado"]) or hecho) > hecho for o in ops): return True
+    c = v.get("consenso") or {}
+    if fa and fa.get("nota") and (not c.get("filmaffinity") or ((c.get("fa_votos") or 0) < 500 <= (fa.get("votos") or 0))):
+        return True
     return (HOY - hecho).days >= (7 if s >= 40 else 60)
 
 
@@ -129,6 +133,7 @@ def main():
     a = ap.parse_args()
     lb, sc = leer("letterboxd.json", {}), leer("sensacine.json", {"videos": {}})
     seg, ver = leer("seguimiento.json", {"peliculas": {}}), leer("veredictos.json", {"peliculas": {}})
+    fas = leer("filmaffinity.json", {"peliculas": {}}).get("peliculas", {})
     notas, media, fich = perfil(lb)
     vistas = {v["slug"] for v in lb.get("vistas", [])}
     # lo ya visto también por título (las de SensaCine y los Oscars no tienen slug de Letterboxd)
@@ -150,7 +155,8 @@ def main():
         s, motivos = prioridad(p, ops, fechas)
         v = ver.get("peliculas", {}).get(k)
         if a.clave and k not in a.clave: continue
-        if not a.clave and not pendiente(v, s, ops): continue
+        fa = fas.get(k)
+        if not a.clave and not pendiente(v, s, ops, fa): continue
         cands.append({
             "clave": k, "prioridad": s, "motivos": motivos,
             "titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
@@ -160,6 +166,8 @@ def main():
             "donde": {"cines": p.get("cines", []), "mis_plataformas": p.get("mis_plataformas", []),
                       "digital": bool(p.get("digital")), "fechas_es": fechas},
             "letterboxd": {"media": f.get("media_lb"), "votos": f.get("votos_lb")} if f.get("media_lb") else None,
+            # nota leída directamente de FilmAffinity (desde el PC): si viene, no hace falta buscarla
+            "filmaffinity": {x: fa.get(x) for x in ("nota", "votos", "url", "fecha")} if fa and fa.get("nota") else None,
             "imdb": {"nota": p.get("imdb_nota"), "votos": p.get("imdb_votos")} if p.get("imdb_nota") else None,
             "sensacine": ops[:4],
             "encaje": encaje(dirs, p.get("reparto") or f.get("reparto"),
