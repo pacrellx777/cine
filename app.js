@@ -21,6 +21,7 @@ const local = {
 };
 
 let PELIS = [], DATOS = {}, ULTIMA = null;
+let YA_VISTAS = [];  // las que ya vio en Letterboxd: fuera de las listas, pero el buscador las encuentra
 
 async function cargar(n) {
   try {
@@ -31,14 +32,17 @@ async function cargar(n) {
 
 /* Une seguimiento + veredictos + Letterboxd en una lista de películas */
 function construir(seg, ver, lb, sc, fa) {
-  const vistasLB = new Set();
+  const vistasLB = new Set(), notaLB = {};
   const fich = {};
   (lb?.fichas || []).forEach(f => fich[f.slug] = f);
   (lb?.vistas || []).forEach(v => {
     const f = fich[v.slug] || {};
-    vistasLB.add(norm(f.titulo || v.nombre.replace(/\s*\(\d{4}\)$/, "")) + "|" + (f.anio || ""));
+    const c = norm(f.titulo || v.nombre.replace(/\s*\(\d{4}\)$/, "")) + "|" + (f.anio || "");
+    vistasLB.add(c); notaLB[c] = v.nota;
   });
-  const yaVista = (t, a) => [0, -1, 1].some(d => vistasLB.has(norm(t) + "|" + (a ? a + d : ""))) || vistasLB.has(norm(t) + "|");
+  const claveVista = (t, a) => [0, -1, 1].map(d => norm(t) + "|" + (a ? a + d : "")).concat(norm(t) + "|").find(c => vistasLB.has(c));
+  const yaVista = (t, a) => !!claveVista(t, a);
+  YA_VISTAS = [];
   const scPor = {};
   Object.entries(sc?.videos || {}).forEach(([id, v]) => (v.peliculas || []).forEach(p => {
     [p.titulo_original, p.titulo_es].forEach(t => t && (scPor[norm(t)] ??= []).push({ ...p, video: id, habla: v.habla }));
@@ -46,11 +50,11 @@ function construir(seg, ver, lb, sc, fa) {
   const V = ver?.peliculas || {};
   const out = [];
   for (const [k, p] of Object.entries(seg?.peliculas || {})) {
-    if (yaVista(p.titulo, p.anio) || (p.jw_titulo && yaVista(p.jw_titulo, p.anio))) continue;
+    const cv = claveVista(p.titulo, p.anio) || (p.jw_titulo && claveVista(p.jw_titulo, p.anio));
     const slug = k.startsWith("lb:") ? k.slice(3) : null;
     const f = slug ? fich[slug] || {} : {};
     const ops = scPor[norm(p.titulo)] || scPor[norm(p.jw_titulo)] || [];
-    out.push({ k, ...p, titulo_es: p.jw_titulo || p.titulo, slug, lb: f, v: V[k] || null,
+    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: notaLB[cv] } : null, k, ...p, titulo_es: p.jw_titulo || p.titulo, slug, lb: f, v: V[k] || null,
       sc: ops.find(o => o.papel === "principal") || ops[0] || null });
   }
   for (const [k, v] of Object.entries(V)) if (k.startsWith("x:")) {
@@ -61,7 +65,7 @@ function construir(seg, ver, lb, sc, fa) {
   // Nota de FilmAffinity: la leída directamente de FilmAffinity (datos/filmaffinity.json, desde el PC) manda;
   // si no hay, la que encontró la rutina de veredictos.
   const FA = fa?.peliculas || {};
-  for (const p of out) {
+  for (const p of out.concat(YA_VISTAS)) {
     const d = FA[p.k], c = p.v?.consenso || {};
     p.fa = d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
       : c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos } : null;
@@ -220,10 +224,13 @@ function vistaTodas() {
   const n = k => PELIS.filter(F[k]).length;
   const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && F[filtro](p) &&
       (!busca || norm(p.titulo + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))).sort(orden);
+  // Al buscar, también salen las que ya vio en Letterboxd (al final, marcadas)
+  if (busca) YA_VISTAS.filter(p => norm(p.titulo + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))
+    .forEach(p => lista.push(p));
   const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} ${n(k)}</button>`;
   $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off"></div>
     <div class="filtros">${chip("todas", "Todas")}${chip("Imprescindible", "Imprescindibles")}${chip("Probable", "Probables")}${chip("En observación", "En observación")}${chip("Pasa", "Pasa")}${chip("sin", "Sin veredicto")}${chip("vistas", "Vistas aquí")}</div>
-    <div class="lista">${lista.slice(0, 150).map(p => filaEstreno(p, null, [dirs(p), p.anio].filter(Boolean).join(", "))).join("") || `<p class="vacio">Nada con ese filtro.</p>`}</div>` + pie();
+    <div class="lista">${lista.slice(0, 150).map(p => filaEstreno(p, null, [p.vistaLB ? "Ya vista" + (p.vistaLB.nota ? ` (${String(p.vistaLB.nota).replace(".", ",")}★)` : "") : null, dirs(p), p.anio].filter(Boolean).join(", "))).join("") || `<p class="vacio">Nada con ese filtro.</p>`}</div>` + pie();
   const i = $("#busca");
   i.addEventListener("input", () => { busca = i.value; const pos = i.selectionStart; vistaTodas(); const j = $("#busca"); j.focus(); j.setSelectionRange(pos, pos); });
 }
@@ -240,7 +247,7 @@ function pie() {
 
 /* ---------- Ficha ---------- */
 function abrirFicha(k) {
-  const p = PELIS.find(x => x.k === k); if (!p) return;
+  const p = PELIS.find(x => x.k === k) || YA_VISTAS.find(x => x.k === k); if (!p) return;
   const v = p.v || {}, c = v.consenso || {}, e = v.encaje || {}, f = p.fechas_es || {};
   const d = donde(p);
   const lbMedia = c.letterboxd ?? p.lb?.media_lb;
