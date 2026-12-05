@@ -406,26 +406,30 @@
   },
   "lb:fatherland-2026": {
    "estado": "Probable",
-   "resumen": "Pawlikowski, en blanco y negro, Thomas Mann y su hija; Sandra Hüller. Muy buena crítica desde Cannes. Fecha en España aún sin confirmar; comprueba si hay VOSE.",
-   "sensacine": null,
+   "resumen": "Fatherland (Paweł Pawlikowski): drama en blanco y negro sobre Thomas Mann y su hija, de Cannes. Letterboxd 3,66 y FilmAffinity 7,0 (674 votos); fría pero muy elogiada. En cines desde el 4-dic.",
+   "sensacine": {
+    "linea": "Más fría y contenida que sus anteriores, pero deslumbrante en lo visual y con Sandra Hüller",
+    "contexto": "Sección Oficial de Cannes",
+    "tono": "positivo",
+    "video": "kGCWbPYEh-g"
+   },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 674,
     "letterboxd": 3.66,
-    "critica": "Rotten Tomatoes 95 % (42 críticas); Cannes en competición; Irish Times 5 estrellas.",
+    "critica": "Cannes: Irish Times 5 estrellas, JoBlo 8/10, Awards Watch A-; The Film Stage dice que no llega a sus dos anteriores.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/fatherland_2026",
-     "https://www.irishtimes.com/culture/film/review/2026/05/15/cannes-first-look-review-fatherland-five-stars-for-pawlikowskis-icy-draught-of-a-film/"
+     "https://www.filmaffinity.com/es/film812894.html",
+     "https://www.irishtimes.com/culture/film/review/2026/05/15/cannes-first-look-review-fatherland-five-stars-for-pawlikowskis-icy-draught-of-a-film/",
+     "https://www.screendaily.com/reviews/fatherland-review-sandra-huller-and-hanns-zischler-command-pawel-pawlikowskis-finely-honed-literary-drama/5216564.article"
     ]
    },
    "encaje": {
-    "texto": "Drama 3,8 de media (97 pelis); Alemania 3,5 en 8, Francia 3,83 en 15.",
+    "texto": "Tu drama medio es 3,8 (97 películas), algo por debajo de Letterboxd; no hay notas tuyas a Pawlikowski.",
     "a_favor": [
-     "Drama: 3,8 en 97"
+     "Drama: 97 películas, tu media 3,8"
     ],
-    "en_contra": [
-     "Cine alemán: 3,5, por debajo"
-    ]
+    "en_contra": []
    },
    "fecha": "2026-12-05",
    "historial": [],
@@ -676,13 +680,742 @@
    "fecha": "2026-12-05",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the monkey:2025": {
+   "estado": "En observación",
+   "resumen": "The Monkey (Osgood Perkins): gore cómico muy sangriento. FilmAffinity 5,2 con críticas divididas, así que solo si buscas una fiesta de muertes absurdas. En Prime Video.",
+   "sensacine": {
+    "linea": "Fiesta de exceso divertidísima y ultra sangrienta, ideal para amantes del gore desenfadado",
+    "contexto": "Preestreno en el Cine Paz de Madrid",
+    "tono": "entusiasta",
+    "video": "CXQebwE5TOc"
+   },
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": 7400,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,2 con usuarios divididos por ritmo y guion; prensa extranjera más favorable (IGN 9/10, Bloody Disgusting 3,5/5).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film247371.html",
+     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=247371"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a house of dynamite:2025": {
+   "estado": "Probable",
+   "resumen": "A House of Dynamite (Kathryn Bigelow): thriller nuclear de tensión en bucle, de Venecia. Metacritic en torno a 75 y RT 80-85%; críticas algo divididas sobre su final. Ya en Netflix.",
+   "sensacine": {
+    "linea": "Thriller político-bélico excelente, tensión asfixiante con estructura en bucle",
+    "contexto": "Visto en el Festival de Venecia",
+    "tono": "entusiasta",
+    "video": "GMfxp033FME"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic ~75-77 y RT 80-85% (cayó desde 88-89 tras Venecia); algunos críticos le reprochan un guion poco coherente.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/a_house_of_dynamite",
+     "https://legacy.prod.metacritic.com/movie/a-house-of-dynamite/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste dos con Rebecca Ferguson (Dune: Part Two 5★, Dune 3,5★); poco más que ligue.",
+    "a_favor": [
+     "Rebecca Ferguson: 2 películas, media 4,25"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:daniela forever:2024": {
+   "estado": "En observación",
+   "resumen": "Daniela Forever (Nacho Vigalondo): ciencia ficción romántica de bajo presupuesto, con reseñas divididas (Variety: «demasiado conceptual»; Roger Ebert: decepción). Solo si te tira Vigalondo. En Filmin.",
+   "sensacine": {
+    "linea": "Premisa muy conquistadora pero con patinazo de masculinidad tóxica; poca química entre protagonistas",
+    "contexto": "Festival de Sitges 2024",
+    "tono": "mixto",
+    "video": "VVBqA0RCxU8"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Prensa española favorable (SensaCine 3,5/5), la internacional dura: Variety «baggy e imperfecta», Roger Ebert «decepción desconcertante».",
+    "fuentes": [
+     "https://variety.com/2025/film/reviews/daniela-forever-review-1236452112",
+     "https://www.ecartelera.com/noticias/critica-daniela-forever-79909/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the phoenician scheme:2025": {
+   "estado": "Probable",
+   "resumen": "The Phoenician Scheme (Wes Anderson): su estética de siempre aplicada a un thriller de espionaje familiar. Rotten Tomatoes ~77%. Viste solo una suya y la puntuaste con 3,5★, así que es una apuesta tibia. En cines (Kinepolis).",
+   "sensacine": {
+    "linea": "Muy disfrutable dentro de la estética de Anderson, aunque de tono melancólico e inexpresivo",
+    "contexto": "Cannes 2025",
+    "tono": "entusiasta",
+    "video": "H6jUEUdOPkQ"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes ~77%; críticas sueltas entre 70 y 91 en Metacritic.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/critics/iana-murray/movies",
+     "https://www.atomtickets.com/movies/the-phoenician-scheme/361121/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una sola de Anderson (The Wonderful Story of Henry Sugar, 3,5★); no es base para un gusto.",
+    "a_favor": [
+     "Riz Ahmed: media 3,75 (2 películas)"
+    ],
+    "en_contra": [
+     "Anderson: una sola vista, 3,5★ (0,33 bajo Letterboxd)"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:die my love:2025": {
+   "estado": "En observación",
+   "resumen": "Die My Love (Lynne Ramsay): retrato brutal de psicosis posparto con Jennifer Lawrence y Robert Pattinson. RT ~74% y SensaCine mixto (final estridente). Señales mezcladas.",
+   "sensacine": {
+    "linea": "Brutal, asfixiante y visceral, con interpretaciones impresionantes; el tramo final se vuelve estridente",
+    "contexto": "Cannes 2025",
+    "tono": "mixto",
+    "video": "_erI_kayBps"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 74-76%; Cannes la recibió con división, elogios a Lawrence.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/die_my_love_2025",
+     "https://www.cinemablend.com/movies/critics-seen-die-my-love-jennifer-lawrence-unruly-performance"
+    ]
+   },
+   "encaje": {
+    "texto": "Pattinson: 4 películas tuyas con media 3,6 (The Lighthouse 5★, The Drama 2,5★); irregular.",
+    "a_favor": [
+     "Pattinson: The Lighthouse 5★"
+    ],
+    "en_contra": [
+     "Pattinson: The Drama 2,5★"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bring her back:2025": {
+   "estado": "Probable",
+   "resumen": "Bring Her Back (Danny y Michael Philippou): terror sombrío de los directores de Talk to Me, RT 89%. Encaja con tu gusto por el terror de autor extremo. En cines (Kinepolis).",
+   "sensacine": {
+    "linea": "Gran terror, sombrío e inmersivo, ansiedad y asfixia extremas con gore gutural",
+    "contexto": "Reseña de terror de 2025",
+    "tono": "entusiasta",
+    "video": "0Ov-5DbJ-No"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 89% (270 reseñas); Metacritic 33 positivas, 7 mixtas, 0 negativas; elogios a Sally Hawkins.",
+    "fuentes": [
+     "https://rottentomatoes.com/m/bring_her_back",
+     "https://legacy.prod.metacritic.com/movie/bring-her-back/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas a los Philippou; encaja con tu perfil de terror de autor y extremo.",
+    "a_favor": [
+     "Perfil: terror de autor"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hopeu:2026": {
+   "estado": "Probable",
+   "resumen": "Hope (Na Hong-jin): monstruos, acción y humor coreano del director de The Wailing. Cannes dividido: Screen Daily la ve «atronadoramente entretenida», SCMP le da 2/5. Va con tu gusto por el cine coreano. En cines.",
+   "sensacine": {
+    "linea": "Espectáculo monstruoso, divertidísimo y frenético; mezcla de géneros magistral",
+    "contexto": "Sección Oficial de Cannes 2026",
+    "tono": "entusiasta",
+    "video": "VjfhapV2ERc"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Cannes: Screen Daily y TheWrap muy a favor; SCMP 2/5 «monster mess»; Irish Times alaba solo la primera hora.",
+    "fuentes": [
+     "https://www.screendaily.com/reviews/hope-review-a-rural-south-korean-comes-under-attack-in-na-hong-jin-thunderously-entertaining-genre-mash-up/5216856.article",
+     "https://www.scmp.com/lifestyle/k-drama/k-movies/article/3353931/cannes-2026-hope-movie-review-wailing-director-na-hong-jin-back-monster-mess"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas a Na Hong-jin; tu perfil sube el cine coreano.",
+    "a_favor": [
+     "Perfil: cine coreano"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:teenage sex and death at camp miasma:2026": {
+   "estado": "Imprescindible",
+   "resumen": "Teenage Sex and Death at Camp Miasma (Jane Schoenbrun): slasher meta y lynchiano, RT 99% y Metacritic ~89, de Un Certain Regard. Encaja con tu terror de autor. En cines desde el 20-nov.",
+   "sensacine": {
+    "linea": "Formidable, divertidísima y aterradora; slasher meta y lynchiano",
+    "contexto": "Un Certain Regard, Cannes",
+    "tono": "entusiasta",
+    "video": "o5eVGjSPgQI"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 98-99%, Metacritic ~89; Bloody Disgusting y Empire la elogian, algo más comedia que terror.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/teenage_sex_and_death_at_camp_miasma",
+     "https://bloody-disgusting.com/reviews/3962443/teenage-sex-and-death-at-camp-miasma-review-a-vibrant-bloody-sexual-awakening/",
+     "https://www.cinemablend.com/movies/teenage-sex-and-death-at-camp-miasma-reviews-hannah-einbinder-gillian-anderson-slasher"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas a Schoenbrun; consenso fortísimo y estilo cercano a tu terror de autor.",
+    "a_favor": [
+     "Perfil: terror de autor"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:frankenstein:2025": {
+   "estado": "En observación",
+   "resumen": "Frankenstein (Guillermo del Toro): SensaCine la vio «aburrida y plomiza» en Venecia; IMDb 7,4. No he encontrado nota de crítica fiable. Está en Netflix, velo sin prisa.",
+   "sensacine": {
+    "linea": "Algo aburrida y plomiza en su apuesta literaria, sin la fuerza visual esperada",
+    "contexto": "Venecia",
+    "tono": "mixto",
+    "video": "o2TTK0e8ONE"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "No he conseguido cifras de Metacritic/RT; IMDb 7,4 (350 mil votos).",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/frankenstein_2025",
+     "https://legacy.prod.metacritic.com/movie/frankenstein-2025/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Oscar Isaac: 2 películas tuyas, media 3,75; sin notas a Del Toro.",
+    "a_favor": [
+     "Oscar Isaac: media 3,75"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mickey 17:2025": {
+   "estado": "Probable",
+   "resumen": "Mickey 17 (Bong Joon-ho): sátira de ciencia ficción, RT 77% y Metacritic ~75; larga y bufonesca al final. Bong es lo más alto en tu perfil (Parasite y Memories of Murder, 5★).",
+   "sensacine": {
+    "linea": "Primera parte deslumbrante y crítica anticapitalista ácida; larga y bufonesca al final",
+    "contexto": "Reseña de novedades 2025",
+    "tono": "positivo",
+    "video": "2ywPMC2osdw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 77% (363 reseñas), Metacritic 74-75; se le reprocha el tramo final.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/mickey_17",
+     "https://legacy.prod.metacritic.com/movie/mickey-17/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "A Bong le diste 5★ y 5★ (Parasite, Memories of Murder), 0,54 sobre Letterboxd.",
+    "a_favor": [
+     "Bong Joon-ho: 2 películas, media 5,0"
+    ],
+    "en_contra": [
+     "Pattinson: media 3,6"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sense and sensibility:2026": {
+   "estado": "Pasa",
+   "resumen": "Sense and Sensibility (Georgia Oakley): adaptación elegante pero «correcta, no esencial» (Metacritic 72-73). Romance de época, justo lo que sueles puntuar bajo.",
+   "sensacine": {
+    "linea": "Revisión muy arti y preciosista; no llega a la de Ang Lee",
+    "contexto": "Nueva adaptación de Austen",
+    "tono": "positivo",
+    "video": "Cu69fl7AzUw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "RT ~80% y Metacritic 72-73; críticos coinciden en que no iguala a la de 1995.",
+    "fuentes": [
+     "https://www.worldofreel.com/blog/2026/9/21/do-we-really-need-another-sense-and-sensibility-critics-say-georgia-oakleys-version-is-fine-not-essential",
+     "https://www.rottentomatoes.com/m/sense_and_sensibility_2026"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin datos tuyos concretos; tu perfil baja el romance.",
+    "a_favor": [],
+    "en_contra": [
+     "Perfil: baja el romance"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:paper tiger:2026": {
+   "estado": "Probable",
+   "resumen": "Paper Tiger (James Gray): thriller criminal en el Queens de los 80, con Adam Driver y Miles Teller; Cannes entusiasta. Se estrena en cines el 12-feb-2027.",
+   "sensacine": {
+    "linea": "Le ha encantado por la dirección y Adam Driver; Johansson exagerada",
+    "contexto": "Cannes 2026",
+    "tono": "positivo",
+    "video": "dQsJVX9LdS8"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Cannes: «raves» (TheWrap); JoBlo 9/10, SCMP 3,5/5; otros ven tonos irregulares.",
+    "fuentes": [
+     "https://www.thewrap.com/creative-content/movies/cannes-paper-tiger-buzz-reviews-reaction/",
+     "https://www.joblo.com/paper-tiger-cannes-review/"
+    ]
+   },
+   "encaje": {
+    "texto": "Johansson: 2 películas, media 3,75; sin notas a Gray.",
+    "a_favor": [
+     "Gray: cine criminal de autor"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:all-of-a-sudden-2026": {
+   "estado": "Imprescindible",
+   "resumen": "All of a Sudden (Ryusuke Hamaguchi): drama de 196 min con Virginie Efira y Tao Okamoto, premio de interpretación femenina en Cannes. Letterboxd 4,23 y FilmAffinity 7,6 (solo 202 votos). Aún sin fecha en España.",
+   "sensacine": {
+    "linea": "Obra maestra absoluta, el Hamaguchi más sutil y bondadoso",
+    "contexto": "Cannes",
+    "tono": "entusiasta",
+    "video": "e0-ye6gyGnI"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 202,
+    "letterboxd": 4.23,
+    "critica": "Cannes: Time Out y SCMP 4/5, Eye for Film 3,5; TheWrap más fría; larga: 196 min.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film982123.html",
+     "https://www.screendaily.com/reviews/all-of-a-sudden-review-virginie-efira-and-tao-okamoto-form-a-magnetic-connection-in-ryusuke-hamaguchis-rich-paris-drama/5216769.article",
+     "https://www.timeout.com/movies/all-of-a-sudden-review-2026"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas a Hamaguchi; tu cine francés va a 3,83 (15 películas).",
+    "a_favor": [
+     "Francia: media 3,83"
+    ],
+    "en_contra": [
+     "Ritmo lento, 196 min"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ganeunghan sarang:2026": {
+   "estado": "Imprescindible",
+   "resumen": "Possible Love (Lee Chang-dong): drama de clases del director de Burning, Gran Premio del Jurado en Venecia y Metacritic ~96. Va directo a tu perfil coreano. Ya en Netflix.",
+   "sensacine": {
+    "linea": "Muy buena, reflexiva y exigente; primera hora árida, final de 45 minutos espectacular",
+    "contexto": "Competición en Venecia",
+    "tono": "positivo",
+    "video": "gIr6DB7adgo"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Venecia: León de Plata (Gran Premio del Jurado); Time Out 4/5; Metacritic 96 y RT 100% según Edaily.",
+    "fuentes": [
+     "https://www.koreatimes.co.kr/entertainment/films/20260913/lee-chang-dongs-possible-love-wins-top-prize-at-venice-film-festival",
+     "https://www.timeout.com/movies/possible-love-review-2026",
+     "https://en.edaily.co.kr/news/eda202609085120"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas a Lee Chang-dong; tu perfil sube el cine coreano.",
+    "a_favor": [
+     "Perfil: cine coreano"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:nouvelle-vague-2025": {
+   "estado": "Probable",
+   "resumen": "Nouvelle Vague (Richard Linklater): reconstruye el rodaje de À bout de souffle; RT 92%, FilmAffinity 7,0 (4.798 votos). Linklater no es tu fuerte (media 3,5). En Filmin.",
+   "sensacine": {
+    "linea": "Fascinante, un homenaje al cine; cápsula del tiempo de la modernidad",
+    "contexto": "Competición en Cannes",
+    "tono": "entusiasta",
+    "video": "LpXjqV9BCOQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 4798,
+    "letterboxd": 3.73,
+    "critica": "Rotten Tomatoes 92% (194), Metacritic 34 positivas y 7 mixtas; Slant y Roger Ebert a favor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film885715.html",
+     "https://www.rottentomatoes.com/m/nouvelle_vague_2025",
+     "https://legacy.prod.metacritic.com/movie/nouvelle-vague/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "A Linklater le diste 4★ y 3★ (Before Sunrise/Sunset); 0,8 por debajo de Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Linklater: media 3,5"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:disclosure-day": {
+   "estado": "En observación",
+   "resumen": "Disclosure Day (Steven Spielberg): ciencia ficción con críticos a favor (RT 86%, Metacritic ~74) pero Letterboxd 3,0 y FilmAffinity 5,8: el público no la ha querido. En digital.",
+   "sensacine": {
+    "linea": "Le ha encantado por su puesta en escena clásica y mensaje humanista",
+    "contexto": "Crítica de estreno (patrocinada)",
+    "tono": "entusiasta",
+    "video": "Hwyh0O0Mlhk"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 15423,
+    "letterboxd": 3.0,
+    "critica": "RT 86% (131), Metacritic 73-77; algunos la ven polarizadora, el público no.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film159411.html",
+     "https://www.rottentomatoes.com/m/disclosure_day",
+     "https://www.darkhorizons.com/?p=192494"
+    ]
+   },
+   "encaje": {
+    "texto": "Spielberg: 4 películas tuyas, media 3,75 (Jaws 4,5★, West Side Story 3★).",
+    "a_favor": [
+     "Spielberg: media 3,75"
+    ],
+    "en_contra": [
+     "Letterboxd 3,0"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:they-will-kill-you": {
+   "estado": "Pasa",
+   "resumen": "They Will Kill You (Kirill Sokolov): artes marciales y terror demoníaco gamberro. Letterboxd 2,93 y FilmAffinity 5,9; solo SensaCine la defiende. En HBO Max.",
+   "sensacine": {
+    "linea": "Se lo pasó increíble; cruce gamberro de artes marciales, terror y comedia",
+    "contexto": "Vista en cine",
+    "tono": "entusiasta",
+    "video": "n5_bKHJBMds"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 6283,
+    "letterboxd": 2.93,
+    "critica": "Notas de público bajas (Letterboxd 2,93, FA 5,9); no encontré reseñas de peso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film821495.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Zazie Beetz te encaja (Joker 4,5★) pero el consenso pesa más.",
+    "a_favor": [
+     "Zazie Beetz: media 4,0"
+    ],
+    "en_contra": [
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:it-was-just-an-accident": {
+   "estado": "Imprescindible",
+   "resumen": "It Was Just an Accident (Jafar Panahi): Palma de Oro de Cannes, RT 98%, Letterboxd 4,0. Comedia negra política sobre perdón y venganza. Pases limitados en cines desde el 4-dic y en Filmin.",
+   "sensacine": {
+    "linea": "Joya de comedia negra y cine político rodada con pocos medios",
+    "contexto": "Premio en Cannes",
+    "tono": "entusiasta",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 10795,
+    "letterboxd": 4.0,
+    "critica": "Palma de Oro; RT 98% (217 reseñas); Metacritic 39 positivas y 2 mixtas, 0 negativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film531645.html",
+     "https://www.rottentomatoes.com/m/it_was_just_an_accident",
+     "https://legacy.prod.metacritic.com/movie/it-was-just-an-accident/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu thriller medio es 3,86 (48 películas); sin notas a Panahi.",
+    "a_favor": [
+     "Thriller: media 3,86"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:together:2024": {
+   "estado": "Probable",
+   "resumen": "Together (Michael Shanks): body horror romántico con Dave Franco y Alison Brie, RT ~99% en el estreno y Metacritic 76. Efectos prácticos. En Prime Video.",
+   "sensacine": {
+    "linea": "Película pequeña con mucho mimo; fusiona comedia romántica y body horror",
+    "contexto": "Sitges 2024",
+    "tono": "entusiasta",
+    "video": "1eW-K_lsjRw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "RT 99% (87 reseñas en jul-25), Metacritic 76 con 13 reseñas.",
+    "fuentes": [
+     "https://www.comingsoon.net/?p=2010340",
+     "https://m.imdb.com/title/tt31184028/criticreviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [
+     "Perfil: terror extremo"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:good luck have fun don t die:2026": {
+   "estado": "Probable",
+   "resumen": "Good Luck, Have Fun, Don't Die (Gore Verbinski): sci-fi episódica con Sam Rockwell, RT 92-93%. Opiniones extremas (Little White Lies: «malísima»). En Prime Video.",
+   "sensacine": {
+    "linea": "Le voló la cabeza: sci-fi divertidísima, aterradora y desbordante de imaginación",
+    "contexto": "Berlín 2026",
+    "tono": "entusiasta",
+    "video": "ME1dhoqaJ1U"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "RT 92-93%; Empire a favor, Little White Lies «gobsmackingly bad»; Rockwell lo mejor.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/good_luck_have_fun_dont_die",
+     "https://www.cinemablend.com/movies/what-critics-saying-about-sci-fi-comedy-good-luck-have-fun-dont-die"
+    ]
+   },
+   "encaje": {
+    "texto": "Zazie Beetz: 2 películas, media 4,0.",
+    "a_favor": [
+     "Zazie Beetz: media 4,0"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:father mother sister brother:2025": {
+   "estado": "Probable",
+   "resumen": "Father Mother Sister Brother (Jim Jarmusch): tríptico familiar, León de Oro en Venecia; RT 83%. Delicada y menor. En HBO Max.",
+   "sensacine": {
+    "linea": "Maravilla episódica; el tercer segmento entre lo mejor de su carrera",
+    "contexto": "Venecia 2025",
+    "tono": "entusiasta",
+    "video": "_ZK-aUG-DPs"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "León de Oro; RT 83% (128 reseñas); Screen Anarchy: «muy ligera, muy Jarmusch».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/father_mother_sister_brother",
+     "https://screenanarchy.com/2025/12/father-mother-sister-brother-review.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the life of chuck:2024": {
+   "estado": "En observación",
+   "resumen": "The Life of Chuck (Mike Flanagan): drama poético sobre Stephen King, IMDb 7,3. No he encontrado cifras de crítica. Viste una serie suya (Hill House, 5★), poco para saber. En Prime Video.",
+   "sensacine": {
+    "linea": "Tierna, conmovedora y poética; esencia de Whitman y King",
+    "contexto": "Sitges 2025",
+    "tono": "entusiasta",
+    "video": "u7sJDjOL8D0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin cifras de crítica recuperadas; IMDb 7,3 (82 mil votos).",
+    "fuentes": [
+     "https://www.youtube.com/watch?v=u7sJDjOL8D0"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una sola de Flanagan (The Haunting of Hill House, 5★); no es gusto probado.",
+    "a_favor": [
+     "Hill House 5★ (una sola)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:lee cronin s the mummy:2026": {
+   "estado": "Pasa",
+   "resumen": "Lee Cronin's The Mummy: exorcismo gore largo, Metacritic 47 y RT ~52%. Solo la defiende SensaCine; el público la valora más (77%). En HBO Max.",
+   "sensacine": {
+    "linea": "Personalidad aplastante: exorcismo, gore y humor; dirección atmosférica",
+    "contexto": "Vista en cine en Madrid",
+    "tono": "entusiasta",
+    "video": "UP6eyxgWqz0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 47 (24 reseñas), RT 45-52%; audiencia 77%.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/lee_cronins_the_mummy",
+     "https://legacy.prod.metacritic.com/movie/lee-cronins-the-mummy/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": [
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crime 101:2026": {
+   "estado": "En observación",
+   "resumen": "Crime 101 (Bart Layton): thriller policiaco, IMDb 6,8; SensaCine la llama la mejor adaptación de Don Winslow. No he hallado notas de crítica. En Prime Video.",
+   "sensacine": {
+    "linea": "Sin ser perfecta, disfrute absoluto del género; mejor adaptación de Winslow",
+    "contexto": "Tras volver de Berlín",
+    "tono": "entusiasta",
+    "video": "cRwaozTXKMo"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin cifras de crítica recuperadas; IMDb 6,8 (102 mil votos).",
+    "fuentes": [
+     "https://www.youtube.com/watch?v=cRwaozTXKMo"
+    ]
+   },
+   "encaje": {
+    "texto": "Mark Ruffalo: 3 películas, media 3,5.",
+    "a_favor": [],
+    "en_contra": [
+     "Ruffalo: media 3,5"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-05 07:02",
+ "actualizado": "2026-12-05 16:34",
  "cuenta": {
-  "Imprescindible": 2,
-  "Probable": 3,
-  "En observación": 13,
-  "Pasa": 7
+  "Imprescindible": 6,
+  "Probable": 13,
+  "En observación": 20,
+  "Pasa": 10
  }
 }
