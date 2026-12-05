@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 06:36",
+ "actualizado": "2026-12-05 14:53",
  "peliculas": {
   "lb:fermats-room": {
    "titulo": "Fermat's Room",
@@ -17651,58 +17651,6 @@
     "cines": "2026-06-26"
    }
   },
-  "os:la bola negra": {
-   "titulo": "La bola negra",
-   "anio": 2026,
-   "directores": [
-    "Los Javis"
-   ],
-   "origen": [
-    "oscars"
-   ],
-   "oscars": 2,
-   "vista_segun_cerebro": true,
-   "jw_titulo": "La bola negra",
-   "tmdb": "1422041",
-   "imdb": "tt35511966",
-   "jw": "https://www.justwatch.com/es/pelicula/la-bola-negra-2026",
-   "cines": [
-    "Cine Yelmo",
-    "Cinesa",
-    "Entradas",
-    "Odeon Multicines"
-   ],
-   "mis_plataformas": [],
-   "otras_plataformas": [],
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/350985376/s332/la-bola-negra-2026.webp",
-   "fondo": "https://images.justwatch.com/backdrop/345731712/s1440/la-bola-negra-2026.webp",
-   "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
-   "duracion": 159,
-   "generos_jw": [
-    "drm",
-    "hst",
-    "rma",
-    "war"
-   ],
-   "reparto": [
-    "Guitarricadelafuente",
-    "Miguel Bernardeau",
-    "Carlos González",
-    "Milo Quifes",
-    "Lola Dueñas",
-    "Penélope Cruz",
-    "Glenn Close",
-    "Julio Torres"
-   ],
-   "imdb_nota": 8.1,
-   "imdb_votos": 18047,
-   "mirado": "2026-12-05",
-   "fechas_es": {
-    "preestreno": "2026-09-19",
-    "cines": "2026-09-25"
-   }
-  },
   "os:proyecto salvacion": {
    "titulo": "Proyecto Salvación",
    "anio": 2026,
@@ -17986,51 +17934,6 @@
    "imdb_votos": 501,
    "mirado": "2026-12-05",
    "fechas_es": {}
-  },
-  "os:digger": {
-   "titulo": "Digger",
-   "anio": 2026,
-   "directores": [
-    "Alejandro G. Iñárritu"
-   ],
-   "origen": [
-    "oscars"
-   ],
-   "oscars": 13,
-   "vista_segun_cerebro": false,
-   "jw_titulo": "Digger",
-   "tmdb": "1248832",
-   "imdb": "tt31450459",
-   "jw": "https://www.justwatch.com/es/pelicula/digger-2026",
-   "cines": [],
-   "mis_plataformas": [],
-   "otras_plataformas": [],
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/347336632/s332/digger-2026.webp",
-   "fondo": "https://images.justwatch.com/backdrop/350387153/s1440/digger-2026.webp",
-   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-   "duracion": 129,
-   "generos_jw": [
-    "cmy",
-    "drm",
-    "scf"
-   ],
-   "reparto": [
-    "Tom Cruise",
-    "Riz Ahmed",
-    "John Goodman",
-    "Sandra Hüller",
-    "Michael Stuhlbarg",
-    "Jesse Plemons",
-    "Robert John Burke",
-    "Emma D'Arcy"
-   ],
-   "imdb_nota": 7.5,
-   "imdb_votos": 49352,
-   "mirado": "2026-12-05",
-   "fechas_es": {
-    "cines": "2026-10-02"
-   }
   },
   "os:obsession": {
    "titulo": "Obsession",
@@ -18632,103 +18535,6 @@
    "no_encontrada": true,
    "mirado": "2026-12-05"
   },
-  "os:paper tiger": {
-   "titulo": "Paper Tiger",
-   "anio": 2026,
-   "directores": [],
-   "origen": [
-    "oscars"
-   ],
-   "oscars": 40,
-   "vista_segun_cerebro": false,
-   "jw_titulo": "Paper Tiger. Negocios de familia",
-   "tmdb": "1381273",
-   "imdb": "tt34385689",
-   "jw": "https://www.justwatch.com/es/pelicula/paper-tiger-negocios-de-familia",
-   "cines": [],
-   "mis_plataformas": [],
-   "otras_plataformas": [],
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/350868216/s332/paper-tiger-negocios-de-familia.webp",
-   "fondo": "https://images.justwatch.com/backdrop/358105410/s1440/paper-tiger-negocios-de-familia.webp",
-   "sinopsis": "Dos hermanos se ven envueltos en un plan que resulta ser demasiado bueno para ser verdad. Mientras intentan desenvolverse en el peligroso mundo de la mafia rusa, los lazos familiares comienzan a resquebrajarse, con consecuencias que cambiarán sus vidas.",
-   "duracion": 115,
-   "generos_jw": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "reparto": [
-    "Adam Driver",
-    "Miles Teller",
-    "Scarlett Johansson",
-    "Roman Engel",
-    "Cindy Katz",
-    "Yavor Vesselinov",
-    "Victor Ptak",
-    "Dimiter D. Marinov"
-   ],
-   "imdb_nota": 7,
-   "imdb_votos": 4533,
-   "mirado": "2026-12-05",
-   "fechas_es": {
-    "preestreno": "2026-11-13",
-    "cines": "2027-02-12"
-   }
-  },
-  "os:backrooms": {
-   "titulo": "Backrooms",
-   "anio": 2026,
-   "directores": [
-    "Kane Parsons"
-   ],
-   "origen": [
-    "oscars"
-   ],
-   "oscars": 41,
-   "vista_segun_cerebro": false,
-   "jw_titulo": "Backrooms",
-   "tmdb": "1083381",
-   "imdb": "tt26657236",
-   "jw": "https://www.justwatch.com/es/pelicula/backrooms",
-   "cines": [],
-   "mis_plataformas": [
-    "HBO Max"
-   ],
-   "otras_plataformas": [
-    "HBO Max Amazon Channel",
-    "Movistar Plus+ Ficción Total "
-   ],
-   "digital": [
-    "Rakuten TV"
-   ],
-   "poster": "https://images.justwatch.com/poster/347450004/s332/backrooms.webp",
-   "fondo": "https://images.justwatch.com/backdrop/345862603/s1440/backrooms.webp",
-   "sinopsis": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
-   "duracion": 111,
-   "generos_jw": [
-    "hrr",
-    "trl",
-    "scf"
-   ],
-   "reparto": [
-    "Chiwetel Ejiofor",
-    "Renate Reinsve",
-    "Finn Bennett",
-    "Lukita Maxwell",
-    "Mark Duplass",
-    "Avan Jogia",
-    "Krista Kosonen",
-    "Philip Granger"
-   ],
-   "imdb_nota": 6.7,
-   "imdb_votos": 259355,
-   "mirado": "2026-12-05",
-   "fechas_es": {
-    "cines": "2026-06-05",
-    "preestreno": "2026-08-01"
-   }
-  },
   "os:hoppers": {
    "titulo": "Hoppers",
    "anio": 2026,
@@ -18936,59 +18742,6 @@
    "fechas_es": {
     "preestreno": "2026-09-20",
     "cines": "2027-01-01"
-   }
-  },
-  "os:spider man brand new day": {
-   "titulo": "Spider-Man: Brand New Day",
-   "anio": 2026,
-   "directores": [
-    "Destin Daniel Cretton"
-   ],
-   "origen": [
-    "oscars"
-   ],
-   "oscars": 47,
-   "vista_segun_cerebro": false,
-   "jw_titulo": "Spider-Man: Un nuevo día",
-   "tmdb": "969681",
-   "imdb": "tt22084616",
-   "jw": "https://www.justwatch.com/es/pelicula/spider-man-un-nuevo-dia",
-   "cines": [
-    "Cinesa",
-    "Entradas",
-    "Ociné"
-   ],
-   "mis_plataformas": [],
-   "otras_plataformas": [],
-   "digital": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Movistar Plus+ Ficción Total ",
-    "Rakuten TV"
-   ],
-   "poster": "https://images.justwatch.com/poster/346581334/s332/spider-man-un-nuevo-dia.webp",
-   "fondo": "https://images.justwatch.com/backdrop/348616294/s1440/spider-man-un-nuevo-dia.webp",
-   "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-   "duracion": 150,
-   "generos_jw": [
-    "act",
-    "scf"
-   ],
-   "reparto": [
-    "Tom Holland",
-    "Sadie Sink",
-    "Tramell Tillman",
-    "Zendaya",
-    "Jacob Batalon",
-    "Jon Bernthal",
-    "Mark Ruffalo",
-    "Florence Pugh"
-   ],
-   "imdb_nota": 7.9,
-   "imdb_votos": 405742,
-   "mirado": "2026-12-05",
-   "fechas_es": {
-    "cines": "2026-07-29"
    }
   },
   "os:the only living pickpocket in new york": {
