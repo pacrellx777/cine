@@ -7199,6 +7199,142 @@
      "cita": "Es el anti-Haneke, ¿no? Todo lo contrario a 'Amour'."
     }
    ]
+  },
+  "kGCWbPYEh-g": {
+   "id": "kGCWbPYEh-g",
+   "titulo": "'FATHERLAND' Review by Pawel Pawlikowski | 2026 Cannes Film Festival",
+   "fecha": null,
+   "corto": false,
+   "duracion": 640,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 27181,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Crónica desde el Festival de Cannes con la crítica de la película 'Fatherland' dirigida por Paweł Pawlikowski.",
+   "peliculas": [
+    {
+     "titulo_es": "Fatherland",
+     "titulo_original": "Fatherland",
+     "anio": 2026,
+     "director": "Paweł Pawlikowski",
+     "papel": "principal",
+     "opinion": "Le parece una obra más fría y contenida que sus anteriores filmes, pero destaca su deslumbrante composición visual, la fotografía de Łukasz Żal y el trabajo de Sandra Hüller.",
+     "tono": "positivo",
+     "contexto": "Sección Oficial del Festival de Cannes",
+     "estreno_espana": null,
+     "cita": "Creo que es una muy buena película."
+    },
+    {
+     "titulo_es": "Ida",
+     "titulo_original": "Ida",
+     "anio": 2013,
+     "director": "Paweł Pawlikowski",
+     "papel": "mencion",
+     "opinion": "La considera una película descomunal, poseedora de una de las mejores puestas en escena y composiciones plásticas del cine contemporáneo.",
+     "tono": "entusiasta",
+     "contexto": "repaso a la trayectoria del director",
+     "estreno_espana": null,
+     "cita": "Tiene una de las mejores puestas en escena, una de las mejores imágenes vivas de el cine del siglo XXI."
+    },
+    {
+     "titulo_es": "Cold War",
+     "titulo_original": "Zimna wojna",
+     "anio": 2018,
+     "director": "Paweł Pawlikowski",
+     "papel": "mencion",
+     "opinion": "La sitúa entre las grandes obras maestras cinematográficas del siglo XXI.",
+     "tono": "entusiasta",
+     "contexto": "repaso a la trayectoria del director",
+     "estreno_espana": null,
+     "cita": "Esa película, Cold War, me parece una de las grandes obras maestras de este siglo."
+    }
+   ]
+  },
+  "o5eVGjSPgQI": {
+   "id": "o5eVGjSPgQI",
+   "titulo": "Review of 'ADOLESCENCE, SEX AND DEATH IN CAMP MIASMA' by Jane Schoenbrun | Cannes Film Festival 2026",
+   "fecha": null,
+   "corto": false,
+   "duracion": 1139,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 45706,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo viaja al Festival de Cannes y presenta su primera crónica comentando la película 'Teenage Sex and Death at Camp Miasma' de Jane Schoenbrun y repasando su filmografía y referentes.",
+   "peliculas": [
+    {
+     "titulo_es": "Vals con Bashir",
+     "titulo_original": "Vals Im Bashir",
+     "anio": 2008,
+     "director": "Ari Folman",
+     "papel": "mencion",
+     "opinion": "La considera una auténtica maravilla cinematográfica que marcó su primer año en Cannes.",
+     "tono": "entusiasta",
+     "contexto": "Primera película que vio acreditado en el Festival de Cannes 2008",
+     "estreno_espana": null,
+     "cita": "Obra maestra absoluta."
+    },
+    {
+     "titulo_es": "Adolescencia, sexo y muerte en Campamento Miasma",
+     "titulo_original": "Teenage Sex and Death at Camp Miasma",
+     "anio": 2026,
+     "director": "Jane Schoenbrun",
+     "papel": "principal",
+     "opinion": "Le parece una película formidable, divertidísima y aterradora que reivindica el 'slasher' desde una perspectiva meta y lynchiana sin dejar de ser fiel a la imaginería personal de la cineasta.",
+     "tono": "entusiasta",
+     "contexto": "Vista en la sección Un Certain Regard del Festival de Cannes",
+     "estreno_espana": "MUBI",
+     "cita": "Es súper divertida, logra ser aterradora, logra tener la ida de olla lynchiana."
+    },
+    {
+     "titulo_es": "We're All Going to the World's Fair",
+     "titulo_original": "We're All Going to the World's Fair",
+     "anio": 2021,
+     "director": "Jane Schoenbrun",
+     "papel": "mencion",
+     "opinion": "Le parece un debut deslumbrante que aporta una mirada renovadora al 'queer horror' y al terror analógico.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de la filmografía previa de Jane Schoenbrun",
+     "estreno_espana": null,
+     "cita": "Es una película increíble, alucinante, donde muestra una nueva mirada sobre el cine de terror."
+    },
+    {
+     "titulo_es": "El brillo de la televisión",
+     "titulo_original": "I Saw the TV Glow",
+     "anio": 2024,
+     "director": "Jane Schoenbrun",
+     "papel": "mencion",
+     "opinion": "Le parece una obra extraordinaria que amplía la escala temporal y prolonga la angustia existencial juvenil hasta la madurez.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de la filmografía previa de Jane Schoenbrun",
+     "estreno_espana": null,
+     "cita": "Es una pasada (...) prolongar la angustia existencial desde la adolescencia hasta la madurez."
+    },
+    {
+     "titulo_es": "La nueva pesadilla de Wes Craven",
+     "titulo_original": "Wes Craven's New Nightmare",
+     "anio": 1994,
+     "director": "Wes Craven",
+     "papel": "mencion",
+     "opinion": "La califica de película fascinante que supo trascender las convenciones del slasher mediante un análisis metacinematográfico no irónico.",
+     "tono": "entusiasta",
+     "contexto": "Referencia directa citada por la película de Jane Schoenbrun",
+     "estreno_espana": null,
+     "cita": "A mí me parece una película alucinante que se salía por completo de las reglas del slasher."
+    },
+    {
+     "titulo_es": "Inland Empire",
+     "titulo_original": "Inland Empire",
+     "anio": 2006,
+     "director": "David Lynch",
+     "papel": "mencion",
+     "opinion": "La considera una de las cimas más complejas, malditas e infravaloradas de David Lynch.",
+     "tono": "entusiasta",
+     "contexto": "Referente lynchiano sobre la invasión de la ficción en la vida real",
+     "estreno_espana": null,
+     "cita": "La película más infravalorada de David Lynch (...) aún así yo creo que es una peli brutal."
+    }
+   ]
   }
  }
 }
