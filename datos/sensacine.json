@@ -6358,6 +6358,151 @@
      "cita": null
     }
    ]
+  },
+  "7YpivYUnMY0": {
+   "id": "7YpivYUnMY0",
+   "titulo": "What Happened to Movie Music?",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 24120,
+   "habla": "Lume",
+   "resumen": "Lume analiza la evolución y pérdida de melodías memorables y 'leitmotifs' en las bandas sonoras del cine actual frente a la música puramente atmosférica o los 'needle drops'.",
+   "peliculas": [
+    {
+     "titulo_es": "Tiburón",
+     "titulo_original": "Jaws",
+     "anio": 1975,
+     "director": "Steven Spielberg",
+     "papel": "mencion",
+     "opinion": "Destaca la genialidad de John Williams al crear un monstruo y generar tensión con solo dos notas musicales ante los fallos del tiburón mecánico.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplo de 'leitmotif' funcional en el cine clásico",
+     "estreno_espana": null,
+     "cita": "La música se convirtió en el monstruo. Ya no necesitabas ver al tiburón."
+    },
+    {
+     "titulo_es": "Spider-Man",
+     "titulo_original": "Spider-Man",
+     "anio": 2002,
+     "director": "Sam Raimi",
+     "papel": "mencion",
+     "opinion": "Elogia la banda sonora de Danny Elfman por tener alma, heroísmo, tragedia e identidad sonora propia.",
+     "tono": "entusiasta",
+     "contexto": "Comparativa de bandas sonoras de superhéroes",
+     "estreno_espana": null,
+     "cita": "Tiene parte de tragedia, tiene heroísmo y, sobre todo, tiene alma."
+    },
+    {
+     "titulo_es": "Guardianes de la Galaxia",
+     "titulo_original": "Guardians of the Galaxy",
+     "anio": 2014,
+     "director": "James Gunn",
+     "papel": "mencion",
+     "opinion": "Considera que es la mejor selección musical del cine reciente de superhéroes gracias al uso diegético y con sentido narrativo de canciones famosas.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplo positivo de 'needle drop'",
+     "estreno_espana": null,
+     "cita": "En Guardianes de la Galaxia la música es diegética... y en el fondo tiene una justificación narrativa."
+    },
+    {
+     "titulo_es": "Escuadrón Suicida",
+     "titulo_original": "Suicide Squad",
+     "anio": 2016,
+     "director": "David Ayer",
+     "papel": "mencion",
+     "opinion": "Critica que intentase copiar la fórmula de Guardianes de la Galaxia metiendo temas pop/rock por encima de forma abusiva y sin justificación diegética.",
+     "tono": "negativo",
+     "contexto": "Ejemplo fallido de 'needle drops'",
+     "estreno_espana": null,
+     "cita": "Decidieron copiarlo en Escuadrón Suicida del 2016, pero mal."
+    },
+    {
+     "titulo_es": "Interstellar",
+     "titulo_original": "Interstellar",
+     "anio": 2014,
+     "director": "Christopher Nolan",
+     "papel": "mencion",
+     "opinion": "La califica como una de sus bandas sonoras favoritas de todos los tiempos y considera a Hans Zimmer un genio.",
+     "tono": "entusiasta",
+     "contexto": "Repaso al trabajo compositivo de Hans Zimmer",
+     "estreno_espana": null,
+     "cita": "La banda sonora de Interstellar es de mis favoritas de siempre."
+    },
+    {
+     "titulo_es": "Origen",
+     "titulo_original": "Inception",
+     "anio": 2010,
+     "director": "Christopher Nolan",
+     "papel": "mencion",
+     "opinion": "Reconoce que su diseño de sonido y música de impacto marcaron un punto de inflexión en la industria hacia la música atmosférica.",
+     "tono": "positivo",
+     "contexto": "Impacto del estilo sonoro de Hans Zimmer en Hollywood",
+     "estreno_espana": null,
+     "cita": "Esa música sonaba tan profunda en una sala de cine que a todo el mundo le voló la cabeza."
+    },
+    {
+     "titulo_es": "Avatar",
+     "titulo_original": "Avatar",
+     "anio": 2009,
+     "director": "James Cameron",
+     "papel": "mencion",
+     "opinion": "Reconoce el mérito del trabajo de James Horner estudiando música étnica, pero lamenta que resulte puramente atmosférica e imposible de recordar.",
+     "tono": "mixto",
+     "contexto": "Ejemplo de película taquillera sin tema memorable tarareable",
+     "estreno_espana": null,
+     "cita": "A nivel sonoro es impresionante, pero no memorable."
+    },
+    {
+     "titulo_es": "Avatar: El sentido del agua",
+     "titulo_original": "Avatar: The Way of Water",
+     "anio": 2022,
+     "director": "James Cameron",
+     "papel": "mencion",
+     "opinion": "Opina que tras el fallecimiento de James Horner, la banda sonora de la secuela sufrió una bajada drástica de calidad.",
+     "tono": "negativo",
+     "contexto": "Evolución de la saga Avatar sin Horner",
+     "estreno_espana": null,
+     "cita": "La banda sonora pegó un bajonazo de calidad importante."
+    },
+    {
+     "titulo_es": "Braveheart",
+     "titulo_original": "Braveheart",
+     "anio": 1995,
+     "director": "Mel Gibson",
+     "papel": "mencion",
+     "opinion": "Considera su banda sonora, compuesta por James Horner, como una de las mejores de toda la historia.",
+     "tono": "entusiasta",
+     "contexto": "Mención del talento previo de James Horner",
+     "estreno_espana": null,
+     "cita": "Creó la banda sonora de Braveheart, una de las mejores de la historia."
+    },
+    {
+     "titulo_es": "El Señor de los Anillos: La Comunidad del Anillo",
+     "titulo_original": "The Lord of the Rings: The Fellowship of the Ring",
+     "anio": 2001,
+     "director": "Peter Jackson",
+     "papel": "mencion",
+     "opinion": "Alaba la obra maestra de Howard Shore con un centenar de 'leitmotifs' entrelazados, considerándola el último gran hito de la música cinematográfica tradicional.",
+     "tono": "entusiasta",
+     "contexto": "Respuesta a cuál es la última gran banda sonora tarareable",
+     "estreno_espana": null,
+     "cita": "Ese fue para mí el último gran éxito de la banda sonora convencional."
+    },
+    {
+     "titulo_es": "The Mandalorian",
+     "titulo_original": "The Mandalorian",
+     "anio": 2019,
+     "director": "Jon Favreau",
+     "papel": "mencion",
+     "opinion": "Aplaude a Ludwig Göransson por demostrar que en la actualidad todavía se pueden crear temas y melodías icónicas reconocibles.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplos positivos de música contemporánea en televisión",
+     "estreno_espana": null,
+     "cita": "Ha demostrado que hoy en día todavía se pueden crear 'leitmotifs' icónicos que todo el mundo reconoce."
+    }
+   ]
   }
  }
 }
