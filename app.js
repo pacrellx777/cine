@@ -79,8 +79,17 @@ function construir(seg, ver, lb, sc, fa, tit) {
     const nuevo = t.es_pais ? p.titulo_es : t.en;
     if (nuevo && nuevo !== p.titulo) { p.titulo_orig = p.titulo; p.titulo = nuevo; }
   }
+  for (const p of out.concat(YA_VISTAS)) {
+    p.busca = norm([p.titulo, p.titulo_orig, p.titulo_es, ...(p.directores || [])].filter(Boolean).join(" "));
+    if ((p.mis_plataformas || []).some(x => NO_TENGO.includes(x))) {
+      p.mis_plataformas = p.mis_plataformas.filter(x => !NO_TENGO.includes(x));
+      p.digital = [...new Set([...(p.digital || []), "suscripción"])];
+    }
+  }
   return out;
 }
+// Plataformas que el servidor cuenta como suyas pero Pablo no tiene (5-dic-2026: solo tiene Prime Video y Movistar Plus+): lo de ahí, por Stremio
+const NO_TENGO = ["Netflix", "HBO Max", "Filmin"];  // tiene Prime Video y Movistar Plus+
 
 const estadoDe = p => p.v?.estado || null;
 const claseEstado = e => e ? "e-" + ESTADOS[e] : "e-sin";
@@ -207,44 +216,106 @@ function novedades() {
   return items.length ? `<div class="novedades"><h3>Desde tu última visita</h3><ul>${items.join("")}</ul></div>` : "";
 }
 
+/* Agenda (rediseño 5-dic-2026, Pablo: «sosa, una lista sin más»): calendario del mes con el cartel de la mejor
+   película de cada día, en cines o en casa; al tocar un día salen sus estrenos debajo. */
+let agModo = "cine", agMes = null, agDia = null;
+function estrenosAgenda(modo) {
+  const vistas = local.vistas, out = [];
+  for (const p of PELIS) {
+    if (vistas[p.k] || estadoDe(p) === "Pasa") continue;
+    if (modo === "cine") { const d = fechaCines(p); if (d && dias(d) >= -40) out.push({ p, d, que: "en cines" }); }
+    else { const d = fecha(p.fechas_es?.digital || p.fechas_es?.fisico); if (d && dias(d) >= -40) out.push({ p, d, que: p.fechas_es?.digital ? "en digital" : "en Blu-ray" }); }
+  }
+  return out.sort((a, b) => a.d - b.d || orden(a.p, b.p));
+}
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 function vistaAgenda() {
-  const vistas = local.vistas;
-  const prox = PELIS.filter(p => !vistas[p.k] && fechaCines(p) && dias(fechaCines(p)) >= 0 && estadoDe(p) !== "Pasa")
-    .sort((a, b) => fechaCines(a) - fechaCines(b));
-  const digital = PELIS.filter(p => { const d = fecha(p.fechas_es?.digital || p.fechas_es?.fisico); return !vistas[p.k] && d && dias(d) >= 0; })
-    .sort((a, b) => fecha(a.fechas_es.digital || a.fechas_es.fisico) - fecha(b.fechas_es.digital || b.fechas_es.fisico));
-  let h = "", mes = "";
-  if (!prox.length && !digital.length) h = `<p class="vacio">No hay fechas de estreno a la vista todavía.</p>`;
-  for (const p of prox) {
-    const d = fechaCines(p), m = fmt(d, { month: "long", year: "numeric" });
-    if (m !== mes) { h += `<h3 class="mes">${esc(m[0].toUpperCase() + m.slice(1))}</h3>`; mes = m; }
-    h += filaEstreno(p, d, fmt(d, { weekday: "long", day: "numeric" }) + " en cines");
+  const todos = estrenosAgenda(agModo);
+  const porDia = {};
+  todos.forEach(x => (porDia[ISO(x.d)] ??= []).push(x));
+  if (!agDia || !porDia[agDia]) {            // por defecto, el próximo día con estrenos
+    const prox = todos.find(x => dias(x.d) >= 0) || todos[todos.length - 1];
+    agDia = prox ? ISO(prox.d) : ISO(HOY);
+    agMes = null;
   }
-  if (digital.length) {
-    h += `<h3 class="mes">Para ver en casa</h3>`;
-    digital.forEach(p => { const d = fecha(p.fechas_es.digital || p.fechas_es.fisico);
-      h += filaEstreno(p, d, (p.fechas_es.digital ? "digital" : "Blu-ray") + " el " + fmt(d)); });
+  if (!agMes) { const d = fecha(agDia); agMes = new Date(d.getFullYear(), d.getMonth(), 1); }
+  const meses = [...new Set(todos.map(x => x.d.getFullYear() * 12 + x.d.getMonth()))];
+  const mi = agMes.getFullYear() * 12 + agMes.getMonth();
+  const hayAntes = meses.some(m => m < mi), hayDespues = meses.some(m => m > mi);
+  // Rejilla: semanas de lunes a domingo
+  const ini = new Date(agMes); ini.setDate(1 - ((agMes.getDay() + 6) % 7));
+  let celdas = "";
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(ini); d.setDate(ini.getDate() + i);
+    if (i >= 35 && d.getMonth() !== agMes.getMonth()) break;
+    const iso = ISO(d), lista = porDia[iso] || [], fuera = d.getMonth() !== agMes.getMonth();
+    const cls = ["dia", fuera ? "fuera" : "", dias(d) < 0 ? "pasado" : "", dias(d) === 0 ? "hoy" : "", iso === agDia ? "elegido" : "", lista.length ? "con" : ""].filter(Boolean).join(" ");
+    const top = lista[0]?.p;
+    celdas += lista.length && !fuera
+      ? `<button class="${cls}" data-agdia="${iso}" aria-label="${d.getDate()}: ${lista.length} estreno${lista.length > 1 ? "s" : ""}">${top.poster ? `<img src="${esc(top.poster)}" alt="" loading="lazy" decoding="async">` : ""}<b>${d.getDate()}</b>${lista.length > 1 ? `<i>+${lista.length - 1}</i>` : ""}</button>`
+      : `<span class="${cls}"><b>${fuera ? "" : d.getDate()}</b></span>`;
   }
-  $("#vista").innerHTML = h + pie();
+  const sel = porDia[agDia] || [], dSel = fecha(agDia);
+  const tarjetas = sel.map(({ p, que }) => `<button class="tarjeta" data-k="${esc(p.k)}"><div class="mini">${imagenPoster(p)}</div>
+    <div class="info"><div class="t">${esc(p.titulo)}</div><p class="dir">${esc([dirs(p), p.anio].filter(Boolean).join(", "))}</p>
+    <div class="m">${chipEstado(p)}${p.fa?.nota ? `<span class="nota-fa"><small>FA</small> ${num(p.fa.nota)}</span>` : ""}</div></div></button>`).join("");
+  const fd = dSel.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
+  const n = todos.filter(x => dias(x.d) >= 0).length;
+  $("#vista").innerHTML = `
+    <div class="segmento" role="tablist">
+      <button role="tab" data-agmodo="cine" aria-selected="${agModo === "cine"}">En cines</button>
+      <button role="tab" data-agmodo="casa" aria-selected="${agModo === "casa"}">En casa</button></div>
+    ${todos.length ? `<div class="calendario">
+      <div class="cal-cab"><button data-agmes="-1" ${hayAntes ? "" : "disabled"} aria-label="Mes anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <h3>${MESES[agMes.getMonth()][0].toUpperCase() + MESES[agMes.getMonth()].slice(1)} <span>${agMes.getFullYear()}</span></h3>
+        <button data-agmes="1" ${hayDespues ? "" : "disabled"} aria-label="Mes siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      <div class="semana"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+      <div class="rejilla">${celdas}</div>
+      <p class="cal-pie">${n} estreno${n === 1 ? "" : "s"} por delante ${agModo === "cine" ? "en cines" : "para ver en casa"}</p></div>
+    <section class="bloque dia-elegido"><h3>${esc(fd[0].toUpperCase() + fd.slice(1))}</h3>
+      <p class="sub">${sel.length ? `${sel.length === 1 ? "Sale" : "Salen"} ${sel[0].que} ${esc(falta(dSel))}` : "Ese día no sale nada"}</p>
+      <div class="tarjetas">${tarjetas}</div></section>`
+    : `<p class="vacio">No hay fechas a la vista ${agModo === "cine" ? "en cines" : "para ver en casa"} todavía.</p>`}` + pie();
 }
 
-let filtro = "todas", busca = "";
+/* Todas (5-dic-2026): rejilla de carteles por páginas, filtro por veredicto y por género, y un buscador que no
+   repinta la página al escribir (iba lento con el teclado) y tiene X para borrar. */
+let filtro = "todas", genero = "", busca = "", cuantas = 60;
+const GENEROS = { drm: "Drama", trl: "Thriller", cmy: "Comedia", act: "Acción", hrr: "Terror", scf: "Ciencia ficción", crm: "Crimen",
+  rma: "Romance", fnt: "Fantasía", ani: "Animación", doc: "Documental", hst: "Historia", war: "Bélica", msc: "Música", wsn: "Western", fml: "Familia" };
+const FILTROS = { todas: () => true, Imprescindible: p => estadoDe(p) === "Imprescindible", Probable: p => estadoDe(p) === "Probable",
+  "En observación": p => estadoDe(p) === "En observación", Pasa: p => estadoDe(p) === "Pasa", sin: p => !p.v, vistas: p => local.vistas[p.k] };
 function vistaTodas() {
   const vistas = local.vistas;
-  const F = { todas: () => true, Imprescindible: p => estadoDe(p) === "Imprescindible", Probable: p => estadoDe(p) === "Probable",
-    "En observación": p => estadoDe(p) === "En observación", Pasa: p => estadoDe(p) === "Pasa", sin: p => !p.v, vistas: p => vistas[p.k] };
-  const n = k => PELIS.filter(F[k]).length;
-  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && F[filtro](p) &&
-      (!busca || norm(p.titulo + " " + (p.titulo_orig || "") + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))).sort(orden);
-  // Al buscar, también salen las que ya vio en Letterboxd (al final, marcadas)
-  if (busca) YA_VISTAS.filter(p => norm(p.titulo + " " + (p.titulo_orig || "") + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))
-    .forEach(p => lista.push(p));
-  const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} ${n(k)}</button>`;
-  $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off"></div>
+  const deGen = p => !genero || (p.generos_jw || []).includes(genero);
+  const n = k => PELIS.filter(p => FILTROS[k](p) && deGen(p) && (k === "vistas" || !vistas[p.k])).length;
+  const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} <small>${n(k)}</small></button>`;
+  const gchip = (k, t) => `<button class="gen" data-genero="${esc(k)}" aria-pressed="${genero === k}">${esc(t)}</button>`;
+  $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false">
+      <button class="borrar" id="borrar" aria-label="Borrar la búsqueda" ${busca ? "" : "hidden"}><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
     <div class="filtros">${chip("todas", "Todas")}${chip("Imprescindible", "Imprescindibles")}${chip("Probable", "Probables")}${chip("En observación", "En observación")}${chip("Pasa", "Pasa")}${chip("sin", "Sin veredicto")}${chip("vistas", "Vistas aquí")}</div>
-    <div class="lista">${lista.slice(0, 150).map(p => filaEstreno(p, null, [p.vistaLB ? "Ya vista" + (p.vistaLB.nota ? ` (${String(p.vistaLB.nota).replace(".", ",")}★)` : "") : null, dirs(p), p.anio].filter(Boolean).join(", "))).join("") || `<p class="vacio">Nada con ese filtro.</p>`}</div>` + pie();
-  const i = $("#busca");
-  i.addEventListener("input", () => { busca = i.value; const pos = i.selectionStart; vistaTodas(); const j = $("#busca"); j.focus(); j.setSelectionRange(pos, pos); });
+    <div class="generos">${gchip("", "Todos los géneros")}${Object.entries(GENEROS).map(([k, t]) => gchip(k, t)).join("")}</div>
+    <div id="lista"></div>` + pie();
+  pintarLista();
+  const i = $("#busca"), x = $("#borrar");
+  let t = null;
+  i.addEventListener("input", () => { x.hidden = !i.value; clearTimeout(t); t = setTimeout(() => { busca = i.value; cuantas = 60; pintarLista(); }, 180); });
+  i.addEventListener("keydown", ev => { if (ev.key === "Enter") i.blur(); });
+  x.addEventListener("click", () => { i.value = ""; busca = ""; x.hidden = true; cuantas = 60; pintarLista(); i.focus(); });
+}
+function pintarLista() {
+  const vistas = local.vistas, q = norm(busca);
+  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && FILTROS[filtro](p) && (!genero || (p.generos_jw || []).includes(genero)) && (!q || p.busca.includes(q))).sort(orden);
+  if (q) YA_VISTAS.filter(p => p.busca.includes(q)).forEach(p => lista.push(p));  // al buscar, también las ya vistas
+  const meta = p => p.vistaLB ? "Ya vista" + (p.vistaLB.nota ? ` (${String(p.vistaLB.nota).replace(".", ",")}★)` : "")
+    : [p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).join(", ");
+  const celda = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
+    <div class="t">${esc(p.titulo)}</div><div class="m">${esc(meta(p))}</div></button>`;
+  $("#lista").innerHTML = lista.length
+    ? `<p class="cuenta">${lista.length === 1 ? "1 película" : lista.length.toLocaleString("es-ES") + " películas"}</p>
+       <div class="rejilla-carteles">${lista.slice(0, cuantas).map(celda).join("")}</div>
+       ${lista.length > cuantas ? `<button class="boton mas" data-mas="1">Ver ${Math.min(60, lista.length - cuantas)} más</button>` : ""}`
+    : `<p class="vacio">${q ? `Nada con «${esc(busca)}».` : "Nada con ese filtro."}</p>`;
 }
 
 function pie() {
@@ -356,7 +427,7 @@ function pintar() {
   ({ hoy: vistaHoy, agenda: vistaAgenda, todo: vistaTodas })[VISTA]();
 }
 document.addEventListener("click", ev => {
-  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-vista-k], .cerrar, #velo");
+  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-genero], [data-mas], [data-agdia], [data-agmes], [data-agmodo], [data-vista-k], .cerrar, #velo");
   if (!t) return;
   if (t.matches(".cerrar, #velo")) return cerrarFicha();
   if (t.dataset.vistaK) {
@@ -365,7 +436,15 @@ document.addEventListener("click", ev => {
     return pintar();
   }
   if (t.dataset.k) return abrirFicha(t.dataset.k);
-  if (t.dataset.filtro) { filtro = t.dataset.filtro; return vistaTodas(); }
+  if (t.dataset.filtro) { filtro = t.dataset.filtro; cuantas = 60; return vistaTodas(); }
+  if (t.dataset.genero != null) { genero = t.dataset.genero; cuantas = 60; const y = scrollY; vistaTodas(); return scrollTo(0, y); }
+  if (t.dataset.mas) { cuantas += 60; const y = scrollY; pintarLista(); return scrollTo(0, y); }
+  if (t.dataset.agdia) { agDia = t.dataset.agdia; const y = scrollY; vistaAgenda(); scrollTo(0, y); return $(".dia-elegido")?.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  if (t.dataset.agmes) { agMes = new Date(agMes.getFullYear(), agMes.getMonth() + Number(t.dataset.agmes), 1);
+    const m = estrenosAgenda(agModo).find(x => x.d.getFullYear() === agMes.getFullYear() && x.d.getMonth() === agMes.getMonth() && dias(x.d) >= 0)
+      || estrenosAgenda(agModo).find(x => x.d.getFullYear() === agMes.getFullYear() && x.d.getMonth() === agMes.getMonth());
+    if (m) agDia = ISO(m.d); const y = scrollY; vistaAgenda(); return scrollTo(0, y); }
+  if (t.dataset.agmodo) { agModo = t.dataset.agmodo; agDia = null; return vistaAgenda(); }
   if (t.dataset.vista) {
     VISTA = t.dataset.vista;
     document.querySelectorAll(".pestana").forEach(b => { const on = b === t; b.classList.toggle("activa", on); on ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"); });
@@ -398,6 +477,9 @@ document.addEventListener("error", async ev => {
   try { const c = await caches.open("cine-img"); await c.delete(src); } catch {}
   img.src = src + (src.includes("?") ? "&" : "?") + "r=" + Date.now();
 }, true);
+
+/* Sin zoom (5-dic-2026, Pablo: la app tiene que estar fija). iOS ignora user-scalable=no en Safari: se corta el gesto. */
+["gesturestart", "gesturechange"].forEach(e => document.addEventListener(e, ev => ev.preventDefault(), { passive: false }));
 
 /* ---------- Arranque ---------- */
 (async function () {
