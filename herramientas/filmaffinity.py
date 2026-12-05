@@ -10,6 +10,7 @@ Ojo: FilmAffinity bloquea los servidores (Cloudflare 403 desde Hetzner y desde l
 desde el PC de casa funciona. Por eso corre en el PC.
 
 Uso: python herramientas/filmaffinity.py [--todas] [--max N] [--subir]
+     python herramientas/filmaffinity.py --top [--subir]   (las mejores de los últimos años -> datos/fa_top.json)
   sin --todas: solo las que no tienen nota o la tienen con < 500 votos o de hace más de 7 días.
   --subir: al terminar, commit y push de datos/filmaffinity.json.
 Solo biblioteca estándar. Una búsqueda cada ~9 s (a ~3 s FilmAffinity corta tras ~100): 400 películas, ~1 h.
@@ -96,12 +97,69 @@ def peliculas():
     return out
 
 
+# --top (5-dic-2026): las mejores de FilmAffinity de los últimos años, en general y en los géneros de Pablo.
+# El servidor (fuentes.py) las mete en la app como una fuente más: «FilmAffinity 7,8 (25.000 votos)».
+TOP_GENEROS = {"": "todas", "TE": "terror", "TH": "thriller", "DR": "drama", "CF": "ciencia ficción"}
+TOP_MIN_NOTA, TOP_MIN_VOTOS = 6.8, 1000
+
+
+def top_pagina(genero, desde, hasta):
+    url = ("https://www.filmaffinity.com/es/topgen.php?genres=" + genero + "&chv=0&orderby=avg&movietype=movie%7C"
+           f"&country=&fromyear={desde}&toyear={hasta}&ratingcount=3&runtimemin=0&runtimemax=7")
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        s = r.read().decode("utf-8", "replace")
+    out = []
+    for b in re.split(r'class="[^"]*movie-card', s)[1:]:
+        m = re.search(r'href="(https://www\.filmaffinity\.com/es/film\d+\.html)"[^>]*>\s*([^<]+?)\s*</a>', b)
+        nota = re.search(r'class="[^"]*avg[^"]*"[^>]*>\s*([\d],[\d])\s*<', b)
+        votos = re.search(r'class="[^"]*(?:count|rat-count)[^"]*"[^>]*>\s*([\d.]+)', b)
+        anio = re.search(r'(?:mc-year|ye-w)[^>]*>\s*(\d{4})', b) or re.search(r'\((\d{4})\)', b)
+        dirs = re.findall(r'mc-director.*?</div>', b, re.S)
+        if not (m and nota): continue
+        out.append({"url": m.group(1), "titulo": html.unescape(m.group(2)).strip(),
+                    "anio": int(anio.group(1)) if anio else None,
+                    "nota": float(nota.group(1).replace(",", ".")), "votos": int(votos.group(1).replace(".", "")) if votos else 0,
+                    "directores": re.findall(r'title="([^"]+)"', dirs[0]) if dirs else []})
+    return out
+
+
+def top(a):
+    hasta = dt.date.today().year; desde = hasta - 2
+    pelis = {}
+    for g, nombre in TOP_GENEROS.items():
+        try:
+            res = top_pagina(g, desde, hasta)
+        except Exception as e:
+            print(f"  {nombre}: error ({e}); se sigue con lo demás", flush=True); time.sleep(10); continue
+        buenas = [r for r in res if r["nota"] >= TOP_MIN_NOTA and r["votos"] >= TOP_MIN_VOTOS]
+        print(f"  {nombre}: {len(res)} en la página, {len(buenas)} con {TOP_MIN_NOTA}+ y {TOP_MIN_VOTOS}+ votos", flush=True)
+        for r in buenas:
+            x = pelis.setdefault(r["url"], {**r, "generos": []})
+            x["generos"].append(nombre)
+        time.sleep(9 + 4 * random.random())
+    if len(pelis) < 10:
+        print("Muy pocas películas: FilmAffinity ha cambiado o corta. No se toca fa_top.json."); sys.exit(1)
+    d = {"fecha": HOY, "desde": desde, "hasta": hasta, "min_nota": TOP_MIN_NOTA, "min_votos": TOP_MIN_VOTOS,
+         "peliculas": sorted(pelis.values(), key=lambda r: -r["nota"])}
+    json.dump(d, open(D("fa_top.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"Hecho: {len(pelis)} en fa_top.json")
+    if a.subir:
+        g = lambda *x: subprocess.run(["git", "-C", RAIZ, *x], check=True)
+        g("add", "datos/fa_top.json")
+        if subprocess.run(["git", "-C", RAIZ, "diff", "--cached", "--quiet"]).returncode != 0:
+            g("commit", "-q", "-m", f"FilmAffinity top: {len(pelis)} películas ({HOY}, desde el PC)")
+            g("pull", "-q", "--rebase"); g("push", "-q")
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--top", action="store_true")
     ap.add_argument("--todas", action="store_true")
     ap.add_argument("--max", type=int, default=1000)
     ap.add_argument("--subir", action="store_true")
     a = ap.parse_args()
+    if a.top: return top(a)
     fa = leer("filmaffinity.json", {"peliculas": {}})
     hechas = fa["peliculas"]
     lista = []
