@@ -357,6 +357,30 @@ document.addEventListener("click", ev => {
 window.addEventListener("popstate", () => cerrarFicha(true));
 document.addEventListener("keydown", ev => { if (ev.key === "Escape") cerrarFicha(); });
 
+/* ---------- Al volver de segundo plano (5-dic-2026) ----------
+   El iPhone deja la app congelada con los datos de cuando se abrió. Si vuelve tras 15 min o en otro día,
+   se recarga sola (datos y fecha al día), salvo que haya una ficha abierta. */
+let OCULTA = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { OCULTA = Date.now(); return; }
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  const otroDia = hoy.getTime() !== HOY.getTime(), mucho = OCULTA && Date.now() - OCULTA > 15 * 6e4;
+  if ((otroDia || mucho) && !history.state?.ficha && !document.querySelector(".ficha.abierta")) location.reload();
+});
+
+/* ---------- Portadas que no cargan (5-dic-2026) ----------
+   Si un cartel falla, se borra de la caché (pudo guardarse un error) y se pide otra vez; si vuelve a fallar,
+   se oculta para que no salga el icono de imagen rota. */
+document.addEventListener("error", async ev => {
+  const img = ev.target;
+  if (!(img instanceof HTMLImageElement)) return;
+  if (img.dataset.reintento) { img.style.visibility = "hidden"; return; }
+  img.dataset.reintento = "1";
+  const src = img.src;
+  try { const c = await caches.open("cine-img"); await c.delete(src); } catch {}
+  img.src = src + (src.includes("?") ? "&" : "?") + "r=" + Date.now();
+}, true);
+
 /* ---------- Arranque ---------- */
 (async function () {
   const f = HOY.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
