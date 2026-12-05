@@ -365,7 +365,7 @@ document.addEventListener("visibilitychange", () => {
   if (document.hidden) { OCULTA = Date.now(); return; }
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
   const otroDia = hoy.getTime() !== HOY.getTime(), mucho = OCULTA && Date.now() - OCULTA > 15 * 6e4;
-  if ((otroDia || mucho) && !history.state?.ficha && !document.querySelector(".ficha.abierta")) location.reload();
+  if ((otroDia || mucho) && $("#ficha").hidden) { history.replaceState(null, ""); location.reload(); }
 });
 
 /* ---------- Portadas que no cargan (5-dic-2026) ----------
