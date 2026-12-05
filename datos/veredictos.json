@@ -1,0 +1,688 @@
+{
+ "peliculas": {
+  "sc:dune part three:2026": {
+   "estado": "En observación",
+   "resumen": "Villeneuve cierra la saga, estreno el 18 dic. Las críticas salen el 9 dic y el primer ruido es dividido. Espera a ver la nota; si va, mejor en sala grande. Comprueba si hay pases con doblaje.",
+   "sensacine": {
+    "linea": "Fotorealista y coherente, mantiene la visión de su autor",
+    "contexto": "Opinión de VFX, sin ver la película entera",
+    "tono": "positivo",
+    "video": "ZaBRuz-V0lw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin nota aún (embargo hasta el 9 dic); primeras reacciones más divididas que en las anteriores.",
+    "fuentes": [
+     "https://unusualwhales.com/news/dune-part-three-rotten-tomatoes-odds-drop-2026-12-03"
+    ]
+   },
+   "encaje": {
+    "texto": "Has puntuado a Villeneuve con 4,12 de media (4 pelis; Dune 2 5★) y a Chalamet con 4,5 (3).",
+    "a_favor": [
+     "Villeneuve: 4,12 en 4 películas",
+     "Chalamet: 4,5 en 3",
+     "Florence Pugh: 4,33 en 3"
+    ],
+    "en_contra": [
+     "Zendaya: 3,38, por debajo de la media"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:avengers doomsday:2026": {
+   "estado": "Pasa",
+   "resumen": "Blockbuster de Marvel sin interés de autor y SensaCine solo discute su aspecto artificial. Se revisa si la crítica sorprende. Cines el 18 dic.",
+   "sensacine": {
+    "linea": "Aspecto plano y artificial pese a 400 M$",
+    "contexto": "Comparada con Dune 3; sin verla",
+    "tono": "mixto",
+    "video": "NruelxBQCEg"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin nota aún; blockbuster de franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+    ]
+   },
+   "encaje": {
+    "texto": "Solo hay a Florence Pugh (3 pelis, 4,33★), poco para una macroproducción de franquicia.",
+    "a_favor": [
+     "Florence Pugh: 4,33 en 3"
+    ],
+    "en_contra": [
+     "Cine de franquicia, sin firma de autor"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ink:2026": {
+   "estado": "En observación",
+   "resumen": "Danny Boyle, película inaugural de Venecia y a SensaCine le gustó mucho. Pocos votos aún. Cines el 6 ene 2027.",
+   "sensacine": {
+    "linea": "Superdinámica, con un flow tremendo",
+    "contexto": "Vista en Venecia como película inaugural",
+    "tono": "entusiasta",
+    "video": "lbs41o15WCk"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 103,
+    "letterboxd": null,
+    "critica": "FilmAffinity 6,7 (103 votos, dato poco fiable); IMDb 7,0.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+    ]
+   },
+   "encaje": {
+    "texto": "Boyle: 4,0 en 2 pelis (28 años después 4★); Jack O'Connell 3,75 en 2.",
+    "a_favor": [
+     "Boyle: 4,0 en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wild horse nine:2026": {
+   "estado": "Imprescindible",
+   "resumen": "McDonagh con Malkovich (Copa Volpi en Venecia) y Rockwell: comedia negra de espías en el Chile de 1973. Buen consenso y a SensaCine le encantó. Ya en cines desde el 13 nov (Yelmo, Cinesa, Kinépolis); mira si hay sesión VOSE o doblada.",
+   "sensacine": {
+    "linea": "Muy interesante y divertida, humor negro con Pinochet",
+    "contexto": "Vista en Venecia 2026",
+    "tono": "entusiasta",
+    "video": "xygRDhXP5cg"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 3518,
+    "letterboxd": null,
+    "critica": "Metacritic ~79, Rotten Tomatoes 93 %; Malkovich ganó la Copa Volpi en Venecia (aunque TheWrap la ve 'aburrida').",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films",
+     "https://www.scmp.com/lifestyle/entertainment/article/3366219/venice-2026-wild-horse-nine-movie-review-martin-mcdonagh-returns-jet-black-comedy"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the further mis adventures of cliff booth:2026": {
+   "estado": "En observación",
+   "resumen": "Fincher con Brad Pitt, secuela de Érase una vez en Hollywood, en Netflix. SensaCine entusiasta pero Fincher te puntúa por debajo. Pocos votos aún. Digital desde el 23 dic.",
+   "sensacine": {
+    "linea": "Mezcla tarantiniana con atmósfera tensa de Fincher",
+    "contexto": "Crítica de la secuela de Brad Pitt",
+    "tono": "entusiasta",
+    "video": "o_N6sXw3DNs"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 212,
+    "letterboxd": null,
+    "critica": "FilmAffinity 7,3 con pocos votos; IMDb 7,8.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film630924.html"
+    ]
+   },
+   "encaje": {
+    "texto": "A Fincher le das 3,2 de media en 5 pelis, 0,8 por debajo de Letterboxd; Pitt 3,5 en 4.",
+    "a_favor": [
+     "Pitt: 3,5 en 4",
+     "Once Upon a Time in Hollywood 4★"
+    ],
+    "en_contra": [
+     "Fincher: 3,2 en 5, bastante por debajo de la media"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:club kid:2026": {
+   "estado": "En observación",
+   "resumen": "Drama queer neoyorquino de Cannes (Un Certain Regard), comprado por A24; SensaCine dice que es de las grandes del año. Tiene pocos votos aún: apúntala. Ya en cines (4 dic).",
+   "sensacine": {
+    "linea": "Una de las grandes películas del año",
+    "contexto": "Un Certain Regard de Cannes; la compró A24",
+    "tono": "entusiasta",
+    "video": "uvkDYA1BvVA"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 331,
+    "letterboxd": null,
+    "critica": "IMDb 8,1 (5.358 votos); buena recepción tras Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wildwood:2026": {
+   "estado": "Imprescindible",
+   "resumen": "Laika, fantasía oscura en stop-motion hecha a mano. Es animación, pero con consenso excepcional y SensaCine la llama magistral. Ya en cines (Yelmo, Cinesa).",
+   "sensacine": {
+    "linea": "Una maravilla magistral, de factura artesanal asombrosa",
+    "contexto": "Vista en Sitges",
+    "tono": "entusiasta",
+    "video": "lZm3pARD2Ko"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 3683,
+    "letterboxd": null,
+    "critica": "Metacritic 85, Rotten Tomatoes 98 % (177 críticas); IndieWire B−.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films",
+     "https://www.rottentomatoes.com/m/wildwood"
+    ]
+   },
+   "encaje": {
+    "texto": "Casi sin datos tuyos (Carey Mulligan, 3,25 en 2): decido por el consenso.",
+    "a_favor": [],
+    "en_contra": [
+     "Mulligan: 3,25 en 2, por debajo"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tender loving care:2026": {
+   "estado": "En observación",
+   "resumen": "Mike Leigh, la favorita de SensaCine en San Sebastián, pero FilmAffinity (7,2, pocos votos) y Variety son más fríos. Cines el 26 feb 2027.",
+   "sensacine": {
+    "linea": "Bellísima y sencilla; debería ganar el festival",
+    "contexto": "Sección oficial de San Sebastián",
+    "tono": "entusiasta",
+    "video": "T4qYCj1bYHA"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 185,
+    "letterboxd": null,
+    "critica": "IMDb 7,6; Variety la ve más esquemática que poderosa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film782578.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:godzilla minus zero:2026": {
+   "estado": "Probable",
+   "resumen": "Kaiju con melodrama clásico; SensaCine la pone a la altura de la anterior. Notable en FilmAffinity. En cines desde el 6 nov.",
+   "sensacine": {
+    "linea": "Al nivel de la anterior, espectáculo kaiju",
+    "contexto": "Pase de prensa",
+    "tono": "positivo",
+    "video": "Ff-x6YGTorc"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 990,
+    "letterboxd": null,
+    "critica": "IMDb 7,8 (35.034 votos).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film624236.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:whalefall:2026": {
+   "estado": "Pasa",
+   "resumen": "Supervivencia marina floja, con flashbacks de telefilme. Pasa; se revisa si cambia el consenso.",
+   "sensacine": {
+    "linea": "Singular pero flojita",
+    "contexto": "Festival de Sitges",
+    "tono": "mixto",
+    "video": "MvwIY5binZE"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 1122,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,7; críticas muy dispares.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film249049.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Solo Josh Brolin (3 pelis, 4,0★); no basta.",
+    "a_favor": [],
+    "en_contra": [
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:heart of the beast:2026": {
+   "estado": "Pasa",
+   "resumen": "Supervivencia ruidosa y patriótica de David Ayer; SensaCine la ve fallida. Pasa.",
+   "sensacine": {
+    "linea": "Entretenida pero fallida, estridente",
+    "contexto": "San Sebastián 2026",
+    "tono": "mixto",
+    "video": "vNu2-Rh3Rr0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,1; sin más consenso localizado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+    ]
+   },
+   "encaje": {
+    "texto": "Brad Pitt (3,5 en 4) no pesa en un film comercial.",
+    "a_favor": [],
+    "en_contra": [
+     "Comercial"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:clayface:2026": {
+   "estado": "Pasa",
+   "resumen": "Terror corporal de DC con buenas ideas pero ritmo flojo. Lo más atractivo es la serie B violenta. Pasa salvo curiosidad.",
+   "sensacine": {
+    "linea": "No es gran película, pero mejor que casi todo DC",
+    "contexto": "En cines, Fiesta del Cine",
+    "tono": "positivo",
+    "video": "4PRhMSmPmrs"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 2473,
+    "letterboxd": null,
+    "critica": "FilmAffinity 6,7; IMDb 7,4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/514364.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bunker:2026": {
+   "estado": "Pasa",
+   "resumen": "Zeller en Venecia: buen reparto, guion obvio hacia el final. Pocas votos aún; Pasa por ahora. Cines 12 feb 2027.",
+   "sensacine": {
+    "linea": "Un aceptable para Zeller sería un peliculón",
+    "contexto": "Venecia 2026",
+    "tono": "mixto",
+    "video": "YGKubT0hQN0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 6,3 (460 votos); recepción mixta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Zeller (The Father, 4★); Stephen Graham 4,5 en 2.",
+    "a_favor": [
+     "Graham: 4,5 en 2"
+    ],
+    "en_contra": [
+     "Zeller: solo una película"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:i play rocky": {
+   "estado": "En observación",
+   "resumen": "Peter Farrelly, biopic sobre Stallone/Rocky. IMDb alto (8,2) pero sin crítica localizada y es cine cómodo. Cines 22 ene 2027.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 8,2 (16.977 votos); sin consenso crítico claro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Farrelly (Green Book, 4★): un dato, no un gusto.",
+    "a_favor": [
+     "Green Book 4★ (una sola)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:fatherland-2026": {
+   "estado": "Probable",
+   "resumen": "Pawlikowski, en blanco y negro, Thomas Mann y su hija; Sandra Hüller. Muy buena crítica desde Cannes. Fecha en España aún sin confirmar; comprueba si hay VOSE.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.66,
+    "critica": "Rotten Tomatoes 95 % (42 críticas); Cannes en competición; Irish Times 5 estrellas.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/fatherland_2026",
+     "https://www.irishtimes.com/culture/film/review/2026/05/15/cannes-first-look-review-fatherland-five-stars-for-pawlikowskis-icy-draught-of-a-film/"
+    ]
+   },
+   "encaje": {
+    "texto": "Drama 3,8 de media (97 pelis); Alemania 3,5 en 8, Francia 3,83 en 15.",
+    "a_favor": [
+     "Drama: 3,8 en 97"
+    ],
+    "en_contra": [
+     "Cine alemán: 3,5, por debajo"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:rose": {
+   "estado": "En observación",
+   "resumen": "Schleinzer, drama de autor; IMDb 7,5, pero sin crítica clara. En cines desde el 20 nov (Yelmo).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,5 (4.073 votos).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:werwulf": {
+   "estado": "En observación",
+   "resumen": "Robert Eggers, terror de autor, tu perfil. Aún sin críticas (embargo hasta mediados de diciembre). Cines el 8 ene 2027: espera a la nota, pero apúntala.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin críticas aún; Focus: 'lo más aterrador de Eggers'.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/werwulf"
+    ]
+   },
+   "encaje": {
+    "texto": "Eggers: 4,17 en 3 (Lighthouse 5★); Dafoe 3,83 en 3.",
+    "a_favor": [
+     "Eggers: 4,17 en 3",
+     "Dafoe: 3,83 en 3"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:hoppers": {
+   "estado": "Pasa",
+   "resumen": "Animación familiar de Pixar. Sin interés de autor. Pasa.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,2 (92.187 votos); animación familiar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:fjord": {
+   "estado": "En observación",
+   "resumen": "Mungiu (Cristian), cine de autor rumano; IMDb 7,5. Cines 15 ene 2027. Sin críticas localizadas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,5 (11.490 votos).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "Renate Reinsve: 3,25 en 2, ligeramente por debajo.",
+    "a_favor": [],
+    "en_contra": [
+     "Reinsve: 3,25 en 2"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:naza": {
+   "estado": "En observación",
+   "resumen": "Documental británico con buena nota de público (IMDb 8,3), pero pocos datos. En cines desde el 2 oct.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 64,
+    "letterboxd": null,
+    "critica": "FilmAffinity 7,6 con 64 votos; IMDb 8,3.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the incomer:2026": {
+   "estado": "Probable",
+   "resumen": "Folk horror con comedia sarcástica, de Sitges tras Sundance. SensaCine, entusiasta. En digital.",
+   "sensacine": {
+    "linea": "Preciosa, inteligente, muy cuidada",
+    "contexto": "Sitges, tras Sundance",
+    "tono": "entusiasta",
+    "video": "wTz7cgW3lOM"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,2 (31.702 votos).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the social reckoning:2026": {
+   "estado": "En observación",
+   "resumen": "Sorkin sobre Meta; SensaCine, entusiasta, pero IMDb 6,5. Ya en digital.",
+   "sensacine": {
+    "linea": "Thriller periodístico que parece terror",
+    "contexto": "Continuación espiritual de La red social",
+    "tono": "entusiasta",
+    "video": "kcHht8H7Sf0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 6,5 (15.898 votos).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Sorkin (Chicago 7, 4★): un solo dato.",
+    "a_favor": [
+     "Chicago 7: 4★ (una sola)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:supergirl:2026": {
+   "estado": "Pasa",
+   "resumen": "Superhéroes plana y derivativa: FilmAffinity 5,1. Pasa; está en HBO Max si tienes curiosidad.",
+   "sensacine": {
+    "linea": "Muy plana y sencillita",
+    "contexto": "Análisis de la película DC",
+    "tono": "negativo",
+    "video": "DgRnUS_s7Cs"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 6000,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,1; prensa mixta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/3/961978.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Gillespie (Cruella, 3,5★): un dato.",
+    "a_favor": [],
+    "en_contra": [
+     "Comercial"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:wicker": {
+   "estado": "En observación",
+   "resumen": "Sin datos de crítica; IMDb 7,3. Cines desde 30 oct (Yelmo). Dejo en observación.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "IMDb 7,3 (14.758 votos); sin críticas localizadas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:ray gunn": {
+   "estado": "En observación",
+   "resumen": "Brad Bird, animación adulta noir; Collider da un 9, pero IMDb con solo 435 votos. Digital el 18 dic.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Collider 9/10; críticas mayoritariamente positivas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=276777"
+    ]
+   },
+   "encaje": {
+    "texto": "Scarlett Johansson: 3,75 en 2.",
+    "a_favor": [
+     "Johansson: 3,75 en 2"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  }
+ },
+ "actualizado": "2026-12-05 07:02",
+ "cuenta": {
+  "Imprescindible": 2,
+  "Probable": 3,
+  "En observación": 13,
+  "Pasa": 7
+ }
+}
