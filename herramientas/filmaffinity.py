@@ -109,6 +109,9 @@ def top_pagina(genero, desde, hasta):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
     with urllib.request.urlopen(req, timeout=30) as r:
         s = r.read().decode("utf-8", "replace")
+    # Copia local de la página (fuera del repo) para poder arreglar el lector sin volver a pedirla.
+    with open(os.path.join(os.path.expanduser("~"), f"cine-fa-top-{genero or 'todas'}.html"), "w", encoding="utf-8") as f:
+        f.write(s)
     out = []
     for b in re.split(r'class="[^"]*movie-card', s)[1:]:
         m = re.search(r'href="(https://www\.filmaffinity\.com/es/film\d+\.html)"[^>]*>\s*([^<]+?)\s*</a>', b)
