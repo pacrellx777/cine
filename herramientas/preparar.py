@@ -111,6 +111,8 @@ def prioridad(p, ops, fechas):
     if "watchlist" in p.get("origen", []): s += 5
     # festivales, crítica y FilmAffinity (fuentes.py del servidor): premio gordo > listas de críticos > competición
     if p.get("peso_fuentes"): s += p["peso_fuentes"]; motivos.append(p["fuentes"][0]["texto"])
+    # Pablo (5-dic-2026): las importantes (carrera de los Oscar, festivales y listas de la crítica) van antes que nada
+    if p.get("oscars") or p.get("fuentes"): s += 100
     return s, motivos
 
 
