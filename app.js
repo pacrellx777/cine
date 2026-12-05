@@ -1,0 +1,339 @@
+/* Cine — la app de Pablo (5-dic-2026). Solo lee los JSON de datos/ (los sube el servidor y la
+   rutina «Veredictos de cine»). Lo único que guarda es local: las que marcas como vistas y tu última visita. */
+"use strict";
+
+const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
+const AÑO = HOY.getFullYear();
+const ISO = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const ESTADOS = { "Imprescindible": "imprescindible", "Probable": "probable", "En observación": "observacion", "Pasa": "pasa" };
+const PESO = { "Imprescindible": 30, "Probable": 20, "En observación": 8, "Pasa": 0 };
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = s => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const fecha = s => { if (!s) return null; const d = new Date(String(s).slice(0, 10) + "T00:00:00"); return isNaN(d) ? null : d; };
+const dias = d => Math.round((d - HOY) / 864e5);
+const fmt = (d, o) => d.toLocaleDateString("es-ES", o || { day: "numeric", month: "short" });
+const num = (x, dec = 1) => x == null ? "—" : Number(x).toLocaleString("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+
+const local = {
+  get vistas() { try { return JSON.parse(localStorage.getItem("cine:vistas") || "{}"); } catch { return {}; } },
+  marcar(k, si) { const v = this.vistas; si ? v[k] = ISO(new Date()) : delete v[k]; localStorage.setItem("cine:vistas", JSON.stringify(v)); },
+};
+
+let PELIS = [], DATOS = {}, ULTIMA = null;
+
+async function cargar(n) {
+  try {
+    const r = await fetch(`datos/${n}.json?v=${Date.now() / 6e5 | 0}`, { cache: "no-cache" });
+    return r.ok ? await r.json() : null;
+  } catch { return null; }
+}
+
+/* Une seguimiento + veredictos + Letterboxd en una lista de películas */
+function construir(seg, ver, lb, sc) {
+  const vistasLB = new Set();
+  const fich = {};
+  (lb?.fichas || []).forEach(f => fich[f.slug] = f);
+  (lb?.vistas || []).forEach(v => {
+    const f = fich[v.slug] || {};
+    vistasLB.add(norm(f.titulo || v.nombre.replace(/\s*\(\d{4}\)$/, "")) + "|" + (f.anio || ""));
+  });
+  const yaVista = (t, a) => [0, -1, 1].some(d => vistasLB.has(norm(t) + "|" + (a ? a + d : ""))) || vistasLB.has(norm(t) + "|");
+  const scPor = {};
+  Object.entries(sc?.videos || {}).forEach(([id, v]) => (v.peliculas || []).forEach(p => {
+    [p.titulo_original, p.titulo_es].forEach(t => t && (scPor[norm(t)] ??= []).push({ ...p, video: id, habla: v.habla }));
+  }));
+  const V = ver?.peliculas || {};
+  const out = [];
+  for (const [k, p] of Object.entries(seg?.peliculas || {})) {
+    if (yaVista(p.titulo, p.anio) || (p.jw_titulo && yaVista(p.jw_titulo, p.anio))) continue;
+    const slug = k.startsWith("lb:") ? k.slice(3) : null;
+    const f = slug ? fich[slug] || {} : {};
+    const ops = scPor[norm(p.titulo)] || scPor[norm(p.jw_titulo)] || [];
+    out.push({ k, ...p, titulo_es: p.jw_titulo || p.titulo, slug, lb: f, v: V[k] || null,
+      sc: ops.find(o => o.papel === "principal") || ops[0] || null });
+  }
+  for (const [k, v] of Object.entries(V)) if (k.startsWith("x:")) {
+    if (yaVista(v.titulo, v.anio)) continue;
+    out.push({ k, titulo: v.titulo, titulo_es: v.titulo_es || v.titulo, anio: v.anio, directores: v.directores || [],
+      cines: [], mis_plataformas: [], digital: [], fechas_es: v.fecha_cines_es ? { cines: v.fecha_cines_es } : {}, v, lb: {}, sc: null });
+  }
+  return out;
+}
+
+const estadoDe = p => p.v?.estado || null;
+const claseEstado = e => e ? "e-" + ESTADOS[e] : "e-sin";
+const reciente = p => (p.anio || 0) >= AÑO - 1;
+function fechaCines(p) { const f = p.fechas_es || {}; return fecha(f.cines || f.cines_limitado || f.preestreno); }
+
+/* Dónde se puede ver HOY: cines (si es estreno), sus plataformas o Stremio (ya hay copia digital) */
+function donde(p) {
+  const fc = fechaCines(p);
+  const enCines = p.cines?.length && (reciente(p) || (fc && dias(fc) > -120)) && !(fc && dias(fc) > 0);
+  if (enCines) return { tipo: "cine", txt: "En cines", clase: "donde-cine" };
+  if (p.mis_plataformas?.length) return { tipo: "casa", txt: "En " + p.mis_plataformas[0], clase: "donde-casa" };
+  if (p.digital?.length) return { tipo: "stremio", txt: "Stremio · ya en digital", clase: "donde-stremio" };
+  return null;
+}
+
+/* Generador pseudoaleatorio con la fecha como semilla: la selección cambia cada día y no al recargar */
+function semilla(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => ((h = Math.imul(h ^ h >>> 15, 2246822507), h = Math.imul(h ^ h >>> 13, 3266489909), (h ^= h >>> 16) >>> 0) / 4294967296); }
+
+function sesionDeHoy() {
+  const rnd = semilla(ISO(HOY));
+  const vistas = local.vistas;
+  const nota = p => p.v?.consenso?.filmaffinity || 6;
+  const pool = PELIS.filter(p => !vistas[p.k] && donde(p) && PESO[estadoDe(p)] >= 8)
+    .map(p => ({ p, s: PESO[estadoDe(p)] + (reciente(p) ? 25 : 0) + nota(p) * 1.5 + rnd() * 14 }))
+    .sort((a, b) => b.s - a.s);
+  const elegidas = [], porTipo = {};
+  const tomar = filtro => { for (const { p } of pool) {
+    if (elegidas.length >= 4) break;
+    const t = donde(p).tipo;
+    if (elegidas.includes(p) || !filtro(p) || (porTipo[t] || 0) >= 2) continue;
+    elegidas.push(p); porTipo[t] = (porTipo[t] || 0) + 1;
+  } };
+  tomar(p => reciente(p) && estadoDe(p) !== "En observación"); // estrenos primero
+  tomar(p => reciente(p));                                       // estrenos en observación
+  tomar(() => true);                                             // lo antiguo, solo de relleno
+  return elegidas;
+}
+
+/* ---------- Piezas ---------- */
+function imagenPoster(p, cls = "") {
+  return p.poster ? `<img class="${cls}" src="${esc(p.poster)}" alt="" loading="lazy" decoding="async">`
+    : `<div class="sin-poster">${esc(p.titulo_es)}</div>`;
+}
+const chipEstado = p => `<span class="estado ${claseEstado(estadoDe(p))}">${esc(estadoDe(p) || "Sin veredicto aún")}</span>`;
+const chipFA = p => p.v?.consenso?.filmaffinity ? `<span class="nota-fa">FA ${num(p.v.consenso.filmaffinity)}</span>` : "";
+const dirs = p => (p.directores || []).slice(0, 2).join(" y ");
+function primeraFrase(t) { const m = String(t || "").match(/^.+?[.!?](\s|$)/); return m ? m[0].trim() : t || ""; }
+
+function pase(p, i, n) {
+  const d = donde(p);
+  const fondo = p.fondo || p.poster;
+  const porque = p.v?.resumen || p.sc?.opinion || p.sinopsis || "";
+  return `<button class="pase" data-k="${esc(p.k)}" aria-label="${esc(p.titulo_es)}">
+    ${fondo ? `<img class="luz" src="${esc(fondo)}" alt="" decoding="async">` : `<div class="luz sin-poster"></div>`}
+    <span class="orden">${i + 1} de ${n}</span>
+    <div class="cuerpo">
+      <h2>${esc(p.titulo_es)}</h2>
+      <p class="meta">${[dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p>
+      <p class="porque">${esc(porque)}</p>
+      <div class="pie"><span class="chip ${d.clase}">${esc(d.txt)}</span>${chipEstado(p)}${chipFA(p)}</div>
+    </div></button>`;
+}
+const cartel = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}</div>
+  <div class="t">${esc(p.titulo_es)}</div>${chipEstado(p)}</button>`;
+function fila(titulo, sub, lista) {
+  if (!lista.length) return "";
+  return `<section class="bloque"><h3>${esc(titulo)}</h3>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}
+    <div class="fila">${lista.map(cartel).join("")}</div></section>`;
+}
+function falta(d) { const n = dias(d); return n === 0 ? "hoy" : n === 1 ? "mañana" : n < 0 ? `hace ${-n} días` : `en ${n} días`; }
+function filaEstreno(p, d, extra = "") {
+  return `<button class="estreno" data-k="${esc(p.k)}"><div class="mini">${imagenPoster(p)}</div>
+    <div><div class="t">${esc(p.titulo_es)}</div><div class="m">${chipEstado(p)}${extra ? " · " + esc(extra) : ""}</div></div>
+    <span class="falta">${d ? esc(falta(d)) : chipFA(p)}</span></button>`;
+}
+
+/* ---------- Vistas ---------- */
+const orden = (a, b) => (PESO[estadoDe(b)] ?? -1) - (PESO[estadoDe(a)] ?? -1) || (b.v?.consenso?.filmaffinity || 0) - (a.v?.consenso?.filmaffinity || 0);
+
+function vistaHoy() {
+  const ses = sesionDeHoy();
+  const vistas = local.vistas;
+  const libres = PELIS.filter(p => !vistas[p.k] && !ses.includes(p));
+  const buena = p => PESO[estadoDe(p)] >= 20;
+  const alCine = libres.filter(p => donde(p)?.tipo === "cine" && buena(p)).sort(orden);
+  const enCasa = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && reciente(p)).sort(orden);
+  const clasicos = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && !reciente(p)).sort(orden);
+  const obs = libres.filter(p => estadoDe(p) === "En observación").sort((a, b) => (b.anio || 0) - (a.anio || 0));
+  let h = "";
+  if (ses.length) {
+    h += `<div class="sesion encendido" id="sesion">${ses.map((p, i) => pase(p, i, ses.length)).join("")}</div>
+      <div class="puntos" id="puntos">${ses.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>`;
+  } else {
+    h += `<p class="vacio">Todavía no hay veredictos. La rutina los escribe cada mañana a las 8:00; mañana tendrás aquí tus películas del día.</p>`;
+  }
+  h += novedades();
+  h += fila("Al cine", "Estrenos en cartelera que te encajan", alCine);
+  h += fila("En casa", "Estrenos ya en tus plataformas o en digital", enCasa);
+  h += fila("Clásicos pendientes", "De tu watchlist, listos para ver", clasicos.slice(0, 20));
+  h += fila("En observación", "Aún hay poca información: se siguen de cerca", obs.slice(0, 20));
+  h += pie();
+  $("#vista").innerHTML = h;
+  const s = $("#sesion");
+  if (s) s.addEventListener("scroll", () => {
+    const i = Math.round(s.scrollLeft / (s.firstElementChild.offsetWidth + 12));
+    [...$("#puntos").children].forEach((e, j) => e.classList.toggle("on", i === j));
+  }, { passive: true });
+}
+
+function novedades() {
+  if (!ULTIMA) return "";
+  const items = [];
+  (DATOS.seg?.cambios || []).filter(c => fecha(c.fecha) > ULTIMA).slice(-6).forEach(c => {
+    const p = PELIS.find(x => x.k === c.pelicula); if (!p) return;
+    const que = { cines: "ya está en cines", mis_plataformas: "ya está en " + c.nuevo[0], digital: "ya salió en digital" }[c.campo];
+    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo_es)}</b> ${esc(que)}</button></li>`);
+  });
+  PELIS.filter(p => p.v && fecha(p.v.fecha) > ULTIMA && p.v.estado_antes && p.v.estado_antes !== p.v.estado).slice(0, 6).forEach(p =>
+    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo_es)}</b> pasa de ${esc(p.v.estado_antes)} a ${esc(p.v.estado)}</button></li>`));
+  return items.length ? `<div class="novedades"><h3>Desde tu última visita</h3><ul>${items.join("")}</ul></div>` : "";
+}
+
+function vistaAgenda() {
+  const vistas = local.vistas;
+  const prox = PELIS.filter(p => !vistas[p.k] && fechaCines(p) && dias(fechaCines(p)) >= 0 && estadoDe(p) !== "Pasa")
+    .sort((a, b) => fechaCines(a) - fechaCines(b));
+  const digital = PELIS.filter(p => { const d = fecha(p.fechas_es?.digital || p.fechas_es?.fisico); return !vistas[p.k] && d && dias(d) >= 0; })
+    .sort((a, b) => fecha(a.fechas_es.digital || a.fechas_es.fisico) - fecha(b.fechas_es.digital || b.fechas_es.fisico));
+  let h = "", mes = "";
+  if (!prox.length && !digital.length) h = `<p class="vacio">No hay fechas de estreno a la vista todavía.</p>`;
+  for (const p of prox) {
+    const d = fechaCines(p), m = fmt(d, { month: "long", year: "numeric" });
+    if (m !== mes) { h += `<h3 class="mes">${esc(m[0].toUpperCase() + m.slice(1))}</h3>`; mes = m; }
+    h += filaEstreno(p, d, fmt(d, { weekday: "long", day: "numeric" }) + " en cines");
+  }
+  if (digital.length) {
+    h += `<h3 class="mes">Para ver en casa</h3>`;
+    digital.forEach(p => { const d = fecha(p.fechas_es.digital || p.fechas_es.fisico);
+      h += filaEstreno(p, d, (p.fechas_es.digital ? "digital" : "Blu-ray") + " el " + fmt(d)); });
+  }
+  $("#vista").innerHTML = h + pie();
+}
+
+let filtro = "todas", busca = "";
+function vistaTodas() {
+  const vistas = local.vistas;
+  const F = { todas: () => true, Imprescindible: p => estadoDe(p) === "Imprescindible", Probable: p => estadoDe(p) === "Probable",
+    "En observación": p => estadoDe(p) === "En observación", Pasa: p => estadoDe(p) === "Pasa", sin: p => !p.v, vistas: p => vistas[p.k] };
+  const n = k => PELIS.filter(F[k]).length;
+  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && F[filtro](p) &&
+      (!busca || norm(p.titulo + " " + p.titulo_es + " " + (p.directores || []).join(" ")).includes(norm(busca)))).sort(orden);
+  const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} ${n(k)}</button>`;
+  $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off"></div>
+    <div class="filtros">${chip("todas", "Todas")}${chip("Imprescindible", "Imprescindibles")}${chip("Probable", "Probables")}${chip("En observación", "En observación")}${chip("Pasa", "Pasa")}${chip("sin", "Sin veredicto")}${chip("vistas", "Vistas aquí")}</div>
+    <div class="lista">${lista.slice(0, 150).map(p => filaEstreno(p, null, [dirs(p), p.anio].filter(Boolean).join(", "))).join("") || `<p class="vacio">Nada con ese filtro.</p>`}</div>` + pie();
+  const i = $("#busca");
+  i.addEventListener("input", () => { busca = i.value; const pos = i.selectionStart; vistaTodas(); const j = $("#busca"); j.focus(); j.setSelectionRange(pos, pos); });
+}
+
+function pie() {
+  const a = DATOS.ver?.actualizado, s = DATOS.seg?.actualizado;
+  return `<p class="pie-datos">Veredictos: ${esc(a || "aún ninguno")} · Cines y plataformas: ${esc(s || "—")}</p>`;
+}
+
+/* ---------- Ficha ---------- */
+function abrirFicha(k) {
+  const p = PELIS.find(x => x.k === k); if (!p) return;
+  const v = p.v || {}, c = v.consenso || {}, e = v.encaje || {}, f = p.fechas_es || {};
+  const d = donde(p);
+  const lbMedia = c.letterboxd ?? p.lb?.media_lb;
+  const sc = v.sensacine || (p.sc ? { linea: p.sc.opinion, contexto: p.sc.contexto, video: p.sc.video } : null);
+  const enl = [];
+  if (p.jw) enl.push(`<a class="chip" href="${esc(p.jw)}" target="_blank" rel="noopener">JustWatch</a>`);
+  enl.push(`<a class="chip" href="https://www.filmaffinity.com/es/search.php?stext=${encodeURIComponent(p.titulo_es)}" target="_blank" rel="noopener">FilmAffinity</a>`);
+  enl.push(`<a class="chip" href="${p.slug ? "https://letterboxd.com/film/" + esc(p.slug) + "/" : "https://letterboxd.com/search/" + encodeURIComponent(p.titulo) + "/"}" target="_blank" rel="noopener">Letterboxd</a>`);
+  if (sc?.video) enl.push(`<a class="chip" href="https://www.youtube.com/watch?v=${esc(sc.video)}" target="_blank" rel="noopener">Vídeo de SensaCine</a>`);
+  const casas = [];
+  if (d?.tipo === "cine") casas.push(`<span class="chip donde-cine">En cines${p.cines?.length ? ": " + esc(p.cines.filter(x => x !== "Entradas").slice(0, 3).join(", ")) : ""}</span>`);
+  (p.mis_plataformas || []).forEach(x => casas.push(`<span class="chip donde-casa">En ${esc(x)}</span>`));
+  if (p.digital?.length) casas.push(p.imdb ? `<a class="chip donde-stremio" href="https://web.stremio.com/#/detail/movie/${esc(p.imdb)}" target="_blank" rel="noopener">Stremio · ya en digital</a>` : `<span class="chip donde-stremio">Ya en digital</span>`);
+  if (!casas.length) casas.push(`<span class="chip">Aún no se puede ver en España</span>`);
+  const filasF = [["En cines", f.cines || f.cines_limitado || f.preestreno], ["Digital", f.digital], ["Blu-ray", f.fisico]]
+    .filter(x => x[1]).map(([t, x]) => `<div><span>${t}</span><span>${esc(fmt(fecha(x), { day: "numeric", month: "long", year: "numeric" }))}</span></div>`).join("");
+  const ya = !!local.vistas[p.k];
+  $("#ficha").innerHTML = `
+    <div class="tirador"><i></i></div>
+    <div class="portada">${p.fondo || p.poster ? `<img src="${esc(p.fondo || p.poster)}" alt="">` : ""}
+      <button class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+    <div class="cab"><div class="poster">${imagenPoster(p)}</div>
+      <div><h2>${esc(p.titulo_es)}</h2><p class="orig">${[p.titulo !== p.titulo_es ? p.titulo : "", dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p></div></div>
+    <div class="veredicto">${chipEstado(p)}
+      <p>${esc(v.resumen || "Todavía sin veredicto: la rutina de cada mañana lo escribirá pronto.")}</p>
+      ${v.estado_antes && v.estado_antes !== v.estado ? `<p class="antes">Antes: ${esc(v.estado_antes)}</p>` : ""}
+      ${v.fecha ? `<p class="antes">Revisado el ${esc(fmt(fecha(v.fecha), { day: "numeric", month: "long" }))}</p>` : ""}</div>
+    <section><h3>Dónde verla</h3><div class="donde">${casas.join("")}</div></section>
+    ${sc ? `<section><h3>SensaCine</h3><div class="cita"><q>${esc(sc.linea)}</q>${sc.contexto ? `<p>${esc(sc.contexto)}</p>` : ""}</div></section>` : ""}
+    <section><h3>Qué dicen</h3><div class="cifras">
+      <div class="cifra fa"><b>${num(c.filmaffinity)}</b><span>FilmAffinity${c.fa_votos ? `<br>${Number(c.fa_votos).toLocaleString("es-ES")} votos` : ""}</span></div>
+      <div class="cifra"><b>${num(lbMedia, 2)}</b><span>Letterboxd</span></div>
+      <div class="cifra"><b>${num(p.imdb_nota)}</b><span>IMDb${p.imdb_votos ? `<br>${Number(p.imdb_votos).toLocaleString("es-ES")} votos` : ""}</span></div></div>
+      ${c.critica ? `<p class="critica">${esc(c.critica)}</p>` : ""}</section>
+    ${e.texto ? `<section class="encaje"><h3>Por qué a ti</h3><p>${esc(e.texto)}</p><ul>
+      ${(e.a_favor || []).map(x => `<li class="si">${esc(x)}</li>`).join("")}${(e.en_contra || []).map(x => `<li class="no">${esc(x)}</li>`).join("")}</ul></section>` : ""}
+    ${filasF ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF}</div></section>` : ""}
+    ${p.sinopsis ? `<section><h3>De qué va</h3><p class="sinopsis">${esc(p.sinopsis)}</p></section>` : ""}
+    <section><h3>Enlaces</h3><div class="enlaces">${enl.join("")}</div></section>
+    <button class="vista-btn ${ya ? "hecha" : ""}" data-vista-k="${esc(p.k)}">${ya ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto"}</button>`;
+  const fi = $("#ficha"), ve = $("#velo");
+  fi.hidden = ve.hidden = false; fi.scrollTop = 0;
+  requestAnimationFrame(() => requestAnimationFrame(() => { fi.classList.add("abierta"); ve.classList.add("abierto"); }));
+  history.pushState({ ficha: k }, "");
+  $(".cerrar", fi).focus({ preventScroll: true });
+}
+function cerrarFicha(desdeHistoria) {
+  const fi = $("#ficha"), ve = $("#velo");
+  if (fi.hidden) return;
+  fi.classList.remove("abierta"); ve.classList.remove("abierto"); fi.style.transform = "";
+  setTimeout(() => { fi.hidden = ve.hidden = true; }, 380);
+  if (!desdeHistoria && history.state?.ficha) history.back();
+}
+
+/* Arrastrar la ficha hacia abajo para cerrarla (desde la portada, o desde arriba del todo) */
+(function arrastre() {
+  const fi = $("#ficha"); let y0 = null, dy = 0;
+  fi.addEventListener("touchstart", ev => { if (fi.scrollTop <= 0) { y0 = ev.touches[0].clientY; dy = 0; } }, { passive: true });
+  fi.addEventListener("touchmove", ev => {
+    if (y0 == null) return; dy = ev.touches[0].clientY - y0;
+    if (dy > 0 && fi.scrollTop <= 0) { fi.classList.add("arrastrando"); fi.style.transform = `translateY(${dy}px)`; }
+  }, { passive: true });
+  fi.addEventListener("touchend", () => {
+    fi.classList.remove("arrastrando");
+    if (dy > 110) cerrarFicha(); else fi.style.transform = "";
+    y0 = null; dy = 0;
+  });
+})();
+
+/* ---------- Navegación ---------- */
+let VISTA = "hoy";
+const TITULOS = { hoy: "Hoy", agenda: "Lo que viene", todo: "Todas" };
+function pintar() {
+  $("#titulo-vista").textContent = TITULOS[VISTA];
+  ({ hoy: vistaHoy, agenda: vistaAgenda, todo: vistaTodas })[VISTA]();
+}
+document.addEventListener("click", ev => {
+  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-vista-k], .cerrar, #velo");
+  if (!t) return;
+  if (t.matches(".cerrar, #velo")) return cerrarFicha();
+  if (t.dataset.vistaK) {
+    const k = t.dataset.vistaK, si = !local.vistas[k]; local.marcar(k, si);
+    t.classList.toggle("hecha", si); t.textContent = si ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto";
+    return pintar();
+  }
+  if (t.dataset.k) return abrirFicha(t.dataset.k);
+  if (t.dataset.filtro) { filtro = t.dataset.filtro; return vistaTodas(); }
+  if (t.dataset.vista) {
+    VISTA = t.dataset.vista;
+    document.querySelectorAll(".pestana").forEach(b => { const on = b === t; b.classList.toggle("activa", on); on ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"); });
+    pintar(); window.scrollTo(0, 0);
+  }
+});
+window.addEventListener("popstate", () => cerrarFicha(true));
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") cerrarFicha(); });
+
+/* ---------- Arranque ---------- */
+(async function () {
+  const f = HOY.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
+  $("#fecha").textContent = f[0].toUpperCase() + f.slice(1);
+  const [seg, ver, lb, sc] = await Promise.all(["seguimiento", "veredictos", "letterboxd", "sensacine"].map(cargar));
+  if (!seg) { $("#vista").innerHTML = `<p class="vacio">No se han podido leer los datos. Comprueba la conexión y vuelve a abrir la app.</p>`; return; }
+  DATOS = { seg, ver, lb, sc };
+  PELIS = construir(seg, ver, lb, sc);
+  const u = localStorage.getItem("cine:ultima"); ULTIMA = u ? fecha(u) : null;
+  if (!ULTIMA || dias(ULTIMA) < 0) localStorage.setItem("cine:ultima", ISO(HOY));
+  pintar();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();

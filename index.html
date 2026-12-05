@@ -1,7 +1,49 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cine</title><meta name="robots" content="noindex">
-<style>body{font:16px/1.5 -apple-system,system-ui,sans-serif;background:#111;color:#eee;max-width:34rem;margin:3rem auto;padding:0 1.2rem}small{color:#999}</style></head>
-<body><h1>Cine</h1><p>En construcción. Datos actualizados: <span id="f">…</span></p>
-<script>fetch('datos/seguimiento.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{document.getElementById('f').textContent=d.actualizado+' · '+Object.keys(d.peliculas).length+' películas seguidas'}).catch(()=>{document.getElementById('f').textContent='aún no'})</script>
-</body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e1216">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Cine">
+<meta name="description" content="Qué ver hoy, en cines o en casa, según tu gusto.">
+<title>Cine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="iconos/icono-180.png">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500;1,6..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="cabecera">
+  <p class="fecha" id="fecha"></p>
+  <h1 class="marca" id="titulo-vista">Hoy</h1>
+</header>
+
+<main id="vista" aria-live="polite">
+  <div class="cargando" id="cargando"><span></span><span></span><span></span></div>
+</main>
+
+<nav class="pestanas" aria-label="Secciones">
+  <button class="pestana activa" data-vista="hoy" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    Hoy</button>
+  <button class="pestana" data-vista="agenda">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>
+    Agenda</button>
+  <button class="pestana" data-vista="todo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+    Todas</button>
+</nav>
+
+<div class="velo" id="velo" hidden></div>
+<article class="ficha" id="ficha" role="dialog" aria-modal="true" aria-label="Ficha de la película" hidden></article>
+
+<script src="app.js"></script>
+</body>
+</html>
