@@ -1,0 +1,11368 @@
+{
+ "usuario": "pabloeve",
+ "actualizado": "2026-12-05",
+ "vistas": [
+  {
+   "slug": "resident-evil-2026",
+   "nombre": "Resident Evil (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "you-can-see-everything",
+   "nombre": "You Can See Everything (2026)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "primetime-2026",
+   "nombre": "Primetime (2026)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "the-end-of-oak-street",
+   "nombre": "The End of Oak Street (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "spider-man-brand-new-day",
+   "nombre": "Spider-Man: Brand New Day (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "the-odyssey-2026",
+   "nombre": "The Odyssey (2026)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "la-luz-2026",
+   "nombre": "La luz (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "la-bola-negra",
+   "nombre": "La Bola Negra (2026)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "the-beloved-2026",
+   "nombre": "The Beloved (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "backrooms-2026",
+   "nombre": "Backrooms (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "bitter-christmas",
+   "nombre": "Bitter Christmas (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "the-drama",
+   "nombre": "The Drama (2026)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "torrente-for-president",
+   "nombre": "Torrente for President (2026)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "project-hail-mary",
+   "nombre": "Project Hail Mary (2026)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "the-invite-2026",
+   "nombre": "The Invite (2026)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "28-years-later-the-bone-temple",
+   "nombre": "28 Years Later: The Bone Temple (2026)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "marty-supreme",
+   "nombre": "Marty Supreme (2025)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "sundays-2025",
+   "nombre": "Sundays (2025)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "one-battle-after-another",
+   "nombre": "One Battle After Another (2025)",
+   "nota": 4.5,
+   "like": false
+  },
+  {
+   "slug": "i-swear",
+   "nombre": "I Swear (2025)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "obsession-2025",
+   "nombre": "Obsession (2025)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "the-conjuring-last-rites",
+   "nombre": "The Conjuring: Last Rites (2025)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "hamnet",
+   "nombre": "Hamnet (2025)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "bugonia",
+   "nombre": "Bugonia (2025)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "28-years-later",
+   "nombre": "28 Years Later (2025)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "f1",
+   "nombre": "F1 (2025)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "resurrection-2025",
+   "nombre": "Resurrection (2025)",
+   "nota": 4.5,
+   "like": false
+  },
+  {
+   "slug": "sentimental-value-2025",
+   "nombre": "Sentimental Value (2025)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "the-eternaut",
+   "nombre": "The Eternaut (2025)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "adolescence-2025",
+   "nombre": "Adolescence (2025)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "companion-2025",
+   "nombre": "Companion (2025)",
+   "nota": 2.0,
+   "like": false
+  },
+  {
+   "slug": "querer-2024",
+   "nombre": "Querer (2024)",
+   "nota": 4.5,
+   "like": false
+  },
+  {
+   "slug": "the-platform-2",
+   "nombre": "The Platform 2 (2024)",
+   "nota": 2.0,
+   "like": false
+  },
+  {
+   "slug": "afternoons-of-solitude",
+   "nombre": "Afternoons of Solitude (2024)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "terrifier-3",
+   "nombre": "Terrifier 3 (2024)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "joker-folie-a-deux",
+   "nombre": "Joker: Folie à Deux (2024)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "the-brutalist",
+   "nombre": "The Brutalist (2024)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "baby-reindeer",
+   "nombre": "Baby Reindeer (2024)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "ripley",
+   "nombre": "Ripley (2024)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "how-to-make-millions-before-grandma-dies",
+   "nombre": "How to Make Millions Before Grandma Dies (2024)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "dune-part-two",
+   "nombre": "Dune: Part Two (2024)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "its-whats-inside",
+   "nombre": "It's What's Inside (2024)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "the-killer-2023",
+   "nombre": "The Killer (2023)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "the-wonderful-story-of-henry-sugar",
+   "nombre": "The Wonderful Story of Henry Sugar (2023)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "the-boy-and-the-heron",
+   "nombre": "The Boy and the Heron (2023)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "killers-of-the-flower-moon",
+   "nombre": "Killers of the Flower Moon (2023)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "a-brighter-tomorrow-2023",
+   "nombre": "A Brighter Tomorrow (2023)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "beef-2023",
+   "nombre": "BEEF (2023)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "under-therapy",
+   "nombre": "Under Therapy (2023)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "20000-species-of-bees",
+   "nombre": "20,000 Species of Bees (2023)",
+   "nota": 4.5,
+   "like": false
+  },
+  {
+   "slug": "all-quiet-on-the-western-front-2022",
+   "nombre": "All Quiet on the Western Front (2022)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "terrifier-2",
+   "nombre": "Terrifier 2 (2022)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "nope",
+   "nombre": "Nope (2022)",
+   "nota": 2.0,
+   "like": false
+  },
+  {
+   "slug": "hustle-2022",
+   "nombre": "Hustle (2022)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "the-northman",
+   "nombre": "The Northman (2022)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "everything-everywhere-all-at-once",
+   "nombre": "Everything Everywhere All at Once (2022)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "spider-man-no-way-home",
+   "nombre": "Spider-Man: No Way Home (2021)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "dont-look-up-2021",
+   "nombre": "Don't Look Up (2021)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "west-side-story-2021",
+   "nombre": "West Side Story (2021)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "the-black-phone",
+   "nombre": "The Black Phone (2021)",
+   "nota": 2.0,
+   "like": false
+  },
+  {
+   "slug": "squid-game",
+   "nombre": "Squid Game (2021)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "dune-2021",
+   "nombre": "Dune (2021)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "belfast",
+   "nombre": "Belfast (2021)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "ghostbusters-afterlife",
+   "nombre": "Ghostbusters: Afterlife (2021)",
+   "nota": 3.0,
+   "like": false
+  },
+  {
+   "slug": "free-guy",
+   "nombre": "Free Guy (2021)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "annette",
+   "nombre": "Annette (2021)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "boiling-point-2021",
+   "nombre": "Boiling Point (2021)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "luca-2021",
+   "nombre": "Luca (2021)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "bo-burnham-inside",
+   "nombre": "Bo Burnham: Inside (2021)",
+   "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "cruella",
+   "nombre": "Cruella (2021)",
+   "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "nobody-2021",
+   "nombre": "Nobody (2021)",
+   "nota": 4.0,
+   "like": false
+  },
+  {
+   "slug": "the-minions-of-midas",
+   "nombre": "The Minions of Midas (2020)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
+   "slug": "soul-2020",
+   "nombre": "Soul",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-trial-of-the-chicago-7",
+   "nombre": "The Trial of the Chicago 7",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "another-round",
+   "nombre": "Another Round",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "nomadland",
+   "nombre": "Nomadland",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "im-thinking-of-ending-things",
+   "nombre": "I'm Thinking of Ending Things",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-father-2020",
+   "nombre": "The Father",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "his-house",
+   "nombre": "His House",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "minari",
+   "nombre": "Minari",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "1917",
+   "nombre": "1917",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "jojo-rabbit",
+   "nombre": "Jojo Rabbit",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "saint-maud",
+   "nombre": "Saint Maud",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "knives-out-2019",
+   "nombre": "Knives Out",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "sound-of-metal",
+   "nombre": "Sound of Metal",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-platform",
+   "nombre": "The Platform",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "joker-2019",
+   "nombre": "Joker",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "uncut-gems",
+   "nombre": "Uncut Gems",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "midsommar",
+   "nombre": "Midsommar",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "parasite-2019",
+   "nombre": "Parasite",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "once-upon-a-time-in-hollywood",
+   "nombre": "Once Upon a Time... in Hollywood",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-lighthouse-2019",
+   "nombre": "The Lighthouse",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "us-2019",
+   "nombre": "Us",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "ma-2019",
+   "nombre": "Ma",
+   "nota": 2.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-haunting-2018",
+   "nombre": "The Haunting of Hill House",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "green-book",
+   "nombre": "Green Book",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "ready-player-one",
+   "nombre": "Ready Player One",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "hereditary",
+   "nombre": "Hereditary",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "forgotten-2017",
+   "nombre": "Forgotten",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "veronica-2017",
+   "nombre": "Veronica",
+   "nota": 2.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "dunkirk-2017",
+   "nombre": "Dunkirk",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "get-out-2017",
+   "nombre": "Get Out",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "mudbound",
+   "nombre": "Mudbound",
+   "nota": 2.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "terrifier-2016",
+   "nombre": "Terrifier",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "moonlight-2016",
+   "nombre": "Moonlight",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "raw-2016",
+   "nombre": "Raw",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-conjuring-2",
+   "nombre": "The Conjuring 2",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "spotlight",
+   "nombre": "Spotlight",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-jinx-the-life-and-deaths-of-robert-durst",
+   "nombre": "The Jinx: The Life and Deaths of Robert Durst",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-witch-2015",
+   "nombre": "The Witch",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "interstellar",
+   "nombre": "Interstellar",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "gone-girl",
+   "nombre": "Gone Girl",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "nightcrawler",
+   "nombre": "Nightcrawler",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "birdman-or-the-unexpected-virtue-of-ignorance",
+   "nombre": "Birdman or (The Unexpected Virtue of Ignorance)",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-babadook",
+   "nombre": "The Babadook",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "whiplash-2014",
+   "nombre": "Whiplash",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "her",
+   "nombre": "Her",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "prisoners",
+   "nombre": "Prisoners",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "life-of-pi",
+   "nombre": "Life of Pi",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "holy-motors",
+   "nombre": "Holy Motors",
+   "nota": 2.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-social-network",
+   "nombre": "The Social Network",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "incendies",
+   "nombre": "Incendies",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "black-swan",
+   "nombre": "Black Swan",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "inception",
+   "nombre": "Inception",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "shutter-island",
+   "nombre": "Shutter Island",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "hachi-a-dogs-tale",
+   "nombre": "Hachi: A Dog's Tale",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "dogtooth",
+   "nombre": "Dogtooth",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "slumdog-millionaire",
+   "nombre": "Slumdog Millionaire",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "no-country-for-old-men",
+   "nombre": "No Country for Old Men",
+   "nota": 3.5,
+   "like": true,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "before-sunset",
+   "nombre": "Before Sunset",
+   "nota": 3.0,
+   "like": true,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "oldboy",
+   "nombre": "Oldboy",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "dogville",
+   "nombre": "Dogville",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "memories-of-murder",
+   "nombre": "Memories of Murder",
+   "nota": 5.0,
+   "like": true,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "fight-club",
+   "nombre": "Fight Club",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-sixth-sense",
+   "nombre": "The Sixth Sense",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-matrix",
+   "nombre": "The Matrix",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-blair-witch-project",
+   "nombre": "The Blair Witch Project",
+   "nota": 3.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "american-history-x",
+   "nombre": "American History X",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "thesis",
+   "nombre": "Thesis",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "se7en",
+   "nombre": "Se7en",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "before-sunrise",
+   "nombre": "Before Sunrise",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "pulp-fiction",
+   "nombre": "Pulp Fiction",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "reservoir-dogs",
+   "nombre": "Reservoir Dogs",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "edward-scissorhands",
+   "nombre": "Edward Scissorhands",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "goodfellas",
+   "nombre": "GoodFellas",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "dead-poets-society",
+   "nombre": "Dead Poets Society",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "cinema-paradiso",
+   "nombre": "Cinema Paradiso",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "women-on-the-verge-of-a-nervous-breakdown",
+   "nombre": "Women on the Verge of a Nervous Breakdown",
+   "nota": 3.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "et-the-extra-terrestrial",
+   "nombre": "E.T. the Extra-Terrestrial",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-shining",
+   "nombre": "The Shining",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "taxi-driver",
+   "nombre": "Taxi Driver",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "one-flew-over-the-cuckoos-nest",
+   "nombre": "One Flew Over the Cuckoo's Nest",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "jaws",
+   "nombre": "Jaws",
+   "nota": 4.5,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-conversation",
+   "nombre": "The Conversation",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "a-clockwork-orange",
+   "nombre": "A Clockwork Orange",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "2001-a-space-odyssey",
+   "nombre": "2001: A Space Odyssey",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "persona",
+   "nombre": "Persona",
+   "nota": 4.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "12-angry-men",
+   "nombre": "12 Angry Men",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  },
+  {
+   "slug": "the-seventh-seal",
+   "nombre": "The Seventh Seal",
+   "nota": 5.0,
+   "like": false,
+   "origen": "capturas 5-dic-2026"
+  }
+ ],
+ "watchlist": [
+  {
+   "slug": "fermats-room",
+   "nombre": "Fermat's Room (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "a-thousand-words",
+   "nombre": "A Thousand Words (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-italian-job-2003",
+   "nombre": "The Italian Job (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "hitch-2005",
+   "nombre": "Hitch (2005)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "phantom-of-the-paradise",
+   "nombre": "Phantom of the Paradise (1974)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "nouvelle-vague-2025",
+   "nombre": "Nouvelle Vague (2025)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "lawrence-of-arabia",
+   "nombre": "Lawrence of Arabia (1962)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "akira",
+   "nombre": "Akira (1988)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "yi-yi",
+   "nombre": "Yi Yi (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "videodrome",
+   "nombre": "Videodrome (1983)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "barry-lyndon",
+   "nombre": "Barry Lyndon (1975)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "breathless",
+   "nombre": "Breathless (1960)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rashomon",
+   "nombre": "Rashomon (1950)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-graduate",
+   "nombre": "The Graduate (1967)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "stalker",
+   "nombre": "Stalker (1979)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "satantango",
+   "nombre": "Satantango (1994)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-third-man",
+   "nombre": "The Third Man (1949)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "there-will-be-blood",
+   "nombre": "There Will Be Blood (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "husbands",
+   "nombre": "Husbands (1970)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-passion-of-joan-of-arc",
+   "nombre": "The Passion of Joan of Arc (1928)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "unforgiven",
+   "nombre": "Unforgiven (1992)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "possession",
+   "nombre": "Possession (1981)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-wages-of-fear",
+   "nombre": "The Wages of Fear (1953)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "ugetsu",
+   "nombre": "Ugetsu (1953)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "le-cercle-rouge",
+   "nombre": "Le Cercle Rouge (1970)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-apartment",
+   "nombre": "The Apartment (1960)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "sherlock-jr",
+   "nombre": "Sherlock Jr. (1924)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "la-dolce-vita",
+   "nombre": "La Dolce Vita (1960)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "in-the-mood-for-love",
+   "nombre": "In the Mood for Love (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "man-with-a-movie-camera",
+   "nombre": "Man with a Movie Camera (1929)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "battleship-potemkin",
+   "nombre": "Battleship Potemkin (1925)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "au-hasard-balthazar",
+   "nombre": "Au Hasard Balthazar (1966)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "tokyo-story",
+   "nombre": "Tokyo Story (1953)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-searchers",
+   "nombre": "The Searchers (1956)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "last-year-at-marienbad",
+   "nombre": "Last Year at Marienbad (1961)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "sunrise-a-song-of-two-humans",
+   "nombre": "Sunrise: A Song of Two Humans (1927)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-man-who-shot-liberty-valance",
+   "nombre": "The Man Who Shot Liberty Valance (1962)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "disclosure-day",
+   "nombre": "Disclosure Day (2026)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "i-only-rest-in-the-storm",
+   "nombre": "I Only Rest in the Storm (2025)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "ordet",
+   "nombre": "Ordet (1955)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rapture-1979",
+   "nombre": "Rapture (1979)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-spirit-of-the-beehive",
+   "nombre": "The Spirit of the Beehive (1973)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "all-of-a-sudden-2026",
+   "nombre": "All of a Sudden (2026)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "fatherland-2026",
+   "nombre": "Fatherland (2026)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "dream-scenario",
+   "nombre": "Dream Scenario (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "all-that-jazz",
+   "nombre": "All That Jazz (1979)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "maspalomas",
+   "nombre": "Maspalomas (2025)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "they-will-kill-you",
+   "nombre": "They Will Kill You (2026)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "train-dreams",
+   "nombre": "Train Dreams (2025)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "it-was-just-an-accident",
+   "nombre": "It Was Just an Accident (2025)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "flipped",
+   "nombre": "Flipped (2010)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "monster-2023",
+   "nombre": "Monster (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "a-most-violent-year",
+   "nombre": "A Most Violent Year (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mulholland-drive",
+   "nombre": "Mulholland Drive (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "two-lovers",
+   "nombre": "Two Lovers (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "master-and-commander-the-far-side-of-the-world",
+   "nombre": "Master and Commander: The Far Side of the World (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-card-counter",
+   "nombre": "The Card Counter (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "adventureland",
+   "nombre": "Adventureland (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "la-chimera",
+   "nombre": "La Chimera (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-raid-2011",
+   "nombre": "The Raid (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "millennium-mambo",
+   "nombre": "Millennium Mambo (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "fallen-leaves-2023",
+   "nombre": "Fallen Leaves (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "femme-fatale",
+   "nombre": "Femme Fatale (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "phantom-thread",
+   "nombre": "Phantom Thread (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "drive-2011",
+   "nombre": "Drive (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "25th-hour",
+   "nombre": "25th Hour (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "carol-2015",
+   "nombre": "Carol (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "oasis",
+   "nombre": "Oasis (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "2046",
+   "nombre": "2046 (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-tree-of-life-2011",
+   "nombre": "The Tree of Life (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "close-your-eyes-2023",
+   "nombre": "Close Your Eyes (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "melancholia",
+   "nombre": "Melancholia (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-skin-i-live-in",
+   "nombre": "The Skin I Live In (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "silence",
+   "nombre": "Silence (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "isle-of-dogs-2018",
+   "nombre": "Isle of Dogs (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "right-now-wrong-then",
+   "nombre": "Right Now, Wrong Then (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "drive-my-car",
+   "nombre": "Drive My Car (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "lost-in-translation",
+   "nombre": "Lost in Translation (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "past-lives",
+   "nombre": "Past Lives (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "vortex-2021",
+   "nombre": "Vortex (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "son-of-saul",
+   "nombre": "Son of Saul (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-tale-of-the-princess-kaguya",
+   "nombre": "The Tale of The Princess Kaguya (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "tinker-tailor-soldier-spy",
+   "nombre": "Tinker Tailor Soldier Spy (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "poor-things-2023",
+   "nombre": "Poor Things (2023)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-village",
+   "nombre": "The Village (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "hard-to-be-a-god",
+   "nombre": "Hard to Be a God (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rrr",
+   "nombre": "RRR (2022)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "hell-or-high-water",
+   "nombre": "Hell or High Water (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "waltz-with-bashir",
+   "nombre": "Waltz with Bashir (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "elle",
+   "nombre": "Elle (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-power-of-the-dog",
+   "nombre": "The Power of the Dog (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "donnie-darko",
+   "nombre": "Donnie Darko (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "summer-1993",
+   "nombre": "Summer 1993 (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "ichi-the-killer",
+   "nombre": "Ichi the Killer (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "after",
+   "nombre": "After (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-experiment",
+   "nombre": "The Experiment (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mirror",
+   "nombre": "Mirror (1975)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-red-shoes",
+   "nombre": "The Red Shoes (1948)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "vertigo",
+   "nombre": "Vertigo (1958)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rear-window",
+   "nombre": "Rear Window (1954)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "casablanca",
+   "nombre": "Casablanca (1942)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "black-widow-2021",
+   "nombre": "Black Widow (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "old-2021",
+   "nombre": "Old (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-suicide-squad",
+   "nombre": "The Suicide Squad (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-devil-all-the-time",
+   "nombre": "The Devil All the Time (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-girl-who-kicked-the-hornets-nest",
+   "nombre": "The Girl Who Kicked the Hornet's Nest (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-girl-with-the-dragon-tattoo-2011",
+   "nombre": "The Girl with the Dragon Tattoo (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-girl-with-the-dragon-tattoo",
+   "nombre": "The Girl with the Dragon Tattoo (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-gentlemen",
+   "nombre": "The Gentlemen (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "booksmart",
+   "nombre": "Booksmart (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "american-psycho",
+   "nombre": "American Psycho (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "call-me-by-your-name",
+   "nombre": "Call Me by Your Name (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-big-lebowski",
+   "nombre": "The Big Lebowski (1998)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "arrival-2016",
+   "nombre": "Arrival (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-woman-in-the-window-2021",
+   "nombre": "The Woman in the Window (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "eternal-sunshine-of-the-spotless-mind",
+   "nombre": "Eternal Sunshine of the Spotless Mind (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "baby-driver",
+   "nombre": "Baby Driver (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-grand-budapest-hotel",
+   "nombre": "The Grand Budapest Hotel (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "la-la-land",
+   "nombre": "La La Land (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "lady-bird",
+   "nombre": "Lady Bird (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "scott-pilgrim-vs-the-world",
+   "nombre": "Scott Pilgrim vs. the World (2010)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rec",
+   "nombre": "[REC] (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-conjuring-the-devil-made-me-do-it",
+   "nombre": "The Conjuring: The Devil Made Me Do It (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-thing",
+   "nombre": "The Thing (1982)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "green-room",
+   "nombre": "Green Room (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "seven-samurai",
+   "nombre": "Seven Samurai (1954)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "harakiri",
+   "nombre": "Harakiri (1962)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "suspiria",
+   "nombre": "Suspiria (1977)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "scream",
+   "nombre": "Scream (1996)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-lodge-2019",
+   "nombre": "The Lodge (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-ritual-2017",
+   "nombre": "The Ritual (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-ring-2002",
+   "nombre": "The Ring (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "goodnight-mommy",
+   "nombre": "Goodnight Mommy (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "it-comes-at-night",
+   "nombre": "It Comes at Night (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-conjuring",
+   "nombre": "The Conjuring (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "climax-2018",
+   "nombre": "Climax (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "alien",
+   "nombre": "Alien (1979)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-exorcist",
+   "nombre": "The Exorcist (1973)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-invisible-man-2020",
+   "nombre": "The Invisible Man (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mandy-2018",
+   "nombre": "Mandy (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "under-the-skin-2013",
+   "nombre": "Under the Skin (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-neon-demon",
+   "nombre": "The Neon Demon (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "creepy",
+   "nombre": "Creepy (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-lords-of-salem",
+   "nombre": "The Lords of Salem (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "rosemarys-baby",
+   "nombre": "Rosemary's Baby (1968)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mother-2017",
+   "nombre": "mother! (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "suspiria-2018",
+   "nombre": "Suspiria (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "it-follows",
+   "nombre": "It Follows (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-invitation-2015",
+   "nombre": "The Invitation (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-cabin-in-the-woods",
+   "nombre": "The Cabin in the Woods (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "possessor",
+   "nombre": "Possessor (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-fifth-element",
+   "nombre": "The Fifth Element (1997)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "die-hard",
+   "nombre": "Die Hard (1988)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "twelve-monkeys",
+   "nombre": "Twelve Monkeys (1995)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "a-quiet-place-part-ii",
+   "nombre": "A Quiet Place Part II (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "a-quiet-place-2018",
+   "nombre": "A Quiet Place (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "ran",
+   "nombre": "Ran (1985)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-mitchells-vs-the-machines",
+   "nombre": "The Mitchells vs. the Machines (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "edge-of-tomorrow",
+   "nombre": "Edge of Tomorrow (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "american-beauty",
+   "nombre": "American Beauty (1999)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "wrath-of-man",
+   "nombre": "Wrath of Man (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "come-and-see",
+   "nombre": "Come and See (1985)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-mauritanian",
+   "nombre": "The Mauritanian (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-texas-chain-saw-massacre",
+   "nombre": "The Texas Chain Saw Massacre (1974)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "locke",
+   "nombre": "Locke (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "shiva-baby-2020",
+   "nombre": "Shiva Baby (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "first-reformed",
+   "nombre": "First Reformed (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "looper",
+   "nombre": "Looper (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "unbreakable",
+   "nombre": "Unbreakable (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "shaun-of-the-dead",
+   "nombre": "Shaun of the Dead (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "speed",
+   "nombre": "Speed (1994)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "friday",
+   "nombre": "Friday (1995)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-host",
+   "nombre": "The Host (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mad-max-fury-road",
+   "nombre": "Mad Max: Fury Road (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "citizen-kane",
+   "nombre": "Citizen Kane (1941)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "psycho",
+   "nombre": "Psycho (1960)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "dawn-of-the-dead-2004",
+   "nombre": "Dawn of the Dead (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "300",
+   "nombre": "300 (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "watchmen",
+   "nombre": "Watchmen (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "zodiac",
+   "nombre": "Zodiac (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-curious-case-of-benjamin-button",
+   "nombre": "The Curious Case of Benjamin Button (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "nombre": "Once Upon a Time in the West (1968)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "dog-day-afternoon",
+   "nombre": "Dog Day Afternoon (1975)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "apocalypse-now",
+   "nombre": "Apocalypse Now (1979)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "catch-me-if-you-can-2002",
+   "nombre": "Catch Me If You Can (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "jurassic-park",
+   "nombre": "Jurassic Park (1993)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "raiders-of-the-lost-ark",
+   "nombre": "Raiders of the Lost Ark (1981)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "sleepy-hollow",
+   "nombre": "Sleepy Hollow (1999)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "big-fish",
+   "nombre": "Big Fish (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "death-proof",
+   "nombre": "Death Proof (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "jackie-brown",
+   "nombre": "Jackie Brown (1997)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "sin-city",
+   "nombre": "Sin City (2005)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-hateful-eight",
+   "nombre": "The Hateful Eight (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-aviator",
+   "nombre": "The Aviator (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "cape-fear-1991",
+   "nombre": "Cape Fear (1991)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spiral-from-the-book-of-saw",
+   "nombre": "Spiral: From the Book of Saw (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw-vi",
+   "nombre": "Saw VI (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw-v",
+   "nombre": "Saw V (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw-iv",
+   "nombre": "Saw IV (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw-iii",
+   "nombre": "Saw III (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw-ii",
+   "nombre": "Saw II (2005)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saw",
+   "nombre": "Saw (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "army-of-the-dead-2021",
+   "nombre": "Army of the Dead (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-wave-2008",
+   "nombre": "The Wave (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "kill-bill-vol-2",
+   "nombre": "Kill Bill: Vol. 2 (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "kill-bill-vol-1",
+   "nombre": "Kill Bill: Vol. 1 (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "full-metal-jacket",
+   "nombre": "Full Metal Jacket (1987)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "once-upon-a-time-in-america",
+   "nombre": "Once Upon a Time in America (1984)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "heat-1995",
+   "nombre": "Heat (1995)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "raging-bull",
+   "nombre": "Raging Bull (1980)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "casino",
+   "nombre": "Casino (1995)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-usual-suspects",
+   "nombre": "The Usual Suspects (1995)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "django-unchained",
+   "nombre": "Django Unchained (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-departed",
+   "nombre": "The Departed (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-green-mile",
+   "nombre": "The Green Mile (1999)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-dark-knight-rises",
+   "nombre": "The Dark Knight Rises (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-dark-knight",
+   "nombre": "The Dark Knight (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "thor-ragnarok",
+   "nombre": "Thor: Ragnarok (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "thor-the-dark-world",
+   "nombre": "Thor: The Dark World (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "thor",
+   "nombre": "Thor (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-incredible-hulk",
+   "nombre": "The Incredible Hulk (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "hulk",
+   "nombre": "Hulk (2003)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "iron-man-3",
+   "nombre": "Iron Man 3 (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "iron-man-2",
+   "nombre": "Iron Man 2 (2010)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "iron-man-2008",
+   "nombre": "Iron Man (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "captain-america-civil-war",
+   "nombre": "Captain America: Civil War (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "captain-america-the-winter-soldier",
+   "nombre": "Captain America: The Winter Soldier (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "captain-america-the-first-avenger",
+   "nombre": "Captain America: The First Avenger (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mission-impossible-fallout",
+   "nombre": "Mission: Impossible – Fallout (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "man-of-steel",
+   "nombre": "Man of Steel (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "superman-returns",
+   "nombre": "Superman Returns (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-batman",
+   "nombre": "The Batman (2022)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "batman-v-superman-dawn-of-justice",
+   "nombre": "Batman v Superman: Dawn of Justice (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "memento",
+   "nombre": "Memento (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-prestige",
+   "nombre": "The Prestige (2006)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "batman-begins",
+   "nombre": "Batman Begins (2005)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spider-man-far-from-home",
+   "nombre": "Spider-Man: Far From Home (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spider-man-homecoming",
+   "nombre": "Spider-Man: Homecoming (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-amazing-spider-man-2",
+   "nombre": "The Amazing Spider-Man 2 (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-amazing-spider-man",
+   "nombre": "The Amazing Spider-Man (2012)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spider-man-3",
+   "nombre": "Spider-Man 3 (2007)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spider-man-2",
+   "nombre": "Spider-Man 2 (2004)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "spider-man",
+   "nombre": "Spider-Man (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-kings-speech",
+   "nombre": "The King's Speech (2010)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "gran-torino",
+   "nombre": "Gran Torino (2008)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-great-dictator",
+   "nombre": "The Great Dictator (1940)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "leon-the-professional",
+   "nombre": "Léon: The Professional (1994)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "city-of-god",
+   "nombre": "City of God (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "godzilla-vs-kong",
+   "nombre": "Godzilla vs. Kong (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "terminator-2-judgment-day",
+   "nombre": "Terminator 2: Judgment Day (1991)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-terminator",
+   "nombre": "The Terminator (1984)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "blade-runner-2049",
+   "nombre": "Blade Runner 2049 (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-good-the-bad-and-the-ugly",
+   "nombre": "The Good, the Bad and the Ugly (1966)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-mole-agent",
+   "nombre": "The Mole Agent (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-shape-of-water",
+   "nombre": "The Shape of Water (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "blade-runner",
+   "nombre": "Blade Runner (1982)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "a-beautiful-mind",
+   "nombre": "A Beautiful Mind (2001)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-intouchables",
+   "nombre": "The Intouchables (2011)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "forrest-gump",
+   "nombre": "Forrest Gump (1994)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "scarface-1983",
+   "nombre": "Scarface (1983)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-killing-of-a-sacred-deer",
+   "nombre": "The Killing of a Sacred Deer (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "split-2016",
+   "nombre": "Split (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "gladiator-2000",
+   "nombre": "Gladiator (2000)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-pianist",
+   "nombre": "The Pianist (2002)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "schindlers-list",
+   "nombre": "Schindler's List (1993)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "life-is-beautiful",
+   "nombre": "Life Is Beautiful (1997)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-silence-of-the-lambs",
+   "nombre": "The Silence of the Lambs (1991)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "inglourious-basterds",
+   "nombre": "Inglourious Basterds (2009)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "saving-private-ryan",
+   "nombre": "Saving Private Ryan (1998)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-godfather-part-ii",
+   "nombre": "The Godfather Part II (1974)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-godfather",
+   "nombre": "The Godfather (1972)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-shawshank-redemption",
+   "nombre": "The Shawshank Redemption (1994)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "promising-young-woman",
+   "nombre": "Promising Young Woman (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "raya-and-the-last-dragon",
+   "nombre": "Raya and the Last Dragon (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-wolf-of-wall-street",
+   "nombre": "The Wolf of Wall Street (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "judas-and-the-black-messiah",
+   "nombre": "Judas and the Black Messiah (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "mank",
+   "nombre": "Mank (2020)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "zack-snyders-justice-league",
+   "nombre": "Zack Snyder's Justice League (2021)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-post-2017",
+   "nombre": "The Post (2017)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "fury-2014",
+   "nombre": "Fury (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-theory-of-everything-2014",
+   "nombre": "The Theory of Everything (2014)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "creed-ii",
+   "nombre": "Creed II (2018)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "creed",
+   "nombre": "Creed (2015)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "train-to-busan",
+   "nombre": "Train to Busan (2016)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "little-women-2019",
+   "nombre": "Little Women (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "12-years-a-slave",
+   "nombre": "12 Years a Slave (2013)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-irishman-2019",
+   "nombre": "The Irishman (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "portrait-of-a-lady-on-fire",
+   "nombre": "Portrait of a Lady on Fire (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "pain-and-glory",
+   "nombre": "Pain and Glory (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "ad-astra-2019",
+   "nombre": "Ad Astra (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-traitor-2019",
+   "nombre": "The Traitor (2019)",
+   "nota": null,
+   "like": false
+  },
+  {
+   "slug": "the-truman-show",
+   "nombre": "The Truman Show (1998)",
+   "nota": null,
+   "like": false
+  }
+ ],
+ "fichas": [
+  {
+   "slug": "resident-evil-2026",
+   "titulo": "Resident Evil",
+   "anio": 2026,
+   "directores": [
+    "Zach Cregger"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Germany",
+    "France"
+   ],
+   "media_lb": 3.72,
+   "votos_lb": 2131850
+  },
+  {
+   "slug": "you-can-see-everything",
+   "titulo": "You Can See Everything",
+   "anio": 2026,
+   "directores": [
+    "Nathan Fielder",
+    "Lance Oppenheim"
+   ],
+   "reparto": [],
+   "generos": [
+    "Documentary"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.61,
+   "votos_lb": 1326163
+  },
+  {
+   "slug": "primetime-2026",
+   "titulo": "Primetime",
+   "anio": 2026,
+   "directores": [
+    "Lance Oppenheim"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.61,
+   "votos_lb": 1391659
+  },
+  {
+   "slug": "the-end-of-oak-street",
+   "titulo": "The End of Oak Street",
+   "anio": 2026,
+   "directores": [
+    "David Robert Mitchell"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.93,
+   "votos_lb": 874106
+  },
+  {
+   "slug": "spider-man-brand-new-day",
+   "titulo": "Spider-Man: Brand New Day",
+   "anio": 2026,
+   "directores": [
+    "Destin Daniel Cretton"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 4944906
+  },
+  {
+   "slug": "the-odyssey-2026",
+   "titulo": "The Odyssey",
+   "anio": 2026,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.33,
+   "votos_lb": 4969278
+  },
+  {
+   "slug": "la-luz-2026",
+   "titulo": "La luz",
+   "anio": 2026,
+   "directores": [
+    "Fernando Franco"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.46,
+   "votos_lb": 1558
+  },
+  {
+   "slug": "la-bola-negra",
+   "titulo": "La Bola Negra",
+   "anio": 2026,
+   "directores": [
+    "Javier Ambrossi",
+    "Javier Calvo"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "Spain",
+    "France"
+   ],
+   "media_lb": 4.46,
+   "votos_lb": 422671
+  },
+  {
+   "slug": "the-beloved-2026",
+   "titulo": "The Beloved",
+   "anio": 2026,
+   "directores": [
+    "Rodrigo Sorogoyen"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain",
+    "France"
+   ],
+   "media_lb": 3.84,
+   "votos_lb": 59585
+  },
+  {
+   "slug": "backrooms-2026",
+   "titulo": "Backrooms",
+   "anio": 2026,
+   "directores": [
+    "Kane Parsons"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "USA",
+    "Canada"
+   ],
+   "media_lb": 3.29,
+   "votos_lb": 3609540
+  },
+  {
+   "slug": "bitter-christmas",
+   "titulo": "Bitter Christmas",
+   "anio": 2026,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.14,
+   "votos_lb": 72872
+  },
+  {
+   "slug": "the-drama",
+   "titulo": "The Drama",
+   "anio": 2026,
+   "directores": [
+    "Kristoffer Borgli"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.62,
+   "votos_lb": 3166665
+  },
+  {
+   "slug": "torrente-for-president",
+   "titulo": "Torrente for President",
+   "anio": 2026,
+   "directores": [
+    "Santiago Segura"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 2.47,
+   "votos_lb": 36926
+  },
+  {
+   "slug": "project-hail-mary",
+   "titulo": "Project Hail Mary",
+   "anio": 2026,
+   "directores": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Science Fiction",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 4879369
+  },
+  {
+   "slug": "the-invite-2026",
+   "titulo": "The Invite",
+   "anio": 2026,
+   "directores": [
+    "Olivia Wilde"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 1296360
+  },
+  {
+   "slug": "28-years-later-the-bone-temple",
+   "titulo": "28 Years Later: The Bone Temple",
+   "anio": 2026,
+   "directores": [
+    "Nia DaCosta"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 892773
+  },
+  {
+   "slug": "marty-supreme",
+   "titulo": "Marty Supreme",
+   "anio": 2025,
+   "directores": [
+    "Josh Safdie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4,
+   "votos_lb": 3281566
+  },
+  {
+   "slug": "sundays-2025",
+   "titulo": "Sundays",
+   "anio": 2025,
+   "directores": [
+    "Alauda Ruiz de Azúa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain",
+    "France"
+   ],
+   "media_lb": 3.79,
+   "votos_lb": 74721
+  },
+  {
+   "slug": "one-battle-after-another",
+   "titulo": "One Battle After Another",
+   "anio": 2025,
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Comedy",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.11,
+   "votos_lb": 2957153
+  },
+  {
+   "slug": "i-swear",
+   "titulo": "I Swear",
+   "anio": 2025,
+   "directores": [
+    "Kirk Jones"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 4.26,
+   "votos_lb": 388544
+  },
+  {
+   "slug": "obsession-2025",
+   "titulo": "Obsession",
+   "anio": 2025,
+   "directores": [
+    "Curry Barker"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "media_lb": 4.05,
+   "votos_lb": 5726425
+  },
+  {
+   "slug": "the-conjuring-last-rites",
+   "titulo": "The Conjuring: Last Rites",
+   "anio": 2025,
+   "directores": [
+    "Michael Chaves"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.8,
+   "votos_lb": 1055876
+  },
+  {
+   "slug": "hamnet",
+   "titulo": "Hamnet",
+   "anio": 2025,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.2,
+   "votos_lb": 1821859
+  },
+  {
+   "slug": "bugonia",
+   "titulo": "Bugonia",
+   "anio": 2025,
+   "directores": [
+    "Yorgos Lanthimos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Science Fiction",
+    "Comedy"
+   ],
+   "paises": [
+    "Ireland",
+    "South Korea",
+    "USA",
+    "Canada"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 2205314
+  },
+  {
+   "slug": "28-years-later",
+   "titulo": "28 Years Later",
+   "anio": 2025,
+   "directores": [
+    "Danny Boyle"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.43,
+   "votos_lb": 1449643
+  },
+  {
+   "slug": "f1",
+   "titulo": "F1",
+   "anio": 2025,
+   "directores": [
+    "Joseph Kosinski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.65,
+   "votos_lb": 2198173
+  },
+  {
+   "slug": "resurrection-2025",
+   "titulo": "Resurrection",
+   "anio": 2025,
+   "directores": [
+    "Bi Gan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "paises": [
+    "China",
+    "France"
+   ],
+   "media_lb": 4.07,
+   "votos_lb": 87174
+  },
+  {
+   "slug": "sentimental-value-2025",
+   "titulo": "Sentimental Value",
+   "anio": 2025,
+   "directores": [
+    "Joachim Trier"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Turkey",
+    "Norway",
+    "France",
+    "Denmark",
+    "Sweden",
+    "Germany",
+    "UK"
+   ],
+   "media_lb": 4.15,
+   "votos_lb": 1080444
+  },
+  {
+   "slug": "the-eternaut",
+   "titulo": "The Eternaut",
+   "anio": 2025,
+   "directores": [
+    "Bruno Stagnaro"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Argentina"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 56087
+  },
+  {
+   "slug": "adolescence-2025",
+   "titulo": "Adolescence",
+   "anio": 2025,
+   "directores": [
+    "Philip Barantini"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 1313184
+  },
+  {
+   "slug": "companion-2025",
+   "titulo": "Companion",
+   "anio": 2025,
+   "directores": [
+    "Drew Hancock"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.38,
+   "votos_lb": 1755522
+  },
+  {
+   "slug": "querer-2024",
+   "titulo": "Querer",
+   "anio": 2024,
+   "directores": [
+    "Alauda Ruiz de Azúa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 7596
+  },
+  {
+   "slug": "the-platform-2",
+   "titulo": "The Platform 2",
+   "anio": 2024,
+   "directores": [
+    "Galder Gaztelu-Urrutia"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 2.18,
+   "votos_lb": 308615
+  },
+  {
+   "slug": "afternoons-of-solitude",
+   "titulo": "Afternoons of Solitude",
+   "anio": 2024,
+   "directores": [
+    "Albert Serra"
+   ],
+   "reparto": [],
+   "generos": [
+    "Documentary"
+   ],
+   "paises": [
+    "Spain",
+    "Portugal",
+    "France"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 23961
+  },
+  {
+   "slug": "terrifier-3",
+   "titulo": "Terrifier 3",
+   "anio": 2024,
+   "directores": [
+    "Damien Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.8,
+   "votos_lb": 517070
+  },
+  {
+   "slug": "joker-folie-a-deux",
+   "titulo": "Joker: Folie à Deux",
+   "anio": 2024,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.34,
+   "votos_lb": 998444
+  },
+  {
+   "slug": "the-brutalist",
+   "titulo": "The Brutalist",
+   "anio": 2024,
+   "directores": [
+    "Brady Corbet"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.89,
+   "votos_lb": 821279
+  },
+  {
+   "slug": "baby-reindeer",
+   "titulo": "Baby Reindeer",
+   "anio": 2024,
+   "directores": [
+    "Weronika Tofilska",
+    "Josephine Bornebusch"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 3.94,
+   "votos_lb": 679240
+  },
+  {
+   "slug": "ripley",
+   "titulo": "Ripley",
+   "anio": 2024,
+   "directores": [
+    "Steven Zaillian"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Switzerland",
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 64074
+  },
+  {
+   "slug": "how-to-make-millions-before-grandma-dies",
+   "titulo": "How to Make Millions Before Grandma Dies",
+   "anio": 2024,
+   "directores": [
+    "Pat Boonnitipat"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Thailand"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 313233
+  },
+  {
+   "slug": "dune-part-two",
+   "titulo": "Dune: Part Two",
+   "anio": 2024,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.38,
+   "votos_lb": 3878946
+  },
+  {
+   "slug": "its-whats-inside",
+   "titulo": "It's What's Inside",
+   "anio": 2024,
+   "directores": [
+    "Greg Jardin"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Comedy",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.47,
+   "votos_lb": 591802
+  },
+  {
+   "slug": "the-killer-2023",
+   "titulo": "The Killer",
+   "anio": 2023,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.36,
+   "votos_lb": 852227
+  },
+  {
+   "slug": "the-wonderful-story-of-henry-sugar",
+   "titulo": "The Wonderful Story of Henry Sugar",
+   "anio": 2023,
+   "directores": [
+    "Wes Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Fantasy",
+    "Adventure",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 641869
+  },
+  {
+   "slug": "the-boy-and-the-heron",
+   "titulo": "The Boy and the Heron",
+   "anio": 2023,
+   "directores": [
+    "Hayao Miyazaki"
+   ],
+   "reparto": [],
+   "generos": [
+    "Animation",
+    "Fantasy",
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 3.9,
+   "votos_lb": 1349697
+  },
+  {
+   "slug": "killers-of-the-flower-moon",
+   "titulo": "Killers of the Flower Moon",
+   "anio": 2023,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 1275401
+  },
+  {
+   "slug": "a-brighter-tomorrow-2023",
+   "titulo": "A Brighter Tomorrow",
+   "anio": 2023,
+   "directores": [
+    "Nanni Moretti"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "Italy",
+    "France"
+   ],
+   "media_lb": 3.47,
+   "votos_lb": 27229
+  },
+  {
+   "slug": "beef-2023",
+   "titulo": "BEEF",
+   "anio": 2023,
+   "directores": [
+    "Hikari",
+    "Jake Schreier",
+    "Lee Sung Jin"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 434911
+  },
+  {
+   "slug": "under-therapy",
+   "titulo": "Under Therapy",
+   "anio": 2023,
+   "directores": [
+    "Gerardo Herrero"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.48,
+   "votos_lb": 14538
+  },
+  {
+   "slug": "20000-species-of-bees",
+   "titulo": "20,000 Species of Bees",
+   "anio": 2023,
+   "directores": [
+    "Estibaliz Urresola Solaguren"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 35369
+  },
+  {
+   "slug": "all-quiet-on-the-western-front-2022",
+   "titulo": "All Quiet on the Western Front",
+   "anio": 2022,
+   "directores": [
+    "Edward Berger"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "Germany"
+   ],
+   "media_lb": 4.11,
+   "votos_lb": 1323702
+  },
+  {
+   "slug": "terrifier-2",
+   "titulo": "Terrifier 2",
+   "anio": 2022,
+   "directores": [
+    "Damien Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.71,
+   "votos_lb": 575041
+  },
+  {
+   "slug": "nope",
+   "titulo": "Nope",
+   "anio": 2022,
+   "directores": [
+    "Jordan Peele"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.66,
+   "votos_lb": 2239377
+  },
+  {
+   "slug": "hustle-2022",
+   "titulo": "Hustle",
+   "anio": 2022,
+   "directores": [
+    "Jeremiah Zagar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.59,
+   "votos_lb": 496184
+  },
+  {
+   "slug": "the-northman",
+   "titulo": "The Northman",
+   "anio": 2022,
+   "directores": [
+    "Robert Eggers"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 991734
+  },
+  {
+   "slug": "everything-everywhere-all-at-once",
+   "titulo": "Everything Everywhere All at Once",
+   "anio": 2022,
+   "directores": [
+    "Daniel Scheinert",
+    "Daniel Kwan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.23,
+   "votos_lb": 4263712
+  },
+  {
+   "slug": "spider-man-no-way-home",
+   "titulo": "Spider-Man: No Way Home",
+   "anio": 2021,
+   "directores": [
+    "Jon Watts"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.86,
+   "votos_lb": 4447611
+  },
+  {
+   "slug": "dont-look-up-2021",
+   "titulo": "Don't Look Up",
+   "anio": 2021,
+   "directores": [
+    "Adam McKay"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.06,
+   "votos_lb": 2649002
+  },
+  {
+   "slug": "west-side-story-2021",
+   "titulo": "West Side Story",
+   "anio": 2021,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.63,
+   "votos_lb": 508791
+  },
+  {
+   "slug": "the-black-phone",
+   "titulo": "The Black Phone",
+   "anio": 2021,
+   "directores": [
+    "Scott Derrickson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.34,
+   "votos_lb": 1716412
+  },
+  {
+   "slug": "squid-game",
+   "titulo": "Squid Game",
+   "anio": 2021,
+   "directores": [
+    "Hwang Dong-hyuk"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 3.74,
+   "votos_lb": 1480755
+  },
+  {
+   "slug": "dune-2021",
+   "titulo": "Dune",
+   "anio": 2021,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.9,
+   "votos_lb": 4724755
+  },
+  {
+   "slug": "belfast",
+   "titulo": "Belfast",
+   "anio": 2021,
+   "directores": [
+    "Kenneth Branagh"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 3.51,
+   "votos_lb": 246048
+  },
+  {
+   "slug": "ghostbusters-afterlife",
+   "titulo": "Ghostbusters: Afterlife",
+   "anio": 2021,
+   "directores": [
+    "Jason Reitman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Adventure",
+    "Fantasy"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "media_lb": 3.01,
+   "votos_lb": 412339
+  },
+  {
+   "slug": "free-guy",
+   "titulo": "Free Guy",
+   "anio": 2021,
+   "directores": [
+    "Shawn Levy"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.02,
+   "votos_lb": 1344980
+  },
+  {
+   "slug": "annette",
+   "titulo": "Annette",
+   "anio": 2021,
+   "directores": [
+    "Leos Carax"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "Belgium",
+    "France",
+    "Germany",
+    "Greece",
+    "Japan",
+    "Mexico",
+    "Switzerland"
+   ],
+   "media_lb": 3.38,
+   "votos_lb": 127110
+  },
+  {
+   "slug": "boiling-point-2021",
+   "titulo": "Boiling Point",
+   "anio": 2021,
+   "directores": [
+    "Philip Barantini"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "UK",
+    "Australia",
+    "Germany"
+   ],
+   "media_lb": 3.98,
+   "votos_lb": 233734
+  },
+  {
+   "slug": "luca-2021",
+   "titulo": "Luca",
+   "anio": 2021,
+   "directores": [
+    "Enrico Casarosa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Family",
+    "Comedy",
+    "Drama",
+    "Animation"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.66,
+   "votos_lb": 1591427
+  },
+  {
+   "slug": "bo-burnham-inside",
+   "titulo": "Bo Burnham: Inside",
+   "anio": 2021,
+   "directores": [
+    "Bo Burnham"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.25,
+   "votos_lb": 505803
+  },
+  {
+   "slug": "cruella",
+   "titulo": "Cruella",
+   "anio": 2021,
+   "directores": [
+    "Craig Gillespie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.57,
+   "votos_lb": 1606857
+  },
+  {
+   "slug": "nobody-2021",
+   "titulo": "Nobody",
+   "anio": 2021,
+   "directores": [
+    "Ilya Naishuller"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.51,
+   "votos_lb": 823354
+  },
+  {
+   "slug": "the-minions-of-midas",
+   "titulo": "The Minions of Midas",
+   "anio": 2020,
+   "directores": [
+    "Mateo Gil"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.25,
+   "votos_lb": 1193
+  },
+  {
+   "slug": "soul-2020",
+   "titulo": "Soul",
+   "anio": 2020,
+   "directores": [
+    "Pete Docter"
+   ],
+   "reparto": [],
+   "generos": [
+    "Music",
+    "Drama",
+    "Family",
+    "Animation",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.95,
+   "votos_lb": 2745619
+  },
+  {
+   "slug": "the-trial-of-the-chicago-7",
+   "titulo": "The Trial of the Chicago 7",
+   "anio": 2020,
+   "directores": [
+    "Aaron Sorkin"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 439401
+  },
+  {
+   "slug": "another-round",
+   "titulo": "Another Round",
+   "anio": 2020,
+   "directores": [
+    "Thomas Vinterberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Denmark",
+    "Netherlands",
+    "Sweden"
+   ],
+   "media_lb": 4.11,
+   "votos_lb": 747758
+  },
+  {
+   "slug": "nomadland",
+   "titulo": "Nomadland",
+   "anio": 2020,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 564994
+  },
+  {
+   "slug": "im-thinking-of-ending-things",
+   "titulo": "I'm Thinking of Ending Things",
+   "anio": 2020,
+   "directores": [
+    "Charlie Kaufman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.45,
+   "votos_lb": 553969
+  },
+  {
+   "slug": "the-father-2020",
+   "titulo": "The Father",
+   "anio": 2020,
+   "directores": [
+    "Florian Zeller"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "UK"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 464631
+  },
+  {
+   "slug": "his-house",
+   "titulo": "His House",
+   "anio": 2020,
+   "directores": [
+    "Remi Weekes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.38,
+   "votos_lb": 206825
+  },
+  {
+   "slug": "minari",
+   "titulo": "Minari",
+   "anio": 2020,
+   "directores": [
+    "Lee Isaac Chung"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.09,
+   "votos_lb": 548528
+  },
+  {
+   "slug": "1917",
+   "titulo": "1917",
+   "anio": 2019,
+   "directores": [
+    "Sam Mendes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "War",
+    "History"
+   ],
+   "paises": [
+    "USA",
+    "UK",
+    "Spain",
+    "India"
+   ],
+   "media_lb": 4.13,
+   "votos_lb": 2065600
+  },
+  {
+   "slug": "jojo-rabbit",
+   "titulo": "Jojo Rabbit",
+   "anio": 2019,
+   "directores": [
+    "Taika Waititi"
+   ],
+   "reparto": [],
+   "generos": [
+    "War",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "New Zealand",
+    "USA"
+   ],
+   "media_lb": 4.04,
+   "votos_lb": 2428908
+  },
+  {
+   "slug": "saint-maud",
+   "titulo": "Saint Maud",
+   "anio": 2019,
+   "directores": [
+    "Rose Glass"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 3.47,
+   "votos_lb": 255327
+  },
+  {
+   "slug": "knives-out-2019",
+   "titulo": "Knives Out",
+   "anio": 2019,
+   "directores": [
+    "Rian Johnson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Comedy",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.96,
+   "votos_lb": 4445346
+  },
+  {
+   "slug": "sound-of-metal",
+   "titulo": "Sound of Metal",
+   "anio": 2019,
+   "directores": [
+    "Darius Marder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Music"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 956216
+  },
+  {
+   "slug": "the-platform",
+   "titulo": "The Platform",
+   "anio": 2019,
+   "directores": [
+    "Galder Gaztelu-Urrutia"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Science Fiction"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.23,
+   "votos_lb": 1030156
+  },
+  {
+   "slug": "joker-2019",
+   "titulo": "Joker",
+   "anio": 2019,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 5078867
+  },
+  {
+   "slug": "uncut-gems",
+   "titulo": "Uncut Gems",
+   "anio": 2019,
+   "directores": [
+    "Josh Safdie",
+    "Benny Safdie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.96,
+   "votos_lb": 1859122
+  },
+  {
+   "slug": "midsommar",
+   "titulo": "Midsommar",
+   "anio": 2019,
+   "directores": [
+    "Ari Aster"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Drama",
+    "Horror"
+   ],
+   "paises": [
+    "Sweden",
+    "USA"
+   ],
+   "media_lb": 3.73,
+   "votos_lb": 4193453
+  },
+  {
+   "slug": "parasite-2019",
+   "titulo": "Parasite",
+   "anio": 2019,
+   "directores": [
+    "Bong Joon Ho"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 4.51,
+   "votos_lb": 6091004
+  },
+  {
+   "slug": "once-upon-a-time-in-hollywood",
+   "titulo": "Once Upon a Time... in Hollywood",
+   "anio": 2019,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "China",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 3449527
+  },
+  {
+   "slug": "the-lighthouse-2019",
+   "titulo": "The Lighthouse",
+   "anio": 2019,
+   "directores": [
+    "Robert Eggers"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Fantasy",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "Brazil",
+    "USA"
+   ],
+   "media_lb": 4,
+   "votos_lb": 1706489
+  },
+  {
+   "slug": "us-2019",
+   "titulo": "Us",
+   "anio": 2019,
+   "directores": [
+    "Jordan Peele"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.63,
+   "votos_lb": 2610782
+  },
+  {
+   "slug": "ma-2019",
+   "titulo": "Ma",
+   "anio": 2019,
+   "directores": [
+    "Tate Taylor"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.56,
+   "votos_lb": 459174
+  },
+  {
+   "slug": "the-haunting-2018",
+   "titulo": "The Haunting of Hill House",
+   "anio": 2018,
+   "directores": [
+    "Mike Flanagan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 493127
+  },
+  {
+   "slug": "green-book",
+   "titulo": "Green Book",
+   "anio": 2018,
+   "directores": [
+    "Peter Farrelly"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 1378750
+  },
+  {
+   "slug": "ready-player-one",
+   "titulo": "Ready Player One",
+   "anio": 2018,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.38,
+   "votos_lb": 1411615
+  },
+  {
+   "slug": "hereditary",
+   "titulo": "Hereditary",
+   "anio": 2018,
+   "directores": [
+    "Ari Aster"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 3012400
+  },
+  {
+   "slug": "forgotten-2017",
+   "titulo": "Forgotten",
+   "anio": 2017,
+   "directores": [
+    "Chang Hang-jun"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Mystery"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 292080
+  },
+  {
+   "slug": "veronica-2017",
+   "titulo": "Veronica",
+   "anio": 2017,
+   "directores": [
+    "Alejandro Martínez Beltrán",
+    "Carlos Algara"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "Mexico"
+   ],
+   "media_lb": 2.93,
+   "votos_lb": 1575
+  },
+  {
+   "slug": "dunkirk-2017",
+   "titulo": "Dunkirk",
+   "anio": 2017,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "History",
+    "War"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 2084244
+  },
+  {
+   "slug": "get-out-2017",
+   "titulo": "Get Out",
+   "anio": 2017,
+   "directores": [
+    "Jordan Peele"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.13,
+   "votos_lb": 4980700
+  },
+  {
+   "slug": "mudbound",
+   "titulo": "Mudbound",
+   "anio": 2017,
+   "directores": [
+    "Dee Rees"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 60897
+  },
+  {
+   "slug": "terrifier-2016",
+   "titulo": "Terrifier",
+   "anio": 2016,
+   "directores": [
+    "Damien Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.39,
+   "votos_lb": 822631
+  },
+  {
+   "slug": "moonlight-2016",
+   "titulo": "Moonlight",
+   "anio": 2016,
+   "directores": [
+    "Barry Jenkins"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.2,
+   "votos_lb": 1648672
+  },
+  {
+   "slug": "raw-2016",
+   "titulo": "Raw",
+   "anio": 2016,
+   "directores": [
+    "Julia Ducournau"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Horror"
+   ],
+   "paises": [
+    "Belgium",
+    "France",
+    "USA"
+   ],
+   "media_lb": 3.67,
+   "votos_lb": 484679
+  },
+  {
+   "slug": "the-conjuring-2",
+   "titulo": "The Conjuring 2",
+   "anio": 2016,
+   "directores": [
+    "James Wan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.49,
+   "votos_lb": 1145248
+  },
+  {
+   "slug": "spotlight",
+   "titulo": "Spotlight",
+   "anio": 2015,
+   "directores": [
+    "Tom McCarthy"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.14,
+   "votos_lb": 665133
+  },
+  {
+   "slug": "the-jinx-the-life-and-deaths-of-robert-durst",
+   "titulo": "The Jinx: The Life and Deaths of Robert Durst",
+   "anio": 2015,
+   "directores": [
+    "Andrew Jarecki"
+   ],
+   "reparto": [],
+   "generos": [
+    "Documentary",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.29,
+   "votos_lb": 39513
+  },
+  {
+   "slug": "the-witch-2015",
+   "titulo": "The Witch",
+   "anio": 2015,
+   "directores": [
+    "Robert Eggers"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror",
+    "Fantasy"
+   ],
+   "paises": [
+    "Brazil",
+    "Canada",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.82,
+   "votos_lb": 1658570
+  },
+  {
+   "slug": "interstellar",
+   "titulo": "Interstellar",
+   "anio": 2014,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama",
+    "Adventure"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.46,
+   "votos_lb": 6757518
+  },
+  {
+   "slug": "gone-girl",
+   "titulo": "Gone Girl",
+   "anio": 2014,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.07,
+   "votos_lb": 3429351
+  },
+  {
+   "slug": "nightcrawler",
+   "titulo": "Nightcrawler",
+   "anio": 2014,
+   "directores": [
+    "Dan Gilroy"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.04,
+   "votos_lb": 2034786
+  },
+  {
+   "slug": "birdman-or-the-unexpected-virtue-of-ignorance",
+   "titulo": "Birdman or (The Unexpected Virtue of Ignorance)",
+   "anio": 2014,
+   "directores": [
+    "Alejandro G. Iñárritu"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4,
+   "votos_lb": 1299043
+  },
+  {
+   "slug": "the-babadook",
+   "titulo": "The Babadook",
+   "anio": 2014,
+   "directores": [
+    "Jennifer Kent"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Horror"
+   ],
+   "paises": [
+    "Australia",
+    "Canada"
+   ],
+   "media_lb": 3.29,
+   "votos_lb": 862967
+  },
+  {
+   "slug": "whiplash-2014",
+   "titulo": "Whiplash",
+   "anio": 2014,
+   "directores": [
+    "Damien Chazelle"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Music",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 5049027
+  },
+  {
+   "slug": "her",
+   "titulo": "Her",
+   "anio": 2013,
+   "directores": [
+    "Spike Jonze"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.95,
+   "votos_lb": 2379553
+  },
+  {
+   "slug": "prisoners",
+   "titulo": "Prisoners",
+   "anio": 2013,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 2637995
+  },
+  {
+   "slug": "life-of-pi",
+   "titulo": "Life of Pi",
+   "anio": 2012,
+   "directores": [
+    "Ang Lee"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Adventure"
+   ],
+   "paises": [
+    "USA",
+    "UK",
+    "Taiwan"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 1099443
+  },
+  {
+   "slug": "holy-motors",
+   "titulo": "Holy Motors",
+   "anio": 2012,
+   "directores": [
+    "Leos Carax"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy"
+   ],
+   "paises": [
+    "Germany",
+    "France"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 107819
+  },
+  {
+   "slug": "the-social-network",
+   "titulo": "The Social Network",
+   "anio": 2010,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.92,
+   "votos_lb": 2974603
+  },
+  {
+   "slug": "incendies",
+   "titulo": "Incendies",
+   "anio": 2010,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "Canada",
+    "France"
+   ],
+   "media_lb": 4.46,
+   "votos_lb": 720291
+  },
+  {
+   "slug": "black-swan",
+   "titulo": "Black Swan",
+   "anio": 2010,
+   "directores": [
+    "Darren Aronofsky"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.17,
+   "votos_lb": 3549403
+  },
+  {
+   "slug": "inception",
+   "titulo": "Inception",
+   "anio": 2010,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 4664706
+  },
+  {
+   "slug": "shutter-island",
+   "titulo": "Shutter Island",
+   "anio": 2010,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 3990463
+  },
+  {
+   "slug": "hachi-a-dogs-tale",
+   "titulo": "Hachi: A Dog's Tale",
+   "anio": 2009,
+   "directores": [
+    "Lasse Hallström"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Family"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.93,
+   "votos_lb": 332360
+  },
+  {
+   "slug": "dogtooth",
+   "titulo": "Dogtooth",
+   "anio": 2009,
+   "directores": [
+    "Yorgos Lanthimos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Greece"
+   ],
+   "media_lb": 3.66,
+   "votos_lb": 390165
+  },
+  {
+   "slug": "slumdog-millionaire",
+   "titulo": "Slumdog Millionaire",
+   "anio": 2008,
+   "directores": [
+    "Danny Boyle"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 3.98,
+   "votos_lb": 767975
+  },
+  {
+   "slug": "no-country-for-old-men",
+   "titulo": "No Country for Old Men",
+   "anio": 2007,
+   "directores": [
+    "Joel Coen",
+    "Ethan Coen"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 2525254
+  },
+  {
+   "slug": "before-sunset",
+   "titulo": "Before Sunset",
+   "anio": 2004,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 1017580
+  },
+  {
+   "slug": "oldboy",
+   "titulo": "Oldboy",
+   "anio": 2003,
+   "directores": [
+    "Park Chan-wook"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Action"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 4.36,
+   "votos_lb": 1806064
+  },
+  {
+   "slug": "dogville",
+   "titulo": "Dogville",
+   "anio": 2003,
+   "directores": [
+    "Lars von Trier"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "Denmark",
+    "Finland",
+    "France",
+    "Germany",
+    "Netherlands",
+    "Sweden",
+    "UK",
+    "Norway",
+    "Italy"
+   ],
+   "media_lb": 4.18,
+   "votos_lb": 231008
+  },
+  {
+   "slug": "memories-of-murder",
+   "titulo": "Memories of Murder",
+   "anio": 2003,
+   "directores": [
+    "Bong Joon Ho"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 1169610
+  },
+  {
+   "slug": "fight-club",
+   "titulo": "Fight Club",
+   "anio": 1999,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany",
+    "USA"
+   ],
+   "media_lb": 4.27,
+   "votos_lb": 6409419
+  },
+  {
+   "slug": "the-sixth-sense",
+   "titulo": "The Sixth Sense",
+   "anio": 1999,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.12,
+   "votos_lb": 1784717
+  },
+  {
+   "slug": "the-matrix",
+   "titulo": "The Matrix",
+   "anio": 1999,
+   "directores": [
+    "Lana Wachowski",
+    "Lilly Wachowski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.18,
+   "votos_lb": 3242471
+  },
+  {
+   "slug": "the-blair-witch-project",
+   "titulo": "The Blair Witch Project",
+   "anio": 1999,
+   "directores": [
+    "Daniel Myrick",
+    "Eduardo Sánchez"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.22,
+   "votos_lb": 1223065
+  },
+  {
+   "slug": "american-history-x",
+   "titulo": "American History X",
+   "anio": 1998,
+   "directores": [
+    "Tony Kaye"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.17,
+   "votos_lb": 1040991
+  },
+  {
+   "slug": "thesis",
+   "titulo": "Thesis",
+   "anio": 1996,
+   "directores": [
+    "Alejandro Amenábar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.95,
+   "votos_lb": 172447
+  },
+  {
+   "slug": "se7en",
+   "titulo": "Se7en",
+   "anio": 1995,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.39,
+   "votos_lb": 4224602
+  },
+  {
+   "slug": "before-sunrise",
+   "titulo": "Before Sunrise",
+   "anio": 1995,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "Austria",
+    "USA"
+   ],
+   "media_lb": 4.29,
+   "votos_lb": 1687970
+  },
+  {
+   "slug": "pulp-fiction",
+   "titulo": "Pulp Fiction",
+   "anio": 1994,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.23,
+   "votos_lb": 4758891
+  },
+  {
+   "slug": "reservoir-dogs",
+   "titulo": "Reservoir Dogs",
+   "anio": 1992,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.13,
+   "votos_lb": 1783873
+  },
+  {
+   "slug": "edward-scissorhands",
+   "titulo": "Edward Scissorhands",
+   "anio": 1990,
+   "directores": [
+    "Tim Burton"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 1942046
+  },
+  {
+   "slug": "goodfellas",
+   "titulo": "GoodFellas",
+   "anio": 1990,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.46,
+   "votos_lb": 2461687
+  },
+  {
+   "slug": "dead-poets-society",
+   "titulo": "Dead Poets Society",
+   "anio": 1989,
+   "directores": [
+    "Peter Weir"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.36,
+   "votos_lb": 4266280
+  },
+  {
+   "slug": "cinema-paradiso",
+   "titulo": "Cinema Paradiso",
+   "anio": 1988,
+   "directores": [
+    "Giuseppe Tornatore"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "Italy",
+    "France"
+   ],
+   "media_lb": 4.52,
+   "votos_lb": 586973
+  },
+  {
+   "slug": "women-on-the-verge-of-a-nervous-breakdown",
+   "titulo": "Women on the Verge of a Nervous Breakdown",
+   "anio": 1988,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 4.12,
+   "votos_lb": 259215
+  },
+  {
+   "slug": "et-the-extra-terrestrial",
+   "titulo": "E.T. the Extra-Terrestrial",
+   "anio": 1982,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Science Fiction",
+    "Family"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 1435480
+  },
+  {
+   "slug": "the-shining",
+   "titulo": "The Shining",
+   "anio": 1980,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 3614174
+  },
+  {
+   "slug": "taxi-driver",
+   "titulo": "Taxi Driver",
+   "anio": 1976,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.1,
+   "votos_lb": 2674240
+  },
+  {
+   "slug": "one-flew-over-the-cuckoos-nest",
+   "titulo": "One Flew Over the Cuckoo's Nest",
+   "anio": 1975,
+   "directores": [
+    "Miloš Forman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 1088382
+  },
+  {
+   "slug": "jaws",
+   "titulo": "Jaws",
+   "anio": 1975,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 1908357
+  },
+  {
+   "slug": "the-conversation",
+   "titulo": "The Conversation",
+   "anio": 1974,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.14,
+   "votos_lb": 299364
+  },
+  {
+   "slug": "a-clockwork-orange",
+   "titulo": "A Clockwork Orange",
+   "anio": 1971,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Science Fiction"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.09,
+   "votos_lb": 1644024
+  },
+  {
+   "slug": "2001-a-space-odyssey",
+   "titulo": "2001: A Space Odyssey",
+   "anio": 1968,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.23,
+   "votos_lb": 1675314
+  },
+  {
+   "slug": "persona",
+   "titulo": "Persona",
+   "anio": 1966,
+   "directores": [
+    "Ingmar Bergman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Sweden"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 487861
+  },
+  {
+   "slug": "12-angry-men",
+   "titulo": "12 Angry Men",
+   "anio": 1957,
+   "directores": [
+    "Sidney Lumet"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.63,
+   "votos_lb": 1845117
+  },
+  {
+   "slug": "the-seventh-seal",
+   "titulo": "The Seventh Seal",
+   "anio": 1957,
+   "directores": [
+    "Ingmar Bergman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama"
+   ],
+   "paises": [
+    "Sweden"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 467046
+  },
+  {
+   "slug": "fermats-room",
+   "titulo": "Fermat's Room",
+   "anio": 2007,
+   "directores": [
+    "Luis Piedrahita",
+    "Rodrigo Sopeña"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.2,
+   "votos_lb": 16751
+  },
+  {
+   "slug": "a-thousand-words",
+   "titulo": "A Thousand Words",
+   "anio": 2012,
+   "directores": [
+    "Brian Robbins"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.57,
+   "votos_lb": 39685
+  },
+  {
+   "slug": "the-italian-job-2003",
+   "titulo": "The Italian Job",
+   "anio": 2003,
+   "directores": [
+    "F. Gary Gray"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "France",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.26,
+   "votos_lb": 219509
+  },
+  {
+   "slug": "hitch-2005",
+   "titulo": "Hitch",
+   "anio": 2005,
+   "directores": [
+    "Andy Tennant"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.18,
+   "votos_lb": 336147
+  },
+  {
+   "slug": "phantom-of-the-paradise",
+   "titulo": "Phantom of the Paradise",
+   "anio": 1974,
+   "directores": [
+    "Brian De Palma"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Horror",
+    "Music"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.16,
+   "votos_lb": 195758
+  },
+  {
+   "slug": "nouvelle-vague-2025",
+   "titulo": "Nouvelle Vague",
+   "anio": 2025,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "USA"
+   ],
+   "media_lb": 3.73,
+   "votos_lb": 123584
+  },
+  {
+   "slug": "lawrence-of-arabia",
+   "titulo": "Lawrence of Arabia",
+   "anio": 1962,
+   "directores": [
+    "David Lean"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "War",
+    "History"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 440859
+  },
+  {
+   "slug": "akira",
+   "titulo": "Akira",
+   "anio": 1988,
+   "directores": [
+    "Katsuhiro Otomo"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Animation",
+    "Science Fiction"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.27,
+   "votos_lb": 1027192
+  },
+  {
+   "slug": "yi-yi",
+   "titulo": "Yi Yi",
+   "anio": 2000,
+   "directores": [
+    "Edward Yang"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Taiwan",
+    "Japan"
+   ],
+   "media_lb": 4.53,
+   "votos_lb": 212318
+  },
+  {
+   "slug": "videodrome",
+   "titulo": "Videodrome",
+   "anio": 1983,
+   "directores": [
+    "David Cronenberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "Canada"
+   ],
+   "media_lb": 3.86,
+   "votos_lb": 464784
+  },
+  {
+   "slug": "barry-lyndon",
+   "titulo": "Barry Lyndon",
+   "anio": 1975,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 499179
+  },
+  {
+   "slug": "breathless",
+   "titulo": "Breathless",
+   "anio": 1960,
+   "directores": [
+    "Jean-Luc Godard"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 3.89,
+   "votos_lb": 333019
+  },
+  {
+   "slug": "rashomon",
+   "titulo": "Rashomon",
+   "anio": 1950,
+   "directores": [
+    "Akira Kurosawa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.19,
+   "votos_lb": 326409
+  },
+  {
+   "slug": "the-graduate",
+   "titulo": "The Graduate",
+   "anio": 1967,
+   "directores": [
+    "Mike Nichols"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.1,
+   "votos_lb": 556987
+  },
+  {
+   "slug": "stalker",
+   "titulo": "Stalker",
+   "anio": 1979,
+   "directores": [
+    "Andrei Tarkovsky"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USSR"
+   ],
+   "media_lb": 4.38,
+   "votos_lb": 422349
+  },
+  {
+   "slug": "satantango",
+   "titulo": "Satantango",
+   "anio": 1994,
+   "directores": [
+    "Béla Tarr"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Germany",
+    "Hungary",
+    "Switzerland"
+   ],
+   "media_lb": 4.36,
+   "votos_lb": 47700
+  },
+  {
+   "slug": "the-third-man",
+   "titulo": "The Third Man",
+   "anio": 1949,
+   "directores": [
+    "Carol Reed"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 215081
+  },
+  {
+   "slug": "there-will-be-blood",
+   "titulo": "There Will Be Blood",
+   "anio": 2007,
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.46,
+   "votos_lb": 1472793
+  },
+  {
+   "slug": "husbands",
+   "titulo": "Husbands",
+   "anio": 1970,
+   "directores": [
+    "John Cassavetes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 31937
+  },
+  {
+   "slug": "the-passion-of-joan-of-arc",
+   "titulo": "The Passion of Joan of Arc",
+   "anio": 1928,
+   "directores": [
+    "Carl Theodor Dreyer"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 167025
+  },
+  {
+   "slug": "unforgiven",
+   "titulo": "Unforgiven",
+   "anio": 1992,
+   "directores": [
+    "Clint Eastwood"
+   ],
+   "reparto": [],
+   "generos": [
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 353717
+  },
+  {
+   "slug": "possession",
+   "titulo": "Possession",
+   "anio": 1981,
+   "directores": [
+    "Andrzej Żuławski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "France",
+    "Germany"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 569736
+  },
+  {
+   "slug": "the-wages-of-fear",
+   "titulo": "The Wages of Fear",
+   "anio": 1953,
+   "directores": [
+    "Henri-Georges Clouzot"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "Italy"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 76833
+  },
+  {
+   "slug": "ugetsu",
+   "titulo": "Ugetsu",
+   "anio": 1953,
+   "directores": [
+    "Kenji Mizoguchi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.25,
+   "votos_lb": 69724
+  },
+  {
+   "slug": "le-cercle-rouge",
+   "titulo": "Le Cercle Rouge",
+   "anio": 1970,
+   "directores": [
+    "Jean-Pierre Melville"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "France",
+    "Italy"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 76323
+  },
+  {
+   "slug": "the-apartment",
+   "titulo": "The Apartment",
+   "anio": 1960,
+   "directores": [
+    "Billy Wilder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.43,
+   "votos_lb": 428517
+  },
+  {
+   "slug": "sherlock-jr",
+   "titulo": "Sherlock Jr.",
+   "anio": 1924,
+   "directores": [
+    "Buster Keaton"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Action",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 149585
+  },
+  {
+   "slug": "la-dolce-vita",
+   "titulo": "La Dolce Vita",
+   "anio": 1960,
+   "directores": [
+    "Federico Fellini"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "Italy",
+    "France"
+   ],
+   "media_lb": 4.25,
+   "votos_lb": 168972
+  },
+  {
+   "slug": "in-the-mood-for-love",
+   "titulo": "In the Mood for Love",
+   "anio": 2000,
+   "directores": [
+    "Wong Kar-Wai"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "Hong Kong",
+    "France"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 1139849
+  },
+  {
+   "slug": "man-with-a-movie-camera",
+   "titulo": "Man with a Movie Camera",
+   "anio": 1929,
+   "directores": [
+    "Dziga Vertov"
+   ],
+   "reparto": [],
+   "generos": [
+    "Documentary"
+   ],
+   "paises": [
+    "USSR"
+   ],
+   "media_lb": 4.25,
+   "votos_lb": 103171
+  },
+  {
+   "slug": "battleship-potemkin",
+   "titulo": "Battleship Potemkin",
+   "anio": 1925,
+   "directores": [
+    "Sergei Eisenstein"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History",
+    "War"
+   ],
+   "paises": [
+    "USSR"
+   ],
+   "media_lb": 3.99,
+   "votos_lb": 136889
+  },
+  {
+   "slug": "au-hasard-balthazar",
+   "titulo": "Au Hasard Balthazar",
+   "anio": 1966,
+   "directores": [
+    "Robert Bresson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "Sweden"
+   ],
+   "media_lb": 4.06,
+   "votos_lb": 71346
+  },
+  {
+   "slug": "tokyo-story",
+   "titulo": "Tokyo Story",
+   "anio": 1953,
+   "directores": [
+    "Yasujirō Ozu"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.43,
+   "votos_lb": 161401
+  },
+  {
+   "slug": "the-searchers",
+   "titulo": "The Searchers",
+   "anio": 1956,
+   "directores": [
+    "John Ford"
+   ],
+   "reparto": [],
+   "generos": [
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.94,
+   "votos_lb": 154483
+  },
+  {
+   "slug": "last-year-at-marienbad",
+   "titulo": "Last Year at Marienbad",
+   "anio": 1961,
+   "directores": [
+    "Alain Resnais"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "France",
+    "Italy"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 69104
+  },
+  {
+   "slug": "sunrise-a-song-of-two-humans",
+   "titulo": "Sunrise: A Song of Two Humans",
+   "anio": 1927,
+   "directores": [
+    "F. W. Murnau"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.17,
+   "votos_lb": 83263
+  },
+  {
+   "slug": "the-man-who-shot-liberty-valance",
+   "titulo": "The Man Who Shot Liberty Valance",
+   "anio": 1962,
+   "directores": [
+    "John Ford"
+   ],
+   "reparto": [],
+   "generos": [
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.28,
+   "votos_lb": 106910
+  },
+  {
+   "slug": "disclosure-day",
+   "titulo": "Disclosure Day",
+   "anio": 2026,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3,
+   "votos_lb": 1159458
+  },
+  {
+   "slug": "i-only-rest-in-the-storm",
+   "titulo": "I Only Rest in the Storm",
+   "anio": 2025,
+   "directores": [
+    "Pedro Pinho"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Portugal",
+    "Brazil",
+    "France",
+    "Romania"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 4670
+  },
+  {
+   "slug": "ordet",
+   "titulo": "Ordet",
+   "anio": 1955,
+   "directores": [
+    "Carl Theodor Dreyer"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Denmark"
+   ],
+   "media_lb": 4.33,
+   "votos_lb": 41428
+  },
+  {
+   "slug": "rapture-1979",
+   "titulo": "Rapture",
+   "anio": 1979,
+   "directores": [
+    "Iván Zulueta"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Drama",
+    "Fantasy"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 20339
+  },
+  {
+   "slug": "the-spirit-of-the-beehive",
+   "titulo": "The Spirit of the Beehive",
+   "anio": 1973,
+   "directores": [
+    "Víctor Erice"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 4.15,
+   "votos_lb": 64355
+  },
+  {
+   "slug": "all-of-a-sudden-2026",
+   "titulo": "All of a Sudden",
+   "anio": 2026,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Japan",
+    "France",
+    "Belgium",
+    "Germany"
+   ],
+   "media_lb": 4.23,
+   "votos_lb": 41103
+  },
+  {
+   "slug": "fatherland-2026",
+   "titulo": "Fatherland",
+   "anio": 2026,
+   "directores": [
+    "Paweł Pawlikowski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "Poland",
+    "Germany",
+    "France",
+    "Italy",
+    "UK"
+   ],
+   "media_lb": 3.66,
+   "votos_lb": 68518
+  },
+  {
+   "slug": "dream-scenario",
+   "titulo": "Dream Scenario",
+   "anio": 2023,
+   "directores": [
+    "Kristoffer Borgli"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.41,
+   "votos_lb": 526538
+  },
+  {
+   "slug": "all-that-jazz",
+   "titulo": "All That Jazz",
+   "anio": 1979,
+   "directores": [
+    "Bob Fosse"
+   ],
+   "reparto": [],
+   "generos": [
+    "Music",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.34,
+   "votos_lb": 164194
+  },
+  {
+   "slug": "maspalomas",
+   "titulo": "Maspalomas",
+   "anio": 2025,
+   "directores": [
+    "Aitor Arregi",
+    "Jose Mari Goenaga"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.67,
+   "votos_lb": 25886
+  },
+  {
+   "slug": "they-will-kill-you",
+   "titulo": "They Will Kill You",
+   "anio": 2026,
+   "directores": [
+    "Kirill Sokolov"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "paises": [
+    "USA",
+    "South Africa"
+   ],
+   "media_lb": 2.93,
+   "votos_lb": 344063
+  },
+  {
+   "slug": "train-dreams",
+   "titulo": "Train Dreams",
+   "anio": 2025,
+   "directores": [
+    "Clint Bentley"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 778759
+  },
+  {
+   "slug": "it-was-just-an-accident",
+   "titulo": "It Was Just an Accident",
+   "anio": 2025,
+   "directores": [
+    "Jafar Panahi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Crime",
+    "Mystery"
+   ],
+   "paises": [
+    "Iran",
+    "France",
+    "Luxembourg"
+   ],
+   "media_lb": 4,
+   "votos_lb": 355528
+  },
+  {
+   "slug": "flipped",
+   "titulo": "Flipped",
+   "anio": 2010,
+   "directores": [
+    "Rob Reiner"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 561225
+  },
+  {
+   "slug": "monster-2023",
+   "titulo": "Monster",
+   "anio": 2023,
+   "directores": [
+    "Hirokazu Kore-eda"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 509797
+  },
+  {
+   "slug": "a-most-violent-year",
+   "titulo": "A Most Violent Year",
+   "anio": 2014,
+   "directores": [
+    "J.C. Chandor"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "United Arab Emirates",
+    "USA"
+   ],
+   "media_lb": 3.55,
+   "votos_lb": 85671
+  },
+  {
+   "slug": "mulholland-drive",
+   "titulo": "Mulholland Drive",
+   "anio": 2001,
+   "directores": [
+    "David Lynch"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "France",
+    "USA"
+   ],
+   "media_lb": 4.26,
+   "votos_lb": 1463367
+  },
+  {
+   "slug": "two-lovers",
+   "titulo": "Two Lovers",
+   "anio": 2008,
+   "directores": [
+    "James Gray"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA",
+    "France"
+   ],
+   "media_lb": 3.74,
+   "votos_lb": 61396
+  },
+  {
+   "slug": "master-and-commander-the-far-side-of-the-world",
+   "titulo": "Master and Commander: The Far Side of the World",
+   "anio": 2003,
+   "directores": [
+    "Peter Weir"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 225589
+  },
+  {
+   "slug": "the-card-counter",
+   "titulo": "The Card Counter",
+   "anio": 2021,
+   "directores": [
+    "Paul Schrader"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "Sweden",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.32,
+   "votos_lb": 135101
+  },
+  {
+   "slug": "adventureland",
+   "titulo": "Adventureland",
+   "anio": 2009,
+   "directores": [
+    "Greg Mottola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.32,
+   "votos_lb": 221778
+  },
+  {
+   "slug": "la-chimera",
+   "titulo": "La Chimera",
+   "anio": 2023,
+   "directores": [
+    "Alice Rohrwacher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy",
+    "Fantasy"
+   ],
+   "paises": [
+    "Italy",
+    "France",
+    "Switzerland",
+    "Turkey"
+   ],
+   "media_lb": 4.09,
+   "votos_lb": 339865
+  },
+  {
+   "slug": "the-raid-2011",
+   "titulo": "The Raid",
+   "anio": 2011,
+   "directores": [
+    "Gareth Evans"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "Indonesia",
+    "France",
+    "USA"
+   ],
+   "media_lb": 4.04,
+   "votos_lb": 328430
+  },
+  {
+   "slug": "millennium-mambo",
+   "titulo": "Millennium Mambo",
+   "anio": 2001,
+   "directores": [
+    "Hou Hsiao-hsien"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Taiwan",
+    "France"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 90481
+  },
+  {
+   "slug": "fallen-leaves-2023",
+   "titulo": "Fallen Leaves",
+   "anio": 2023,
+   "directores": [
+    "Aki Kaurismäki"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "Finland",
+    "Germany"
+   ],
+   "media_lb": 3.8,
+   "votos_lb": 223259
+  },
+  {
+   "slug": "femme-fatale",
+   "titulo": "Femme Fatale",
+   "anio": 2002,
+   "directores": [
+    "Brian De Palma"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Crime"
+   ],
+   "paises": [
+    "Switzerland",
+    "France"
+   ],
+   "media_lb": 3.43,
+   "votos_lb": 33356
+  },
+  {
+   "slug": "phantom-thread",
+   "titulo": "Phantom Thread",
+   "anio": 2017,
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.17,
+   "votos_lb": 706692
+  },
+  {
+   "slug": "drive-2011",
+   "titulo": "Drive",
+   "anio": 2011,
+   "directores": [
+    "Nicolas Winding Refn"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 2188015
+  },
+  {
+   "slug": "25th-hour",
+   "titulo": "25th Hour",
+   "anio": 2002,
+   "directores": [
+    "Spike Lee"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.86,
+   "votos_lb": 130305
+  },
+  {
+   "slug": "carol-2015",
+   "titulo": "Carol",
+   "anio": 2015,
+   "directores": [
+    "Todd Haynes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.03,
+   "votos_lb": 708581
+  },
+  {
+   "slug": "oasis",
+   "titulo": "Oasis",
+   "anio": 2002,
+   "directores": [
+    "Lee Chang-dong"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 4.07,
+   "votos_lb": 28745
+  },
+  {
+   "slug": "2046",
+   "titulo": "2046",
+   "anio": 2004,
+   "directores": [
+    "Wong Kar-Wai"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "Germany",
+    "Hong Kong",
+    "China",
+    "France",
+    "Italy"
+   ],
+   "media_lb": 4.05,
+   "votos_lb": 158808
+  },
+  {
+   "slug": "the-tree-of-life-2011",
+   "titulo": "The Tree of Life",
+   "anio": 2011,
+   "directores": [
+    "Terrence Malick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 307635
+  },
+  {
+   "slug": "close-your-eyes-2023",
+   "titulo": "Close Your Eyes",
+   "anio": 2023,
+   "directores": [
+    "Víctor Erice"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "Argentina",
+    "Spain"
+   ],
+   "media_lb": 3.98,
+   "votos_lb": 25613
+  },
+  {
+   "slug": "melancholia",
+   "titulo": "Melancholia",
+   "anio": 2011,
+   "directores": [
+    "Lars von Trier"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Science Fiction"
+   ],
+   "paises": [
+    "Denmark",
+    "France",
+    "Germany",
+    "Sweden"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 398428
+  },
+  {
+   "slug": "the-skin-i-live-in",
+   "titulo": "The Skin I Live In",
+   "anio": 2011,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 400592
+  },
+  {
+   "slug": "silence",
+   "titulo": "Silence",
+   "anio": 2016,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "Mexico",
+    "Taiwan",
+    "USA"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 300922
+  },
+  {
+   "slug": "isle-of-dogs-2018",
+   "titulo": "Isle of Dogs",
+   "anio": 2018,
+   "directores": [
+    "Wes Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Animation",
+    "Adventure"
+   ],
+   "paises": [
+    "USA",
+    "Germany"
+   ],
+   "media_lb": 4.09,
+   "votos_lb": 1360299
+  },
+  {
+   "slug": "right-now-wrong-then",
+   "titulo": "Right Now, Wrong Then",
+   "anio": 2015,
+   "directores": [
+    "Hong Sang-soo"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 29235
+  },
+  {
+   "slug": "drive-my-car",
+   "titulo": "Drive My Car",
+   "anio": 2021,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 406545
+  },
+  {
+   "slug": "lost-in-translation",
+   "titulo": "Lost in Translation",
+   "anio": 2003,
+   "directores": [
+    "Sofia Coppola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.74,
+   "votos_lb": 1661607
+  },
+  {
+   "slug": "past-lives",
+   "titulo": "Past Lives",
+   "anio": 2023,
+   "directores": [
+    "Celine Song"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA",
+    "South Korea"
+   ],
+   "media_lb": 4.16,
+   "votos_lb": 1926906
+  },
+  {
+   "slug": "vortex-2021",
+   "titulo": "Vortex",
+   "anio": 2021,
+   "directores": [
+    "Gaspar Noé"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Belgium",
+    "France"
+   ],
+   "media_lb": 3.97,
+   "votos_lb": 65333
+  },
+  {
+   "slug": "son-of-saul",
+   "titulo": "Son of Saul",
+   "anio": 2015,
+   "directores": [
+    "László Nemes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "War"
+   ],
+   "paises": [
+    "Hungary"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 67385
+  },
+  {
+   "slug": "the-tale-of-the-princess-kaguya",
+   "titulo": "The Tale of The Princess Kaguya",
+   "anio": 2013,
+   "directores": [
+    "Isao Takahata"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Animation"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.26,
+   "votos_lb": 345405
+  },
+  {
+   "slug": "tinker-tailor-soldier-spy",
+   "titulo": "Tinker Tailor Soldier Spy",
+   "anio": 2011,
+   "directores": [
+    "Tomas Alfredson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany",
+    "UK",
+    "France"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 171921
+  },
+  {
+   "slug": "poor-things-2023",
+   "titulo": "Poor Things",
+   "anio": 2023,
+   "directores": [
+    "Yorgos Lanthimos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Science Fiction",
+    "Comedy"
+   ],
+   "paises": [
+    "Ireland",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 2723827
+  },
+  {
+   "slug": "the-village",
+   "titulo": "The Village",
+   "anio": 2004,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.39,
+   "votos_lb": 369692
+  },
+  {
+   "slug": "hard-to-be-a-god",
+   "titulo": "Hard to Be a God",
+   "anio": 2013,
+   "directores": [
+    "Aleksei German"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "Russia"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 18828
+  },
+  {
+   "slug": "rrr",
+   "titulo": "RRR",
+   "anio": 2022,
+   "directores": [
+    "S. S. Rajamouli"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "India"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 380475
+  },
+  {
+   "slug": "hell-or-high-water",
+   "titulo": "Hell or High Water",
+   "anio": 2016,
+   "directores": [
+    "David Mackenzie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Western",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.93,
+   "votos_lb": 386366
+  },
+  {
+   "slug": "waltz-with-bashir",
+   "titulo": "Waltz with Bashir",
+   "anio": 2008,
+   "directores": [
+    "Ari Folman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Animation",
+    "Documentary",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "Australia",
+    "Belgium",
+    "Finland",
+    "France",
+    "Germany",
+    "Israel",
+    "Switzerland",
+    "USA"
+   ],
+   "media_lb": 3.98,
+   "votos_lb": 61658
+  },
+  {
+   "slug": "elle",
+   "titulo": "Elle",
+   "anio": 2016,
+   "directores": [
+    "Paul Verhoeven"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "Belgium",
+    "France",
+    "Germany"
+   ],
+   "media_lb": 3.7,
+   "votos_lb": 101545
+  },
+  {
+   "slug": "the-power-of-the-dog",
+   "titulo": "The Power of the Dog",
+   "anio": 2021,
+   "directores": [
+    "Jane Campion"
+   ],
+   "reparto": [],
+   "generos": [
+    "Western",
+    "Drama"
+   ],
+   "paises": [
+    "Australia",
+    "Canada",
+    "New Zealand",
+    "UK"
+   ],
+   "media_lb": 3.67,
+   "votos_lb": 526921
+  },
+  {
+   "slug": "donnie-darko",
+   "titulo": "Donnie Darko",
+   "anio": 2001,
+   "directores": [
+    "Richard Kelly"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.97,
+   "votos_lb": 2681221
+  },
+  {
+   "slug": "summer-1993",
+   "titulo": "Summer 1993",
+   "anio": 2017,
+   "directores": [
+    "Carla Simón"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.96,
+   "votos_lb": 36339
+  },
+  {
+   "slug": "ichi-the-killer",
+   "titulo": "Ichi the Killer",
+   "anio": 2001,
+   "directores": [
+    "Takashi Miike"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 3.62,
+   "votos_lb": 160019
+  },
+  {
+   "slug": "after",
+   "titulo": "After",
+   "anio": 2009,
+   "directores": [
+    "Alberto Rodríguez"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.29,
+   "votos_lb": 582
+  },
+  {
+   "slug": "the-experiment",
+   "titulo": "The Experiment",
+   "anio": 2001,
+   "directores": [
+    "Oliver Hirschbiegel"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany"
+   ],
+   "media_lb": 3.7,
+   "votos_lb": 30711
+  },
+  {
+   "slug": "mirror",
+   "titulo": "Mirror",
+   "anio": 1975,
+   "directores": [
+    "Andrei Tarkovsky"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USSR"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 208368
+  },
+  {
+   "slug": "the-red-shoes",
+   "titulo": "The Red Shoes",
+   "anio": 1948,
+   "directores": [
+    "Michael Powell",
+    "Emeric Pressburger"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 4.41,
+   "votos_lb": 189192
+  },
+  {
+   "slug": "vertigo",
+   "titulo": "Vertigo",
+   "anio": 1958,
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Romance",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 903286
+  },
+  {
+   "slug": "rear-window",
+   "titulo": "Rear Window",
+   "anio": 1954,
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.36,
+   "votos_lb": 926072
+  },
+  {
+   "slug": "casablanca",
+   "titulo": "Casablanca",
+   "anio": 1942,
+   "directores": [
+    "Michael Curtiz"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.28,
+   "votos_lb": 917338
+  },
+  {
+   "slug": "black-widow-2021",
+   "titulo": "Black Widow",
+   "anio": 2021,
+   "directores": [
+    "Cate Shortland"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.99,
+   "votos_lb": 1873092
+  },
+  {
+   "slug": "old-2021",
+   "titulo": "Old",
+   "anio": 2021,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "China",
+    "USA"
+   ],
+   "media_lb": 2.49,
+   "votos_lb": 748804
+  },
+  {
+   "slug": "the-suicide-squad",
+   "titulo": "The Suicide Squad",
+   "anio": 2021,
+   "directores": [
+    "James Gunn"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Comedy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.48,
+   "votos_lb": 1614209
+  },
+  {
+   "slug": "the-devil-all-the-time",
+   "titulo": "The Devil All the Time",
+   "anio": 2020,
+   "directores": [
+    "Antonio Campos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.34,
+   "votos_lb": 610412
+  },
+  {
+   "slug": "the-girl-who-kicked-the-hornets-nest",
+   "titulo": "The Girl Who Kicked the Hornet's Nest",
+   "anio": 2009,
+   "directores": [
+    "Daniel Alfredson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "Denmark",
+    "Germany",
+    "Sweden"
+   ],
+   "media_lb": 3.56,
+   "votos_lb": 31957
+  },
+  {
+   "slug": "the-girl-with-the-dragon-tattoo-2011",
+   "titulo": "The Girl with the Dragon Tattoo",
+   "anio": 2011,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "Sweden",
+    "USA"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 719333
+  },
+  {
+   "slug": "the-girl-with-the-dragon-tattoo",
+   "titulo": "The Girl with the Dragon Tattoo",
+   "anio": 2009,
+   "directores": [
+    "Niels Arden Oplev"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Mystery",
+    "Crime"
+   ],
+   "paises": [
+    "Denmark",
+    "Germany",
+    "Norway",
+    "Sweden"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 91858
+  },
+  {
+   "slug": "the-gentlemen",
+   "titulo": "The Gentlemen",
+   "anio": 2019,
+   "directores": [
+    "Guy Ritchie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Comedy"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.79,
+   "votos_lb": 719555
+  },
+  {
+   "slug": "booksmart",
+   "titulo": "Booksmart",
+   "anio": 2019,
+   "directores": [
+    "Olivia Wilde"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 957804
+  },
+  {
+   "slug": "american-psycho",
+   "titulo": "American Psycho",
+   "anio": 2000,
+   "directores": [
+    "Mary Harron"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "media_lb": 3.74,
+   "votos_lb": 4387065
+  },
+  {
+   "slug": "call-me-by-your-name",
+   "titulo": "Call Me by Your Name",
+   "anio": 2017,
+   "directores": [
+    "Luca Guadagnino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "Brazil",
+    "France",
+    "Italy",
+    "USA"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 3437122
+  },
+  {
+   "slug": "the-big-lebowski",
+   "titulo": "The Big Lebowski",
+   "anio": 1998,
+   "directores": [
+    "Joel Coen"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.11,
+   "votos_lb": 1419967
+  },
+  {
+   "slug": "arrival-2016",
+   "titulo": "Arrival",
+   "anio": 2016,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.14,
+   "votos_lb": 2847498
+  },
+  {
+   "slug": "the-woman-in-the-window-2021",
+   "titulo": "The Woman in the Window",
+   "anio": 2021,
+   "directores": [
+    "Joe Wright"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.45,
+   "votos_lb": 245983
+  },
+  {
+   "slug": "eternal-sunshine-of-the-spotless-mind",
+   "titulo": "Eternal Sunshine of the Spotless Mind",
+   "anio": 2004,
+   "directores": [
+    "Michel Gondry"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 3972173
+  },
+  {
+   "slug": "baby-driver",
+   "titulo": "Baby Driver",
+   "anio": 2017,
+   "directores": [
+    "Edgar Wright"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 3349660
+  },
+  {
+   "slug": "the-grand-budapest-hotel",
+   "titulo": "The Grand Budapest Hotel",
+   "anio": 2014,
+   "directores": [
+    "Wes Anderson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "Germany"
+   ],
+   "media_lb": 4.23,
+   "votos_lb": 3593957
+  },
+  {
+   "slug": "la-la-land",
+   "titulo": "La La Land",
+   "anio": 2016,
+   "directores": [
+    "Damien Chazelle"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.13,
+   "votos_lb": 5476044
+  },
+  {
+   "slug": "lady-bird",
+   "titulo": "Lady Bird",
+   "anio": 2017,
+   "directores": [
+    "Greta Gerwig"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 3346263
+  },
+  {
+   "slug": "scott-pilgrim-vs-the-world",
+   "titulo": "Scott Pilgrim vs. the World",
+   "anio": 2010,
+   "directores": [
+    "Edgar Wright"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Action",
+    "Comedy"
+   ],
+   "paises": [
+    "Japan",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.89,
+   "votos_lb": 2796698
+  },
+  {
+   "slug": "rec",
+   "titulo": "[REC]",
+   "anio": 2007,
+   "directores": [
+    "Jaume Balagueró",
+    "Paco Plaza"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 3.68,
+   "votos_lb": 588649
+  },
+  {
+   "slug": "the-conjuring-the-devil-made-me-do-it",
+   "titulo": "The Conjuring: The Devil Made Me Do It",
+   "anio": 2021,
+   "directores": [
+    "Michael Chaves"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.83,
+   "votos_lb": 816350
+  },
+  {
+   "slug": "the-thing",
+   "titulo": "The Thing",
+   "anio": 1982,
+   "directores": [
+    "John Carpenter"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 1558131
+  },
+  {
+   "slug": "green-room",
+   "titulo": "Green Room",
+   "anio": 2015,
+   "directores": [
+    "Jeremy Saulnier"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.61,
+   "votos_lb": 398555
+  },
+  {
+   "slug": "seven-samurai",
+   "titulo": "Seven Samurai",
+   "anio": 1954,
+   "directores": [
+    "Akira Kurosawa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.6,
+   "votos_lb": 490648
+  },
+  {
+   "slug": "harakiri",
+   "titulo": "Harakiri",
+   "anio": 1962,
+   "directores": [
+    "Masaki Kobayashi"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama",
+    "Action"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.68,
+   "votos_lb": 284687
+  },
+  {
+   "slug": "suspiria",
+   "titulo": "Suspiria",
+   "anio": 1977,
+   "directores": [
+    "Dario Argento"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "Italy"
+   ],
+   "media_lb": 3.91,
+   "votos_lb": 626377
+  },
+  {
+   "slug": "scream",
+   "titulo": "Scream",
+   "anio": 1996,
+   "directores": [
+    "Wes Craven"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Crime",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.02,
+   "votos_lb": 2534815
+  },
+  {
+   "slug": "the-lodge-2019",
+   "titulo": "The Lodge",
+   "anio": 2019,
+   "directores": [
+    "Veronika Franz",
+    "Severin Fiala"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.1,
+   "votos_lb": 169120
+  },
+  {
+   "slug": "the-ritual-2017",
+   "titulo": "The Ritual",
+   "anio": 2017,
+   "directores": [
+    "David Bruckner"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "Canada",
+    "UK",
+    "USA",
+    "Romania"
+   ],
+   "media_lb": 3.16,
+   "votos_lb": 530109
+  },
+  {
+   "slug": "the-ring-2002",
+   "titulo": "The Ring",
+   "anio": 2002,
+   "directores": [
+    "Gore Verbinski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.33,
+   "votos_lb": 586704
+  },
+  {
+   "slug": "goodnight-mommy",
+   "titulo": "Goodnight Mommy",
+   "anio": 2014,
+   "directores": [
+    "Severin Fiala",
+    "Veronika Franz"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "Austria"
+   ],
+   "media_lb": 3.35,
+   "votos_lb": 175004
+  },
+  {
+   "slug": "it-comes-at-night",
+   "titulo": "It Comes at Night",
+   "anio": 2017,
+   "directores": [
+    "Trey Edward Shults"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.1,
+   "votos_lb": 254791
+  },
+  {
+   "slug": "the-conjuring",
+   "titulo": "The Conjuring",
+   "anio": 2013,
+   "directores": [
+    "James Wan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.64,
+   "votos_lb": 2188018
+  },
+  {
+   "slug": "climax-2018",
+   "titulo": "Climax",
+   "anio": 2018,
+   "directores": [
+    "Gaspar Noé"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Drama",
+    "Music"
+   ],
+   "paises": [
+    "France",
+    "Belgium",
+    "USA"
+   ],
+   "media_lb": 3.76,
+   "votos_lb": 520351
+  },
+  {
+   "slug": "alien",
+   "titulo": "Alien",
+   "anio": 1979,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "media_lb": 4.24,
+   "votos_lb": 2103942
+  },
+  {
+   "slug": "the-exorcist",
+   "titulo": "The Exorcist",
+   "anio": 1973,
+   "directores": [
+    "William Friedkin"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.94,
+   "votos_lb": 1159306
+  },
+  {
+   "slug": "the-invisible-man-2020",
+   "titulo": "The Invisible Man",
+   "anio": 2020,
+   "directores": [
+    "Leigh Whannell"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "Australia",
+    "USA"
+   ],
+   "media_lb": 3.39,
+   "votos_lb": 817306
+  },
+  {
+   "slug": "mandy-2018",
+   "titulo": "Mandy",
+   "anio": 2018,
+   "directores": [
+    "Panos Cosmatos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Fantasy",
+    "Action"
+   ],
+   "paises": [
+    "UK",
+    "USA",
+    "Belgium"
+   ],
+   "media_lb": 3.6,
+   "votos_lb": 307689
+  },
+  {
+   "slug": "under-the-skin-2013",
+   "titulo": "Under the Skin",
+   "anio": 2013,
+   "directores": [
+    "Jonathan Glazer"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Thriller",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA",
+    "Switzerland"
+   ],
+   "media_lb": 3.58,
+   "votos_lb": 403990
+  },
+  {
+   "slug": "the-neon-demon",
+   "titulo": "The Neon Demon",
+   "anio": 2016,
+   "directores": [
+    "Nicolas Winding Refn"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA",
+    "Denmark",
+    "France",
+    "Belgium"
+   ],
+   "media_lb": 3.13,
+   "votos_lb": 331388
+  },
+  {
+   "slug": "creepy",
+   "titulo": "Creepy",
+   "anio": 2016,
+   "directores": [
+    "Kiyoshi Kurosawa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 3.5,
+   "votos_lb": 26915
+  },
+  {
+   "slug": "the-lords-of-salem",
+   "titulo": "The Lords of Salem",
+   "anio": 2012,
+   "directores": [
+    "Rob Zombie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "media_lb": 2.88,
+   "votos_lb": 52455
+  },
+  {
+   "slug": "rosemarys-baby",
+   "titulo": "Rosemary's Baby",
+   "anio": 1968,
+   "directores": [
+    "Roman Polanski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 658675
+  },
+  {
+   "slug": "mother-2017",
+   "titulo": "mother!",
+   "anio": 2017,
+   "directores": [
+    "Darren Aronofsky"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.49,
+   "votos_lb": 929185
+  },
+  {
+   "slug": "suspiria-2018",
+   "titulo": "Suspiria",
+   "anio": 2018,
+   "directores": [
+    "Luca Guadagnino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "Italy",
+    "USA"
+   ],
+   "media_lb": 3.73,
+   "votos_lb": 585031
+  },
+  {
+   "slug": "it-follows",
+   "titulo": "It Follows",
+   "anio": 2014,
+   "directores": [
+    "David Robert Mitchell"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.37,
+   "votos_lb": 973292
+  },
+  {
+   "slug": "the-invitation-2015",
+   "titulo": "The Invitation",
+   "anio": 2015,
+   "directores": [
+    "Karyn Kusama"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.24,
+   "votos_lb": 283701
+  },
+  {
+   "slug": "the-cabin-in-the-woods",
+   "titulo": "The Cabin in the Woods",
+   "anio": 2011,
+   "directores": [
+    "Drew Goddard"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.36,
+   "votos_lb": 1001300
+  },
+  {
+   "slug": "possessor",
+   "titulo": "Possessor",
+   "anio": 2020,
+   "directores": [
+    "Brandon Cronenberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror",
+    "Science Fiction"
+   ],
+   "paises": [
+    "Australia",
+    "Canada",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.54,
+   "votos_lb": 221491
+  },
+  {
+   "slug": "the-fifth-element",
+   "titulo": "The Fifth Element",
+   "anio": 1997,
+   "directores": [
+    "Luc Besson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 3.77,
+   "votos_lb": 644295
+  },
+  {
+   "slug": "die-hard",
+   "titulo": "Die Hard",
+   "anio": 1988,
+   "directores": [
+    "John McTiernan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.06,
+   "votos_lb": 1317969
+  },
+  {
+   "slug": "twelve-monkeys",
+   "titulo": "Twelve Monkeys",
+   "anio": 1995,
+   "directores": [
+    "Terry Gilliam"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.89,
+   "votos_lb": 519380
+  },
+  {
+   "slug": "a-quiet-place-part-ii",
+   "titulo": "A Quiet Place Part II",
+   "anio": 2020,
+   "directores": [
+    "John Krasinski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.41,
+   "votos_lb": 1049917
+  },
+  {
+   "slug": "a-quiet-place-2018",
+   "titulo": "A Quiet Place",
+   "anio": 2018,
+   "directores": [
+    "John Krasinski"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.64,
+   "votos_lb": 2156351
+  },
+  {
+   "slug": "ran",
+   "titulo": "Ran",
+   "anio": 1985,
+   "directores": [
+    "Akira Kurosawa"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History",
+    "Action"
+   ],
+   "paises": [
+    "Japan",
+    "France"
+   ],
+   "media_lb": 4.51,
+   "votos_lb": 306997
+  },
+  {
+   "slug": "the-mitchells-vs-the-machines",
+   "titulo": "The Mitchells vs. the Machines",
+   "anio": 2021,
+   "directores": [
+    "Mike Rianda"
+   ],
+   "reparto": [],
+   "generos": [
+    "Animation",
+    "Science Fiction",
+    "Comedy",
+    "Adventure"
+   ],
+   "paises": [
+    "Hong Kong",
+    "USA"
+   ],
+   "media_lb": 3.81,
+   "votos_lb": 701477
+  },
+  {
+   "slug": "edge-of-tomorrow",
+   "titulo": "Edge of Tomorrow",
+   "anio": 2014,
+   "directores": [
+    "Doug Liman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.78,
+   "votos_lb": 916911
+  },
+  {
+   "slug": "american-beauty",
+   "titulo": "American Beauty",
+   "anio": 1999,
+   "directores": [
+    "Sam Mendes"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.94,
+   "votos_lb": 1283258
+  },
+  {
+   "slug": "wrath-of-man",
+   "titulo": "Wrath of Man",
+   "anio": 2021,
+   "directores": [
+    "Guy Ritchie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.24,
+   "votos_lb": 214858
+  },
+  {
+   "slug": "come-and-see",
+   "titulo": "Come and See",
+   "anio": 1985,
+   "directores": [
+    "Elem Klimov"
+   ],
+   "reparto": [],
+   "generos": [
+    "War",
+    "Drama"
+   ],
+   "paises": [
+    "USSR"
+   ],
+   "media_lb": 4.61,
+   "votos_lb": 529015
+  },
+  {
+   "slug": "the-mauritanian",
+   "titulo": "The Mauritanian",
+   "anio": 2021,
+   "directores": [
+    "Kevin Macdonald"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 65399
+  },
+  {
+   "slug": "the-texas-chain-saw-massacre",
+   "titulo": "The Texas Chain Saw Massacre",
+   "anio": 1974,
+   "directores": [
+    "Tobe Hooper"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.76,
+   "votos_lb": 1104415
+  },
+  {
+   "slug": "locke",
+   "titulo": "Locke",
+   "anio": 2013,
+   "directores": [
+    "Steven Knight"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.59,
+   "votos_lb": 179322
+  },
+  {
+   "slug": "shiva-baby-2020",
+   "titulo": "Shiva Baby",
+   "anio": 2020,
+   "directores": [
+    "Emma Seligman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.76,
+   "votos_lb": 708105
+  },
+  {
+   "slug": "first-reformed",
+   "titulo": "First Reformed",
+   "anio": 2017,
+   "directores": [
+    "Paul Schrader"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "media_lb": 4.03,
+   "votos_lb": 282155
+  },
+  {
+   "slug": "looper",
+   "titulo": "Looper",
+   "anio": 2012,
+   "directores": [
+    "Rian Johnson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.58,
+   "votos_lb": 508096
+  },
+  {
+   "slug": "unbreakable",
+   "titulo": "Unbreakable",
+   "anio": 2000,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.68,
+   "votos_lb": 551568
+  },
+  {
+   "slug": "shaun-of-the-dead",
+   "titulo": "Shaun of the Dead",
+   "anio": 2004,
+   "directores": [
+    "Edgar Wright"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Comedy"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "media_lb": 3.93,
+   "votos_lb": 1343829
+  },
+  {
+   "slug": "speed",
+   "titulo": "Speed",
+   "anio": 1994,
+   "directores": [
+    "Jan de Bont"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.7,
+   "votos_lb": 506575
+  },
+  {
+   "slug": "friday",
+   "titulo": "Friday",
+   "anio": 1995,
+   "directores": [
+    "F. Gary Gray"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.6,
+   "votos_lb": 272744
+  },
+  {
+   "slug": "the-host",
+   "titulo": "The Host",
+   "anio": 2006,
+   "directores": [
+    "Bong Joon Ho"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 3.76,
+   "votos_lb": 351083
+  },
+  {
+   "slug": "mad-max-fury-road",
+   "titulo": "Mad Max: Fury Road",
+   "anio": 2015,
+   "directores": [
+    "George Miller"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "Australia",
+    "USA"
+   ],
+   "media_lb": 4.17,
+   "votos_lb": 2335930
+  },
+  {
+   "slug": "citizen-kane",
+   "titulo": "Citizen Kane",
+   "anio": 1941,
+   "directores": [
+    "Orson Welles"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.19,
+   "votos_lb": 711387
+  },
+  {
+   "slug": "psycho",
+   "titulo": "Psycho",
+   "anio": 1960,
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 1532077
+  },
+  {
+   "slug": "dawn-of-the-dead-2004",
+   "titulo": "Dawn of the Dead",
+   "anio": 2004,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.44,
+   "votos_lb": 273074
+  },
+  {
+   "slug": "300",
+   "titulo": "300",
+   "anio": 2006,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "War",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.45,
+   "votos_lb": 693569
+  },
+  {
+   "slug": "watchmen",
+   "titulo": "Watchmen",
+   "anio": 2009,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 646654
+  },
+  {
+   "slug": "zodiac",
+   "titulo": "Zodiac",
+   "anio": 2007,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.03,
+   "votos_lb": 2302397
+  },
+  {
+   "slug": "the-curious-case-of-benjamin-button",
+   "titulo": "The Curious Case of Benjamin Button",
+   "anio": 2008,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 1158851
+  },
+  {
+   "slug": "once-upon-a-time-in-the-west",
+   "titulo": "Once Upon a Time in the West",
+   "anio": 1968,
+   "directores": [
+    "Sergio Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Western"
+   ],
+   "paises": [
+    "Italy",
+    "USA"
+   ],
+   "media_lb": 4.39,
+   "votos_lb": 319852
+  },
+  {
+   "slug": "dog-day-afternoon",
+   "titulo": "Dog Day Afternoon",
+   "anio": 1975,
+   "directores": [
+    "Sidney Lumet"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 613976
+  },
+  {
+   "slug": "apocalypse-now",
+   "titulo": "Apocalypse Now",
+   "anio": 1979,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "USA",
+    "Philippines"
+   ],
+   "media_lb": 4.43,
+   "votos_lb": 1110407
+  },
+  {
+   "slug": "catch-me-if-you-can-2002",
+   "titulo": "Catch Me If You Can",
+   "anio": 2002,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.06,
+   "votos_lb": 2814042
+  },
+  {
+   "slug": "jurassic-park",
+   "titulo": "Jurassic Park",
+   "anio": 1993,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.13,
+   "votos_lb": 2559779
+  },
+  {
+   "slug": "raiders-of-the-lost-ark",
+   "titulo": "Raiders of the Lost Ark",
+   "anio": 1981,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.16,
+   "votos_lb": 1415338
+  },
+  {
+   "slug": "sleepy-hollow",
+   "titulo": "Sleepy Hollow",
+   "anio": 1999,
+   "directores": [
+    "Tim Burton"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.59,
+   "votos_lb": 636341
+  },
+  {
+   "slug": "big-fish",
+   "titulo": "Big Fish",
+   "anio": 2003,
+   "directores": [
+    "Tim Burton"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.96,
+   "votos_lb": 633494
+  },
+  {
+   "slug": "death-proof",
+   "titulo": "Death Proof",
+   "anio": 2007,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.59,
+   "votos_lb": 514764
+  },
+  {
+   "slug": "jackie-brown",
+   "titulo": "Jackie Brown",
+   "anio": 1997,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 666294
+  },
+  {
+   "slug": "sin-city",
+   "titulo": "Sin City",
+   "anio": 2005,
+   "directores": [
+    "Robert Rodriguez",
+    "Frank Miller"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 423974
+  },
+  {
+   "slug": "the-hateful-eight",
+   "titulo": "The Hateful Eight",
+   "anio": 2015,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.04,
+   "votos_lb": 1377116
+  },
+  {
+   "slug": "the-aviator",
+   "titulo": "The Aviator",
+   "anio": 2004,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "Canada",
+    "Germany"
+   ],
+   "media_lb": 3.76,
+   "votos_lb": 397590
+  },
+  {
+   "slug": "cape-fear-1991",
+   "titulo": "Cape Fear",
+   "anio": 1991,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.73,
+   "votos_lb": 441480
+  },
+  {
+   "slug": "spiral-from-the-book-of-saw",
+   "titulo": "Spiral: From the Book of Saw",
+   "anio": 2021,
+   "directores": [
+    "Darren Lynn Bousman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.04,
+   "votos_lb": 236876
+  },
+  {
+   "slug": "saw-vi",
+   "titulo": "Saw VI",
+   "anio": 2009,
+   "directores": [
+    "Kevin Greutert"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.99,
+   "votos_lb": 276093
+  },
+  {
+   "slug": "saw-v",
+   "titulo": "Saw V",
+   "anio": 2008,
+   "directores": [
+    "David Hackl"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.77,
+   "votos_lb": 305360
+  },
+  {
+   "slug": "saw-iv",
+   "titulo": "Saw IV",
+   "anio": 2007,
+   "directores": [
+    "Darren Lynn Bousman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.82,
+   "votos_lb": 354076
+  },
+  {
+   "slug": "saw-iii",
+   "titulo": "Saw III",
+   "anio": 2006,
+   "directores": [
+    "Darren Lynn Bousman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.08,
+   "votos_lb": 468608
+  },
+  {
+   "slug": "saw-ii",
+   "titulo": "Saw II",
+   "anio": 2005,
+   "directores": [
+    "Darren Lynn Bousman"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.3,
+   "votos_lb": 635381
+  },
+  {
+   "slug": "saw",
+   "titulo": "Saw",
+   "anio": 2004,
+   "directores": [
+    "James Wan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 1307841
+  },
+  {
+   "slug": "army-of-the-dead-2021",
+   "titulo": "Army of the Dead",
+   "anio": 2021,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.52,
+   "votos_lb": 318622
+  },
+  {
+   "slug": "the-wave-2008",
+   "titulo": "The Wave",
+   "anio": 2008,
+   "directores": [
+    "Dennis Gansel"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama"
+   ],
+   "paises": [
+    "Germany"
+   ],
+   "media_lb": 3.64,
+   "votos_lb": 200849
+  },
+  {
+   "slug": "kill-bill-vol-2",
+   "titulo": "Kill Bill: Vol. 2",
+   "anio": 2004,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.11,
+   "votos_lb": 2064733
+  },
+  {
+   "slug": "kill-bill-vol-1",
+   "titulo": "Kill Bill: Vol. 1",
+   "anio": 2003,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 3738593
+  },
+  {
+   "slug": "full-metal-jacket",
+   "titulo": "Full Metal Jacket",
+   "anio": 1987,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.19,
+   "votos_lb": 1239374
+  },
+  {
+   "slug": "once-upon-a-time-in-america",
+   "titulo": "Once Upon a Time in America",
+   "anio": 1984,
+   "directores": [
+    "Sergio Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "Italy",
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 346928
+  },
+  {
+   "slug": "heat-1995",
+   "titulo": "Heat",
+   "anio": 1995,
+   "directores": [
+    "Michael Mann"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.33,
+   "votos_lb": 1375958
+  },
+  {
+   "slug": "raging-bull",
+   "titulo": "Raging Bull",
+   "anio": 1980,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.2,
+   "votos_lb": 667285
+  },
+  {
+   "slug": "casino",
+   "titulo": "Casino",
+   "anio": 1995,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 864735
+  },
+  {
+   "slug": "the-usual-suspects",
+   "titulo": "The Usual Suspects",
+   "anio": 1995,
+   "directores": [
+    "Bryan Singer"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 1182751
+  },
+  {
+   "slug": "django-unchained",
+   "titulo": "Django Unchained",
+   "anio": 2012,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 3646582
+  },
+  {
+   "slug": "the-departed",
+   "titulo": "The Departed",
+   "anio": 2006,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "Hong Kong",
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 1841226
+  },
+  {
+   "slug": "the-green-mile",
+   "titulo": "The Green Mile",
+   "anio": 1999,
+   "directores": [
+    "Frank Darabont"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 1567283
+  },
+  {
+   "slug": "the-dark-knight-rises",
+   "titulo": "The Dark Knight Rises",
+   "anio": 2012,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 2376383
+  },
+  {
+   "slug": "the-dark-knight",
+   "titulo": "The Dark Knight",
+   "anio": 2008,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.5,
+   "votos_lb": 5078360
+  },
+  {
+   "slug": "thor-ragnarok",
+   "titulo": "Thor: Ragnarok",
+   "anio": 2017,
+   "directores": [
+    "Taika Waititi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 2722608
+  },
+  {
+   "slug": "thor-the-dark-world",
+   "titulo": "Thor: The Dark World",
+   "anio": 2013,
+   "directores": [
+    "Alan Taylor"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.34,
+   "votos_lb": 1624937
+  },
+  {
+   "slug": "thor",
+   "titulo": "Thor",
+   "anio": 2011,
+   "directores": [
+    "Kenneth Branagh"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.9,
+   "votos_lb": 1987322
+  },
+  {
+   "slug": "the-incredible-hulk",
+   "titulo": "The Incredible Hulk",
+   "anio": 2008,
+   "directores": [
+    "Louis Leterrier"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.59,
+   "votos_lb": 1105632
+  },
+  {
+   "slug": "hulk",
+   "titulo": "Hulk",
+   "anio": 2003,
+   "directores": [
+    "Ang Lee"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.53,
+   "votos_lb": 306752
+  },
+  {
+   "slug": "iron-man-3",
+   "titulo": "Iron Man 3",
+   "anio": 2013,
+   "directores": [
+    "Shane Black"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.16,
+   "votos_lb": 1993374
+  },
+  {
+   "slug": "iron-man-2",
+   "titulo": "Iron Man 2",
+   "anio": 2010,
+   "directores": [
+    "Jon Favreau"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.09,
+   "votos_lb": 2126277
+  },
+  {
+   "slug": "iron-man-2008",
+   "titulo": "Iron Man",
+   "anio": 2008,
+   "directores": [
+    "Jon Favreau"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.82,
+   "votos_lb": 3037633
+  },
+  {
+   "slug": "captain-america-civil-war",
+   "titulo": "Captain America: Civil War",
+   "anio": 2016,
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Germany"
+   ],
+   "media_lb": 3.71,
+   "votos_lb": 2715801
+  },
+  {
+   "slug": "captain-america-the-winter-soldier",
+   "titulo": "Captain America: The Winter Soldier",
+   "anio": 2014,
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.79,
+   "votos_lb": 2412942
+  },
+  {
+   "slug": "captain-america-the-first-avenger",
+   "titulo": "Captain America: The First Avenger",
+   "anio": 2011,
+   "directores": [
+    "Joe Johnston"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.38,
+   "votos_lb": 2304043
+  },
+  {
+   "slug": "mission-impossible-fallout",
+   "titulo": "Mission: Impossible – Fallout",
+   "anio": 2018,
+   "directores": [
+    "Christopher McQuarrie"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.01,
+   "votos_lb": 800133
+  },
+  {
+   "slug": "man-of-steel",
+   "titulo": "Man of Steel",
+   "anio": 2013,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.08,
+   "votos_lb": 1066183
+  },
+  {
+   "slug": "superman-returns",
+   "titulo": "Superman Returns",
+   "anio": 2006,
+   "directores": [
+    "Bryan Singer"
+   ],
+   "reparto": [],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.71,
+   "votos_lb": 196476
+  },
+  {
+   "slug": "the-batman",
+   "titulo": "The Batman",
+   "anio": 2022,
+   "directores": [
+    "Matt Reeves"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.06,
+   "votos_lb": 4482815
+  },
+  {
+   "slug": "batman-v-superman-dawn-of-justice",
+   "titulo": "Batman v Superman: Dawn of Justice",
+   "anio": 2016,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Fantasy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.51,
+   "votos_lb": 1058168
+  },
+  {
+   "slug": "memento",
+   "titulo": "Memento",
+   "anio": 2000,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.18,
+   "votos_lb": 2301963
+  },
+  {
+   "slug": "the-prestige",
+   "titulo": "The Prestige",
+   "anio": 2006,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.31,
+   "votos_lb": 2354728
+  },
+  {
+   "slug": "batman-begins",
+   "titulo": "Batman Begins",
+   "anio": 2005,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 2494633
+  },
+  {
+   "slug": "spider-man-far-from-home",
+   "titulo": "Spider-Man: Far From Home",
+   "anio": 2019,
+   "directores": [
+    "Jon Watts"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.43,
+   "votos_lb": 3221501
+  },
+  {
+   "slug": "spider-man-homecoming",
+   "titulo": "Spider-Man: Homecoming",
+   "anio": 2017,
+   "directores": [
+    "Jon Watts"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.51,
+   "votos_lb": 3588808
+  },
+  {
+   "slug": "the-amazing-spider-man-2",
+   "titulo": "The Amazing Spider-Man 2",
+   "anio": 2014,
+   "directores": [
+    "Marc Webb"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.29,
+   "votos_lb": 1930151
+  },
+  {
+   "slug": "the-amazing-spider-man",
+   "titulo": "The Amazing Spider-Man",
+   "anio": 2012,
+   "directores": [
+    "Marc Webb"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.61,
+   "votos_lb": 2492894
+  },
+  {
+   "slug": "spider-man-3",
+   "titulo": "Spider-Man 3",
+   "anio": 2007,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.28,
+   "votos_lb": 2035398
+  },
+  {
+   "slug": "spider-man-2",
+   "titulo": "Spider-Man 2",
+   "anio": 2004,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.95,
+   "votos_lb": 2746983
+  },
+  {
+   "slug": "spider-man",
+   "titulo": "Spider-Man",
+   "anio": 2002,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 3099911
+  },
+  {
+   "slug": "the-kings-speech",
+   "titulo": "The King's Speech",
+   "anio": 2010,
+   "directores": [
+    "Tom Hooper"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.82,
+   "votos_lb": 512494
+  },
+  {
+   "slug": "gran-torino",
+   "titulo": "Gran Torino",
+   "anio": 2008,
+   "directores": [
+    "Clint Eastwood"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "Germany"
+   ],
+   "media_lb": 3.85,
+   "votos_lb": 555374
+  },
+  {
+   "slug": "the-great-dictator",
+   "titulo": "The Great Dictator",
+   "anio": 1940,
+   "directores": [
+    "Charlie Chaplin"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.33,
+   "votos_lb": 212761
+  },
+  {
+   "slug": "leon-the-professional",
+   "titulo": "Léon: The Professional",
+   "anio": 1994,
+   "directores": [
+    "Luc Besson"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 4,
+   "votos_lb": 1567656
+  },
+  {
+   "slug": "city-of-god",
+   "titulo": "City of God",
+   "anio": 2002,
+   "directores": [
+    "Fernando Meirelles"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "Brazil",
+    "France",
+    "Germany"
+   ],
+   "media_lb": 4.58,
+   "votos_lb": 1373619
+  },
+  {
+   "slug": "godzilla-vs-kong",
+   "titulo": "Godzilla vs. Kong",
+   "anio": 2021,
+   "directores": [
+    "Adam Wingard"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 2.85,
+   "votos_lb": 691236
+  },
+  {
+   "slug": "terminator-2-judgment-day",
+   "titulo": "Terminator 2: Judgment Day",
+   "anio": 1991,
+   "directores": [
+    "James Cameron"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "France",
+    "USA"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 1144832
+  },
+  {
+   "slug": "the-terminator",
+   "titulo": "The Terminator",
+   "anio": 1984,
+   "directores": [
+    "James Cameron"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.88,
+   "votos_lb": 1161136
+  },
+  {
+   "slug": "blade-runner-2049",
+   "titulo": "Blade Runner 2049",
+   "anio": 2017,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "Canada",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.1,
+   "votos_lb": 2450171
+  },
+  {
+   "slug": "the-good-the-bad-and-the-ugly",
+   "titulo": "The Good, the Bad and the Ugly",
+   "anio": 1966,
+   "directores": [
+    "Sergio Leone"
+   ],
+   "reparto": [],
+   "generos": [
+    "Western"
+   ],
+   "paises": [
+    "USA",
+    "Italy",
+    "Spain",
+    "Germany"
+   ],
+   "media_lb": 4.51,
+   "votos_lb": 860552
+  },
+  {
+   "slug": "the-mole-agent",
+   "titulo": "The Mole Agent",
+   "anio": 2020,
+   "directores": [
+    "Maite Alberdi"
+   ],
+   "reparto": [],
+   "generos": [
+    "Documentary"
+   ],
+   "paises": [
+    "Chile",
+    "Germany",
+    "Netherlands",
+    "Spain",
+    "USA"
+   ],
+   "media_lb": 3.9,
+   "votos_lb": 35166
+  },
+  {
+   "slug": "the-shape-of-water",
+   "titulo": "The Shape of Water",
+   "anio": 2017,
+   "directores": [
+    "Guillermo del Toro"
+   ],
+   "reparto": [],
+   "generos": [
+    "Fantasy",
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 1121700
+  },
+  {
+   "slug": "blade-runner",
+   "titulo": "Blade Runner",
+   "anio": 1982,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Hong Kong",
+    "UK"
+   ],
+   "media_lb": 4.09,
+   "votos_lb": 1610266
+  },
+  {
+   "slug": "a-beautiful-mind",
+   "titulo": "A Beautiful Mind",
+   "anio": 2001,
+   "directores": [
+    "Ron Howard"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.89,
+   "votos_lb": 704850
+  },
+  {
+   "slug": "the-intouchables",
+   "titulo": "The Intouchables",
+   "anio": 2011,
+   "directores": [
+    "Olivier Nakache",
+    "Éric Toledano"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 4.16,
+   "votos_lb": 1082058
+  },
+  {
+   "slug": "forrest-gump",
+   "titulo": "Forrest Gump",
+   "anio": 1994,
+   "directores": [
+    "Robert Zemeckis"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.19,
+   "votos_lb": 4499883
+  },
+  {
+   "slug": "scarface-1983",
+   "titulo": "Scarface",
+   "anio": 1983,
+   "directores": [
+    "Brian De Palma"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.16,
+   "votos_lb": 1934306
+  },
+  {
+   "slug": "the-killing-of-a-sacred-deer",
+   "titulo": "The Killing of a Sacred Deer",
+   "anio": 2017,
+   "directores": [
+    "Yorgos Lanthimos"
+   ],
+   "reparto": [],
+   "generos": [
+    "Mystery",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "UK",
+    "USA",
+    "Ireland"
+   ],
+   "media_lb": 3.69,
+   "votos_lb": 874509
+  },
+  {
+   "slug": "split-2016",
+   "titulo": "Split",
+   "anio": 2016,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "reparto": [],
+   "generos": [
+    "Horror",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.55,
+   "votos_lb": 2031265
+  },
+  {
+   "slug": "gladiator-2000",
+   "titulo": "Gladiator",
+   "anio": 2000,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.21,
+   "votos_lb": 2422368
+  },
+  {
+   "slug": "the-pianist",
+   "titulo": "The Pianist",
+   "anio": 2002,
+   "directores": [
+    "Roman Polanski"
+   ],
+   "reparto": [],
+   "generos": [
+    "War",
+    "Drama"
+   ],
+   "paises": [
+    "France",
+    "Germany",
+    "Poland",
+    "UK"
+   ],
+   "media_lb": 4.41,
+   "votos_lb": 1435128
+  },
+  {
+   "slug": "schindlers-list",
+   "titulo": "Schindler's List",
+   "anio": 1993,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.55,
+   "votos_lb": 1585147
+  },
+  {
+   "slug": "life-is-beautiful",
+   "titulo": "Life Is Beautiful",
+   "anio": 1997,
+   "directores": [
+    "Roberto Benigni"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "Italy"
+   ],
+   "media_lb": 4.42,
+   "votos_lb": 888770
+  },
+  {
+   "slug": "the-silence-of-the-lambs",
+   "titulo": "The Silence of the Lambs",
+   "anio": 1991,
+   "directores": [
+    "Jonathan Demme"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.34,
+   "votos_lb": 3593149
+  },
+  {
+   "slug": "inglourious-basterds",
+   "titulo": "Inglourious Basterds",
+   "anio": 2009,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [],
+   "generos": [
+    "War",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany",
+    "USA"
+   ],
+   "media_lb": 4.37,
+   "votos_lb": 4131222
+  },
+  {
+   "slug": "saving-private-ryan",
+   "titulo": "Saving Private Ryan",
+   "anio": 1998,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.26,
+   "votos_lb": 1668650
+  },
+  {
+   "slug": "the-godfather-part-ii",
+   "titulo": "The Godfather Part II",
+   "anio": 1974,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.59,
+   "votos_lb": 1614846
+  },
+  {
+   "slug": "the-godfather",
+   "titulo": "The Godfather",
+   "anio": 1972,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.51,
+   "votos_lb": 3081224
+  },
+  {
+   "slug": "the-shawshank-redemption",
+   "titulo": "The Shawshank Redemption",
+   "anio": 1994,
+   "directores": [
+    "Frank Darabont"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.6,
+   "votos_lb": 3293707
+  },
+  {
+   "slug": "promising-young-woman",
+   "titulo": "Promising Young Woman",
+   "anio": 2020,
+   "directores": [
+    "Emerald Fennell"
+   ],
+   "reparto": [],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.67,
+   "votos_lb": 842127
+  },
+  {
+   "slug": "raya-and-the-last-dragon",
+   "titulo": "Raya and the Last Dragon",
+   "anio": 2021,
+   "directores": [
+    "Don Hall",
+    "Carlos López Estrada"
+   ],
+   "reparto": [],
+   "generos": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Action",
+    "Fantasy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.19,
+   "votos_lb": 641404
+  },
+  {
+   "slug": "the-wolf-of-wall-street",
+   "titulo": "The Wolf of Wall Street",
+   "anio": 2013,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4,
+   "votos_lb": 4561655
+  },
+  {
+   "slug": "judas-and-the-black-messiah",
+   "titulo": "Judas and the Black Messiah",
+   "anio": 2021,
+   "directores": [
+    "Shaka King"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "media_lb": 4.04,
+   "votos_lb": 349927
+  },
+  {
+   "slug": "mank",
+   "titulo": "Mank",
+   "anio": 2020,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.3,
+   "votos_lb": 225665
+  },
+  {
+   "slug": "zack-snyders-justice-league",
+   "titulo": "Zack Snyder's Justice League",
+   "anio": 2021,
+   "directores": [
+    "Zack Snyder"
+   ],
+   "reparto": [],
+   "generos": [
+    "Action",
+    "Fantasy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.4,
+   "votos_lb": 687535
+  },
+  {
+   "slug": "the-post-2017",
+   "titulo": "The Post",
+   "anio": 2017,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "India"
+   ],
+   "media_lb": 3.51,
+   "votos_lb": 249744
+  },
+  {
+   "slug": "fury-2014",
+   "titulo": "Fury",
+   "anio": 2014,
+   "directores": [
+    "David Ayer"
+   ],
+   "reparto": [],
+   "generos": [
+    "War",
+    "Drama",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.84,
+   "votos_lb": 903284
+  },
+  {
+   "slug": "the-theory-of-everything-2014",
+   "titulo": "The Theory of Everything",
+   "anio": 2014,
+   "directores": [
+    "James Marsh"
+   ],
+   "reparto": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.64,
+   "votos_lb": 695176
+  },
+  {
+   "slug": "creed-ii",
+   "titulo": "Creed II",
+   "anio": 2018,
+   "directores": [
+    "Steven Caple Jr."
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.59,
+   "votos_lb": 502272
+  },
+  {
+   "slug": "creed",
+   "titulo": "Creed",
+   "anio": 2015,
+   "directores": [
+    "Ryan Coogler"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 870625
+  },
+  {
+   "slug": "train-to-busan",
+   "titulo": "Train to Busan",
+   "anio": 2016,
+   "directores": [
+    "Yeon Sang-ho"
+   ],
+   "reparto": [],
+   "generos": [
+    "Thriller",
+    "Horror",
+    "Action",
+    "Adventure"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "media_lb": 4,
+   "votos_lb": 1384388
+  },
+  {
+   "slug": "little-women-2019",
+   "titulo": "Little Women",
+   "anio": 2019,
+   "directores": [
+    "Greta Gerwig"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.2,
+   "votos_lb": 3162657
+  },
+  {
+   "slug": "12-years-a-slave",
+   "titulo": "12 Years a Slave",
+   "anio": 2013,
+   "directores": [
+    "Steve McQueen"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.18,
+   "votos_lb": 787594
+  },
+  {
+   "slug": "the-irishman-2019",
+   "titulo": "The Irishman",
+   "anio": 2019,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [],
+   "generos": [
+    "History",
+    "Drama",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.92,
+   "votos_lb": 1009416
+  },
+  {
+   "slug": "portrait-of-a-lady-on-fire",
+   "titulo": "Portrait of a Lady on Fire",
+   "anio": 2019,
+   "directores": [
+    "Céline Sciamma"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "France"
+   ],
+   "media_lb": 4.43,
+   "votos_lb": 1224407
+  },
+  {
+   "slug": "pain-and-glory",
+   "titulo": "Pain and Glory",
+   "anio": 2019,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "media_lb": 4.06,
+   "votos_lb": 176553
+  },
+  {
+   "slug": "ad-astra-2019",
+   "titulo": "Ad Astra",
+   "anio": 2019,
+   "directores": [
+    "James Gray"
+   ],
+   "reparto": [],
+   "generos": [
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "Brazil",
+    "China",
+    "USA"
+   ],
+   "media_lb": 3.36,
+   "votos_lb": 502797
+  },
+  {
+   "slug": "the-traitor-2019",
+   "titulo": "The Traitor",
+   "anio": 2019,
+   "directores": [
+    "Marco Bellocchio"
+   ],
+   "reparto": [],
+   "generos": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "Brazil",
+    "France",
+    "Germany",
+    "Italy"
+   ],
+   "media_lb": 3.65,
+   "votos_lb": 29222
+  },
+  {
+   "slug": "the-truman-show",
+   "titulo": "The Truman Show",
+   "anio": 1998,
+   "directores": [
+    "Peter Weir"
+   ],
+   "reparto": [],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.22,
+   "votos_lb": 5601426
+  }
+ ]
+}
