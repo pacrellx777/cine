@@ -1,0 +1,404 @@
+{
+ "fecha": "2026-12-05",
+ "desde": 2024,
+ "hasta": 2026,
+ "min_nota": 6.8,
+ "min_votos": 1000,
+ "peliculas": [
+  {
+   "url": "https://www.filmaffinity.com/es/film481344.html",
+   "titulo": "Attack on Titan: The Last Attack",
+   "anio": 2024,
+   "nota": 8.1,
+   "votos": 1316,
+   "directores": [
+    "Yuichiro Hayashi"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film119235.html",
+   "titulo": "Wildwood: El bosque salvaje",
+   "anio": 2026,
+   "nota": 8.0,
+   "votos": 3761,
+   "directores": [
+    "Travis Knight"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film161036.html",
+   "titulo": "La bola negra",
+   "anio": 2026,
+   "nota": 7.8,
+   "votos": 27626,
+   "directores": [
+    "Los Javis",
+    "Javier Calvo",
+    "Javier Ambrossi"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film169465.html",
+   "titulo": "Incontrolable (I Swear)",
+   "anio": 2025,
+   "nota": 7.7,
+   "votos": 9559,
+   "directores": [
+    "Kirk Jones"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film847269.html",
+   "titulo": "Guardianes de la noche: Kimetsu no Yaiba - La fortaleza infinita",
+   "anio": 2025,
+   "nota": 7.7,
+   "votos": 3364,
+   "directores": [
+    "Haruo Sotozaki"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film366928.html",
+   "titulo": "Wild Horse Nine",
+   "anio": 2026,
+   "nota": 7.6,
+   "votos": 3890,
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film180929.html",
+   "titulo": "Dune: Parte Dos",
+   "anio": 2024,
+   "nota": 7.6,
+   "votos": 39611,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film359525.html",
+   "titulo": "Chainsaw Man - La película: El arco de Reze",
+   "anio": 2025,
+   "nota": 7.6,
+   "votos": 2385,
+   "directores": [
+    "Tatsuya Yoshihara"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film102945.html",
+   "titulo": "Un poeta",
+   "anio": 2025,
+   "nota": 7.5,
+   "votos": 6286,
+   "directores": [
+    "Simón Mesa Soto"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film605382.html",
+   "titulo": "Robot salvaje",
+   "anio": 2024,
+   "nota": 7.5,
+   "votos": 17684,
+   "directores": [
+    "Chris Sanders"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film546833.html",
+   "titulo": "La odisea",
+   "anio": 2026,
+   "nota": 7.5,
+   "votos": 32808,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film734032.html",
+   "titulo": "Memorias de un caracol",
+   "anio": 2024,
+   "nota": 7.4,
+   "votos": 6157,
+   "directores": [
+    "Adam Elliot"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film121387.html",
+   "titulo": "Aún estoy aquí",
+   "anio": 2024,
+   "nota": 7.4,
+   "votos": 8370,
+   "directores": [
+    "Walter Salles"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film532248.html",
+   "titulo": "La voz de Hind",
+   "anio": 2025,
+   "nota": 7.3,
+   "votos": 5705,
+   "directores": [
+    "Kaouther Ben Hania"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film868058.html",
+   "titulo": "Hamnet",
+   "anio": 2025,
+   "nota": 7.3,
+   "votos": 18307,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film210175.html",
+   "titulo": "Little Amélie",
+   "anio": 2025,
+   "nota": 7.2,
+   "votos": 1586,
+   "directores": [
+    "Mailys Vallade",
+    "Liane-Cho Han Jin Kuang"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film989516.html",
+   "titulo": "Flow, un mundo que salvar",
+   "anio": 2024,
+   "nota": 7.2,
+   "votos": 15769,
+   "directores": [
+    "Gints Zilbalodis"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film562510.html",
+   "titulo": "La Grazia",
+   "anio": 2025,
+   "nota": 7.2,
+   "votos": 4661,
+   "directores": [
+    "Paolo Sorrentino"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film223018.html",
+   "titulo": "El ser querido",
+   "anio": 2026,
+   "nota": 7.2,
+   "votos": 12546,
+   "directores": [
+    "Rodrigo Sorogoyen"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film807937.html",
+   "titulo": "El conde de Montecristo",
+   "anio": 2024,
+   "nota": 7.2,
+   "votos": 14417,
+   "directores": [
+    "Matthieu Delaporte",
+    "Alexandre de La Patellière"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film584300.html",
+   "titulo": "Los domingos",
+   "anio": 2025,
+   "nota": 7.2,
+   "votos": 24033,
+   "directores": [
+    "Alauda Ruiz de Azúa"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film102626.html",
+   "titulo": "Cómo entrenar a tu dragón",
+   "anio": 2025,
+   "nota": 7.2,
+   "votos": 9705,
+   "directores": [
+    "Dean DeBlois"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film240424.html",
+   "titulo": "Proyecto Salvación",
+   "anio": 2026,
+   "nota": 7.2,
+   "votos": 31200,
+   "directores": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film703035.html",
+   "titulo": "Cómo hacerse millonario antes de que muera la abuela",
+   "anio": 2024,
+   "nota": 7.2,
+   "votos": 3396,
+   "directores": [
+    "Pat Boonnitipat"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film615890.html",
+   "titulo": "Better Man",
+   "anio": 2024,
+   "nota": 7.2,
+   "votos": 7446,
+   "directores": [
+    "Michael Gracey"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film132739.html",
+   "titulo": "Sorda",
+   "anio": 2025,
+   "nota": 7.1,
+   "votos": 11223,
+   "directores": [
+    "Eva Libertad"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film303524.html",
+   "titulo": "La historia de Souleymane",
+   "anio": 2024,
+   "nota": 7.1,
+   "votos": 3229,
+   "directores": [
+    "Boris Lojkine"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film730574.html",
+   "titulo": "La chica zurda",
+   "anio": 2025,
+   "nota": 7.1,
+   "votos": 3906,
+   "directores": [
+    "Shih-Ching Tsou"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film651337.html",
+   "titulo": "El 47",
+   "anio": 2024,
+   "nota": 7.1,
+   "votos": 25294,
+   "directores": [
+    "Marcel Barrena"
+   ],
+   "generos": [
+    "todas"
+   ]
+  },
+  {
+   "url": "https://www.filmaffinity.com/es/film103131.html",
+   "titulo": "Del revés 2 (Inside Out 2)",
+   "anio": 2024,
+   "nota": 7.1,
+   "votos": 27079,
+   "directores": [
+    "Kelsey Mann"
+   ],
+   "generos": [
+    "todas"
+   ]
+  }
+ ]
+}
