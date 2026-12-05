@@ -1409,13 +1409,749 @@
    "fecha": "2026-12-05",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:sinners:2025": {
+   "estado": "Imprescindible",
+   "resumen": "Sinners: terror de vampiros y western musical, violento y sexy. Rotten Tomatoes 99 %, Metacritic 83 y Calvo la llama «un disfrute absoluto». Ya está en Netflix, tu plataforma.",
+   "sensacine": {
+    "linea": "Disfrute absoluto: película de género violenta, gore y musical",
+    "contexto": "Top de mejores películas de 2025",
+    "tono": "entusiasta",
+    "video": "TpOMmUVxyZ8"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 31845,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 99 %, Metacritic 83 (estreno); FilmAffinity más tibia que la prensa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film699169.html",
+     "https://www.rottentomatoes.com/m/sinners_2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Coogler; solo Jack O'Connell (28 Years Later, 4★ y 3,5★). Decide el consenso y tu gusto por el género violento.",
+    "a_favor": [
+     "Jack O'Connell: 2 películas tuyas, media 3,75"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:weapons:2025": {
+   "estado": "Imprescindible",
+   "resumen": "Weapons: terror de autor de Zach Cregger con estructura en zigzag y humor negro. Rotten Tomatoes 94 %; Calvo la pone entre lo mejor del terror del siglo. En Netflix.",
+   "sensacine": {
+    "linea": "Entre las mejores de terror de este siglo; gran estructura y humor negro",
+    "contexto": "Éxito de Zach Cregger",
+    "tono": "entusiasta",
+    "video": "gWUas-L4I_c"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 30730,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 94 %; IGN le da 9/10.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film809089.html",
+     "https://www.rottentomatoes.com/critics/source/2364"
+    ]
+   },
+   "encaje": {
+    "texto": "De Cregger solo viste Resident Evil (2026, 3★, una sola); Josh Brolin te ha dado 4 de media en 3 películas. Pesa más el terror de autor, que sueles puntuar alto.",
+    "a_favor": [
+     "Josh Brolin: 3 películas, media 4,0"
+    ],
+    "en_contra": [
+     "Viste una de Cregger (Resident Evil, 3★)"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:singular:2024": {
+   "estado": "En observación",
+   "resumen": "Singular: ciencia ficción minimalista vista en Sitges, a Calvo le «ha encantado». Pero FilmAffinity solo da 4,8 con ~1.000 votos y no he hallado reseñas sólidas. En HBO Max; mírala si te apetece arriesgar.",
+   "sensacine": {
+    "linea": "Fascinante ciencia ficción de ideas con potente drama familiar",
+    "contexto": "Presentada en Sitges",
+    "tono": "entusiasta",
+    "video": "jfE3M01UScw"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 1088,
+    "letterboxd": null,
+    "critica": "FilmAffinity 4,8; Cineuropa dice que la segunda mitad se arrastra.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film548247.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Patricia López Arnaiz: viste 2 suyas (20,000 Species of Bees 4,5★, Sundays 3,5★).",
+    "a_favor": [
+     "Patricia López Arnaiz: media 4,0 en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:digger:2026": {
+   "estado": "Pasa",
+   "resumen": "Digger: sátira climática de Iñárritu con Tom Cruise. Metacritic 44-46 y Rotten Tomatoes ~52 %; Calvo la ve «pesada y reiterativa». Solo viste Birdman (3,5★). Se revisa si sube.",
+   "sensacine": {
+    "linea": "Feliniana pero pesada y reiterativa",
+    "contexto": "Nueva de Iñárritu",
+    "tono": "mixto",
+    "video": "UsdJo-vmjUo"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 44-46, Rotten Tomatoes ~52 %; The Telegraph 4/5, Hollywood Reporter: sátira pagada de sí misma.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film440322.html",
+     "https://www.rottentomatoes.com/m/digger_2026"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una sola de Iñárritu (Birdman, 3,5★); Jesse Plemons (media 4,0 en 3) y Riz Ahmed (3,75 en 2) suman algo.",
+    "a_favor": [
+     "Jesse Plemons: media 4,0 (3 películas)"
+    ],
+    "en_contra": [
+     "Iñárritu: una sola (Birdman 3,5★, -0,5 sobre Letterboxd)"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rose:2024": {
+   "estado": "Probable",
+   "resumen": "Rose: drama de época de Markus Schleinzer; Sandra Hüller ganó el Oso de Plata en Berlín 2026. Time Out le da 5 estrellas. En cines (Yelmo); es en alemán, con subtítulos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Berlinale 2026: Oso de Plata a Hüller; primera en la tabla de críticos de Screen; Time Out 5★.",
+    "fuentes": [
+     "https://www.berlinale.de/en/2026/programme/202614656.html",
+     "https://www.timeout.com/movies/rose-review-2026",
+     "https://www.screendaily.com/news/rose-starring-sandra-huller-finishes-top-of-screens-berlin-jury-grid/5214191.article"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso de festival.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mi querida senorita:2026": {
+   "estado": "En observación",
+   "resumen": "Mi querida señorita: remake español sobre identidad. Calvo la vio «lo mejor del festival de Málaga», pero El Español la tacha de pedagógica y SensaCine le da 3,5/5. En Netflix.",
+   "sensacine": {
+    "linea": "Magnífica, emocionante y valiente; debut de Elizabeth Martínez",
+    "contexto": "Festival de Málaga",
+    "tono": "entusiasta",
+    "video": "DN9QwYUj-h4"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "SensaCine 3,5/5 («Buena»); El Español: «no deja huella», demasiado didáctica.",
+    "fuentes": [
+     "https://www.sensacine.com/peliculas/pelicula-326374/sensacine/",
+     "https://www.elespanol.com/el-cultural/cine/20260309/plomizo-remake-querida-senorita-producido-javis-no-deja-huella-festival-malaga/1003744161134_0.amp.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Nagore Aranburu: Querer 4,5★ y Sundays 3,5★. Cine español: solo si es muy bueno.",
+    "a_favor": [
+     "Nagore Aranburu: media 4,0 (2)"
+    ],
+    "en_contra": [
+     "Opiniones divididas sobre su tono didáctico"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:after the hunt:2025": {
+   "estado": "En observación",
+   "resumen": "After the Hunt: Guadagnino con Julia Roberts, Venecia 2025. Calvo ve «uno de los grandes cineastas», pero FilmAffinity da 5,6 y IMDb 5,7: gusta a unos y chirría a otros. En Prime Video.",
+   "sensacine": {
+    "linea": "Muy potente, bien dirigida; debate incómodo sobre MeToo",
+    "contexto": "Venecia 2025",
+    "tono": "entusiasta",
+    "video": "4D3ihNjkhdM"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 4499,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,6, IMDb 5,7; usuarios muy divididos (guion pedante vs. dirección).",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film240564.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Guadagnino ni del reparto.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:good boy:2025": {
+   "estado": "En observación",
+   "resumen": "Good Boy: terror de casa encantada contado desde el perro, vista en Sitges. A Calvo le funciona «que te pasas» por su puesta en escena; IMDb 6,1. No he podido contrastar reseñas hoy. En Filmin.",
+   "sensacine": {
+    "linea": "Muy inteligente: puesta en escena y fuera de campo",
+    "contexto": "Sitges 2025",
+    "tono": "entusiasta",
+    "video": "BvCx6rP2Szw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin reseñas contrastadas hoy; IMDb 6,1 con ~39.000 votos.",
+    "fuentes": [
+     "https://www.sensacine.com/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the shrouds:2024": {
+   "estado": "En observación",
+   "resumen": "The Shrouds: thriller tecnosexual de Cronenberg sobre el duelo, Cannes 2024. Calvo, entusiasta («testamento»), aunque en Cannes no gustó a todos; IMDb 5,7. En Filmin. Sin reseñas contrastadas hoy.",
+   "sensacine": {
+    "linea": "Thriller tecnosexual adulto sobre el duelo; no gustó a todos en prensa",
+    "contexto": "Cannes 2024",
+    "tono": "entusiasta",
+    "video": "-Kg3hpfItrY"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin reseñas contrastadas hoy; IMDb 5,7; recepción dividida en Cannes según Calvo.",
+    "fuentes": [
+     "https://www.sensacine.com/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Cronenberg; sí te gusta el terror corporal y extremo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:havoc:2025": {
+   "estado": "En observación",
+   "resumen": "Havoc: acción ultraviolenta de Gareth Evans con Tom Hardy. Metacritic 58, Rotten Tomatoes 69 %; Calvo: «la burrada que necesitábamos». Es en Netflix y sirve si quieres violencia pura.",
+   "sensacine": {
+    "linea": "Cascada sangrienta de acción; coreografía violenta brillante",
+    "contexto": "Estreno en Netflix",
+    "tono": "entusiasta",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 58, Rotten Tomatoes 69 %; final celebrado, ritmo criticado.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/havoc_2025",
+     "https://legacy.prod.metacritic.com/movie/havoc/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Tom Hardy: Dunkirk 4★ e Inception 3★.",
+    "a_favor": [
+     "Tom Hardy: media 3,5, 0,5 bajo Letterboxd"
+    ],
+    "en_contra": [
+     "Acción pura, sin autor"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:michael:2025": {
+   "estado": "Pasa",
+   "resumen": "Michael: biopic de Michael Jackson. Metacritic 38, Rotten Tomatoes 27-40 %; Calvo la ve hagiografía edulcorada. Lo único que sube es la taquilla (público A-). No encaja con tu perfil.",
+   "sensacine": {
+    "linea": "Hagiografía edulcorada que evita lo oscuro",
+    "contexto": "Taquilla de más de mil millones",
+    "tono": "mixto",
+    "video": "0ngQONVOSgM"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 38, Rotten Tomatoes 27-40 %, CinemaScore A-.",
+    "fuentes": [
+     "https://editorial.rottentomatoes.com/article/michael-first-reviews/",
+     "https://legacy.prod.metacritic.com/movie/michael-2026/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas parecidas.",
+    "a_favor": [],
+    "en_contra": [
+     "Biopic comercial con críticas malas"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dracula a love tale:2025": {
+   "estado": "Pasa",
+   "resumen": "Dracula: A Love Tale, de Luc Besson: delirio cursi de serie B (Calvo). FilmAffinity 5,4 con unos 5.000 votos. Sin interés de autor; está en Prime Video por si te apetece un capricho.",
+   "sensacine": {
+    "linea": "Delirio visual cursi, se disfruta como serie B sin pretensiones",
+    "contexto": "Sitges",
+    "tono": "mixto",
+    "video": "4qHZ4EBpYoU"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 5000,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,4; usuarios divididos entre ridícula y divertida.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/703551.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Besson.",
+    "a_favor": [],
+    "en_contra": [
+     "Nota baja, serie B"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sisu 2:2025": {
+   "estado": "Probable",
+   "resumen": "Sisu 2: acción salvaje y humor físico, Calvo: «mucho más disfrutable en el cine». Rotten Tomatoes 93 %, FilmAffinity 6,2. Entretenimiento brutal, no cine de autor. Ya en digital.",
+   "sensacine": {
+    "linea": "Multiplica por cien la fórmula: acción salvaje, muertes creativas",
+    "contexto": "Sitges",
+    "tono": "entusiasta",
+    "video": "npCuPeN2HQo"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 3700,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 93 % (100 reseñas); FilmAffinity 6,2.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film643305.html",
+     "https://rottentomatoes.com/m/sisu_road_to_revenge"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas parecidas; decide el consenso y tu gusto por lo violento.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:eojjeolsuga eobsda:2025": {
+   "estado": "Imprescindible",
+   "resumen": "No Other Choice (Park Chan-wook): comedia negra de un parado que elimina a su competencia. Venecia: ovación de 9 minutos, Time Out 5★, The Guardian 4★. Oldboy te dio 5★. En coreano, con subtítulos; ya en digital.",
+   "sensacine": {
+    "linea": "El estilismo de Park Chan-wook en su grado máximo",
+    "contexto": "Venecia 2025",
+    "tono": "entusiasta",
+    "video": "P-YnAvqqxqs"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Venecia: ovación de 9 min; Time Out 5★, Guardian 4★, Espinof: tan buena como Parásitos.",
+    "fuentes": [
+     "https://www.espinof.com/criticas/no-hay-otra-opcion-no-nueva-parasitos-igual-buena-park-chan-wook-demuestra-su-genialidad-yendo-alla-simple-anticapitalismo",
+     "https://www.timeout.com/movies/no-other-choice-review-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "De Park viste una sola (Oldboy, 5★), pero tu perfil sube con el cine coreano y con Bong Joon Ho.",
+    "a_favor": [
+     "Park Chan-wook: Oldboy 5★ (una sola)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la grazia:2024": {
+   "estado": "Probable",
+   "resumen": "La Grazia: Sorrentino con Toni Servillo como presidente italiano, inauguró Venecia. Rotten Tomatoes 88 %, aunque alguno la ve poco profunda. Ritmo pausado, sin plataforma tuya; digital.",
+   "sensacine": {
+    "linea": "Película crepuscular sobre perdón y muerte, con toques satíricos",
+    "contexto": "Inauguró Venecia",
+    "tono": "entusiasta",
+    "video": "J8FOCTNjSaE"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 88 % (80 reseñas); Little White Lies: «banalidades».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/la%5Fgrazia",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/la-grazia-less-more-paolo-sorrentinos-quietly-powerful-political-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Sorrentino.",
+    "a_favor": [],
+    "en_contra": [
+     "Drama político pausado"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:romeria:2025": {
+   "estado": "En observación",
+   "resumen": "Romería: Carla Simón en competición en Cannes 2025, intimista. Calvo la ve «profundamente conmovedora»; FilmAffinity 6,6, y la crítica la llama bella pero irregular. Cine español: solo si es muy bueno; aquí no está claro.",
+   "sensacine": {
+    "linea": "Obra conmovedora y madura, intimidad bellísima",
+    "contexto": "Cannes 2025",
+    "tono": "entusiasta",
+    "video": "Zf17FeZ7HR4"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 10600,
+    "letterboxd": null,
+    "critica": "Cannes: 11 min de ovación; THR «reluciente pero errática», Il Sole la llama irregular.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film162277.html",
+     "https://cineuropa.org/en/newsdetail/477806"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Carla Simón.",
+    "a_favor": [],
+    "en_contra": [
+     "Cine español intimista, consenso moderado"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:eddington:2025": {
+   "estado": "Probable",
+   "resumen": "Eddington: western pandémico de Ari Aster, con opiniones divididas. Calvo salió «decepcionado» (pesada, poca gracia) y Rotten Tomatoes la deja irregular. Pero Aster es tuyo: Midsommar 5★, Hereditary 4★.",
+   "sensacine": {
+    "linea": "Pesada y con poca gracia, personajes desaprovechados; decepcionado",
+    "contexto": "Tras verla",
+    "tono": "negativo",
+    "video": "WfH0B8ohZuk"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: consenso de «desvío tonal»; Metacritic sin cifra hallada.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/eddington",
+     "https://lwlies.com/reviews/eddington"
+    ]
+   },
+   "encaje": {
+    "texto": "Dos de Aster: Midsommar 5★ y Hereditary 4★ (media 4,5, +0,68 sobre Letterboxd); Phoenix (3 películas) y Emma Stone (3, media 4,0).",
+    "a_favor": [
+     "Ari Aster: media 4,5 en 2 películas",
+     "Joaquin Phoenix: media 3,83"
+    ],
+    "en_contra": [
+     "Calvo y el consenso la ven irregular"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mission impossible the final reckoning:2025": {
+   "estado": "Pasa",
+   "resumen": "Misión: Imposible - Sentencia final: Calvo la disfrutó pero critica su exceso de nostalgia. FilmAffinity 6,5. Blockbuster sin interés de autor.",
+   "sensacine": {
+    "linea": "Disfrutada por amor a la saga; más drama político que acción",
+    "contexto": "Cannes 2025",
+    "tono": "mixto",
+    "video": "8jtWmAIZPHw"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 12000,
+    "letterboxd": null,
+    "critica": "FilmAffinity 6,5 con ~12.000 votos; críticas por metraje y recapitulación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film923082.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de la saga.",
+    "a_favor": [],
+    "en_contra": [
+     "Blockbuster comercial"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dangerous animals:2025": {
+   "estado": "Pasa",
+   "resumen": "Dangerous Animals: psicópata que alimenta tiburones, serie B de Sean Byrne. Calvo la ve divertida; FilmAffinity 5,7 y Variety la ve tensa. Terror ligero, sin más.",
+   "sensacine": {
+    "linea": "Terror de serie B potente, de las más divertidas del año",
+    "contexto": "Quincena de Cannes 2025",
+    "tono": "entusiasta",
+    "video": "q0fXHbQbJqM"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,7; reseñas dispares.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film354662.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Byrne.",
+    "a_favor": [],
+    "en_contra": [
+     "Nota media baja"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the smashing machine:2025": {
+   "estado": "Probable",
+   "resumen": "The Smashing Machine: biopic de Benny Safdie con Dwayne Johnson. Calvo: «muy potente»; Deadline alaba a Johnson. FilmAffinity 5,8. Viste Uncut Gems (4,5★). En HBO Max.",
+   "sensacine": {
+    "linea": "Muy buena y potente; intimidad y empatía",
+    "contexto": "Venecia 2025",
+    "tono": "positivo",
+    "video": "QmhNLkFOWGk"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 3675,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,8; Deadline y Variety elogian a Johnson.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film500253.html",
+     "https://au.variety.com/2025/film/reviews/the-smashing-machine-review-dwayne-johnson-benny-safdie-27096/"
+    ]
+   },
+   "encaje": {
+    "texto": "Una sola de Benny Safdie (Uncut Gems, 4,5★); tu perfil sube con los Safdie.",
+    "a_favor": [
+     "Safdie: Uncut Gems 4,5★ (una sola)"
+    ],
+    "en_contra": [
+     "FilmAffinity media"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the surfer:2024": {
+   "estado": "En observación",
+   "resumen": "The Surfer: Nicolas Cage enloquece en una playa, Cannes 2024. Metacritic 67, pero FilmAffinity 5,2. Calvo: «100 % Nicolas Cage». En Prime Video.",
+   "sensacine": {
+    "linea": "Película 100 % género Nicolas Cage, locura surrealista",
+    "contexto": "Cannes 2024",
+    "tono": "positivo",
+    "video": "AQgnLN3lE0I"
+   },
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 67 (29 reseñas); FilmAffinity 5,2.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/the-surfer/critic-reviews",
+     "https://www.filmaffinity.com/us/film179841.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Finnegan.",
+    "a_favor": [],
+    "en_contra": [
+     "FilmAffinity baja"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:presence:2024": {
+   "estado": "En observación",
+   "resumen": "Presence: Soderbergh cuenta una casa encantada desde el fantasma, en planos subjetivos. Calvo: «filigrana del terror». FilmAffinity 5,5 (se vendió como terror y no lo es). En Prime Video.",
+   "sensacine": {
+    "linea": "Historia de fantasmas original, planos subjetivos absorbentes",
+    "contexto": "Sitges 2024",
+    "tono": "positivo",
+    "video": "T_FB8BE8nbk"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 6200,
+    "letterboxd": null,
+    "critica": "FilmAffinity 5,5; usuarios divididos por el ritmo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film376898.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Soderbergh.",
+    "a_favor": [],
+    "en_contra": [
+     "FilmAffinity media"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wuthering heights:2026": {
+   "estado": "Pasa",
+   "resumen": "Wuthering Heights (Emerald Fennell): melodrama romántico; Metacritic 60 y Rotten Tomatoes ~65-71 %. Calvo: «vacía y floja». Romance: baja en tu perfil.",
+   "sensacine": {
+    "linea": "Vacía y floja, melodrama estético para TikTok",
+    "contexto": "Berlín",
+    "tono": "negativo",
+    "video": "G6FKghntpBE"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 60, Rotten Tomatoes ~65-71 %; «sexy pero incoherente».",
+    "fuentes": [
+     "https://m.washingtontimes.com/news/2026/feb/13/wuthering-heights-reviews-critics-divided-emerald-fennells-gothic/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Fennell; el romance te baja.",
+    "a_favor": [],
+    "en_contra": [
+     "Romance, consenso dividido"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:send help:2026": {
+   "estado": "En observación",
+   "resumen": "Send Help: comedia gore de Sam Raimi con Rachel McAdams. Calvo: «tremendamente divertida». IMDb 6,7. No he contrastado reseñas hoy. En digital.",
+   "sensacine": {
+    "linea": "Tremendamente divertida; regreso de Raimi a la comedia gore",
+    "contexto": "Pase de prensa",
+    "tono": "entusiasta",
+    "video": "XsAqMtj_f0g"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin reseñas contrastadas hoy; IMDb 6,7 con ~166.000 votos.",
+    "fuentes": [
+     "https://www.sensacine.com/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Raimi.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:is this thing on:2026": {
+   "estado": "Pasa",
+   "resumen": "Is This Thing On?: drama de ruptura de Bradley Cooper. Calvo alaba su forma, pero IMDb 6,7 y poco consenso. Drama menor; en digital.",
+   "sensacine": {
+    "linea": "Ambición formal con primeros planos extremos",
+    "contexto": "Estreno discreto",
+    "tono": "entusiasta",
+    "video": "ipe-JZly10U"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin consenso hallado; IMDb 6,7.",
+    "fuentes": [
+     "https://www.sensacine.com/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas parecidas.",
+    "a_favor": [],
+    "en_contra": [
+     "Drama menor"
+    ]
+   },
+   "fecha": "2026-12-05",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-05 16:34",
+ "actualizado": "2026-12-05 16:38",
  "cuenta": {
-  "Imprescindible": 6,
-  "Probable": 13,
-  "En observación": 20,
-  "Pasa": 10
+  "Imprescindible": 9,
+  "Probable": 18,
+  "En observación": 30,
+  "Pasa": 17
  }
 }
