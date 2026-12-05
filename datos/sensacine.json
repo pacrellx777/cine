@@ -79668,6 +79668,558 @@
      "cita": "quería que la serie madure en ese sentido también"
     }
    ]
+  },
+  "Xk-mD0v-oog": {
+   "id": "Xk-mD0v-oog",
+   "titulo": "BOHEMIAN RHAPSODY | ¿Acertarán Rami Malek y Gwilym Lee las canciones de Queen?",
+   "fecha": null,
+   "corto": false,
+   "duracion": 502,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Rami Malek y Gwilym Lee",
+   "resumen": "Rami Malek y Gwilym Lee juegan a adivinar canciones de Queen en una prueba musical.",
+   "peliculas": [
+    {
+     "titulo_es": "Bohemian Rhapsody",
+     "titulo_original": "Bohemian Rhapsody",
+     "anio": 2018,
+     "director": "Bryan Singer",
+     "papel": "principal",
+     "opinion": "Se destaca indirectamente la importancia de las canciones de la banda en la película.",
+     "tono": "positivo",
+     "contexto": "promoción de la película Bohemian Rhapsody",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "ZLXD5dmVosc": {
+   "id": "ZLXD5dmVosc",
+   "titulo": "HOW TO DUBB A MOVIE? Ernesto Alterio teaches us how with 'The Grinch'",
+   "fecha": null,
+   "corto": false,
+   "duracion": 181,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Nadie (solo se ve a Ernesto Alterio doblando)",
+   "resumen": "Ernesto Alterio muestra cómo es el proceso de doblaje de una película interpretando escenas de El Grinch.",
+   "peliculas": [
+    {
+     "titulo_es": "El Grinch",
+     "titulo_original": "The Grinch",
+     "anio": 2018,
+     "director": "Scott Mosier, Yarrow Cheney",
+     "papel": "principal",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "vídeo promocional de doblaje",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "ZqkU6tqybJQ": {
+   "id": "ZqkU6tqybJQ",
+   "titulo": "BOHEMIAN RHAPSODY | Las canciones preferidas del reparto",
+   "fecha": null,
+   "corto": false,
+   "duracion": 250,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Reparto de Bohemian Rhapsody (Rami Malek, Gwilym Lee y otros)",
+   "resumen": "Los actores de Bohemian Rhapsody hablan sobre sus canciones favoritas de Queen.",
+   "peliculas": [
+    {
+     "titulo_es": "Bohemian Rhapsody",
+     "titulo_original": "Bohemian Rhapsody",
+     "anio": 2018,
+     "director": "Bryan Singer",
+     "papel": "principal",
+     "opinion": "El proceso de preparar la película y aprender los temas les ha dado una apreciación aún mayor y más profunda de la música de Queen.",
+     "tono": "entusiasta",
+     "contexto": "entrevista promocional",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "alIn8UzRY-M": {
+   "id": "alIn8UzRY-M",
+   "titulo": "Entrevista 'Mentes poderosas' ('The Darkest Minds') #MentesPoderosas #TheDarkestMinds",
+   "fecha": null,
+   "corto": false,
+   "duracion": 190,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Entrevistado/a no especificado (productor/a o director/a)",
+   "resumen": "Entrevista sobre los personajes y la perspectiva realista de la película Mentes poderosas.",
+   "peliculas": [
+    {
+     "titulo_es": "Mentes poderosas",
+     "titulo_original": "The Darkest Minds",
+     "anio": 2018,
+     "director": "Jennifer Yuh Nelson",
+     "papel": "principal",
+     "opinion": "Busca presentar personajes jóvenes realistas y con los que la audiencia pueda conectar genuinamente.",
+     "tono": "positivo",
+     "contexto": "entrevista de promoción",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "alslnDhVKdA": {
+   "id": "alslnDhVKdA",
+   "titulo": "NARCOS MEXICO | Interview with Diego Luna and Michael Peña",
+   "fecha": null,
+   "corto": false,
+   "duracion": 584,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Diego Luna y Michael Peña",
+   "resumen": "Diego Luna y Michael Peña hablan sobre la complejidad histórica y cinematográfica de la serie Narcos: Mexico.",
+   "peliculas": [
+    {
+     "titulo_es": "Narcos: México",
+     "titulo_original": "Narcos: Mexico",
+     "anio": 2018,
+     "director": "Eric Newman (Creador)",
+     "papel": "principal",
+     "opinion": "Consideran que la serie aporta un enfoque muy cinematográfico y necesario para entender los orígenes de la violencia actual y el narcotráfico en México.",
+     "tono": "entusiasta",
+     "contexto": "entrevista promocional de la serie",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "b02qVWizX2Y": {
+   "id": "b02qVWizX2Y",
+   "titulo": "Entrevista Jason Statham 'Megalodón' ('The Meg')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 254,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Jason Statham y otros",
+   "resumen": "Jason Statham y el equipo hablan sobre el rodaje de la película de monstruos Megalodón.",
+   "peliculas": [
+    {
+     "titulo_es": "Megalodón",
+     "titulo_original": "The Meg",
+     "anio": 2018,
+     "director": "Jon Turteltaub",
+     "papel": "principal",
+     "opinion": "Es la clásica película de palomitas para apagar el cerebro, divertirse y disfrutar de un divertido cine de monstruos.",
+     "tono": "positivo",
+     "contexto": "entrevista de promoción",
+     "estreno_espana": null,
+     "cita": "It's the original popcorn movie that's what it is it's going out fun switch your brain off a little bit"
+    }
+   ]
+  },
+  "b9qlaIq-P4Q": {
+   "id": "b9qlaIq-P4Q",
+   "titulo": "Clint Eastwood Interview ('The 15:17 to Paris') - SensaCine",
+   "fecha": null,
+   "corto": false,
+   "duracion": 267,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Clint Eastwood",
+   "resumen": "Clint Eastwood explica su decisión de contar con los héroes reales para protagonizar su película.",
+   "peliculas": [
+    {
+     "titulo_es": "15:17 Tren a París",
+     "titulo_original": "The 15:17 to Paris",
+     "anio": 2018,
+     "director": "Clint Eastwood",
+     "papel": "principal",
+     "opinion": "Tras conocer a los protagonistas reales, decidió que debían interpretarse a sí mismos para aportar autenticidad a la historia.",
+     "tono": "positivo",
+     "contexto": "entrevista de promoción",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "bNvC0bRdYKk": {
+   "id": "bNvC0bRdYKk",
+   "titulo": "BOHEMIAN RHAPSODY | Entrevista Rami Malek, Gwilym Lee...",
+   "fecha": null,
+   "corto": false,
+   "duracion": 434,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Rami Malek y Gwilym Lee",
+   "resumen": "Rami Malek y Gwilym Lee comentan su experiencia interpretando a los miembros de Queen y el apoyo recibido.",
+   "peliculas": [
+    {
+     "titulo_es": "Bohemian Rhapsody",
+     "titulo_original": "Bohemian Rhapsody",
+     "anio": 2018,
+     "director": "Bryan Singer",
+     "papel": "principal",
+     "opinion": "El rodaje y la conexión con la música de Queen supuso una experiencia transformadora e inolvidable para todos.",
+     "tono": "entusiasta",
+     "contexto": "entrevista sobre la película",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "gZW9cGtNibo": {
+   "id": "gZW9cGtNibo",
+   "titulo": "TOP 5 BEST NEW SERIES OF 2018",
+   "fecha": null,
+   "corto": false,
+   "duracion": 524,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo repasa su top 5 de mejores series nuevas estrenadas en 2018.",
+   "peliculas": [],
+   "contexto": "vídeo de recomendación de series"
+  },
+  "gezJdKvvcTc": {
+   "id": "gezJdKvvcTc",
+   "titulo": "25 Years of 'Reservoir Dogs': 7 Clues to Tarantino's Future - SensaCine",
+   "fecha": null,
+   "corto": false,
+   "duracion": 670,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Análisis de las claves del cine de Quentin Tarantino a través de su ópera prima Reservoir Dogs.",
+   "peliculas": [
+    {
+     "titulo_es": "Reservoir Dogs",
+     "titulo_original": "Reservoir Dogs",
+     "anio": 1992,
+     "director": "Quentin Tarantino",
+     "papel": "principal",
+     "opinion": "Una ópera prima rompedora que estableció las bases del estilo inconfundible de Tarantino, desde la música hasta los diálogos y la violencia estizada.",
+     "tono": "entusiasta",
+     "contexto": "aniversario de 25 años de la película",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Pulp Fiction",
+     "titulo_original": "Pulp Fiction",
+     "anio": 1994,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "positivo",
+     "contexto": "repaso a la filmografía de Tarantino",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Jackie Brown",
+     "titulo_original": "Jackie Brown",
+     "anio": 1997,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "positivo",
+     "contexto": "repaso a la filmografía de Tarantino",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Malditos bastardos",
+     "titulo_original": "Inglourious Basterds",
+     "anio": 2009,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "positivo",
+     "contexto": "repaso a la filmografía de Tarantino",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Django desencadenado",
+     "titulo_original": "Django Unchained",
+     "anio": 2012,
+     "director": "Quentin Tarantino",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "positivo",
+     "contexto": "repaso a la filmografía de Tarantino",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "grEtep7A5Zo": {
+   "id": "grEtep7A5Zo",
+   "titulo": "TOP 5 BEST NEW SERIES OF 2018 VOL. 2",
+   "fecha": null,
+   "corto": false,
+   "duracion": 912,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo presenta la segunda parte de sus series nuevas favoritas de 2018.",
+   "peliculas": [],
+   "contexto": "vídeo de recomendación de series"
+  },
+  "iE-dUxnz8fc": {
+   "id": "iE-dUxnz8fc",
+   "titulo": "Interview with Lily Collins ('To the Bone')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 465,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Lily Collins",
+   "resumen": "Lily Collins habla sobre el reto de protagonizar la película Hasta los huesos y tratar los trastornos alimenticios.",
+   "peliculas": [
+    {
+     "titulo_es": "Hasta los huesos",
+     "titulo_original": "To the Bone",
+     "anio": 2017,
+     "director": "Marti Noxon",
+     "papel": "principal",
+     "opinion": "Considera muy valiente y necesario que Netflix aborde un tema tabú como los trastornos alimenticios para fomentar la conversación y ayudar a que la gente se sienta menos sola.",
+     "tono": "entusiasta",
+     "contexto": "entrevista promocional en festival/Netflix",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "ioJLlkdj2sA": {
+   "id": "ioJLlkdj2sA",
+   "titulo": "Entrevista a Alba August y Lucas Lyngaard Tonnesen ('The Rain')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 352,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Alba August y Lucas Lyngaard Tønnesen",
+   "resumen": "Alba August y Lucas Lyngaard Tønnesen hablan sobre la serie postapocalíptica The Rain.",
+   "peliculas": [
+    {
+     "titulo_es": "The Rain",
+     "titulo_original": "The Rain",
+     "anio": 2018,
+     "director": "Jannik Tai Mosholt, Esben Toft Jacobsen, Christian Potalivo",
+     "papel": "principal",
+     "opinion": "Destacan cómo la serie combina un mundo apocalíptico con dilemas muy humanos sobre la identidad y la supervivencia adolescente.",
+     "tono": "positivo",
+     "contexto": "entrevista de promoción",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "ip5dVnIvOkA": {
+   "id": "ip5dVnIvOkA",
+   "titulo": "Entrevista a Dylan Minette y Katherine Langford ('Por trece razones')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 279,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Dylan Minnette y Katherine Langford",
+   "resumen": "Dylan Minnette y Katherine Langford hablan sobre la segunda temporada de Por trece razones.",
+   "peliculas": [
+    {
+     "titulo_es": "Por trece razones",
+     "titulo_original": "13 Reasons Why",
+     "anio": 2017,
+     "director": "Brian Yorkey (Creador)",
+     "papel": "principal",
+     "opinion": "La serie genera un debate muy sano y necesario sobre temas delicados y complejos que afectan a los jóvenes.",
+     "tono": "positivo",
+     "contexto": "entrevista promocional",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "jsEOeBLZVrs": {
+   "id": "jsEOeBLZVrs",
+   "titulo": "How much do Berto Romero and Eva Ugarte know about children? - SensaCine",
+   "fecha": null,
+   "corto": false,
+   "duracion": 236,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Berto Romero y Eva Ugarte",
+   "resumen": "Berto Romero y Eva Ugarte intentan adivinar la utilidad de extraños objetos de crianza infantil en clave de humor.",
+   "peliculas": [],
+   "contexto": "entrevista en tono humorístico"
+  },
+  "jzMBcphC6lQ": {
+   "id": "jzMBcphC6lQ",
+   "titulo": "'Bohemian Rhapsody' y otras canciones de Queen en el cine",
+   "fecha": null,
+   "corto": false,
+   "duracion": 326,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Varias voces (doblaje)",
+   "resumen": "Fragmento musical y de doblaje sobre Bohemian Rhapsody y canciones de Queen.",
+   "peliculas": [
+    {
+     "titulo_es": "Bohemian Rhapsody",
+     "titulo_original": "Bohemian Rhapsody",
+     "anio": 2018,
+     "director": "Bryan Singer",
+     "papel": "principal",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": null,
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "lvReHrooVBo": {
+   "id": "lvReHrooVBo",
+   "titulo": "LIVE with PEDRO PASCAL ('Kingsman: The Golden Circle')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 1127,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Pedro Pascal",
+   "resumen": "Pedro Pascal realiza una entrevista en directo hablando de su papel en Kingsman: El círculo de oro y su carrera.",
+   "peliculas": [
+    {
+     "titulo_es": "Kingsman: El círculo de oro",
+     "titulo_original": "Kingsman: The Golden Circle",
+     "anio": 2017,
+     "director": "Matthew Vaughn",
+     "papel": "principal",
+     "opinion": "Disfrutó enormemente interpretando a un personaje tan divertido como Whisky en una gran superproducción de acción.",
+     "tono": "entusiasta",
+     "contexto": "directo/entrevista con fans",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
+  },
+  "mCf5_v89P3M": {
+   "id": "mCf5_v89P3M",
+   "titulo": "Entrevista 'Call me by your name' - SensaCine",
+   "fecha": null,
+   "corto": false,
+   "duracion": 295,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1331,
+   "fuente": "subtitulos",
+   "habla": "Timothée Chalamet y Armie Hammer",
+   "resumen": "Timothée Chalamet y Armie Hammer hablan sobre la historia de amor y la sensibilidad de Call Me by Your Name.",
+   "peliculas": [
+    {
+     "titulo_es": "Call Me by Your Name",
+     "titulo_original": "Call Me by Your Name",
+     "anio": 2017,
+     "director": "Luca Guadagnino",
+     "papel": "principal",
+     "opinion": "Es una hermosa celebración del amor y la compasión, centrada en la vulnerabilidad y la conexión honesta entre los personajes sin recurrir a melodramas trágicos innecesarios.",
+     "tono": "entusiasta",
+     "contexto": "entrevista promocional",
+     "estreno_espana": null,
+     "cita": "a beautiful story that seemed like a celebration of love"
+    }
+   ]
+  },
+  "rgrD1IfPYEE": {
+   "id": "rgrD1IfPYEE",
+   "titulo": "Interview with David Broncano ('The Resistance')",
+   "fecha": null,
+   "corto": false,
+   "duracion": 722,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1787,
+   "fuente": "subtitulos",
+   "habla": "Entrevistador de SensaCine (no especificado)",
+   "resumen": "Entrevista a David Broncano sobre su participación en el doblaje de la película Quién está matando a los muñecos.",
+   "peliculas": [
+    {
+     "titulo_es": "Quién está matando a los muñecos",
+     "titulo_original": "The Happytime Murders",
+     "anio": 2018,
+     "director": "Brian Henson",
+     "papel": "principal",
+     "opinion": "Se presenta como una comedia gamberra con marionetas y humanos que incluye diversas adicciones y situaciones disparatadas.",
+     "tono": "positivo",
+     "contexto": "Promoción de la película en España",
+     "estreno_espana": "24 de agosto",
+     "cita": "quién está matando a los muñecos que se estrena el viernes 24 de agosto"
+    }
+   ]
+  },
+  "uOUIhxrHMDA": {
+   "id": "uOUIhxrHMDA",
+   "titulo": "5 TAG songs featuring the cast of 'Baby Driver'",
+   "fecha": null,
+   "corto": false,
+   "duracion": 300,
+   "analizado": "2026-12-05",
+   "modelo": "gemini-3.5-flash-lite",
+   "tokens": 1787,
+   "fuente": "subtitulos",
+   "habla": "Entrevistador de SensaCine (no especificado)",
+   "resumen": "Creación de una lista de canciones temática con el reparto de Baby Driver para situaciones cotidianas asociadas a la película.",
+   "peliculas": [
+    {
+     "titulo_es": "Baby Driver",
+     "titulo_original": "Baby Driver",
+     "anio": 2017,
+     "director": "Edgar Wright",
+     "papel": "principal",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Entrevista promocional con el reparto",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
   }
  }
 }
