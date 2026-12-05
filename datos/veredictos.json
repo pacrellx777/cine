@@ -2878,12 +2878,90 @@
    "fecha": "2026-12-05",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:black bag:2025": {
+   "titulo": "Black Bag",
+   "estado": "Probable",
+   "resumen": "Guarda Black Bag para una noche de Movistar Plus+ con ganas de intriga. En 93 minutos, Fassbender intenta descubrir quién ha filtrado un secreto y su propia mujer, Blanchett, está entre los sospechosos.\nLa crítica le da 85/100 en Metacritic, pero el público de FilmAffinity se queda en 5,8/10.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 6192,
+    "letterboxd": 3.4,
+    "critica": "Black Bag alcanza 85/100 en Metacritic con 53 críticas. Para Elsa Fernández-Santos, de El País, lo mejor son las dos cenas, sobre todo la primera, donde Soderbergh presenta a los sospechosos a través de lo que se dicen en la mesa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/countcat.php?id=2025films",
+     "https://www.metacritic.com/movie/black-bag/",
+     "https://elpais.com/cultura/2025-04-16/confidencial-black-bag-soderbergh-propone-un-entretenido-juego-de-mesa-de-sexo-mentiras-y-agentes-secretos.html",
+     "https://letterboxd.com/film/black-bag-2025/",
+     "https://moviesranking.com/film/tt30988739-black-bag-2025",
+     "https://www.movistarplus.es/cine/confidencial-black-bag/ficha?id=4042240&tipo=E"
+    ]
+   },
+   "encaje": {
+    "texto": "Entre tus 159 notas no hay una referencia comparable a Black Bag.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sirat:2025": {
+   "titulo": "Sirāt",
+   "estado": "Imprescindible",
+   "resumen": "Pon Sirāt primero en Movistar Plus+, con buenos altavoces o auriculares. Laxe abre con casi quince minutos sin apenas diálogo: los graves de una rave marroquí te meten en el viaje de un padre que busca a su hija.\nCalvo salió entusiasmado de Cannes, donde Sirāt compartió el Premio del Jurado.",
+   "sensacine": [
+    {
+     "video": "Zf17FeZ7HR4",
+     "tono": "entusiasta",
+     "opinion": "En la competición de Cannes, Calvo destaca cómo las raves del desierto llevan la aventura hacia lo fantástico: «No solo te entra por los ojos, te entra por los oídos»."
+    },
+    {
+     "video": "q0fXHbQbJqM",
+     "tono": "entusiasta",
+     "opinion": "Al cubrir la competición de Cannes, Calvo destaca el peso emocional de la búsqueda del padre en el sur de Marruecos."
+    },
+    {
+     "video": "vYcOOS8mZbA",
+     "tono": "entusiasta",
+     "opinion": "En la entrevista posterior a Cannes, Calvo celebra que Laxe se arriesgue tanto con el sonido y las imágenes como con los giros del relato."
+    },
+    {
+     "video": "Ltvq3a4vQZ4",
+     "tono": "mixto",
+     "opinion": "En la conversación con Javier Gutiérrez aparece un matiz meses después del visionado: «Yo sigo luchando con ella»."
+    }
+   ],
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 27773,
+    "letterboxd": 3.6,
+    "critica": "Sirāt suma 84/100 en Metacritic con 35 críticas. Brian Tallerico destaca cómo el techno de Kangding Ray y la fotografía de Mauro Herce sostienen la apertura con apenas unas palabras.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://www.metacritic.com/movie/sirat/",
+     "https://letterboxd.com/rogerebert/film/sirat-2025/",
+     "https://www.festival-cannes.com/en/f/sirat/",
+     "https://letterboxd.com/film/sirat-2025/",
+     "https://iff.day/es/film/sirat-2025",
+     "https://www.movistarplus.es/cine/sirat"
+    ]
+   },
+   "encaje": {
+    "texto": "Entre tus 159 notas no hay una referencia comparable a Sirāt. La prioridad viene del Premio del Jurado en Cannes y del entusiasmo de Calvo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-05 16:43",
+ "actualizado": "2026-12-06 00:29",
  "cuenta": {
-  "Imprescindible": 13,
-  "Probable": 31,
+  "Imprescindible": 14,
+  "Probable": 32,
   "En observación": 32,
   "Pasa": 23
  }
