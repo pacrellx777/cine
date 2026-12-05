@@ -102,7 +102,7 @@ function sesionDeHoy() {
 /* ---------- Piezas ---------- */
 function imagenPoster(p, cls = "") {
   return p.poster ? `<img class="${cls}" src="${esc(p.poster)}" alt="" loading="lazy" decoding="async">`
-    : `<div class="sin-poster">${esc(p.titulo_es)}</div>`;
+    : `<div class="sin-poster">${esc(p.titulo)}</div>`;
 }
 const chipEstado = p => `<span class="estado ${claseEstado(estadoDe(p))}">${esc(estadoDe(p) || "Sin veredicto aún")}</span>`;
 const chipFA = p => p.v?.consenso?.filmaffinity ? `<span class="nota-fa">FA ${num(p.v.consenso.filmaffinity)}</span>` : "";
@@ -113,18 +113,18 @@ function pase(p, i, n) {
   const d = donde(p);
   const fondo = p.fondo || p.poster;
   const porque = p.v?.resumen || p.sc?.opinion || p.sinopsis || "";
-  return `<button class="pase" data-k="${esc(p.k)}" aria-label="${esc(p.titulo_es)}">
+  return `<button class="pase" data-k="${esc(p.k)}" aria-label="${esc(p.titulo)}">
     ${fondo ? `<img class="luz" src="${esc(fondo)}" alt="" decoding="async">` : `<div class="luz sin-poster"></div>`}
     <span class="orden">${i + 1} de ${n}</span>
     <div class="cuerpo">
-      <h2>${esc(p.titulo_es)}</h2>
+      <h2>${esc(p.titulo)}</h2>
       <p class="meta">${[dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p>
       <p class="porque">${esc(porque)}</p>
       <div class="pie"><span class="chip ${d.clase}">${esc(d.txt)}</span>${chipEstado(p)}${chipFA(p)}</div>
     </div></button>`;
 }
 const cartel = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}</div>
-  <div class="t">${esc(p.titulo_es)}</div>${chipEstado(p)}</button>`;
+  <div class="t">${esc(p.titulo)}</div>${chipEstado(p)}</button>`;
 function fila(titulo, sub, lista) {
   if (!lista.length) return "";
   return `<section class="bloque"><h3>${esc(titulo)}</h3>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}
@@ -133,7 +133,7 @@ function fila(titulo, sub, lista) {
 function falta(d) { const n = dias(d); return n === 0 ? "hoy" : n === 1 ? "mañana" : n < 0 ? `hace ${-n} días` : `en ${n} días`; }
 function filaEstreno(p, d, extra = "") {
   return `<button class="estreno" data-k="${esc(p.k)}"><div class="mini">${imagenPoster(p)}</div>
-    <div><div class="t">${esc(p.titulo_es)}</div><div class="m">${chipEstado(p)}${extra ? " · " + esc(extra) : ""}</div></div>
+    <div><div class="t">${esc(p.titulo)}</div><div class="m">${chipEstado(p)}${extra ? " · " + esc(extra) : ""}</div></div>
     <span class="falta">${d ? esc(falta(d)) : chipFA(p)}</span></button>`;
 }
 
@@ -176,10 +176,10 @@ function novedades() {
   (DATOS.seg?.cambios || []).filter(c => fecha(c.fecha) > ULTIMA).slice(-6).forEach(c => {
     const p = PELIS.find(x => x.k === c.pelicula); if (!p) return;
     const que = { cines: "ya está en cines", mis_plataformas: "ya está en " + c.nuevo[0], digital: "ya salió en digital" }[c.campo];
-    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo_es)}</b> ${esc(que)}</button></li>`);
+    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo)}</b> ${esc(que)}</button></li>`);
   });
   PELIS.filter(p => p.v && fecha(p.v.fecha) > ULTIMA && p.v.estado_antes && p.v.estado_antes !== p.v.estado).slice(0, 6).forEach(p =>
-    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo_es)}</b> pasa de ${esc(p.v.estado_antes)} a ${esc(p.v.estado)}</button></li>`));
+    items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo)}</b> pasa de ${esc(p.v.estado_antes)} a ${esc(p.v.estado)}</button></li>`));
   return items.length ? `<div class="novedades"><h3>Desde tu última visita</h3><ul>${items.join("")}</ul></div>` : "";
 }
 
@@ -250,7 +250,7 @@ function abrirFicha(k) {
     <div class="portada">${p.fondo || p.poster ? `<img src="${esc(p.fondo || p.poster)}" alt="">` : ""}
       <button class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
     <div class="cab"><div class="poster">${imagenPoster(p)}</div>
-      <div><h2>${esc(p.titulo_es)}</h2><p class="orig">${[p.titulo !== p.titulo_es ? p.titulo : "", dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p></div></div>
+      <div><h2>${esc(p.titulo)}</h2>${p.titulo_es && norm(p.titulo_es) !== norm(p.titulo) ? `<p class="es">En España: ${esc(p.titulo_es)}</p>` : ""}<p class="orig">${[dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p></div></div>
     <div class="veredicto">${chipEstado(p)}
       <p>${esc(v.resumen || "Todavía sin veredicto: la rutina de cada mañana lo escribirá pronto.")}</p>
       ${v.estado_antes && v.estado_antes !== v.estado ? `<p class="antes">Antes: ${esc(v.estado_antes)}</p>` : ""}
