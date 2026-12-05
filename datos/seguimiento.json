@@ -46,6 +46,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-10-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.10b9d272-8735-5331-b269-732ed22b0486"
    }
   },
   "lb:a-thousand-words": {
@@ -142,6 +145,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-09-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d9af936e-1390-4818-b8ab-db65302cfb00"
    }
   },
   "lb:hitch-2005": {
@@ -319,6 +325,9 @@
    "fechas_es": {
     "preestreno": "2025-09-19",
     "cines": "2026-01-09"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4087970&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:lawrence-of-arabia": {
@@ -371,6 +380,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1963-10-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=26349&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:akira": {
@@ -424,7 +436,10 @@
    "imdb_nota": 8,
    "imdb_votos": 234636,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=70&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "lb:yi-yi": {
    "titulo": "Yi Yi",
@@ -621,6 +636,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1966-04-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=62374&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:rashomon": {
@@ -673,6 +691,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1984-07-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.109a5bd9-5059-4a0c-8521-eea9fe91d2ac"
    }
   },
   "lb:the-graduate": {
@@ -724,6 +745,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1969-04-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d46b95b-94ee-4a42-a7ff-284359753c99"
    }
   },
   "lb:stalker": {
@@ -774,6 +798,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1984-11-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e2b3480-4e12-4e54-b4e2-f233eddb6e1a"
    }
   },
   "lb:satantango": {
@@ -869,7 +896,10 @@
    "imdb_nota": 8.1,
    "imdb_votos": 198589,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cb380207-6066-4ac1-b4b2-95735e495c15"
+   }
   },
   "lb:there-will-be-blood": {
    "titulo": "There Will Be Blood",
@@ -1064,6 +1094,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1992-09-23"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=26527&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:possession": {
@@ -1262,6 +1295,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1971-12-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2a69180d-1141-4283-9576-8c05ea5b9bb1"
    }
   },
   "lb:the-apartment": {
@@ -1314,7 +1350,10 @@
    "imdb_nota": 8.3,
    "imdb_votos": 224899,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cb7d6bb5-084a-4190-a392-a9b38e521eb3"
+   }
   },
   "lb:sherlock-jr": {
    "titulo": "Sherlock Jr.",
@@ -1369,6 +1408,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1982-03-03"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=70909&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:la-dolce-vita": {
@@ -1421,6 +1463,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines_limitado": "1981-06-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=307216&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:in-the-mood-for-love": {
@@ -1476,6 +1521,10 @@
    "fechas_es": {
     "preestreno": "2000-09-26",
     "cines": "2001-02-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d9fa7ae1-f470-4c36-91ef-ce40c40af33b",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=327219&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:man-with-a-movie-camera": {
@@ -1565,6 +1614,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1931-01-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4179043&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:au-hasard-balthazar": {
@@ -1668,6 +1720,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-11-21"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1085912&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-searchers": {
@@ -2066,6 +2121,9 @@
     "preestreno": "1979-03-02",
     "cines": "1980-06-09",
     "digital": "2021-12-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=27560&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-spirit-of-the-beehive": {
@@ -2123,6 +2181,9 @@
     "preestreno": "1973-09-18",
     "cines": "1973-10-08",
     "cines_limitado": "2023-09-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=29586&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:all-of-a-sudden-2026": {
@@ -2285,6 +2346,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-03-01"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.854b6966-b60d-4f37-813c-5403372bcc12"
    }
   },
   "lb:all-that-jazz": {
@@ -2397,6 +2461,9 @@
     "preestreno": "2025-09-20",
     "cines": "2025-09-26",
     "digital": "2026-01-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4089692&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:they-will-kill-you": {
@@ -2603,6 +2670,9 @@
     "preestreno": "2025-09-20",
     "cines": "2025-10-17",
     "cines_limitado": "2026-12-04"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4038746&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:flipped": {
@@ -2747,6 +2817,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-03-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16a9f6e0-e2e4-fe5c-a894-33fffd540565"
    }
   },
   "lb:mulholland-drive": {
@@ -2798,6 +2871,9 @@
    "fechas_es": {
     "preestreno": "2001-10-08",
     "cines": "2002-03-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34bd9863-4473-4c45-9002-2440a4233189"
    }
   },
   "lb:two-lovers": {
@@ -2847,7 +2923,10 @@
    "imdb_nota": 7,
    "imdb_votos": 46760,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=898069&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "lb:master-and-commander-the-far-side-of-the-world": {
    "titulo": "Master and Commander: The Far Side of the World",
@@ -2899,6 +2978,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-11-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=406552&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-card-counter": {
@@ -3238,7 +3320,10 @@
    "imdb_nota": 6.2,
    "imdb_votos": 40095,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1912907&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "lb:phantom-thread": {
    "titulo": "Phantom Thread",
@@ -3428,6 +3513,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-02-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab67c84-4a0a-a84c-b7ba-3b567e70d64b"
    }
   },
   "lb:oasis": {
@@ -3714,6 +3802,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2011-09-02"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=961649&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:silence": {
@@ -3764,6 +3855,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-01-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0785f66c-77a5-4351-9a58-5f3bde3da9b7",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1175484&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:isle-of-dogs-2018": {
@@ -4264,6 +4359,9 @@
     "preestreno": "2023-10-10",
     "cines": "2024-01-26",
     "digital": "2024-03-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a3a243ae-6d81-48c1-a02b-0bfa3e2a4e22"
    }
   },
   "lb:the-village": {
@@ -4448,6 +4546,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-12-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b67c5a-84ea-ff5e-0ffe-6a4a3d9d2dd1"
    }
   },
   "lb:waltz-with-bashir": {
@@ -4648,6 +4749,9 @@
    "fechas_es": {
     "preestreno": "2001-10-08",
     "cines": "2002-07-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.71c16ec1-dc4a-4ef5-adcd-4db98b935b33"
    }
   },
   "lb:summer-1993": {
@@ -4706,6 +4810,9 @@
    "fechas_es": {
     "preestreno": "2017-03-17",
     "cines": "2017-06-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fc699d19-97dc-4d2f-9d2b-448e4d575cf4"
    }
   },
   "lb:ichi-the-killer": {
@@ -4937,7 +5044,11 @@
    "imdb_nota": 8.1,
    "imdb_votos": 44749,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b2db1574-9144-45e0-b2b9-0c13f4172a96",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=60193&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "lb:vertigo": {
    "titulo": "Vertigo",
@@ -5249,6 +5360,9 @@
    "fechas_es": {
     "cines": "2021-08-06",
     "fisico": "2021-11-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea1a212-e906-4112-a920-00c2ff185c7f"
    }
   },
   "lb:the-devil-all-the-time": {
@@ -5389,6 +5503,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2012-01-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6a9f792-1ba0-5818-6e89-54f8350da6fb"
    }
   },
   "lb:the-girl-with-the-dragon-tattoo": {
@@ -5489,6 +5606,10 @@
    "fechas_es": {
     "cines": "2020-02-28",
     "fisico": "2020-07-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18199bb8-2241-429b-a734-7227989d3fc6",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1664208&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:booksmart": {
@@ -5643,6 +5764,9 @@
    "fechas_es": {
     "preestreno": "2017-09-22",
     "cines": "2018-01-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1499898&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-big-lebowski": {
@@ -5740,6 +5864,9 @@
    "fechas_es": {
     "preestreno": "2016-09-23",
     "cines": "2016-11-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1363365&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-woman-in-the-window-2021": {
@@ -5888,6 +6015,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-07-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1319018&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-grand-budapest-hotel": {
@@ -5941,6 +6071,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2014-03-21"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1106641&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:la-la-land": {
@@ -5998,6 +6131,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-01-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2b315ef-feed-47dd-9fd2-41e50afbb891",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1388838&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:lady-bird": {
@@ -6097,6 +6234,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2010-11-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=914249&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:rec": {
@@ -6149,6 +6289,9 @@
     "preestreno": "2007-10-05",
     "cines": "2007-11-20",
     "cines_limitado": "2020-07-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea7934b-5fb4-475a-8736-a89939fe0649"
    }
   },
   "lb:the-conjuring-the-devil-made-me-do-it": {
@@ -6254,6 +6397,9 @@
    "fechas_es": {
     "cines": "1982-10-08",
     "cines_limitado": "2011-01-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=126653&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:green-room": {
@@ -6308,6 +6454,9 @@
    "fechas_es": {
     "cines": "2016-06-07",
     "fisico": "2017-07-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1279019&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:seven-samurai": {
@@ -6364,6 +6513,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1967-04-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=266235&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:harakiri": {
@@ -6417,6 +6569,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1965-11-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17"
    }
   },
   "lb:suspiria": {
@@ -6468,6 +6623,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1977-06-11"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=260420&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:scream": {
@@ -6717,6 +6875,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2014-10-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.68b5c5f9-bf8a-44b4-9d9f-1e6b896b6283"
    }
   },
   "lb:it-comes-at-night": {
@@ -6820,6 +6981,9 @@
    "fechas_es": {
     "preestreno": "2013-06-08",
     "cines": "2013-07-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eb10715-f27f-e730-ae85-a45fae7a5583"
    }
   },
   "lb:climax-2018": {
@@ -6872,6 +7036,9 @@
    "fechas_es": {
     "preestreno": "2018-10-04",
     "cines_limitado": "2018-10-11"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1615231&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:alien": {
@@ -6976,6 +7143,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1975-09-01"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ca9f7c6-7d6f-974e-c7c6-c644caab6ae0"
    }
   },
   "lb:the-invisible-man-2020": {
@@ -7030,6 +7200,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2020-02-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1782728&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:mandy-2018": {
@@ -7087,6 +7260,9 @@
     "preestreno": "2018-10-06",
     "cines_limitado": "2018-11-09",
     "fisico": "2019-05-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1608500&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:under-the-skin-2013": {
@@ -7396,6 +7572,9 @@
    "fechas_es": {
     "preestreno": "2018-10-04",
     "cines_limitado": "2018-12-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2deeac9d-5d4c-47ed-bee5-60ad7d2e3b4a"
    }
   },
   "lb:it-follows": {
@@ -7447,6 +7626,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-05-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04791552-6e45-4532-a3e1-6596cebdfb27"
    }
   },
   "lb:the-invitation-2015": {
@@ -7584,6 +7766,9 @@
    "fechas_es": {
     "preestreno": "2020-10-12",
     "digital": "2021-06-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.adae566f-533a-46ce-9d24-5d0301cfbdb1"
    }
   },
   "lb:the-fifth-element": {
@@ -7884,6 +8069,9 @@
    "fechas_es": {
     "preestreno": "1985-08-31",
     "cines": "1985-11-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=176083&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-mitchells-vs-the-machines": {
@@ -8230,6 +8418,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1976-09-23"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fcb5728f-d1db-0aec-8141-63bc7a0f8f4b",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=68563&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:locke": {
@@ -8281,6 +8473,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2014-08-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58ba6dc7-ce9a-486c-7989-338df42f3652",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1186653&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:shiva-baby-2020": {
@@ -8530,6 +8726,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-10-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ea9f73c-5e2d-b91a-7c49-7f9ff8e5a94f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=445900&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:speed": {
@@ -8674,6 +8874,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-03-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3eba4a74-8999-06c7-3070-134c17b1485b"
    }
   },
   "lb:mad-max-fury-road": {
@@ -8728,6 +8931,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-05-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c9da1a1-af0f-41d7-be82-0bb2fd6e7f32"
    }
   },
   "lb:citizen-kane": {
@@ -8776,6 +8982,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1989-03-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.469ab230-bc0d-489c-bbb1-8596126e343f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=19513&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:psycho": {
@@ -8928,6 +9138,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-03-23"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=621255&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:watchmen": {
@@ -9031,6 +9244,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-05-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.49b150b1-030d-4ed8-a80b-a0a76bd988e7"
    }
   },
   "lb:the-curious-case-of-benjamin-button": {
@@ -9084,6 +9300,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2009-02-06"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=778796&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:once-upon-a-time-in-the-west": {
@@ -9188,6 +9407,9 @@
    "fechas_es": {
     "preestreno": "1975-09-19",
     "cines": "1976-03-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=29786&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:apocalypse-now": {
@@ -9239,6 +9461,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1979-11-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11a4b8d8-1668-4e0b-b9cf-92084aa5ebe6"
    }
   },
   "lb:catch-me-if-you-can-2002": {
@@ -9343,6 +9568,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1993-09-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ea9f6d9-bdc8-9b2e-97a9-c341306e36ef",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=71021&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:raiders-of-the-lost-ark": {
@@ -9489,6 +9718,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-03-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=417404&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:death-proof": {
@@ -9594,6 +9826,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1998-02-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.33bc0676-d2bc-42c7-b9fe-fb9a14709fba"
    }
   },
   "lb:sin-city": {
@@ -9848,6 +10083,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-05-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac3f86f8-b16d-413e-9c62-a24e7cd9dbca"
    }
   },
   "lb:saw-vi": {
@@ -10290,6 +10528,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-07-23"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8ba4f8c-f02e-1280-1ace-8dc311053cfc"
    }
   },
   "lb:kill-bill-vol-1": {
@@ -10343,6 +10584,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-03-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.59066230-7059-45f0-9536-8d219efbe44c"
    }
   },
   "lb:full-metal-jacket": {
@@ -10396,6 +10640,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1988-01-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=56467&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:once-upon-a-time-in-america": {
@@ -10447,6 +10694,9 @@
    "fechas_es": {
     "cines": "1985-01-24",
     "fisico": "2011-07-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ab342db-b82d-2afa-bf7e-1e9a7ce1f987"
    }
   },
   "lb:heat-1995": {
@@ -10637,6 +10887,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1995-09-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a8c40d7-f1ad-44fb-8fd4-779c33743593"
    }
   },
   "lb:django-unchained": {
@@ -10688,6 +10941,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2013-01-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9"
    }
   },
   "lb:the-departed": {
@@ -10839,6 +11095,9 @@
    "fechas_es": {
     "preestreno": "2012-07-18",
     "cines": "2012-07-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f6f7-7781-df4e-60bf-d24b8365b375"
    }
   },
   "lb:the-dark-knight": {
@@ -10896,6 +11155,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2008-08-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4aa9f68b-5e9d-1955-a451-d4d0087ef56c"
    }
   },
   "lb:thor-ragnarok": {
@@ -11540,6 +11802,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2013-06-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.86a9f766-23bb-aeab-3ef7-f596218cd0c6"
    }
   },
   "lb:superman-returns": {
@@ -11591,6 +11856,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2006-07-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aea9f7c1-d070-a366-74ff-ee6dab19552f"
    }
   },
   "lb:the-batman": {
@@ -11646,6 +11914,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-03-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f50f8c44-66ba-4e83-94bb-82fb40c52159",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2058339&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:batman-v-superman-dawn-of-justice": {
@@ -11752,6 +12024,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2001-01-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bd93e905-c9aa-4e84-b20a-c514a9b83c99"
    }
   },
   "lb:the-prestige": {
@@ -11802,6 +12077,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-01-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4a9f755-ff35-fd0a-d38e-80f9da908114"
    }
   },
   "lb:batman-begins": {
@@ -11856,6 +12134,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2005-06-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9ea9f6e4-c7d9-319f-e828-d79a8bb85e05"
    }
   },
   "lb:spider-man-far-from-home": {
@@ -12273,6 +12554,10 @@
    "fechas_es": {
     "preestreno": "2010-12-16",
     "cines": "2010-12-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.db9fa6d4-aa80-4845-9aff-3b3f63b4ceb8",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=926850&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:gran-torino": {
@@ -12325,6 +12610,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2009-03-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f695-f2cb-ae46-305e-865a08e8c44e",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=778797&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-great-dictator": {
@@ -12426,6 +12715,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1995-04-06"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1402&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:city-of-god": {
@@ -12478,6 +12770,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-01-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=426230&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:godzilla-vs-kong": {
@@ -12532,6 +12827,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-03-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.044d47c4-3312-4123-8919-1128926bf173"
    }
   },
   "lb:terminator-2-judgment-day": {
@@ -12585,6 +12883,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1991-12-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4a560bbd-84e3-410f-8d7b-de4617258f4d"
    }
   },
   "lb:the-terminator": {
@@ -12691,6 +12992,9 @@
    "fechas_es": {
     "preestreno": "2017-10-05",
     "cines": "2017-10-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c5d0912f-4e6c-46f0-9f52-bdf1f17e2841"
    }
   },
   "lb:the-good-the-bad-and-the-ugly": {
@@ -12843,6 +13147,9 @@
    "fechas_es": {
     "preestreno": "2017-10-05",
     "cines": "2018-02-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1459325&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:blade-runner": {
@@ -12896,6 +13203,9 @@
    "fechas_es": {
     "cines": "1982-08-21",
     "fisico": "1992-12-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f73a-f078-b2ed-17d1-91d6ab15b397"
    }
   },
   "lb:a-beautiful-mind": {
@@ -12999,6 +13309,9 @@
     "preestreno": "2011-09-23",
     "cines": "2012-03-09",
     "fisico": "2012-10-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d02e1c8e-a618-4e5f-bebc-9bb7e014e7e5"
    }
   },
   "lb:forrest-gump": {
@@ -13257,6 +13570,9 @@
     "cines": "2000-05-17",
     "cines_limitado": "2015-07-10",
     "fisico": "2018-11-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e3127a26-c4a9-4dd0-9491-afdae2effd54"
    }
   },
   "lb:the-pianist": {
@@ -13313,6 +13629,10 @@
    "fechas_es": {
     "preestreno": "2002-09-26",
     "cines": "2002-10-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6765f2cb-c0d6-4668-90a9-1e98b6f5e46c",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=379987&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:schindlers-list": {
@@ -13368,6 +13688,9 @@
    "fechas_es": {
     "cines": "1994-03-04",
     "fisico": "1994-09-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=71022&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:life-is-beautiful": {
@@ -13526,6 +13849,9 @@
    "fechas_es": {
     "preestreno": "2009-08-17",
     "cines": "2009-09-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8"
    }
   },
   "lb:saving-private-ryan": {
@@ -13743,6 +14069,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1995-02-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b4c3cf-b703-aebb-41bd-0dc683f8c0c8"
    }
   },
   "lb:promising-young-woman": {
@@ -13794,6 +14123,9 @@
     "cines": "2021-04-16",
     "digital": "2021-08-06",
     "fisico": "2021-08-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88882855-29e9-4f9b-be93-841ec0963fbe"
    }
   },
   "lb:raya-and-the-last-dragon": {
@@ -13905,6 +14237,9 @@
    "fechas_es": {
     "preestreno": "2014-01-15",
     "cines": "2014-01-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a9b903a-6665-4d2a-89bc-2bcfd4d96e69"
    }
   },
   "lb:judas-and-the-black-messiah": {
@@ -14149,6 +14484,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-01-09"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1191969&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "lb:the-theory-of-everything-2014": {
@@ -14254,6 +14592,9 @@
     "cines": "2019-01-25",
     "digital": "2019-05-17",
     "fisico": "2019-05-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.818b1c85-1e1a-4909-a736-e3ef5ccd2ede"
    }
   },
   "lb:creed": {
@@ -14305,6 +14646,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-02-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bbef2f9-c4c4-472c-944c-a0ac276fe117"
    }
   },
   "lb:train-to-busan": {
@@ -14362,6 +14706,9 @@
    "fechas_es": {
     "preestreno": "2016-10-07",
     "cines": "2017-01-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0b2ff14d-4893-456b-8a41-0de4a79b2285"
    }
   },
   "lb:little-women-2019": {
@@ -14411,6 +14758,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-12-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8cb78d19-fc57-4ec8-3226-c04c8a8f48b9"
    }
   },
   "lb:12-years-a-slave": {
@@ -14462,6 +14812,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2013-12-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.009fa2b3-a714-48ae-9f65-6b96dfe066d6"
    }
   },
   "lb:the-irishman-2019": {
@@ -14564,6 +14917,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-10-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fd9fbab-4082-4169-913c-32b039ce4125"
    }
   },
   "lb:pain-and-glory": {
@@ -14861,6 +15217,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1981-09-15"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=140052&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:dune part three:2026": {
@@ -15070,6 +15429,10 @@
    "fechas_es": {
     "cines": "1944-10-16",
     "tv": "1970-05-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e6ba6ad2-0217-48af-33f9-aca87c8aaaf2",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=382505&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:lords of war:2025": {
@@ -15170,6 +15533,9 @@
    "fechas_es": {
     "preestreno": "2019-07-24",
     "cines": "2019-08-15"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1720451&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:bajo la superficie:2023": {
@@ -15441,6 +15807,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-07-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.17f2bd91-afd8-4ae8-8dbc-9c49066e771c"
    }
   },
   "sc:sant hander inte har:1950": {
@@ -15689,6 +16058,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-11-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4375f859-cdd6-4e99-b422-867bc232691a"
    }
   },
   "sc:nightcrawler:2014": {
@@ -15781,6 +16153,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-03-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.acbb5726-8cb3-f18c-bc2e-e68ff2c1b4ef"
    }
   },
   "sc:million dollar baby:2004": {
@@ -15834,6 +16209,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2005-02-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2d5c6e20-6ad0-4af8-98eb-9b22daa63d4b"
    }
   },
   "sc:chapter 27:2007": {
@@ -15879,7 +16257,10 @@
    "imdb_nota": 5.6,
    "imdb_votos": 12165,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b340f0-191c-4d86-9aa6-c640364bd7fd"
+   }
   },
   "sc:monster:2003": {
    "titulo": "Monster",
@@ -16020,6 +16401,9 @@
    "fechas_es": {
     "preestreno": "2013-09-25",
     "cines": "2014-03-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1135405&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:it s always sunny in philadelphia:2005": {
@@ -17343,6 +17727,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1992-06-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=27054&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:when the wind blows:1986": {
@@ -17588,6 +17975,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2012-12-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a9f6fd-58c9-64dd-15d0-365bdf846db4"
    }
   },
   "sc:gladiator ii:2024": {
@@ -17638,6 +18028,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-11-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9da002ce-4dc3-4217-a4b7-d4f51cc2e094"
    }
   },
   "sc:the odyssey:2026": {
@@ -17900,6 +18293,10 @@
    "fechas_es": {
     "cines": "1999-06-25",
     "cines_limitado": "2012-05-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:buddy:2026": {
@@ -18193,6 +18590,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-10-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=422253&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:spider man brand new day:2026": {
@@ -18610,6 +19010,9 @@
     "preestreno": "2026-08-02",
     "cines": "2026-08-28",
     "digital": "2026-12-04"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2147548&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:soudain:2026": {
@@ -18785,6 +19188,9 @@
    "fechas_es": {
     "preestreno": "2026-03-08",
     "cines": "2026-06-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3477369&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:laponia:2026": {
@@ -18833,6 +19239,9 @@
    "fechas_es": {
     "preestreno": "2026-03-09",
     "cines": "2026-04-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3937799&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the weight:2024": {
@@ -19124,6 +19533,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-11-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.35f463da-518e-4e9d-ab9e-1f60638710bf"
    }
   },
   "sc:sisu 2:2025": {
@@ -19176,6 +19588,9 @@
    "fechas_es": {
     "preestreno": "2025-10-15",
     "cines": "2025-11-21"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4176520&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the furious:2024": {
@@ -19237,7 +19652,10 @@
      "peso": 12
     }
    ],
-   "peso_fuentes": 12
+   "peso_fuentes": 12,
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4324720&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:together:2024": {
    "titulo": "Together",
@@ -19285,6 +19703,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-10-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d7b8e4e8-404c-4636-842f-efe025d78482"
    }
   },
   "sc:dead man s wire:": {
@@ -19336,6 +19757,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-03-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4320954&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:a house of dynamite:2025": {
@@ -19448,6 +19872,9 @@
    "fechas_es": {
     "cines": "2025-10-17",
     "digital": "2025-11-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4564354-ceed-4136-a050-37d366c5e0f1"
    }
   },
   "sc:frankenstein:2025": {
@@ -19879,6 +20306,9 @@
     "preestreno": "2025-05-31",
     "cines": "2025-06-06",
     "digital": "2025-09-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3076987&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:romeria:2025": {
@@ -19939,6 +20369,9 @@
    "fechas_es": {
     "cines": "2025-09-05",
     "digital": "2026-01-02"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3061949&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:highest 2 lowest:2025": {
@@ -20059,6 +20492,9 @@
    "fechas_es": {
     "preestreno": "2025-10-09",
     "cines": "2025-11-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4205869&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the phoenician scheme:2025": {
@@ -20608,6 +21044,9 @@
    "fechas_es": {
     "preestreno": "2024-10-05",
     "cines": "2024-11-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.492d9377-4335-4283-a761-b18931beefc4"
    }
   },
   "sc:super man the christopher reeve story:2024": {
@@ -20709,6 +21148,9 @@
    "fechas_es": {
     "preestreno": "2024-10-04",
     "cines": "2024-10-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ca89c697-6ef2-47c7-872e-2a38ee413287"
    }
   },
   "sc:si es martes es asesinato:2026": {
@@ -20811,6 +21253,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-04-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.574a6309-8819-433a-affe-b4fed8ad6b0c"
    }
   },
   "sc:the smashing machine:2025": {
@@ -21013,7 +21458,10 @@
      "peso": 7
     }
    ],
-   "peso_fuentes": 7
+   "peso_fuentes": 7,
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.103d93df-ced1-431d-8a16-51970eee04d2"
+   }
   },
   "sc:the rule of jenny pen:2024": {
    "titulo": "The Rule of Jenny Pen",
@@ -21060,6 +21508,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2024-10-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4153716&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the shrouds:2024": {
@@ -21176,6 +21627,9 @@
    "fechas_es": {
     "preestreno": "2024-09-26",
     "cines": "2024-10-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3183045&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the substance:2024": {
@@ -21230,6 +21684,9 @@
    "fechas_es": {
     "preestreno": "2024-09-20",
     "cines": "2024-10-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5b37a7a5-b224-4415-a803-ddf299efb39c"
    }
   },
   "sc:kimitachi wa do ikiru ka:2023": {
@@ -21325,7 +21782,10 @@
    "imdb_nota": 5.9,
    "imdb_votos": 23067,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7c09812a-fa39-4ebd-814e-cbf67fa9f0aa"
+   }
   },
   "sc:hit man:2023": {
    "titulo": "Hit Man",
@@ -21379,6 +21839,9 @@
    "fechas_es": {
     "preestreno": "2024-04-26",
     "cines": "2024-06-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5976cff5-c9b7-40b7-aa58-89e48d4409f6"
    }
   },
   "sc:coup de chance:2023": {
@@ -21582,6 +22045,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-02-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e34193c-c06d-4a2b-9f4f-bbf77c6807e0"
    }
   },
   "sc:marco:2024": {
@@ -21739,6 +22205,9 @@
    "fechas_es": {
     "preestreno": "2024-10-03",
     "cines": "2025-03-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.beb96f16-ab18-40c2-9939-fd4b9c635aa7"
    }
   },
   "sc:the brutalist:2024": {
@@ -21791,6 +22260,9 @@
    "fechas_es": {
     "preestreno": "2024-10-19",
     "cines": "2025-01-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3961846&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:wolfs:2024": {
@@ -21943,6 +22415,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-06-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.085d9810-7462-4504-a1f0-7ab8c1e6f48b"
    }
   },
   "sc:beetlejuice beetlejuice:2024": {
@@ -22329,6 +22804,9 @@
    "fechas_es": {
     "preestreno": "2024-09-24",
     "cines": "2024-10-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3884404&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:maria:2024": {
@@ -22377,6 +22855,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-02-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4046910&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:cuando acecha la maldad:2023": {
@@ -22428,6 +22909,9 @@
    "fechas_es": {
     "preestreno": "2023-10-10",
     "cines": "2024-01-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ed31026-a3e6-4a9d-9695-0b434d3a6c5a"
    }
   },
   "sc:hermana muerte:2023": {
@@ -22526,6 +23010,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-05-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3f53de6b-4d3f-42c2-8f21-dbf813fffa66"
    }
   },
   "sc:priscilla:2023": {
@@ -22580,6 +23067,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-02-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9f7c5a49-fe7a-4236-af56-e05a67af9004"
    }
   },
   "sc:laif a seil:2023": {
@@ -22682,6 +23172,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-02-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8ce7e0e7-679a-4d8e-8706-e8dc6aeaa6d4"
    }
   },
   "sc:dogman:2023": {
@@ -22730,6 +23223,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2024-03-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1db5e5a0-53c0-40d9-81ba-6988535acd3b"
    }
   },
   "sc:the wonderful story of henry sugar:2023": {
@@ -23004,6 +23500,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2023-10-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f00aa796-c897-48a8-a5c9-fa20c9ff93a5"
    }
   },
   "sc:aku wa sonzai shinai:2023": {
@@ -23265,6 +23764,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-02-23"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ce9ec65c-1531-4b0f-8553-41d1fad6cf70"
    }
   },
   "sc:pearl:2022": {
@@ -23362,6 +23864,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-05-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2157085&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:g sterne:2022": {
@@ -23662,6 +24167,9 @@
    "fechas_es": {
     "preestreno": "2019-10-11",
     "cines": "2020-08-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.89c8e448-8907-495b-a71a-ac8f5f1c98ce"
    }
   },
   "sc:the midnight club:2022": {
@@ -23942,6 +24450,9 @@
    "fechas_es": {
     "preestreno": "2019-09-20",
     "cines": "2020-01-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d84ebe7-e6d5-45a1-b7a8-e04cf4c996dc"
    }
   },
   "sc:rocketman:2019": {
@@ -24087,7 +24598,10 @@
    "imdb_nota": 6.5,
    "imdb_votos": 63779,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1526913&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:ready or not:2019": {
    "titulo": "Ready or Not",
@@ -24140,6 +24654,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-10-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.eab9edf4-f1f5-4212-ba9f-d034d4f9001f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1712922&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:overlord:2018": {
@@ -24345,6 +24863,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-01-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8d2863c9-b46c-40b0-827b-790b0c68e0f6"
    }
   },
   "sc:solo a star wars story:2018": {
@@ -24556,6 +25077,9 @@
     "digital": "2022-03-04",
     "fisico": "2022-03-10",
     "tv": "2023-06-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64db0804-0b06-4656-a200-768ddf590cf6"
    }
   },
   "sc:mona lisa and the blood moon:2021": {
@@ -24602,6 +25126,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2023-08-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0e4623b7-bc25-44c7-ab73-32355fff4128"
    }
   },
   "sc:in the earth:2021": {
@@ -24644,7 +25171,10 @@
    "imdb_nota": 5.1,
    "imdb_votos": 13777,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6d5fd75-5eec-4062-baf6-03b5dda0f9a8"
+   }
   },
   "sc:freaks out:2021": {
    "titulo": "Freaks Out",
@@ -24695,6 +25225,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2021-10-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5f27e42-3e89-4941-91fa-33f6328c861a"
    }
   },
   "sc:censor:2021": {
@@ -24887,6 +25420,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-03-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ac63aa85-d458-42c9-bc5b-361868ecfde8"
    }
   },
   "sc:kazn:2021": {
@@ -25036,6 +25572,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-03-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.636a81fd-4f15-4ba9-a7b2-53cc26570d04"
    }
   },
   "sc:dogman:2018": {
@@ -25088,6 +25627,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-11-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d8a4b30f-c99b-44fe-a009-b706462e0165"
    }
   },
   "sc:in the tall grass:2019": {
@@ -25341,6 +25883,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-01-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2085068&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:white noise:2022": {
@@ -25633,6 +26178,9 @@
     "preestreno": "2022-10-06",
     "cines": "2022-12-02",
     "digital": "2023-02-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.acd8188e-813a-4b65-af27-acff5d86985e"
    }
   },
   "sc:rifkin s festival:2020": {
@@ -25736,6 +26284,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-10-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1968444&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:a hidden life:2019": {
@@ -25840,6 +26391,9 @@
    "fechas_es": {
     "preestreno": "2019-09-22",
     "cines": "2019-10-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ebbc57a-ac58-0a2c-1af6-f6ac6eb4c3ad"
    }
   },
   "sc:wildlife:2018": {
@@ -25934,6 +26488,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-04-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fd843021-981b-4781-a9cc-9f89455945fc"
    }
   },
   "sc:benedetta:2021": {
@@ -26188,6 +26745,9 @@
    "fechas_es": {
     "cines": "2019-01-11",
     "digital": "2019-05-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2eb855cb-1b79-9e63-9713-bc95f407e9bd"
    }
   },
   "sc:blonde:2022": {
@@ -26522,6 +27082,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-11-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b21099c9-8d9f-4cc0-aa91-09c13ee84dbe"
    }
   },
   "sc:e stata la mano di dio:2021": {
@@ -26615,6 +27178,9 @@
    "fechas_es": {
     "preestreno": "2021-09-23",
     "cines": "2022-01-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3e254016-d526-4746-8560-883752060556"
    }
   },
   "sc:zimna wojna:2018": {
@@ -26663,6 +27229,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-10-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c02172aa-0f9f-49c6-bea2-e1a284cd5d38"
    }
   },
   "sc:arctic:2018": {
@@ -26814,6 +27383,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-10-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1593649&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:cosmetique de l ennemi:2020": {
@@ -26873,7 +27445,10 @@
    "imdb_nota": 5.9,
    "imdb_votos": 13615,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23dc000c-12a6-4845-b1d4-3865b9fa4711"
+   }
   },
   "sc:she dies tomorrow:2020": {
    "titulo": "She Dies Tomorrow",
@@ -27015,6 +27590,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-09-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2980e4f8-464c-4b85-93dc-f93c9941dc2b"
    }
   },
   "sc:men:2022": {
@@ -27154,6 +27732,9 @@
    "fechas_es": {
     "preestreno": "2021-10-09",
     "cines": "2022-04-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d082abc2-1a28-4804-8c2d-f7417f6b90d6"
    }
   },
   "sc:michael:2025": {
@@ -27266,7 +27847,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 10
+   "peso_fuentes": 10,
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4069292&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:scream 7:2026": {
    "titulo": "Scream 7",
@@ -27438,6 +28022,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-07-03"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3479081&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:a knight of the seven kingdoms:2025": {
@@ -27499,6 +28086,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-12-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4173783&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:kuang ye shi dai:2025": {
@@ -27586,7 +28176,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 45
+   "peso_fuentes": 45,
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4036941&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:wuthering heights:2026": {
    "titulo": "Wuthering Heights",
@@ -27639,6 +28232,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-02-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4261526&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the mandalorian grogu:2026": {
@@ -28011,6 +28607,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-01-16"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4221778&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:lee cronin s the mummy:2026": {
@@ -28172,6 +28771,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-02-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1f68c99-5fbf-4c13-aaea-90fca60db187"
    }
   },
   "sc:masters of the universe:2026": {
@@ -28218,6 +28820,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-06-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b114d3d0-114d-4873-ba9f-71d446cc9fd2"
    }
   },
   "sc:is this thing on:2026": {
@@ -28422,7 +29027,10 @@
      "url": "https://www.filmaffinity.com/es/film240424.html"
     }
    ],
-   "peso_fuentes": 12
+   "peso_fuentes": 12,
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59"
+   }
   },
   "sc:obsession:2026": {
    "titulo": "Obsession",
@@ -28711,6 +29319,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-05-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01d085f3-afb6-4f03-85af-5b1cfda8c93c"
    }
   },
   "sc:avatar the way of water:2022": {
@@ -28853,6 +29464,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-09-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4106468&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the tragedy of macbeth:2021": {
@@ -28952,6 +29566,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-08-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4108682&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:predator killer of killers:2025": {
@@ -29099,6 +29716,9 @@
    "fechas_es": {
     "cines": "2022-08-05",
     "fisico": "2022-11-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b02ed604-1606-4621-96de-1f01acac2e89"
    }
   },
   "sc:the shining:1980": {
@@ -29154,6 +29774,9 @@
     "preestreno": "1980-09-25",
     "cines_limitado": "1980-12-19",
     "tv": "1988-10-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=133254&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:mickey 17:2025": {
@@ -29323,6 +29946,9 @@
     "preestreno": "2022-06-22",
     "cines": "2022-06-24",
     "fisico": "2022-10-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2115725&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:night of the living dead:1968": {
@@ -29382,6 +30008,9 @@
    "fechas_es": {
     "cines": "1970-12-07",
     "preestreno": "2025-11-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6b9acc3-ef81-5db5-88eb-b88a892a7e21"
    }
   },
   "sc:winning time the rise of the lakers dynasty:2022": {
@@ -29446,6 +30075,9 @@
    "fechas_es": {
     "cines": "2022-06-09",
     "fisico": "2022-10-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2115700&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:la coleccionista:2023": {
@@ -29743,6 +30375,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-08-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.315ef3ec-ada9-4123-bf8a-8e2e3a03de80"
    }
   },
   "sc:the last of us:2023": {
@@ -29911,7 +30546,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 45
+   "peso_fuentes": 45,
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4205101&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:smile 2:2024": {
    "titulo": "Smile 2",
@@ -29959,6 +30597,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-10-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c234ad1-c90d-4d74-bd9e-319d2e339c93"
    }
   },
   "sc:the bear season 2:2023": {
@@ -30147,6 +30788,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-03-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.963d30c4-5f22-41ae-8541-4c4072618f40"
    }
   },
   "sc:a real pain:2024": {
@@ -30333,6 +30977,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-01-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d44240d5-3e32-4962-a902-4a01cf004818"
    }
   },
   "sc:the mandalorian season 3:2023": {
@@ -30450,6 +31097,9 @@
    "fechas_es": {
     "preestreno": "2025-02-14",
     "cines": "2025-03-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8211bb59-06ad-46cc-9453-adad0d573736"
    }
   },
   "sc:the fall guy:2024": {
@@ -30697,6 +31347,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2022-08-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2089286&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:andor:2022": {
@@ -30760,6 +31413,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-12-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bd6bd6ed-93ce-41f7-a06d-3a1277b94fcb",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2025017&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:argylle:2024": {
@@ -31012,6 +31669,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-02-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.38adc3a7-8c9a-4e27-b9d4-d75a831dc026"
    }
   },
   "sc:x:2022": {
@@ -31381,6 +32041,9 @@
     "cines": "2020-12-18",
     "digital": "2021-03-17",
     "fisico": "2021-03-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f1b65247-0b98-4a4b-a21e-0d02cae1fc66"
    }
   },
   "sc:mulan:2020": {
@@ -31482,6 +32145,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-12-03"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7d338e7c-1a55-4a15-9edd-0d6f6c4a850e"
    }
   },
   "sc:the last duel:2021": {
@@ -31536,6 +32202,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-10-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.63fe0a5c-0520-4490-8d62-0d1d14793825",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1965923&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the fly:1986": {
@@ -32054,6 +32724,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-12-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.014f54b0-7c21-4c86-87cb-f322c5e3d385"
    }
   },
   "sc:65:2023": {
@@ -32214,6 +32887,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-02-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9fcf828f-abd4-4278-ad6c-49695d070fa1"
    }
   },
   "sc:knock at the cabin:2023": {
@@ -32365,6 +33041,9 @@
     "cines": "2021-03-12",
     "digital": "2021-07-02",
     "fisico": "2021-08-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67fde3b1-5aa2-4bf4-97c1-aa53e2c74f51"
    }
   },
   "sc:the vast of night:2019": {
@@ -32466,6 +33145,9 @@
    "fechas_es": {
     "digital": "2020-11-19",
     "cines_limitado": "2021-06-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9cbaca18-6b91-0816-5070-c5a7b17045f7"
    }
   },
   "sc:avenue 5:2020": {
@@ -32621,6 +33303,9 @@
     "cines": "2021-07-02",
     "digital": "2021-10-29",
     "fisico": "2021-10-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cc7b5e88-4cf8-42a8-ad13-9b41a80d5436"
    }
   },
   "sc:the beatles get back:2021": {
@@ -32865,6 +33550,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-04-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2d56dc80-ba36-47d7-979e-50cd183431cd"
    }
   },
   "sc:beau is afraid:2023": {
@@ -32914,6 +33602,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-04-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e320ff74-762f-4fd4-8c67-3eb1b19acce3"
    }
   },
   "sc:fantastic beasts the secrets of dumbledore:2022": {
@@ -32965,6 +33656,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-04-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.510cb435-9898-4e80-b3da-018fe0e2814a"
    }
   },
   "sc:the apprentice:2024": {
@@ -33058,6 +33752,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-02-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84cb729f-1f91-4c8a-8432-4eabfe500bb2"
    }
   },
   "sc:sinners:2025": {
@@ -33189,6 +33886,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-04-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4320709&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:glass onion a knives out mystery:2022": {
@@ -33348,6 +34048,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2024-03-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0874ef02-3dc2-4cf5-8db0-3a0a5c750a15"
    }
   },
   "sc:sugar:2024": {
@@ -33573,6 +34276,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2020-03-23"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ab860dd-cbb2-7bf0-4044-faaaa83f532e"
    }
   },
   "sc:the plot against america:2020": {
@@ -33784,6 +34490,10 @@
     "cines": "2021-04-09",
     "digital": "2021-08-24",
     "fisico": "2021-08-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e48825a7-f6bf-4c64-9acb-060fbd499ec1",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1863037&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:malignant:2021": {
@@ -34167,6 +34877,9 @@
    "fechas_es": {
     "cines": "2025-06-27",
     "digital": "2025-12-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4070922&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:teenage mutant ninja turtles mutant mayhem:2023": {
@@ -34690,6 +35403,9 @@
    "fechas_es": {
     "cines": "2021-09-17",
     "digital": "2022-02-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
    }
   },
   "sc:tenet:2020": {
@@ -34745,6 +35461,10 @@
    "fechas_es": {
     "cines": "2020-08-26",
     "fisico": "2020-12-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8bb0e4e-a5af-14d4-004c-3a38fdd9ce3b",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1804703&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:them:2021": {
@@ -35104,7 +35824,10 @@
      "url": "https://www.filmaffinity.com/es/film180929.html"
     }
    ],
-   "peso_fuentes": 18
+   "peso_fuentes": 18,
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
+   }
   },
   "sc:eternals:2021": {
    "titulo": "Eternals",
@@ -35215,6 +35938,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-04-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bba3d307-1ea3-4701-a7db-ebb8c6e86b00"
    }
   },
   "sc:wicked:2024": {
@@ -35268,6 +35994,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-11-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3913947&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:alien romulus:2024": {
@@ -35379,6 +36108,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-04-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8284ae82-8e9b-4aa6-bc48-39d1449c4231"
    }
   },
   "sc:archive 81:2022": {
@@ -35516,6 +36248,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-12-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1c100f7c-38bf-4058-8bc0-c1889e183194"
    }
   },
   "sc:baby reindeer:2024": {
@@ -35927,6 +36662,9 @@
    "fechas_es": {
     "preestreno": "2020-09-18",
     "cines": "2021-03-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1713896&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:alien earth:2025": {
@@ -35993,6 +36731,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-12-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3cc7e354-2401-4e0e-9227-24f1f5d2a808",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2034440&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:wandavision:2021": {
@@ -36105,6 +36847,9 @@
    "fechas_es": {
     "preestreno": "2004-12-02",
     "cines": "2005-01-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=671644&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the gorge:2024": {
@@ -36205,6 +36950,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-03-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46ee6206-bb22-4dd8-acdd-3011ccac115d"
    }
   },
   "sc:copenhagen cowboy:2022": {
@@ -36571,6 +37319,9 @@
    "fechas_es": {
     "preestreno": "2024-12-19",
     "cines": "2024-12-25"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3936684&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:from the world of john wick ballerina:2025": {
@@ -36620,6 +37371,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-06-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.533394d6-e6cc-4580-b63d-1de2f178ed31"
    }
   },
   "sc:guillermo del toro s pinocchio:2022": {
@@ -36883,6 +37637,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-02-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2085097&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:im westen nichts neues:2022": {
@@ -37302,6 +38059,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-06-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4067409&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the deer hunter:1978": {
@@ -37354,6 +38114,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1979-03-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1f2bea15-fef9-4518-9564-6b9ce677a6c1",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=188728&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:caught stealing:2025": {
@@ -37405,6 +38169,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-10-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4161736&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:jurassic world rebirth:2025": {
@@ -37574,6 +38341,9 @@
     "cines": "2021-04-30",
     "digital": "2021-08-20",
     "fisico": "2021-08-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0907847b-059f-413c-b8fa-f4ebbc831522"
    }
   },
   "sc:news of the world:2020": {
@@ -37673,6 +38443,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-03-24"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e869d33e-f109-4c54-bdc4-818c4d597894"
    }
   },
   "sc:king richard:2021": {
@@ -37726,6 +38499,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-11-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2036253&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:talk to me:2022": {
@@ -37772,6 +38548,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-08-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e70b25c4-e8ce-40fd-ab02-ebb6b91d46b2"
    }
   },
   "sc:in a violent nature:2024": {
@@ -37824,6 +38603,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-07-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84fa3a7d-22c7-4b6f-b813-6deb834d352d"
    }
   },
   "sc:ahsoka:2023": {
@@ -37977,6 +38759,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2021-10-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1181c017-b845-4f94-9ce8-9c8c589a9ec9"
    }
   },
   "sc:guardians of the galaxy vol 3:2023": {
@@ -38120,6 +38905,9 @@
    "fechas_es": {
     "cines": "2021-10-01",
     "fisico": "2022-01-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfe2fd05-01b0-4209-b2ff-2b1db2e96e14"
    }
   },
   "sc:a quiet place day one:2024": {
@@ -38171,6 +38959,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-06-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2b59633d-6d1c-450e-993f-3bcbef0728a4"
    }
   },
   "sc:slow horses:2022": {
@@ -38337,6 +39128,9 @@
    "fechas_es": {
     "preestreno": "1975-09-01",
     "cines": "1975-12-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "https://www.movistarplus.es/cine/tiburon/ficha?tipo=E&id=487255"
    }
   },
   "sc:apollo 10 1 2 a space age childhood:2022": {
@@ -38482,6 +39276,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1996-01-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f7ae-e989-6bf7-a14d-e7465c7e1aa6"
    }
   },
   "sc:blue eye samurai:2023": {
@@ -38618,6 +39415,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2020-10-23"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20ba5ecf-147f-7e41-81a6-f6b365ffce44"
    }
   },
   "sc:the trial of the chicago 7:2020": {
@@ -38826,6 +39626,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2022-08-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2132099&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:unorthodox:2020": {
@@ -38893,6 +39696,10 @@
    "fechas_es": {
     "cines": "2020-01-17",
     "fisico": "2020-05-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ab7d9fd-c622-18cc-a0d3-26c475906f99",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1768011&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:venom:2018": {
@@ -38944,6 +39751,9 @@
    "fechas_es": {
     "cines": "2018-10-05",
     "fisico": "2019-01-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.076087a6-708d-49ce-962c-aa755d824077"
    }
   },
   "sc:shazam:2019": {
@@ -39001,6 +39811,10 @@
     "cines": "2019-04-05",
     "digital": "2019-07-26",
     "fisico": "2019-08-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.feb53693-bc55-273b-bd01-7f4de7f2ee19",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1606855&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:birds of prey:2020": {
@@ -39108,6 +39922,9 @@
    "fechas_es": {
     "preestreno": "2017-09-24",
     "cines": "2018-01-12"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1459232&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:jurassic world fallen kingdom:2018": {
@@ -39163,6 +39980,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-06-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ab2006e-87e2-bafa-826d-ecc7f6f98986",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1542778&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:virtual hero:2018": {
@@ -39380,6 +40201,10 @@
     "cines": "2019-02-08",
     "digital": "2019-06-14",
     "fisico": "2019-06-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d3d9b410-6d8d-4f08-a2c9-398b016ef005",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1606851&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:it chapter two:2019": {
@@ -39434,6 +40259,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-09-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23841b88-b1cc-4bdf-894e-41325647d09f"
    }
   },
   "sc:dunkirk:2017": {
@@ -39493,6 +40321,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-07-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8afa84c-5903-3c19-7f53-a10540d1503c",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1455178&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:pieles:2017": {
@@ -39546,6 +40378,9 @@
    "fechas_es": {
     "preestreno": "2017-03-24",
     "cines": "2017-06-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b8adf8-cedd-c2fa-2c95-5270d989714e"
    }
   },
   "sc:alita battle angel:2019": {
@@ -39600,6 +40435,9 @@
    "fechas_es": {
     "cines": "2019-02-15",
     "fisico": "2019-07-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1588576&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:john wick chapter 3 parabellum:2019": {
@@ -39653,6 +40491,9 @@
     "cines": "2019-05-31",
     "digital": "2019-09-25",
     "fisico": "2019-10-09"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1676621&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:first man:2018": {
@@ -39702,6 +40543,9 @@
    "fechas_es": {
     "preestreno": "2018-09-23",
     "cines": "2018-10-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb320e3-2184-28fb-77f6-3efd901837b6"
    }
   },
   "sc:knives out:2019": {
@@ -39759,6 +40603,9 @@
    "fechas_es": {
     "cines": "2019-11-29",
     "fisico": "2020-03-25"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1765889&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:dracula:2020": {
@@ -39827,6 +40674,9 @@
     "cines": "2019-01-18",
     "digital": "2019-05-15",
     "fisico": "2019-06-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a3755dc0-7267-416b-ba33-f41b165c6c0e"
    }
   },
   "sc:rambo last blood:2019": {
@@ -39879,6 +40729,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-09-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.396ea299-a83f-468f-a8d8-4ff6d60a2ea1"
    }
   },
   "sc:first blood:1982": {
@@ -39930,6 +40783,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1982-12-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=449153&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:fight club:1999": {
@@ -40231,6 +41087,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-03-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78b680ff-76d5-f11d-300c-65263d116eaa"
    }
   },
   "sc:pokemon detective pikachu:2019": {
@@ -40289,6 +41148,10 @@
     "cines": "2019-05-10",
     "digital": "2019-08-30",
     "fisico": "2019-09-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.52b5cd83-2af9-2200-bf23-9914c8bb569c",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1667599&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:captain marvel:2019": {
@@ -40392,6 +41255,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-10-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1761250&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:green book:2018": {
@@ -40448,6 +41314,9 @@
     "preestreno": "2019-01-31",
     "cines": "2019-02-01",
     "fisico": "2019-05-29"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1632235&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:us:2019": {
@@ -40502,6 +41371,9 @@
     "cines": "2019-03-22",
     "digital": "2019-07-17",
     "fisico": "2019-07-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30b4af5b-3b8d-a23b-03aa-e8d9ba668fbf"
    }
   },
   "sc:the emoji movie:2017": {
@@ -40651,6 +41523,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-09-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1587854&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:a ghost story:2017": {
@@ -40759,6 +41634,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-11-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82b58679-ad89-a2bb-2614-d9992077426f"
    }
   },
   "sc:aladdin:2019": {
@@ -41384,6 +42262,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-10-04"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1601279&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:superlopez:2018": {
@@ -41434,6 +42315,9 @@
    "fechas_es": {
     "cines": "2018-11-23",
     "digital": "2021-01-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6b85593-f080-ef48-bc3f-28619acd65e6"
    }
   },
   "sc:american gods:2017": {
@@ -41684,6 +42568,9 @@
    "fechas_es": {
     "preestreno": "2018-09-26",
     "cines": "2019-05-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1476886&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:star wars the rise of skywalker:2019": {
@@ -41843,6 +42730,10 @@
    "fechas_es": {
     "cines": "2018-12-21",
     "fisico": "2019-04-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6abbf101-cb31-7daa-d84b-e1867e20361f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1606846&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the haunting of hill house:2018": {
@@ -41908,6 +42799,10 @@
    "fechas_es": {
     "cines": "2018-06-22",
     "fisico": "2018-12-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bce15164-b6c9-4884-a898-93d87ae2a4a2",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1543048&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:midway:2019": {
@@ -42427,6 +43322,9 @@
     "preestreno": "2019-09-28",
     "cines": "2019-10-04",
     "fisico": "2020-02-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1746639&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the vietnam war:2017": {
@@ -42650,7 +43548,10 @@
    "imdb_nota": 4.3,
    "imdb_votos": 939,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3405364&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:dumbo:2019": {
    "titulo": "Dumbo",
@@ -42798,6 +43699,9 @@
    "fechas_es": {
     "cines": "2018-06-01",
     "fisico": "2019-01-21"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26b90414-6f52-7771-afce-7fe668cffce0"
    }
   },
   "sc:the favourite:2018": {
@@ -42901,6 +43805,10 @@
    "fechas_es": {
     "preestreno": "2017-09-25",
     "cines": "2017-11-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dab95e86-d415-b130-dd4e-d7b0abe0a618",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1446561&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:mindhunter season 2:2019": {
@@ -43021,6 +43929,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-09-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1379425&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:sicario day of the soldado:2018": {
@@ -43219,6 +44130,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-08-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.56b68101-4e83-e6e1-f0fa-de8d7ee43be3",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1579588&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:t2 trainspotting:2017": {
@@ -43384,6 +44299,9 @@
    "fechas_es": {
     "cines": "2019-08-01",
     "fisico": "2019-11-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7877802-91fd-4c65-831c-a33a244e364c"
    }
   },
   "sc:ralph breaks the internet:2018": {
@@ -43603,6 +44521,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2001-12-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84a9f6d5-bc3f-73a3-e41f-a82b4ff83e67"
    }
   },
   "sc:the karate kid:1984": {
@@ -43653,6 +44574,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1984-11-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26f71da8-ed1f-4713-9586-e10f7c6d92cc"
    }
   },
   "sc:harry potter and the sorcerer s stone:2001": {
@@ -43705,6 +44629,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2001-11-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88ae477d-8574-3fc1-b27b-e2b723d68d7b"
    }
   },
   "sc:muy lejos:2024": {
@@ -43802,6 +44729,9 @@
    "fechas_es": {
     "cines": "1948-09-27",
     "tv": "1974-12-26"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=99441&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:strangers on a train:1951": {
@@ -44234,7 +45164,10 @@
    "imdb_nota": 7.8,
    "imdb_votos": 136869,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.51a4d537-f38e-4319-a4e8-ea081f439f62"
+   }
   },
   "sc:ojin geo geim:2021": {
    "titulo": "Ojin-geo Geim",
@@ -44348,6 +45281,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2006-02-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f72e-7a3a-41c3-0a9b-75522df7a68f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=484102&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:hot fuzz:2007": {
@@ -44401,6 +45338,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2007-12-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8a9f738-0388-1f9d-1405-712098b175f5",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=641951&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:a clockwork orange:1971": {
@@ -44553,6 +45494,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-01-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3972359&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:shatterbelt:2024": {
@@ -44869,6 +45813,9 @@
    "fechas_es": {
     "preestreno": "2025-09-22",
     "cines": "2025-12-16"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3112140&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:estado de fuga:2026": {
@@ -44981,6 +45928,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-08-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1272091&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:daredevil born again season 2:2025": {
@@ -45231,6 +46181,9 @@
     "preestreno": "2025-09-21",
     "cines": "2025-10-17",
     "digital": "2026-02-27"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3375768&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the notebook:2004": {
@@ -45277,6 +46230,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-10-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b8ba6da7-bca9-bf94-4020-3061f9e1f5e3"
    }
   },
   "sc:beetlejuice:1988": {
@@ -45378,6 +46334,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2014-11-07"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe"
    }
   },
   "sc:moulin rouge:2001": {
@@ -45430,6 +46389,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2001-10-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0a9f6bd-ce87-a883-3f05-79d968895e5a"
    }
   },
   "sc:perfect blue:1997": {
@@ -45578,6 +46540,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2000-01-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fecf8794-9b3f-4549-a5b2-0e2c7e93833c"
    }
   },
   "sc:blue moon:2025": {
@@ -45665,6 +46630,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-11-28"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4179933&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:fixated:2025": {
@@ -45788,6 +46756,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-04-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e203c86e-3517-4c87-9871-083dfb9ddfaa"
    }
   },
   "sc:soundtrack to a coup d etat:2024": {
@@ -45896,6 +46867,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-10-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3974197&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the mastermind:2025": {
@@ -46037,6 +47011,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-05-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4177450&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:decorado:2025": {
@@ -46085,6 +47062,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-10-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4067801&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:all we imagine as light:2024": {
@@ -46184,6 +47164,9 @@
    "fechas_es": {
     "preestreno": "2023-10-12",
     "digital": "2025-02-01"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1696ea07-1b07-40c1-9a6c-f62ee8e04dc8"
    }
   },
   "sc:friendship:2024": {
@@ -46445,6 +47428,9 @@
    "fechas_es": {
     "preestreno": "2025-09-21",
     "cines": "2025-12-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4087901&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:twilight:2008": {
@@ -46500,6 +47486,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2008-12-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f666-05ef-c87b-623c-fbb87a10222b",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=771111&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:john wick:2014": {
@@ -46602,6 +47592,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2010-08-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a9f72c-f9c8-c4d1-f97b-6d7ad986a51f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=895828&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:toy story:1995": {
@@ -46804,6 +47798,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-09-03"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=396718&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:hable con ella:2002": {
@@ -46855,6 +47852,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2002-03-15"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=327359&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:la ley del deseo:1987": {
@@ -46908,6 +47908,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1987-02-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=96672&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:todo sobre mi madre:1999": {
@@ -46962,6 +47965,9 @@
    "fechas_es": {
     "preestreno": "1999-04-08",
     "cines": "1999-04-16"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=346468&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:mujeres al borde de un ataque de nervios:1988": {
@@ -47015,6 +48021,9 @@
    "fechas_es": {
     "preestreno": "1988-03-14",
     "cines": "1988-03-25"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=346488&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:que he hecho yo para merecer esto:1984": {
@@ -47067,6 +48076,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1984-10-25"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=128922&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:volver:2006": {
@@ -47120,6 +48132,9 @@
    "fechas_es": {
     "preestreno": "2006-03-10",
     "cines": "2006-03-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=519034&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:pepi luci bom y otras chicas del monton:1980": {
@@ -47273,6 +48288,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2011-07-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.534a160f-f33c-43c3-81a7-14925fb031bb"
    }
   },
   "sc:the lord of the rings the two towers:2002": {
@@ -47328,6 +48346,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2002-12-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a2a9f6ce-d700-f70b-88bf-54f0968a48d5"
    }
   },
   "sc:avatar:2009": {
@@ -47515,6 +48536,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1990-10-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=124170&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the age of innocence:1993": {
@@ -47652,6 +48676,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-09-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8684ca03-df26-4d39-93d0-6df45713a992"
    }
   },
   "sc:wild at heart:1990": {
@@ -47882,6 +48909,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1994-06-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76298665-9a76-4815-8909-a4e69dc3640f"
    }
   },
   "sc:dead buried:1981": {
@@ -47974,6 +49004,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1986-01-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4787f6fb-047a-44d0-aefd-9692206ea6b8"
    }
   },
   "sc:the return of the living dead:1985": {
@@ -48021,6 +49054,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1988-09-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3dfb0a7e-1fbd-4f51-a9b5-8addf1f75800"
    }
   },
   "sc:demoni:1985": {
@@ -48422,6 +49458,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-12-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6674b8e-5b88-45be-9361-63dd98818413"
    }
   },
   "sc:leningrad cowboys go america:1989": {
@@ -48513,6 +49552,9 @@
     "preestreno": "2023-03-15",
     "cines": "2023-05-05",
     "digital": "2023-07-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2798a8b2-3ee6-43bc-9020-c217f6e1375e"
    }
   },
   "sc:sisu:2022": {
@@ -48603,7 +49645,10 @@
    "imdb_nota": 6.6,
    "imdb_votos": 644,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ace7ef1c-165f-4dba-afe5-cf24b091d3ba"
+   }
   },
   "sc:nimona:2023": {
    "titulo": "Nimona",
@@ -48754,6 +49799,9 @@
    "fechas_es": {
     "preestreno": "2023-07-30",
     "cines": "2023-09-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ead11a1a-4197-4569-8c7a-5729792a3ad0"
    }
   },
   "sc:the fasuto suramu danku:2022": {
@@ -49152,6 +50200,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-12-06"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3236375&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:all the beauty and the bloodshed:2022": {
@@ -49390,6 +50441,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2023-06-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e092696f-4b21-446d-9c19-ecfaf5e36afc"
    }
   },
   "sc:suzume no tojimari:2022": {
@@ -49489,7 +50543,10 @@
    "imdb_nota": 7.1,
    "imdb_votos": 10088,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.407ed9d9-f3b4-448d-a667-cb60e426e71a"
+   }
   },
   "sc:los delincuentes:2023": {
    "titulo": "Los delincuentes",
@@ -49813,7 +50870,10 @@
    "imdb_nota": 7.5,
    "imdb_votos": 7801,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2cc88da8-e528-48fd-8bce-da012b5a46ed"
+   }
   },
   "sc:he got game:1998": {
    "titulo": "He Got Game",
@@ -49909,7 +50969,11 @@
    "imdb_nota": 7,
    "imdb_votos": 150755,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fa5b690a-f242-4ba5-83fb-a07dda32dbee",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1206387&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:the wrestler:2008": {
    "titulo": "The Wrestler",
@@ -49960,6 +51024,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2009-02-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.83433d89-1260-4721-9bb8-705ad06a441f",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=767301&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:speed racer:2008": {
@@ -50107,6 +51175,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1977-05-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974"
    }
   },
   "sc:nadie quiere la noche:2015": {
@@ -50157,6 +51228,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-11-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.50b6065b-c5bc-31ba-5bd7-e5baefb7188f"
    }
   },
   "sc:campeones:2018": {
@@ -50216,6 +51290,9 @@
    "fechas_es": {
     "preestreno": "2018-04-03",
     "cines": "2018-04-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88ba6d80-6c38-d114-6590-5ba6d8c96108"
    }
   },
   "sc:seven women:1965": {
@@ -50361,6 +51438,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "1970-06-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.21da06bc-e099-47ce-99b1-cc5b0f9fe0fc"
    }
   },
   "sc:she wore a yellow ribbon:1949": {
@@ -50409,7 +51489,10 @@
    "imdb_nota": 7.2,
    "imdb_votos": 21216,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=87725&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:my darling clementine:1946": {
    "titulo": "My Darling Clementine",
@@ -50493,7 +51576,10 @@
    "imdb_nota": 7.7,
    "imdb_votos": 46674,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.18baa8bc-295a-013e-3b6e-61e40a3aeae4"
+   }
   },
   "sc:palm springs:2020": {
    "titulo": "Palm Springs",
@@ -50550,6 +51636,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines_limitado": "2021-04-16"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1abbc1a3-49ec-1da2-9649-bcb5978c560a"
    }
   },
   "sc:harry potter and the prisoner of azkaban:2004": {
@@ -50603,6 +51692,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-06-18"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98c1b69a-4e7d-47cd-a79c-bf9dd59f5410"
    }
   },
   "sc:mission impossible ii:2000": {
@@ -50971,6 +52063,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2017-08-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.941fec2a-24a1-490a-96b7-51e013426e0b"
    }
   },
   "sc:paranormal activity:2007": {
@@ -51201,6 +52296,9 @@
    "fechas_es": {
     "preestreno": "1994-10-07",
     "cines": "1994-11-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.feb78816-e7f6-a0a4-f0a3-58e7ab1d7408"
    }
   },
   "sc:mad max:1979": {
@@ -51253,6 +52351,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1980-02-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.710a2921-c919-46ad-8bb4-6fecefd1e68a",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=106320&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:mad max 2:1981": {
@@ -51302,6 +52404,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1982-07-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.291b267c-5ce1-47fa-9e5c-06edc994d5b0"
    }
   },
   "sc:mad max beyond thunderdome:1985": {
@@ -51350,6 +52455,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1985-10-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f69e-a8e1-40bc-fa6f-3a4859f69c85"
    }
   },
   "sc:barbarian:2022": {
@@ -51545,6 +52653,9 @@
    "fechas_es": {
     "preestreno": "2022-10-06",
     "cines": "2022-10-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2138501&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:hellraiser:2022": {
@@ -51648,6 +52759,9 @@
     "preestreno": "2022-09-26",
     "cines": "2022-09-30",
     "fisico": "2022-12-22"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2140315&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:terrifier 2:2022": {
@@ -51697,6 +52811,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2023-02-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.838bcac8-a322-423b-b6e6-0b0e97375f08"
    }
   },
   "sc:the munsters:2022": {
@@ -51941,6 +53058,9 @@
     "cines": "2019-09-27",
     "digital": "2020-01-24",
     "fisico": "2020-01-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1744967&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:space jam:1996": {
@@ -51995,6 +53115,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1997-02-03"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=29825&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:space jam a new legacy:2021": {
@@ -52048,6 +53171,9 @@
    "fechas_es": {
     "cines": "2021-07-23",
     "fisico": "2021-10-20"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4451078-502a-4305-8819-393bb3a464b2"
    }
   },
   "sc:la casa de papel:2019": {
@@ -52347,6 +53473,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2004-01-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f72b-588f-f799-c4de-35da9d0f714b"
    }
   },
   "sc:jusannin no shikaku:2010": {
@@ -52396,6 +53525,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2011-08-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4b3c6bdd-fd51-4e45-b175-7067caf2d781"
    }
   },
   "sc:ruroni kenshin meiji kenkaku romantan tsuioku hen:1999": {
@@ -52462,6 +53594,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-10-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.367951ca-7f19-4a9d-a074-73fe97e61678"
    }
   },
   "sc:moon knight:2022": {
@@ -52690,7 +53825,10 @@
    "imdb_nota": 7.6,
    "imdb_votos": 18318,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=16873&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:the champ:1931": {
    "titulo": "The Champ",
@@ -52872,7 +54010,10 @@
    "imdb_nota": 7.3,
    "imdb_votos": 8030,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=391095&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:the story of louis pasteur:1936": {
    "titulo": "The Story of Louis Pasteur",
@@ -53003,7 +54144,10 @@
    "imdb_nota": 7.2,
    "imdb_votos": 7039,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea9f7bc-5c35-ad47-d151-5c140717905a"
+   }
   },
   "sc:goodbye mr chips:1939": {
    "titulo": "Goodbye, Mr. Chips",
@@ -53096,7 +54240,10 @@
    "imdb_nota": 7.8,
    "imdb_votos": 79767,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=14894&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:sergeant york:1941": {
    "titulo": "Sergeant York",
@@ -53145,7 +54292,10 @@
    "imdb_nota": 7.7,
    "imdb_votos": 20342,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=14950&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:yankee doodle dandy:1942": {
    "titulo": "Yankee Doodle Dandy",
@@ -53188,7 +54338,10 @@
    "imdb_nota": 7.6,
    "imdb_votos": 18381,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b691187-f77a-4c52-92a4-f86caf4f353e"
+   }
   },
   "sc:watch on the rhine:1943": {
    "titulo": "Watch on the Rhine",
@@ -53455,6 +54608,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1948-12-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6e2b0887-c46e-49ee-8ff2-7317ff4a4f3f"
    }
   },
   "sc:all the king s men:1949": {
@@ -53781,6 +54937,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2014-10-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ea9f77d-affb-eaa4-d86d-ec11cb39ec23"
    }
   },
   "sc:the king and i:1956": {
@@ -53920,7 +55079,10 @@
    "imdb_nota": 7.3,
    "imdb_votos": 10119,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fab9f8e5-2d4d-ed51-21c0-3fcafcc96472"
+   }
   },
   "sc:ben hur:1959": {
    "titulo": "Ben-Hur",
@@ -54156,7 +55318,10 @@
    "imdb_nota": 7.5,
    "imdb_votos": 15744,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b96ecda9-2fcc-4000-aa1a-1348064326c9"
+   }
   },
   "sc:my fair lady:1964": {
    "titulo": "My Fair Lady",
@@ -54251,7 +55416,10 @@
    "imdb_nota": 6.7,
    "imdb_votos": 17751,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=273341&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:a man for all seasons:1966": {
    "titulo": "A Man for All Seasons",
@@ -54347,6 +55515,9 @@
    "fechas_es": {
     "cines_limitado": "1968-04-13",
     "cines": "1968-05-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fd4d9c2a-a29c-4081-95c9-b4c74a99079b"
    }
   },
   "sc:charly:1968": {
@@ -54453,6 +55624,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1971-05-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=266283&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the french connection:1971": {
@@ -54785,6 +55959,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1980-03-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=6567&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:on golden pond:1981": {
@@ -54833,6 +56010,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1982-03-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=750449&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:gandhi:1982": {
@@ -54974,6 +56154,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1984-12-04"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=75570&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:kiss of the spider woman:1985": {
@@ -55063,6 +56246,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1987-02-27"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=193649&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:wall street:1987": {
@@ -55207,7 +56393,10 @@
    "imdb_nota": 7.8,
    "imdb_votos": 86536,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e6d9d984-5f8e-4676-95c7-1b005e6c3fce"
+   }
   },
   "sc:reversal of fortune:1990": {
    "titulo": "Reversal of Fortune",
@@ -55250,7 +56439,10 @@
    "imdb_nota": 7.1,
    "imdb_votos": 21981,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb65962-5f0a-277b-210c-3de500a58049"
+   }
   },
   "sc:scent of a woman:1992": {
    "titulo": "Scent of a Woman",
@@ -55435,7 +56627,10 @@
    "imdb_nota": 7.6,
    "imdb_votos": 59617,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a9f9033-3837-4607-8370-de532fda662f"
+   }
   },
   "sc:as good as it gets:1997": {
    "titulo": "As Good as It Gets",
@@ -55486,6 +56681,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1998-02-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b8565b-573b-a2a2-9fea-7117f0487d27"
    }
   },
   "sc:training day:2001": {
@@ -55543,6 +56741,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2001-11-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e42f28ff-5c5a-4ed9-bf63-4f0fef6973c4",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=258236&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:ray:2004": {
@@ -55881,6 +57083,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2013-01-18"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1052233&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the revenant:2015": {
@@ -55930,6 +57135,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2016-02-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f736-a18f-83c8-38ed-16842539359b"
    }
   },
   "sc:manchester by the sea:2016": {
@@ -56173,7 +57381,10 @@
    "imdb_nota": 8,
    "imdb_votos": 49609,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.54ffc891-d559-4d97-be3c-4d0b28c4d37b"
+   }
   },
   "sc:maria candelaria:1944": {
    "titulo": "María Candelaria",
@@ -56282,6 +57493,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines_limitado": "1969-09-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84bc2de5-7949-c060-4afc-159693a044c2"
    }
   },
   "sc:ziegfeld follies:1945": {
@@ -56773,6 +57987,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1977-04-09"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=132414&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:une aussi longue absence:1961": {
@@ -56842,7 +58059,10 @@
    "imdb_nota": 7.9,
    "imdb_votos": 35345,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=179236&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "sc:les parapluies de cherbourg:1964": {
    "titulo": "Les Parapluies de Cherbourg",
@@ -58216,6 +59436,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1993-12-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ab39e78-d59a-4f14-b72c-a0d517006bd1"
    }
   },
   "sc:underground:1995": {
@@ -58693,7 +59916,10 @@
    "imdb_nota": 7.5,
    "imdb_votos": 60112,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3cdbdee0-df00-4e75-a942-9b8dec07c824"
+   }
   },
   "sc:4 luni 3 saptamani si 2 zile:2007": {
    "titulo": "4 luni, 3 săptămâni și 2 zile",
@@ -58837,6 +60063,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2010-01-15"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.acb900a9-48f8-5e74-fd84-337d033f8158"
    }
   },
   "sc:lung boonmee raluek chat:2010": {
@@ -58927,6 +60156,9 @@
    "fechas_es": {
     "preestreno": "2012-09-21",
     "cines": "2013-01-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a651ccb7-1867-4cd9-b0cc-9d548c86081a"
    }
   },
   "sc:k s uykusu:2014": {
@@ -59018,6 +60250,9 @@
    "fechas_es": {
     "preestreno": "2015-10-24",
     "cines": "2015-11-06"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76b93d65-dba2-32e5-18b9-f0254a6aac95"
    }
   },
   "sc:i daniel blake:2016": {
@@ -59066,6 +60301,10 @@
    "fechas_es": {
     "preestreno": "2016-09-21",
     "cines": "2016-10-28"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.78bb67e2-d613-fc1a-c157-f2950026511b",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1305790&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the square:2017": {
@@ -59126,6 +60365,9 @@
     "preestreno": "2017-09-22",
     "cines_limitado": "2017-11-09",
     "cines": "2017-11-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1476448&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:manbiki kazoku:2018": {
@@ -60103,6 +61345,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1963-12-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.54706e9d-5e99-4972-a7a7-20fdaa047b57"
    }
   },
   "sc:tom jones:1963": {
@@ -60151,7 +61396,10 @@
    "imdb_nota": 6.3,
    "imdb_votos": 15647,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.033a10d8-d3c4-4919-99d7-d921c450ceee"
+   }
   },
   "sc:the sound of music:1965": {
    "titulo": "The Sound of Music",
@@ -60297,6 +61545,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1975-09-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b2446a88-95ed-4ee1-b49e-7678553e468a"
    }
   },
   "sc:the sting:1973": {
@@ -60396,6 +61647,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1978-02-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa"
    }
   },
   "sc:ordinary people:1980": {
@@ -60637,6 +61891,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1987-03-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253"
    }
   },
   "sc:the last emperor:1987": {
@@ -60743,6 +62000,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1990-03-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0bb2ef6-6e1b-4bb0-908e-e8e0dbce7086",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=57549&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:dances with wolves:1990": {
@@ -60789,6 +62050,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1991-03-08"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.abceeb97-e79d-4dfb-ada0-5187fb767dbe"
    }
   },
   "sc:braveheart:1995": {
@@ -61043,6 +62307,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2003-12-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91d91081-a2e1-4004-af7d-4efb31e99e27"
    }
   },
   "sc:crash:2004": {
@@ -61095,6 +62362,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2006-01-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eba6380-0ccb-cf75-09f8-28a01fa233b0",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=464473&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:no country for old men:2007": {
@@ -61197,6 +62468,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2009-02-11"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea9f74a-58fe-9921-3f22-f0a13b1f2cc6",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=774318&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the hurt locker:2008": {
@@ -61245,6 +62520,9 @@
    "fechas_es": {
     "preestreno": "2009-10-06",
     "cines": "2010-01-29"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=862412&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:argo:2012": {
@@ -61301,6 +62579,10 @@
    "fechas_es": {
     "preestreno": "2012-09-22",
     "cines": "2012-10-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00a9f660-e23a-1b17-0590-29fd373cce56",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1072967&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:birdman or the unexpected virtue of ignorance:2014": {
@@ -61352,6 +62634,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-01-09"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32a9f547-7c83-9990-451c-213f42762587"
    }
   },
   "sc:spotlight:2015": {
@@ -61598,6 +62883,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2020-12-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a4ba7624-e517-097c-1ab9-82595b89aef1"
    }
   },
   "sc:thunder road:2018": {
@@ -61734,7 +63022,10 @@
    "imdb_nota": 5.9,
    "imdb_votos": 6618,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6b71bfb-0def-e29c-612c-7b92db03bf05"
+   }
   },
   "sc:the king of staten island:2020": {
    "titulo": "The King of Staten Island",
@@ -61926,6 +63217,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2020-09-04"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8cbc4429-2775-2821-aeca-d23f66cdd9f4"
    }
   },
   "sc:martin eden:2019": {
@@ -62120,6 +63414,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-07-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1558571&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:l effondrement:2019": {
@@ -62316,6 +63613,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-09-03"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f352bfc7-082a-42fd-9c0e-5b8b3654b7e4"
    }
   },
   "sc:paquita salas:2016": {
@@ -62394,6 +63694,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1999-09-17"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ca9f702-de37-4918-3378-19a7dda3f4da",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=200757&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:las leyes de la frontera:2021": {
@@ -62490,6 +63794,9 @@
    "fechas_es": {
     "preestreno": "2021-06-29",
     "cines": "2021-07-02"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34c58e3a-26ed-4325-b8ab-85a1e8f4316b"
    }
   },
   "sc:summer of soul or when the revolution could not be televised:2021": {
@@ -62585,6 +63892,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2021-11-19"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8e847a98-d28d-4e93-bbf2-1bd5d0e1c982"
    }
   },
   "sc:a l abordage:2020": {
@@ -63395,7 +64705,10 @@
    "imdb_nota": 8.1,
    "imdb_votos": 204566,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8c586431-2594-4d47-9549-efaef6a8e9c6"
+   }
   },
   "sc:inside out:2015": {
    "titulo": "Inside Out",
@@ -63498,6 +64811,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2000-06-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90921482-d268-4e42-8d1d-728590acec59"
    }
   },
   "sc:die abenteuer des prinzen achmed:1926": {
@@ -63638,6 +64954,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2009-06-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=828282&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the lego movie:2014": {
@@ -63693,6 +65012,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2014-02-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1133201&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:alice in wonderland:1951": {
@@ -63842,6 +65164,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "1976-06-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8f1e7d70-3a99-49a9-a9cd-39a64ccbd7ce"
    }
   },
   "sc:kanashimi no belladonna:1973": {
@@ -64088,6 +65413,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2019-07-26"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a1c3c4ac-9fa1-4934-b67d-9bb17fe34f0c"
    }
   },
   "sc:el crack cero:2019": {
@@ -64136,6 +65464,9 @@
    "fechas_es": {
     "cines": "2019-10-04",
     "tv": "2021-11-14"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1113ba65-1f92-48d2-a9a1-b49cb978ed95"
    }
   },
   "sc:godzilla king of the monsters:2019": {
@@ -64190,6 +65521,9 @@
    "fechas_es": {
     "cines": "2019-06-21",
     "fisico": "2019-10-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.88b86e2c-964e-2912-109a-9f944027543b"
    }
   },
   "sc:reservoir dogs:1992": {
@@ -64293,6 +65627,9 @@
     "cines": "2019-11-08",
     "digital": "2020-03-05",
     "fisico": "2020-03-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64f0c2d8-276f-425c-93ca-c9e78984d2ab"
    }
   },
   "sc:aftersun:2022": {
@@ -64536,6 +65873,9 @@
    "fechas_es": {
     "cines": "2017-09-08",
     "digital": "2019-09-05"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.62af1664-3079-0727-4e69-e328de055f13"
    }
   },
   "sc:el ministerio del tiempo:2015": {
@@ -64750,6 +66090,10 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2015-06-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f75d-ff98-6a86-fc1e-539281902600",
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1213349&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "sc:the alienist:2018": {
@@ -64919,6 +66263,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2018-11-30"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bcb3c57a-7581-7d30-af92-0db26d4103cd"
    }
   },
   "sc:the darkest minds:2018": {
@@ -65151,6 +66498,9 @@
    "fechas_es": {
     "cines": "2017-09-22",
     "digital": "2021-02-23"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=1456644&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "os:the debut": {
@@ -66228,6 +67578,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-09-29"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4038730&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:fuori:2025": {
@@ -66282,6 +67635,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-11-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4165234&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:the little sister:2025": {
@@ -66485,6 +67841,9 @@
     "preestreno": "2025-09-20",
     "digital": "2025-11-12",
     "cines": "2026-01-30"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4087985&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:sound of falling:2025": {
@@ -66567,6 +67926,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-04-24"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4087997&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:two prosecutors:2025": {
@@ -66708,6 +68070,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-10-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4183230&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:at work:2025": {
@@ -67282,6 +68647,9 @@
    "fechas_es": {
     "preestreno": "2025-09-19",
     "cines": "2026-02-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4245496&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:ari:2025": {
@@ -67367,7 +68735,10 @@
    "imdb_nota": 7,
    "imdb_votos": 4754,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4284119&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "fu:dreams:2025": {
    "titulo": "Dreams",
@@ -67693,7 +69064,10 @@
    "imdb_nota": 6.6,
    "imdb_votos": 43725,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4271307&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "fu:kontinental 25:2025": {
    "titulo": "Kontinental '25",
@@ -67940,6 +69314,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2025-11-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4263595&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:the safe house:2025": {
@@ -68307,6 +69684,9 @@
    "fechas_es": {
     "preestreno": "2025-09-22",
     "cines": "2026-12-25"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bd8718e9-126a-4959-8def-a6b021968df7"
    }
   },
   "fu:couture:2025": {
@@ -68364,6 +69744,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2025-09-21"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4243900&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:the currents:2025": {
@@ -68538,6 +69921,9 @@
    "fechas_es": {
     "preestreno": "2025-09-25",
     "cines": "2026-02-20"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3405915&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:her heart beats in its cage zh:2025": {
@@ -68624,6 +70010,9 @@
    "fechas_es": {
     "preestreno": "2025-09-24",
     "cines": "2025-11-27"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4173782&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:sai disaster:2025": {
@@ -68763,6 +70152,9 @@
    "fechas_es": {
     "preestreno": "2025-09-19",
     "cines": "2025-10-31"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=2172755&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:two pianos:2025": {
@@ -68909,7 +70301,10 @@
    "imdb_nota": 5.6,
    "imdb_votos": 1461,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4264639&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "fu:cactus pears:2025": {
    "titulo": "Cactus Pears",
@@ -69014,7 +70409,10 @@
    "imdb_nota": 7.3,
    "imdb_votos": 17547,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4157306&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "fu:dj ahmet:2025": {
    "titulo": "DJ Ahmet",
@@ -70443,6 +71841,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-10-16"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4240646&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:nina roza:2026": {
@@ -71145,6 +72546,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2026-02-13"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ba6ac8d-025f-4c54-8337-551787d3b8b1"
    }
   },
   "fu:sorry baby:2025": {
@@ -71219,6 +72623,9 @@
    "fechas_es": {
     "preestreno": "2025-10-28",
     "cines": "2026-02-27"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4271319&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:dry leaf:2025": {
@@ -71413,6 +72820,9 @@
     "cines": "2026-03-06",
     "digital": "2026-06-26",
     "fisico": "2026-07-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4064197&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:blue heron:2025": {
@@ -71594,6 +73004,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2024-09-27"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5f8f5ec-63b0-45eb-844a-491ee121a055"
    }
   },
   "fu:the love that remains:2025": {
@@ -71654,6 +73067,9 @@
    "fechas_es": {
     "preestreno": "2025-09-23",
     "cines": "2026-08-07"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4088051&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:black bag:2025": {
@@ -71730,6 +73146,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-04-16"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4042240&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:cloud:2024": {
@@ -71798,6 +73217,9 @@
    "fechas_es": {
     "preestreno": "2024-10-11",
     "cines": "2024-11-22"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a47994ee-69db-40eb-a4a6-a208a6e32c46"
    }
   },
   "fu:my father s shadow:2025": {
@@ -71911,6 +73333,9 @@
    "fechas_es": {
     "preestreno": "2024-09-23",
     "digital": "2025-09-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4180467&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:remake:2025": {
@@ -72931,6 +74356,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2025-05-11"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4229331&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:predators:2025": {
@@ -73042,6 +74470,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-09-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3456714&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:vulcanizadora:2024": {
@@ -73322,6 +74753,9 @@
    "fechas_es": {
     "preestreno": "2025-09-20",
     "cines": "2025-11-14"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4159193&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:milisuthando:2023": {
@@ -73474,6 +74908,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-06-05"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4240655&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:grand tour:2024": {
@@ -73763,6 +75200,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-11-10"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fb9325f3-0323-466f-9dc1-3e99bd59cd28"
    }
   },
   "fu:wake up dead man:2025": {
@@ -73982,6 +75422,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2025-10-29"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b26bf447-17ff-4765-83bc-2603eee9c51e"
    }
   },
   "fu:peter hujar s day:2025": {
@@ -74535,6 +75978,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-11-13"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4226374&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:blue film:2025": {
@@ -74651,7 +76097,10 @@
    "imdb_nota": 6.6,
    "imdb_votos": 8071,
    "mirado": "2026-12-05",
-   "fechas_es": {}
+   "fechas_es": {},
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4222578&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+   }
   },
   "fu:making marie antoinette:2026": {
    "titulo": "Making Marie Antoinette",
@@ -75205,6 +76654,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2024-08-29"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3409598&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:the president s cake:2026": {
@@ -75257,6 +76709,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2025-09-19"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4240808&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:attack on titan the last attack:2024": {
@@ -75375,6 +76830,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2026-04-10"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4298401&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:guardianes de la noche kimetsu no yaiba la fortaleza infinita:2025": {
@@ -75437,6 +76895,9 @@
    "mirado": "2026-12-05",
    "fechas_es": {
     "cines": "2025-09-12"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cf16c3ee-07f4-4987-87d6-8329d6116776"
    }
   },
   "fu:chainsaw man la pelicula el arco de reze:2025": {
@@ -75556,6 +77017,9 @@
    "fechas_es": {
     "preestreno": "2025-09-21",
     "cines": "2026-04-17"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4240822&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:robot salvaje:2024": {
@@ -75672,6 +77136,9 @@
    "fechas_es": {
     "preestreno": "2024-09-20",
     "cines": "2025-01-31"
+   },
+   "enlaces": {
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d5639cba-3248-4177-8c32-1f6a7a161366"
    }
   },
   "fu:little amelie:2025": {
@@ -75736,6 +77203,9 @@
    "fechas_es": {
     "preestreno": "2025-09-20",
     "cines": "2026-01-01"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4144060&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   },
   "fu:el conde de montecristo:2024": {
@@ -76149,6 +77619,9 @@
    "fechas_es": {
     "preestreno": "2024-09-02",
     "cines": "2024-09-06"
+   },
+   "enlaces": {
+    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3081477&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
    }
   }
  },
