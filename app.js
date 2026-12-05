@@ -93,7 +93,8 @@ const PLAT = {
 const logo = n => PLAT[n] ? `<svg class="logo${PLAT[n].marca ? " marca" : ""}" viewBox="${PLAT[n].vb || "0 0 24 24"}"><path d="${PLAT[n].logo}"/></svg>` : "";
 const enStremio = p => p.digital?.length || p.otras_plataformas?.length;  // ya hay copia digital: en Stremio se encuentra
 const stremioUrl = p => `https://web.stremio.com/#/detail/movie/${esc(p.imdb)}`;
-const platUrl = (p, n) => p.enlaces?.[n] || p.jw;
+// https siempre: el iPhone solo abre la película dentro de la app (enlace universal) si el enlace es https (Movistar llega en http)
+const platUrl = (p, n) => (p.enlaces?.[n] || p.jw || "").replace(/^http:\/\//, "https://") || null;
 
 const estadoDe = p => p.v?.estado || null;
 const claseEstado = e => e ? "e-" + ESTADOS[e] : "e-sin";
