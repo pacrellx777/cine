@@ -230,7 +230,12 @@ function vistaTodas() {
 
 function pie() {
   const a = DATOS.ver?.actualizado, s = DATOS.seg?.actualizado;
-  return `<p class="pie-datos">Veredictos: ${esc(a || "aún ninguno")} · Cines y plataformas: ${esc(s || "—")}</p>`;
+  // SensaCine: cuántos vídeos lleva y la fecha del más reciente (así se ve si está al día)
+  const vs = Object.values(DATOS.sc?.videos || {});
+  const ult = vs.map(v => v.fecha).filter(Boolean).sort().pop();
+  const ultTxt = ult ? `, el último del ${fecha(ult).toLocaleDateString("es-ES", { day: "numeric", month: "short" }).replace(".", "")}` : "";
+  const scTxt = vs.length ? `<br>SensaCine: ${vs.length} vídeos analizados${esc(ultTxt)}` : "";
+  return `<p class="pie-datos">Veredictos: ${esc(a || "aún ninguno")} · Cines y plataformas: ${esc(s || "—")}${scTxt}</p>`;
 }
 
 /* ---------- Ficha ---------- */
