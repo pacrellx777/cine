@@ -33,8 +33,13 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
 
 
-def buscar(texto):
-    url = "https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(texto)
+def buscar(texto, anio=None):
+    """Con año, la búsqueda avanzada (por título y años ±1): la simple pierde títulos cortos («Yi Yi»)."""
+    if anio:
+        url = ("https://www.filmaffinity.com/es/advsearch.php?stype%5B%5D=title&stext=" + urllib.parse.quote(texto)
+               + f"&fromyear={anio - 1}&toyear={anio + 1}")
+    else:
+        url = "https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(texto)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
     with urllib.request.urlopen(req, timeout=30) as r:
         final, s = r.geturl(), r.read().decode("utf-8", "replace")
@@ -110,7 +115,7 @@ def main():
         r = None
         try:
             for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
-                r = elegir(buscar(t), p["anio"], p["directores"])
+                r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
                 time.sleep(2.5 + random.random())
                 if r: break
         except Exception as e:  # una que falla no para las demás
