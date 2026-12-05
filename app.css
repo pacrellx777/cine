@@ -317,4 +317,8 @@ input { font: 500 16px var(--sans); }
   * { transition-duration: 1ms !important; animation: none !important; }
 }
 .boton.principal svg { fill: currentColor; stroke: none; }
+/* Botón de plataforma (5-dic-2026): su color y su logo */
+.boton.plat { background: var(--plat); color: #fff; }
+.boton.plat svg.logo { width: 24px; height: 24px; }
+.boton.plat svg.logo.marca { width: 72px; height: 22px; margin-top: 3px; }
 .veredicto .bloque-v { font: 700 13px var(--sans); color: var(--texto2); }
