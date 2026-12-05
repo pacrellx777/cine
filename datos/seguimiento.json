@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 18:55",
+ "actualizado": "2026-12-05 19:30",
  "peliculas": {
   "lb:fermats-room": {
    "titulo": "Fermat's Room",
@@ -5052,7 +5052,7 @@
    "poster": "https://images.justwatch.com/poster/180177293/s332/la-ventana-indiscreta.webp",
    "fondo": "https://images.justwatch.com/backdrop/8671556/s1440/la-ventana-indiscreta.webp",
    "sinopsis": "Un reportero fotográfico se ve obligado a permanecer en reposo con una pierna escayolada. A pesar de la compañía de su novia y de su enfermera, procura escapar al tedio, observando desde la ventana de su apartamento con unos prismáticos lo que ocurre en las viviendas de enfrente. Debido a una serie de extrañas circunstancias empieza a sospechar de un vecino cuya mujer ha desaparecido.",
-   "duracion": 113,
+   "duracion": 112,
    "generos_jw": [
     "drm",
     "trl"
@@ -5153,7 +5153,7 @@
    "poster": "https://images.justwatch.com/poster/247914180/s332/viuda-negra.webp",
    "fondo": "https://images.justwatch.com/backdrop/175733591/s1440/viuda-negra.webp",
    "sinopsis": "Natasha Romanoff, alias Viuda Negra, se enfrenta a las partes más oscuras de su historia cuando surge una peligrosa conspiración con vínculos con su pasado. Perseguida por una fuerza que no se detendrá ante nada para acabar con ella, Natasha debe enfrentarse a su historia como espía y a las relaciones rotas que dejó a su paso mucho antes de convertirse en una Vengadora.",
-   "duracion": 133,
+   "duracion": 134,
    "generos_jw": [
     "act",
     "scf"
@@ -7859,7 +7859,7 @@
    "poster": "https://images.justwatch.com/poster/66278603/s332/un-lugar-tranquilo.webp",
    "fondo": "https://images.justwatch.com/backdrop/54606667/s1440/un-lugar-tranquilo.webp",
    "sinopsis": "Evelyn y Lee Abbott son una pareja con tres hijos que vive en una granja aislada de toda civilización al norte de Nueva York. Esta familia ha sobrevivido durante meses en un mundo invadido y amenazado por mortales criaturas extraterrestres que se guían por el sonido para cazar. En este contexto en el que una palabra puede significar la muerte, la familia Abbott vive silenciosamente, andan descalzos y se comunican por medio del lenguaje de señas.",
-   "duracion": 90,
+   "duracion": 91,
    "generos_jw": [
     "drm",
     "hrr",
@@ -12342,7 +12342,7 @@
    "poster": "https://images.justwatch.com/poster/200228565/s332/el-discurso-del-rey.webp",
    "fondo": "https://images.justwatch.com/backdrop/8718769/s1440/el-discurso-del-rey.webp",
    "sinopsis": "El duque de York se convirtió en rey de Gran Bretaña con el nombre de Jorge VI (1936-1952), tras la abdicación de su hermano mayor Eduardo VIII. Su tartamudez, que constituía un gran inconveniente para el ejercicio de sus funciones, lo llevó a buscar la ayuda de Lionel Logue, un experto logopeda, que consiguió, aplicando una serie de técnicas poco ortodoxas, eliminar este defecto del rey.",
-   "duracion": 118,
+   "duracion": 119,
    "generos_jw": [
     "drm",
     "hst"
@@ -16122,7 +16122,8 @@
    "sinopsis": "Basada en la vida real de Ron Woodroof, un cowboy de rodeo texano, drogadicto y mujeriego, al que en 1986 le diagnosticaron SIDA y le pronosticaron un mes de vida. Empezó entonces a tomar AZT, el único medicamento disponible en aquella época para luchar contra tan terrible enfermedad",
    "duracion": 117,
    "generos_jw": [
-    "drm"
+    "drm",
+    "hst"
    ],
    "reparto": [
     "Matthew McConaughey",
@@ -17033,6 +17034,12 @@
    "vista_segun_cerebro": false,
    "fuentes": [
     {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,6 (3.890 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film366928.html"
+    },
+    {
      "tipo": "festival",
      "texto": "Mejor actor · Venecia 2026",
      "peso": 12
@@ -17043,7 +17050,7 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 22,
+   "peso_fuentes": 40,
    "jw_titulo": "Caballo Salvaje Nueve",
    "tmdb": "891621",
    "imdb": "tt15799564",
@@ -17961,9 +17968,9 @@
     "Daisy Edgar-Jones",
     "Esmé Creed-Miles",
     "Caitríona Balfe",
-    "Frank Dillane",
-    "Herbert Nordrum",
     "George MacKay",
+    "Herbert Nordrum",
+    "Frank Dillane",
     "Fiona Shaw",
     "Bodhi Rae Breathnach"
    ],
@@ -18454,6 +18461,12 @@
      "peso": 20
     },
     {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,8 (27.626 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film161036.html"
+    },
+    {
      "tipo": "festival",
      "texto": "Competición oficial · Cannes 2026",
      "peso": 10
@@ -18686,6 +18699,15 @@
     "fuentes",
     "sensacine"
    ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (12.546 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film223018.html"
+    }
+   ],
+   "peso_fuentes": 12,
    "jw_titulo": "El ser querido",
    "tmdb": "1074074",
    "imdb": "tt33451014",
@@ -18721,15 +18743,7 @@
     "preestreno": "2026-08-02",
     "cines": "2026-08-28",
     "digital": "2026-12-04"
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Cannes 2026",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 10
+   }
   },
   "sc:soudain:2026": {
    "titulo": "Soudain",
@@ -19772,7 +19786,7 @@
    "poster": "https://images.justwatch.com/poster/337804195/s332/bugonia.webp",
    "fondo": "https://images.justwatch.com/backdrop/335328244/s1440/bugonia.webp",
    "sinopsis": "Un joven captura e interroga a un hombre de negocios que cree que es un invasor alienígena. El captor, su novia, el empresario y un detective privado se enzarzan en una tensa batalla psicológica. Remake del film coreano \"Save the Green Planet\".",
-   "duracion": 119,
+   "duracion": 118,
    "generos_jw": [
     "cmy",
     "crm",
@@ -19814,12 +19828,18 @@
      "peso": 12
     },
     {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (4.661 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film562510.html"
+    },
+    {
      "tipo": "festival",
      "texto": "Competición oficial · Venecia 2025",
      "peso": 10
     }
    ],
-   "peso_fuentes": 22,
+   "peso_fuentes": 34,
    "jw_titulo": "La Grazia",
    "tmdb": "1397364",
    "imdb": "tt34886821",
@@ -20361,7 +20381,8 @@
    "otras_plataformas": [
     "Movistar Plus+ Ficción Total ",
     "Sky Showtime Amazon Channel",
-    "SkyShowtime"
+    "SkyShowtime",
+    "fuboTV"
    ],
    "digital": [
     "Amazon Video",
@@ -28287,8 +28308,9 @@
    "poster": "https://images.justwatch.com/poster/341011109/s332/send-help-enviad-ayuda.webp",
    "fondo": "https://images.justwatch.com/backdrop/336857109/s1440/send-help-enviad-ayuda.webp",
    "sinopsis": "Después de que un accidente de avión deje varados en una isla remota a una competente empleada y a su insoportable jefe, ella deberá utilizar sus habilidades de supervivencia para mantenerlos a ambos con vida, a pesar de su difícil relación.",
-   "duracion": 114,
+   "duracion": 113,
    "generos_jw": [
+    "cmy",
     "hrr",
     "trl"
    ],
@@ -28507,6 +28529,12 @@
      "tipo": "critica",
      "texto": "Metacritic 84 (54 críticas)",
      "peso": 12
+    },
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,3 (18.307 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film868058.html"
     }
    ],
    "peso_fuentes": 45,
@@ -28560,6 +28588,7 @@
     "Phil Lord, Christopher Miller"
    ],
    "origen": [
+    "fuentes",
     "oscars",
     "sensacine"
    ],
@@ -28607,7 +28636,16 @@
     "cines": "2026-03-27"
    },
    "oscars": 7,
-   "vista_segun_cerebro": true
+   "vista_segun_cerebro": true,
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (31.200 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film240424.html"
+    }
+   ],
+   "peso_fuentes": 12
   },
   "sc:obsession:2026": {
    "titulo": "Obsession",
@@ -32800,7 +32838,8 @@
     "Movistar Plus+ Ficción Total ",
     "Netflix Standard with Ads",
     "Sky Showtime Amazon Channel",
-    "SkyShowtime"
+    "SkyShowtime",
+    "fuboTV"
    ],
    "digital": [
     "Amazon Video",
@@ -35214,6 +35253,7 @@
     "Kelsey Mann"
    ],
    "origen": [
+    "fuentes",
     "sensacine"
    ],
    "jw_titulo": "Del revés 2 (Inside Out 2)",
@@ -35259,7 +35299,16 @@
    "fechas_es": {
     "cines": "2024-06-19",
     "digital": "2024-09-25"
-   }
+   },
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,1 (27.079 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film103131.html"
+    }
+   ],
+   "peso_fuentes": 12
   },
   "sc:dune part two:2024": {
    "titulo": "Dune: Part Two",
@@ -35268,6 +35317,7 @@
     "Denis Villeneuve"
    ],
    "origen": [
+    "fuentes",
     "sensacine"
    ],
    "jw_titulo": "Dune: Parte dos",
@@ -35320,7 +35370,16 @@
    "fechas_es": {
     "cines": "2024-03-01",
     "digital": "2024-05-21"
-   }
+   },
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,6 (39.611 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film180929.html"
+    }
+   ],
+   "peso_fuentes": 18
   },
   "sc:eternals:2021": {
    "titulo": "Eternals",
@@ -35982,6 +36041,7 @@
     "Gints Zilbalodis"
    ],
    "origen": [
+    "fuentes",
     "sensacine"
    ],
    "jw_titulo": "Flow, un mundo que salvar",
@@ -36015,7 +36075,16 @@
    "fechas_es": {
     "cines": "2025-01-24",
     "fisico": "2025-06-27"
-   }
+   },
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (15.769 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film989516.html"
+    }
+   ],
+   "peso_fuentes": 12
   },
   "sc:la mesias:2023": {
    "titulo": "La Mesías",
@@ -37863,7 +37932,8 @@
    "otras_plataformas": [
     "Amazon Prime Video with Ads",
     "Atres Player",
-    "Diamond Films Plus Amazon Channel"
+    "Diamond Films Plus Amazon Channel",
+    "fuboTV"
    ],
    "digital": [
     "Amazon Video",
@@ -39206,7 +39276,8 @@
     "Amazon Prime Video with Ads",
     "Movistar Plus+",
     "Movistar Plus+ Ficción Total ",
-    "Netflix Standard with Ads"
+    "Netflix Standard with Ads",
+    "fuboTV"
    ],
    "digital": [
     "Amazon Video",
@@ -45462,6 +45533,15 @@
     "fuentes",
     "sensacine"
    ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (24.033 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film584300.html"
+    }
+   ],
+   "peso_fuentes": 12,
    "jw_titulo": "Los domingos",
    "tmdb": "1443576",
    "imdb": "tt35513027",
@@ -45498,20 +45578,7 @@
     "preestreno": "2025-09-21",
     "cines": "2025-10-17",
     "digital": "2026-02-27"
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Concha de Oro · San Sebastián 2025",
-     "peso": 30
-    },
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · San Sebastián 2025",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 40
+   }
   },
   "sc:the notebook:2004": {
    "titulo": "The Notebook",
@@ -58144,7 +58211,7 @@
    "poster": "https://images.justwatch.com/poster/323085296/s332/paris-texas.webp",
    "fondo": "https://images.justwatch.com/backdrop/319789054/s1440/paris-texas.webp",
    "sinopsis": "Un hombre aparece andando en el desierto de Texas sin recordar quién es. Su hermano va en su busca, intentando que recuerde su vida cuatro años atrás, cuando abandonó a su mujer y a su hijo. Mientras la memoria va volviendo a él y recupera el contacto con personas de su pasado, descubre la oportunidad de rehacer su vida.",
-   "duracion": 145,
+   "duracion": 138,
    "generos_jw": [
     "drm",
     "eur"
@@ -59386,7 +59453,7 @@
     "Franck Falise"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 18185,
+   "imdb_votos": 18186,
    "mirado": "2026-12-05",
    "fechas_es": {
     "preestreno": "2015-10-24",
@@ -65886,7 +65953,8 @@
    "titulo": "NAZA",
    "anio": 2026,
    "directores": [
-    "United Kingdom"
+    "Yuval Abraham",
+    "Rachel Szor"
    ],
    "origen": [
     "oscars",
@@ -66594,10 +66662,7 @@
    "titulo": "Eagles of the Republic",
    "anio": 2025,
    "directores": [
-    "Sweden",
-    "France",
-    "Denmark",
-    "Finland"
+    "Tarik Saleh"
    ],
    "origen": [
     "fuentes"
@@ -66655,8 +66720,7 @@
    "titulo": "Fuori",
    "anio": 2025,
    "directores": [
-    "Italy",
-    "France"
+    "Mario Martone"
    ],
    "origen": [
     "fuentes"
@@ -67256,8 +67320,7 @@
    "titulo": "Duse",
    "anio": 2025,
    "directores": [
-    "Italy",
-    "France"
+    "Pietro Marcello"
    ],
    "origen": [
     "fuentes"
@@ -67353,8 +67416,7 @@
    "titulo": "Jay Kelly",
    "anio": 2025,
    "directores": [
-    "United Kingdom",
-    "United States"
+    "Noah Baumbach"
    ],
    "origen": [
     "fuentes"
@@ -67584,9 +67646,7 @@
    "titulo": "The Testament of Ann Lee",
    "anio": 2025,
    "directores": [
-    "United Kingdom",
-    "Sweden",
-    "Hungary"
+    "Mona Fastvold"
    ],
    "origen": [
     "fuentes"
@@ -67712,8 +67772,7 @@
    "titulo": "Ari",
    "anio": 2025,
    "directores": [
-    "France",
-    "Belgium"
+    "Léonor Serraille"
    ],
    "origen": [
     "fuentes"
@@ -67797,8 +67856,7 @@
    "titulo": "Dreams",
    "anio": 2025,
    "directores": [
-    "Mexico",
-    "United States"
+    "Michel Franco"
    ],
    "origen": [
     "fuentes"
@@ -67816,8 +67874,41 @@
     }
    ],
    "peso_fuentes": 25,
-   "no_encontrada": true,
-   "mirado": "2026-12-05"
+   "jw_titulo": "Dreams: Sueños",
+   "tmdb": "1134463",
+   "imdb": "tt31710990",
+   "jw": "https://www.justwatch.com/es/pelicula/dreams-2025",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "fuboTV"
+   ],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/341412340/s332/dreams-2025.webp",
+   "fondo": "https://images.justwatch.com/backdrop/344237759/s1440/dreams-2025.webp",
+   "sinopsis": "Fernando, un joven bailarín mexicano, deja todo atrás para perseguir su sueño en Estados Unidos y reencontrarse con Jennifer, su amante adinerada. Pero su llegada pone en riesgo la vida perfecta que ella ha construido.",
+   "duracion": 98,
+   "generos_jw": [
+    "drm",
+    "trl",
+    "rma"
+   ],
+   "reparto": [
+    "Jessica Chastain",
+    "Isaac Hernández",
+    "Rupert Friend",
+    "Marshall Bell",
+    "Eligio Meléndez",
+    "Mercedes Hernández",
+    "Tatiana Ronderos",
+    "Nessa Dougherty"
+   ],
+   "imdb_nota": 5.6,
+   "imdb_votos": 4419,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2026-06-19"
+   }
   },
   "fu:dreams sex love:2025": {
    "titulo": "Dreams (Sex Love)",
@@ -67901,8 +67992,7 @@
    "titulo": "Hot Milk",
    "anio": 2025,
    "directores": [
-    "United Kingdom",
-    "Greece"
+    "Rebecca Lenkiewicz"
    ],
    "origen": [
     "fuentes"
@@ -68012,7 +68102,7 @@
    "titulo": "If I Had Legs I'd Kick You",
    "anio": 2025,
    "directores": [
-    "United States"
+    "Mary Bronstein"
    ],
    "origen": [
     "fuentes"
@@ -68091,11 +68181,7 @@
    "titulo": "Kontinental '25",
    "anio": 2025,
    "directores": [
-    "Romania",
-    "Brazil",
-    "Switzerland",
-    "United Kingdom",
-    "Luxembourg"
+    "Radu Jude"
    ],
    "origen": [
     "fuentes"
@@ -68235,9 +68321,7 @@
    "titulo": "Mother's Baby",
    "anio": 2025,
    "directores": [
-    "Austria",
-    "Switzerland",
-    "Germany"
+    "Johanna Moder"
    ],
    "origen": [
     "fuentes"
@@ -68597,7 +68681,7 @@
    "titulo": "Ballad of a Small Player",
    "anio": 2025,
    "directores": [
-    "United Kingdom"
+    "Edward Berger"
    ],
    "origen": [
     "fuentes"
@@ -68654,7 +68738,7 @@
    "titulo": "Belén",
    "anio": 2025,
    "directores": [
-    "Argentina"
+    "Dolores Fonzi"
    ],
    "origen": [
     "fuentes"
@@ -68712,9 +68796,9 @@
   },
   "fu:couture:2025": {
    "titulo": "Couture",
-   "anio": 2025,
+   "anio": 2026,
    "directores": [
-    "France United States"
+    "Alice Winocour"
    ],
    "origen": [
     "fuentes"
@@ -68727,8 +68811,44 @@
     }
    ],
    "peso_fuentes": 10,
-   "no_encontrada": true,
-   "mirado": "2026-12-05"
+   "jw_titulo": "Couture (Alta costura)",
+   "tmdb": "1390382",
+   "imdb": "tt34688195",
+   "jw": "https://www.justwatch.com/es/pelicula/couture",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Amazon Video",
+    "Filmin Plus",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/344740423/s332/couture.webp",
+   "fondo": "https://images.justwatch.com/backdrop/345744144/s1440/couture.webp",
+   "sinopsis": "En plena vorágine de la Semana de la Moda de París, se entrecruzan los caminos de tres mujeres, que lidian con las tragedias del mundo y los interrogantes de sus vidas: a Maxime, una directora de cine estadounidense en la cuarentena, le diagnostican cáncer; Ada, una joven modelo de Sudán del Sur, escapa de un futuro marcado para terminar en un entorno frívolo, y Angèle, maquilladora francesa que trabaja entre bambalinas en los desfiles, sueña con cambiar de vida.",
+   "duracion": 104,
+   "generos_jw": [
+    "drm"
+   ],
+   "reparto": [
+    "Angelina Jolie",
+    "Anyier Anei",
+    "Ella Rumpf",
+    "Louis Garrel",
+    "Vincent Lindon",
+    "Garance Marillier",
+    "Grégoire Colin",
+    "Aurore Clément"
+   ],
+   "imdb_nota": 5.6,
+   "imdb_votos": 2697,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2025-09-21"
+   }
   },
   "fu:the currents:2025": {
    "titulo": "The Currents",
@@ -68805,7 +68925,7 @@
    "titulo": "Franz",
    "anio": 2025,
    "directores": [
-    "Czech Republic Germany Poland"
+    "Agnieszka Holland"
    ],
    "origen": [
     "fuentes"
@@ -68933,7 +69053,7 @@
    "titulo": "Nuremberg",
    "anio": 2025,
    "directores": [
-    "United States"
+    "James Vanderbilt"
    ],
    "origen": [
     "fuentes"
@@ -69072,7 +69192,7 @@
    "titulo": "Los Tigres",
    "anio": 2025,
    "directores": [
-    "Spain"
+    "Alberto Rodríguez"
    ],
    "origen": [
     "fuentes"
@@ -69534,9 +69654,7 @@
    "titulo": "Gentle Monster",
    "anio": 2026,
    "directores": [
-    "Austria",
-    "France",
-    "Germany"
+    "Marie Kreutzer"
    ],
    "origen": [
     "fuentes"
@@ -69592,8 +69710,7 @@
    "titulo": "The Man I Love",
    "anio": 2026,
    "directores": [
-    "United States",
-    "France"
+    "Ira Sachs"
    ],
    "origen": [
     "fuentes"
@@ -69702,7 +69819,7 @@
    "titulo": "Moulin",
    "anio": 2026,
    "directores": [
-    "France"
+    "László Nemes"
    ],
    "origen": [
     "fuentes"
@@ -69994,11 +70111,7 @@
    "titulo": "Company",
    "anio": 2026,
    "directores": [
-    "United States",
-    "Canada",
-    "Romania",
-    "Italy",
-    "United Arab Emirates"
+    "Casey Affleck"
    ],
    "origen": [
     "fuentes"
@@ -70016,12 +70129,9 @@
   },
   "fu:dau:2026": {
    "titulo": "DAU",
-   "anio": 2026,
+   "anio": 2021,
    "directores": [
-    "Germany",
-    "France",
-    "Sweden",
-    "Russia"
+    "Ilya Khrzhanovsky"
    ],
    "origen": [
     "fuentes"
@@ -70039,15 +70149,43 @@
     }
    ],
    "peso_fuentes": 32,
-   "no_encontrada": true,
-   "mirado": "2026-12-05"
+   "jw_titulo": "DAU. Natasha",
+   "tmdb": "667995",
+   "imdb": "tt11697832",
+   "jw": "https://www.justwatch.com/es/pelicula/dau-natasha-2020",
+   "cines": [],
+   "mis_plataformas": [
+    "Filmin"
+   ],
+   "otras_plataformas": [],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/306902332/s332/dau-natasha-2020.webp",
+   "fondo": "https://images.justwatch.com/backdrop/350614179/s1440/dau-natasha-2020.webp",
+   "sinopsis": "Natasha trabaja en la cantina de un instituto de investigación soviético secreto. Bebe mucho, le gusta hablar del amor y se embarca en una aventura. La seguridad del estado interviene. Una historia de violencia tan radical como provocativa.",
+   "duracion": 138,
+   "generos_jw": [
+    "drm"
+   ],
+   "reparto": [
+    "Natalia Berezhnaya",
+    "Olga Shkabarnya",
+    "Vladimir Azhippo",
+    "Alexey Blinov",
+    "Luc Bigé",
+    "Alexandr Bozhik",
+    "Anatoly Sidko",
+    "Raisa Voloshchuk"
+   ],
+   "imdb_nota": 6.2,
+   "imdb_votos": 1711,
+   "mirado": "2026-12-05",
+   "fechas_es": {}
   },
   "fu:the echo chamber:2026": {
    "titulo": "The Echo Chamber",
    "anio": 2026,
    "directores": [
-    "Italy",
-    "Belgium"
+    "Andrea Pallaoro"
    ],
    "origen": [
     "fuentes"
@@ -70350,8 +70488,7 @@
    "titulo": "At the Sea",
    "anio": 2026,
    "directores": [
-    "United States",
-    "Hungary"
+    "Kornél Mundruczó"
    ],
    "origen": [
     "fuentes"
@@ -70371,9 +70508,7 @@
    "titulo": "Dao",
    "anio": 2026,
    "directores": [
-    "France",
-    "Guinea-Bissau",
-    "Senegal"
+    "Alain Gomis"
    ],
    "origen": [
     "fuentes"
@@ -70393,10 +70528,7 @@
    "titulo": "Dust",
    "anio": 2026,
    "directores": [
-    "Belgium",
-    "Greece",
-    "Poland",
-    "United Kingdom"
+    "Anke Blondé"
    ],
    "origen": [
     "fuentes"
@@ -70416,8 +70548,7 @@
    "titulo": "Everybody Digs Bill Evans",
    "anio": 2026,
    "directores": [
-    "Ireland",
-    "United Kingdom"
+    "Grant Gee"
    ],
    "origen": [
     "fuentes"
@@ -70544,7 +70675,7 @@
    "titulo": "Josephine",
    "anio": 2026,
    "directores": [
-    "United States"
+    "Beth de Araújo"
    ],
    "origen": [
     "fuentes"
@@ -70798,10 +70929,7 @@
    "titulo": "Nina Roza",
    "anio": 2026,
    "directores": [
-    "Belgium",
-    "Bulgaria",
-    "Canada",
-    "Italy"
+    "Geneviève Dulude-De Celles"
    ],
    "origen": [
     "fuentes"
@@ -70826,8 +70954,7 @@
    "titulo": "Queen at Sea",
    "anio": 2026,
    "directores": [
-    "United Kingdom",
-    "United States"
+    "Lance Hammer"
    ],
    "origen": [
     "fuentes"
@@ -70972,7 +71099,7 @@
    "titulo": "Wolfram",
    "anio": 2026,
    "directores": [
-    "Australia"
+    "Warwick Thornton"
    ],
    "origen": [
     "fuentes"
@@ -70992,7 +71119,8 @@
    "titulo": "Yo (Love Is a Rebellious Bird)",
    "anio": 2026,
    "directores": [
-    "United States"
+    "Anna Fitch",
+    "Banker White"
    ],
    "origen": [
     "fuentes"
@@ -71132,7 +71260,7 @@
    "titulo": "Glaxo",
    "anio": 2026,
    "directores": [
-    "Brazil Argentina"
+    "Benjamín Naishtat"
    ],
    "origen": [
     "fuentes"
@@ -71202,7 +71330,7 @@
    "titulo": "Krux",
    "anio": 2026,
    "directores": [
-    "Germany Poland"
+    "Tony Vahl"
    ],
    "origen": [
     "fuentes"
@@ -71242,7 +71370,7 @@
    "titulo": "Les Misérables",
    "anio": 2026,
    "directores": [
-    "France"
+    "Fred Cavayé"
    ],
    "origen": [
     "fuentes"
@@ -71445,7 +71573,7 @@
     "Mackenzie Shirilla"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 14742,
+   "imdb_votos": 14750,
    "mirado": "2026-12-05",
    "fechas_es": {
     "digital": "2026-05-15"
@@ -75622,6 +75750,900 @@
    "fechas_es": {
     "preestreno": "2025-09-19"
    }
+  },
+  "fu:attack on titan the last attack:2024": {
+   "titulo": "Attack on Titan: The Last Attack",
+   "anio": 2024,
+   "directores": [
+    "Yuichiro Hayashi"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 8,1 (1.316 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film481344.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Attack on Titan: THE LAST ATTACK",
+   "tmdb": "1333100",
+   "imdb": "tt33175825",
+   "jw": "https://www.justwatch.com/es/pelicula/attack-on-titan-the-movie-the-last-attack",
+   "cines": [
+    "Ociné"
+   ],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Crunchyroll Amazon Channel"
+   ],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/324688254/s332/attack-on-titan-the-movie-the-last-attack.webp",
+   "fondo": "https://images.justwatch.com/backdrop/321846726/s1440/attack-on-titan-the-movie-the-last-attack.webp",
+   "sinopsis": "Película recopilatoria para cines de los dos últimos episodios especiales de la última temporada de \"Ataque a los Titanes\". La humanidad vivía en paz tras los enormes muros construidos para protegerse de la amenaza de unas criaturas monstruosas llamadas Titanes. Su siglo de paz se vio truncado por un ataque a su ciudad que dejó huérfano de madre a un niño, Eren Yeager, que juró vengarse de los titanes. Años después de unirse a la Tropa de Reconocimiento, Eren se enfrenta a un enemigo mortal y acaba adquiriendo una habilidad especial que revela una nueva verdad sobre el mundo que conoce... Tras aventurarse más allá de los muros y separarse de sus camaradas, Eren, motivado por sus nuevos conocimientos del mundo, planea el \"Retumbar\", un terrorífico plan para erradicar a todo ser vivo del mundo. Con el destino del mundo pendiendo de un hilo, un variopinto grupo de antiguos camaradas y enemigos de Eren lucha por detener su letal misión. La única pregunta es: ¿lo conseguirán?",
+   "duracion": 145,
+   "generos_jw": [
+    "act",
+    "ani",
+    "drm",
+    "hrr"
+   ],
+   "reparto": [
+    "Yuki Kaji",
+    "Yui Ishikawa",
+    "Marina Inoue",
+    "Hiroshi Kamiya",
+    "Yu Shimamura",
+    "Romi Park",
+    "Yoshimasa Hosoya",
+    "Kisho Taniyama"
+   ],
+   "imdb_nota": 8.9,
+   "imdb_votos": 41566,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-02-13"
+   }
+  },
+  "fu:incontrolable i swear:2025": {
+   "titulo": "Incontrolable (I Swear)",
+   "anio": 2025,
+   "directores": [
+    "Kirk Jones"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,7 (9.559 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film169465.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Incontrolable (I Swear)",
+   "tmdb": "1317149",
+   "imdb": "tt31514146",
+   "jw": "https://www.justwatch.com/es/pelicula/i-swear",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Acontra Plus",
+    "Amazon Video",
+    "Apple TV Store",
+    "Filmin Plus",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/355002469/s332/i-swear.webp",
+   "fondo": "https://images.justwatch.com/backdrop/347254904/s1440/i-swear.webp",
+   "sinopsis": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
+   "duracion": 121,
+   "generos_jw": [
+    "drm",
+    "hst"
+   ],
+   "reparto": [
+    "Robert Aramayo",
+    "Maxine Peake",
+    "Peter Mullan",
+    "Shirley Henderson",
+    "David Carlyle",
+    "Francesco Piacentini-Smith",
+    "Michael Dylan",
+    "Sanjeev Kohli"
+   ],
+   "imdb_nota": 8.3,
+   "imdb_votos": 77010,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2026-04-10"
+   }
+  },
+  "fu:guardianes de la noche kimetsu no yaiba la fortaleza infinita:2025": {
+   "titulo": "Guardianes de la noche: Kimetsu no Yaiba - La fortaleza infinita",
+   "anio": 2025,
+   "directores": [
+    "Haruo Sotozaki"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,7 (3.364 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film847269.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+   "tmdb": "1311031",
+   "imdb": "tt32820897",
+   "jw": "https://www.justwatch.com/es/pelicula/guardianes-de-la-noche-kimetsu-no-yaiba-la-fortaleza-infinita",
+   "cines": [],
+   "mis_plataformas": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "otras_plataformas": [
+    "Amazon Prime Video with Ads",
+    "Crunchyroll",
+    "Crunchyroll Amazon Channel",
+    "Disney Plus",
+    "Netflix Standard with Ads"
+   ],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/354687115/s332/guardianes-de-la-noche-kimetsu-no-yaiba-la-fortaleza-infinita.webp",
+   "fondo": "https://images.justwatch.com/backdrop/333384494/s1440/guardianes-de-la-noche-kimetsu-no-yaiba-la-fortaleza-infinita.webp",
+   "sinopsis": "El Cuerpo de Cazadores de Demonios se enfrenta a los Doce Kizuki restantes antes de enfrentarse a Muzan en el Castillo del Infinito para derrotarlo de una vez por todas.",
+   "duracion": 156,
+   "generos_jw": [
+    "act",
+    "ani",
+    "fnt",
+    "hrr",
+    "trl"
+   ],
+   "reparto": [
+    "Natsuki Hanae",
+    "Takahiro Sakurai",
+    "Akira Ishida",
+    "Hiro Shimono",
+    "Yoshimasa Hosoya",
+    "Saori Hayami",
+    "Mamoru Miyano",
+    "Reina Ueda"
+   ],
+   "imdb_nota": 8.3,
+   "imdb_votos": 91772,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-09-12"
+   }
+  },
+  "fu:chainsaw man la pelicula el arco de reze:2025": {
+   "titulo": "Chainsaw Man - La película: El arco de Reze",
+   "anio": 2025,
+   "directores": [
+    "Tatsuya Yoshihara"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,6 (2.385 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film359525.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Chainsaw Man - La película: El arco de Reze",
+   "tmdb": "1218925",
+   "imdb": "tt30472557",
+   "jw": "https://www.justwatch.com/es/pelicula/chainsaw-man-the-movie-reze-arc",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Crunchyroll",
+    "Crunchyroll Amazon Channel"
+   ],
+   "digital": [
+    "Amazon Video",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/339907819/s332/chainsaw-man-the-movie-reze-arc.webp",
+   "fondo": "https://images.justwatch.com/backdrop/347492380/s1440/chainsaw-man-the-movie-reze-arc.webp",
+   "sinopsis": "Denji trabajaba como cazador de demonios para la yakuza, tratando de saldar la deuda que había heredado de sus padres, pero la yakuza lo traicionó y lo mató. Antes de perder el conocimiento, Pochita, el perro-demonio motosierra de Denji, hizo un trato con él y le salvó la vida. Así se fusionaron, creando al imparable Chainsaw Man. Ahora, en medio de una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze irrumpe en su mundo y Denji se enfrenta a su batalla más mortífera, impulsado por el amor, en un mundo donde la supervivencia no conoce reglas.",
+   "duracion": 100,
+   "generos_jw": [
+    "act",
+    "ani",
+    "cmy",
+    "fnt",
+    "trl",
+    "rma"
+   ],
+   "reparto": [
+    "Kikunosuke Toya",
+    "Shiori Izawa",
+    "Tomori Kusunoki",
+    "Reina Ueda",
+    "Shogo Sakata",
+    "Fairouz Ai",
+    "Karin Takahashi",
+    "Natsuki Hanae"
+   ],
+   "imdb_nota": 8.3,
+   "imdb_votos": 74442,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-10-30"
+   }
+  },
+  "fu:un poeta:2025": {
+   "titulo": "Un poeta",
+   "anio": 2025,
+   "directores": [
+    "Simón Mesa Soto"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,5 (6.286 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film102945.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Un poeta",
+   "tmdb": "1465563",
+   "imdb": "tt36544524",
+   "jw": "https://www.justwatch.com/es/pelicula/un-poeta",
+   "cines": [],
+   "mis_plataformas": [
+    "Filmin"
+   ],
+   "otras_plataformas": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/336087830/s332/un-poeta.webp",
+   "fondo": "https://images.justwatch.com/backdrop/337031014/s1440/un-poeta.webp",
+   "sinopsis": "La obsesión de Óscar Restrepo por la poesía no le ha reportado ninguna gloria. Envejecido y errático, ha sucumbido al tópico del poeta en la sombra. Conocer a Yurlady, una adolescente de origen humilde, y ayudarla a cultivar su talento trae algo de luz a sus días, pero arrastrarla al mundo de la poesía quizá no sea el camino.",
+   "duracion": 120,
+   "generos_jw": [
+    "cmy",
+    "drm"
+   ],
+   "reparto": [
+    "Diego Aleandro Tobon",
+    "Valentina Noreña",
+    "Nelson Camayo",
+    "Víctor Gaviria",
+    "Manuel Ruiz Montealegre"
+   ],
+   "imdb_nota": 7.8,
+   "imdb_votos": 6841,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2025-09-21",
+    "cines": "2026-04-17"
+   }
+  },
+  "fu:robot salvaje:2024": {
+   "titulo": "Robot salvaje",
+   "anio": 2024,
+   "directores": [
+    "Chris Sanders"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,5 (17.684 votos)",
+     "peso": 18,
+     "url": "https://www.filmaffinity.com/es/film605382.html"
+    }
+   ],
+   "peso_fuentes": 18,
+   "jw_titulo": "Robot salvaje",
+   "tmdb": "1184918",
+   "imdb": "tt29623480",
+   "jw": "https://www.justwatch.com/es/pelicula/the-wild-robot",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/321450652/s332/the-wild-robot.webp",
+   "fondo": "https://images.justwatch.com/backdrop/321480852/s1440/the-wild-robot.webp",
+   "sinopsis": "Esta aventura épica cuenta la historia de una robot, Rozzum 7-1-3-4, \"Roz\" para abreviar, que naufraga en una isla inhabitada y debe aprender a adaptarse a los entornos rigurosos construyendo relaciones con los animales de la isla y convirtiéndose en la madre adoptiva de una cría de ganso huérfana.",
+   "duracion": 102,
+   "generos_jw": [
+    "act",
+    "ani",
+    "fml",
+    "scf"
+   ],
+   "reparto": [
+    "Lupita Nyong'o",
+    "Pedro Pascal",
+    "Kit Connor",
+    "Bill Nighy",
+    "Stephanie Hsu",
+    "Matt Berry",
+    "Ving Rhames",
+    "Mark Hamill"
+   ],
+   "imdb_nota": 8.1,
+   "imdb_votos": 244095,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2024-09-21",
+    "cines": "2024-10-11"
+   }
+  },
+  "fu:memorias de un caracol:2024": {
+   "titulo": "Memorias de un caracol",
+   "anio": 2024,
+   "directores": [
+    "Adam Elliot"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,4 (6.157 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film734032.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Memorias de un caracol",
+   "tmdb": "1064486",
+   "imdb": "tt23770030",
+   "jw": "https://www.justwatch.com/es/pelicula/memoir-of-a-snail",
+   "cines": [],
+   "mis_plataformas": [
+    "Prime Video"
+   ],
+   "otras_plataformas": [
+    "Amazon Prime Video with Ads"
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/330131465/s332/memoir-of-a-snail.webp",
+   "fondo": "https://images.justwatch.com/backdrop/322398626/s1440/memoir-of-a-snail.webp",
+   "sinopsis": "Separada a la fuerza de su hermano gemelo cuando quedan huérfanos, una melancólica inadaptada aprende a encontrar la confianza en sí misma en medio del desorden de las desgracias y la vida cotidiana.",
+   "duracion": 94,
+   "generos_jw": [
+    "ani",
+    "drm"
+   ],
+   "reparto": [
+    "Sarah Snook",
+    "Kodi Smit-McPhee",
+    "Jacki Weaver",
+    "Magda Szubanski",
+    "Dominique Pinon",
+    "Tony Armstrong",
+    "Paul Capsis",
+    "Eric Bana"
+   ],
+   "imdb_nota": 7.8,
+   "imdb_votos": 27539,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2024-09-20",
+    "cines": "2025-01-31"
+   }
+  },
+  "fu:little amelie:2025": {
+   "titulo": "Little Amélie",
+   "anio": 2025,
+   "directores": [
+    "Mailys Vallade",
+    "Liane-Cho Han Jin Kuang"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (1.586 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film210175.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Amélie y los secretos de la lluvia",
+   "tmdb": "682012",
+   "imdb": "tt29313285",
+   "jw": "https://www.justwatch.com/es/pelicula/little-amelie",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Acontra Plus",
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Acontra Plus",
+    "Amazon Video",
+    "Apple TV Store",
+    "Filmin Plus",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/341871736/s332/little-amelie.webp",
+   "fondo": "https://images.justwatch.com/backdrop/337201934/s1440/little-amelie.webp",
+   "sinopsis": "El mundo es un misterio confuso y pacífico para Amélie hasta que un encuentro milagroso con el chocolate enciende su salvaje curiosidad. A medida que desarrolla un profundo apego a la ama de llaves de su familia, Nishio-san, Amélie descubre las maravillas de la naturaleza, así como las verdades emocionales ocultas bajo la superficie de la vida idílica de su familia como extranjeros en un Japón de la post-guerra.",
+   "duracion": 77,
+   "generos_jw": [
+    "ani",
+    "drm",
+    "fnt",
+    "fml"
+   ],
+   "reparto": [
+    "Yumi Fujimori",
+    "Cathy Cerda",
+    "Marc Arnaud",
+    "Laëtitia Coryn",
+    "François Raison",
+    "Emmylou Homs"
+   ],
+   "imdb_nota": 7.6,
+   "imdb_votos": 6514,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2025-09-20",
+    "cines": "2026-01-01"
+   }
+  },
+  "fu:el conde de montecristo:2024": {
+   "titulo": "El conde de Montecristo",
+   "anio": 2024,
+   "directores": [
+    "Matthieu Delaporte",
+    "Alexandre de La Patellière"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (14.417 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film807937.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "El Conde de Montecristo",
+   "tmdb": "1084736",
+   "imdb": "tt26446278",
+   "jw": "https://www.justwatch.com/es/pelicula/le-comte-de-monte-cristo",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "fuboTV"
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/319063027/s332/le-comte-de-monte-cristo.webp",
+   "fondo": "https://images.justwatch.com/backdrop/323205353/s1440/le-comte-de-monte-cristo.webp",
+   "sinopsis": "Todos los sueños del joven Edmundo Dantés están a punto de hacerse realidad. Traicionado por sus rivales, es encarcelado sin juicio en el Castillo de If sin esperanza de escapar. Tras catorce años de encierro, Dantés consigue escapar y hacerse con el legendario tesoro escondido en la isla de Montecristo. Ahora, con una enorme fortuna, urde un plan extraordinario para vengarse.",
+   "duracion": 178,
+   "generos_jw": [
+    "act",
+    "drm",
+    "trl",
+    "rma"
+   ],
+   "reparto": [
+    "Pierre Niney",
+    "Bastien Bouillon",
+    "Anaïs Demoustier",
+    "Laurent Lafitte",
+    "Pierfrancesco Favino",
+    "Patrick Mille",
+    "Vassili Schneider",
+    "Julien de Saint Jean"
+   ],
+   "imdb_nota": 7.6,
+   "imdb_votos": 51943,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2024-08-09",
+    "digital": "2024-12-09",
+    "fisico": "2024-12-10"
+   }
+  },
+  "fu:como entrenar a tu dragon:2025": {
+   "titulo": "Cómo entrenar a tu dragón",
+   "anio": 2025,
+   "directores": [
+    "Dean DeBlois"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (9.705 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film102626.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Cómo entrenar a tu Dragón",
+   "tmdb": "1087192",
+   "imdb": "tt26743210",
+   "jw": "https://www.justwatch.com/es/pelicula/how-to-train-your-dragon-2025",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Movistar Plus+ Ficción Total ",
+    "Sky Showtime Amazon Channel",
+    "SkyShowtime"
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/333127968/s332/how-to-train-your-dragon-2025.webp",
+   "fondo": "https://images.justwatch.com/backdrop/331854264/s1440/how-to-train-your-dragon-2025.webp",
+   "sinopsis": "En la isla salvaje llamada Berk, donde los vikingos y los dragones han sido enemigos por muchas generaciones, Hipo es diferente. El hijo ingenioso e ignorado del jefe Estoico el Vasto (Gerard Butler), Hipo, rompe con siglos de tradición y se hace amigo de Chimuelo, un Furia Nocturna temido. Su inesperada conexión revela la naturaleza de los dragones y amenaza la forma de vida de los vikingos.",
+   "duracion": 125,
+   "generos_jw": [
+    "act",
+    "cmy",
+    "drm",
+    "fnt",
+    "fml"
+   ],
+   "reparto": [
+    "Mason Thames",
+    "Nico Parker",
+    "Gerard Butler",
+    "Nick Frost",
+    "Gabriel Howell",
+    "Julian Dennison",
+    "Bronwyn James",
+    "Harry Trevaldwyn"
+   ],
+   "imdb_nota": 7.7,
+   "imdb_votos": 144638,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-06-12"
+   }
+  },
+  "fu:como hacerse millonario antes de que muera la abuela:2024": {
+   "titulo": "Cómo hacerse millonario antes de que muera la abuela",
+   "anio": 2024,
+   "directores": [
+    "Pat Boonnitipat"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (3.396 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film703035.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Cómo hacerse millonario antes de que muera la abuela",
+   "tmdb": "1103621",
+   "imdb": "tt31392609",
+   "jw": "https://www.justwatch.com/es/pelicula/how-to-make-millions-before-grandma-dies",
+   "cines": [],
+   "mis_plataformas": [
+    "Netflix"
+   ],
+   "otras_plataformas": [
+    "Netflix Standard with Ads"
+   ],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/327229635/s332/how-to-make-millions-before-grandma-dies.webp",
+   "fondo": "https://images.justwatch.com/backdrop/320857417/s1440/how-to-make-millions-before-grandma-dies.webp",
+   "sinopsis": "Un hombre deja el trabajo para cuidar de su abuela moribunda, aunque sus aparentemente buenas intenciones vienen motivadas por la fortuna de la anciana. El nieto tratará de ganarse el favor de su abuela antes de que fallezca.",
+   "duracion": 127,
+   "generos_jw": [
+    "cmy",
+    "drm",
+    "fml"
+   ],
+   "reparto": [
+    "Putthipong Assaratanakul",
+    "Usha Seamkhum",
+    "Sanya Kunakorn",
+    "Sarinrat Thomas",
+    "Pongsatorn Jongwilas",
+    "Tontawan Tantivejakul",
+    "Duangporn Oapirat",
+    "Himawari Tajiri"
+   ],
+   "imdb_nota": 7.9,
+   "imdb_votos": 24016,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-01-24",
+    "digital": "2025-04-12"
+   }
+  },
+  "fu:better man:2024": {
+   "titulo": "Better Man",
+   "anio": 2024,
+   "directores": [
+    "Michael Gracey"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,2 (7.446 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film615890.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Better Man: La historia de Robbie Williams",
+   "tmdb": "799766",
+   "imdb": "tt14260836",
+   "jw": "https://www.justwatch.com/es/pelicula/better-man",
+   "cines": [],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "fuboTV"
+   ],
+   "digital": [
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/328391088/s332/better-man.webp",
+   "fondo": "https://images.justwatch.com/backdrop/324987391/s1440/better-man.webp",
+   "sinopsis": "Sigue el viaje de Robbie Williams desde la infancia, hasta convertirse en el miembro más joven de la boyband Take That, pasando por sus logros incomparables como artista solista que bate récords, mientras se enfrenta a los desafíos que pueden traer la fama y el éxito estratosféricos.",
+   "duracion": 135,
+   "generos_jw": [
+    "drm",
+    "fnt",
+    "msc"
+   ],
+   "reparto": [
+    "Robbie Williams",
+    "Jonno Davies",
+    "Steve Pemberton",
+    "Alison Steadman",
+    "Kate Mulvany",
+    "Frazer Hadfield",
+    "Damon Herriman",
+    "Raechelle Banno"
+   ],
+   "imdb_nota": 7.5,
+   "imdb_votos": 48471,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "cines": "2025-01-01"
+   }
+  },
+  "fu:sorda:2025": {
+   "titulo": "Sorda",
+   "anio": 2025,
+   "directores": [
+    "Eva Libertad"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,1 (11.223 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film132739.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "Sorda",
+   "tmdb": "1303613",
+   "imdb": "tt26923797",
+   "jw": "https://www.justwatch.com/es/pelicula/sorda-2025-0",
+   "cines": [],
+   "mis_plataformas": [
+    "Netflix"
+   ],
+   "otras_plataformas": [
+    "Netflix Standard with Ads"
+   ],
+   "digital": [
+    "Acontra Plus",
+    "Amazon Video",
+    "Apple TV Store",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/333767160/s332/sorda-2025-0.webp",
+   "fondo": "https://images.justwatch.com/backdrop/356472039/s1440/sorda-2025-0.webp",
+   "sinopsis": "Ángela, una mujer sorda, va a tener un bebé con Héctor, su pareja oyente. El embarazo hace aflorar sus miedos frente la maternidad y sobre cómo podrá comunicarse con su hija. La llegada de la niña genera una crisis en la pareja y lleva a Ángela a afrontar la crianza de su hija en un mundo que no está hecho para ella.",
+   "duracion": 99,
+   "generos_jw": [
+    "drm"
+   ],
+   "reparto": [
+    "Miriam Garlo",
+    "Álvaro Cervantes",
+    "Elena Irureta",
+    "Joaquín Notario",
+    "Agustín Otón",
+    "Oti Manzano",
+    "Sofia López",
+    "Agustín Mateo"
+   ],
+   "imdb_nota": 7.3,
+   "imdb_votos": 3137,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2025-03-15",
+    "cines": "2025-04-04",
+    "fisico": "2025-08-26"
+   }
+  },
+  "fu:la chica zurda:2025": {
+   "titulo": "La chica zurda",
+   "anio": 2025,
+   "directores": [
+    "Shih-Ching Tsou"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,1 (3.906 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film730574.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "La chica zurda",
+   "tmdb": "999075",
+   "imdb": "tt27722618",
+   "jw": "https://www.justwatch.com/es/pelicula/left-handed-girl",
+   "cines": [],
+   "mis_plataformas": [
+    "Filmin"
+   ],
+   "otras_plataformas": [],
+   "digital": [],
+   "poster": "https://images.justwatch.com/poster/339582356/s332/left-handed-girl.webp",
+   "fondo": "https://images.justwatch.com/backdrop/334130283/s1440/left-handed-girl.webp",
+   "sinopsis": "Tierno retrato familiar de una madre que, junto a sus dos hijas, abre un puesto de comida en un mercado nocturno de Taipei. Escrita, producida y montada por Sean Baker, supone el debut en solitario de Shih-Ching Tsou, estrecha colaboradora del oscarizado director.\n\n Una madre soltera y sus dos hijas regresan a Taipei tras varios años viviendo en el campo para abrir un puesto en un bullicioso mercado nocturno. Cada una a su manera, tendrán que adaptarse a este nuevo entorno para llegar a fin de mes y conseguir mantener la unidad en el hogar. Tres generaciones de secretos familiares empiezan a desvelarse después de que el abuelo, marcado por el peso de las tradiciones, le diga a la hija menor, que es zurda, que nunca use su \"mano del diablo\".",
+   "duracion": 108,
+   "generos_jw": [
+    "drm"
+   ],
+   "reparto": [
+    "Ma Shih-yuan",
+    "Janel Tsai",
+    "Nina Yeh",
+    "Brando Huang",
+    "Akio Chen",
+    "Chao Xin-yan",
+    "Hsia Teng-hung",
+    "Alvin Lin"
+   ],
+   "imdb_nota": 7.3,
+   "imdb_votos": 10387,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2025-10-25"
+   }
+  },
+  "fu:el 47:2024": {
+   "titulo": "El 47",
+   "anio": 2024,
+   "directores": [
+    "Marcel Barrena"
+   ],
+   "origen": [
+    "fuentes"
+   ],
+   "fuentes": [
+    {
+     "tipo": "filmaffinity",
+     "texto": "FilmAffinity 7,1 (25.294 votos)",
+     "peso": 12,
+     "url": "https://www.filmaffinity.com/es/film651337.html"
+    }
+   ],
+   "peso_fuentes": 12,
+   "jw_titulo": "El 47",
+   "tmdb": "1174481",
+   "imdb": "tt27751957",
+   "jw": "https://www.justwatch.com/es/pelicula/el-47-2024",
+   "cines": [
+    "Ociné"
+   ],
+   "mis_plataformas": [],
+   "otras_plataformas": [
+    "Movistar Plus+",
+    "Movistar Plus+ Ficción Total "
+   ],
+   "digital": [
+    "Acontra Plus",
+    "Amazon Video",
+    "Apple TV Store",
+    "Filmin Plus",
+    "Rakuten TV"
+   ],
+   "poster": "https://images.justwatch.com/poster/334014500/s332/el-47-2024.webp",
+   "fondo": "https://images.justwatch.com/backdrop/320870463/s1440/el-47-2024.webp",
+   "sinopsis": "Un acto de disidencia pacífica y el movimiento vecinal de base en 1978 transformó Barcelona y cambió la imagen de sus suburbios para siempre. Manolo Vital, un conductor de autobús que se adueñó del bus de la línea 47 para desmontar una mentira que el Ayuntamiento se empeñaba en repetir: los autobuses no podían subir las cuestas del distrito de Torre Baró. Un acto de rebeldía que demostró ser un catalizador para el cambio, de que las personas se enorgullecen de sus raíces, de una lucha del vecindario, de la clase trabajadora que ayudó a crear la Barcelona moderna de los años setenta.",
+   "duracion": 110,
+   "generos_jw": [
+    "drm"
+   ],
+   "reparto": [
+    "Eduard Fernández",
+    "Clara Segura",
+    "Zoe Bonafonte",
+    "Salva Reina",
+    "Óscar de la Fuente",
+    "David Verdaguer",
+    "Carlos Cuevas",
+    "Betsy Túrnez"
+   ],
+   "imdb_nota": 7.2,
+   "imdb_votos": 5564,
+   "mirado": "2026-12-05",
+   "fechas_es": {
+    "preestreno": "2024-09-02",
+    "cines": "2024-09-06"
+   }
   }
  },
  "cambios": [
@@ -75650,6 +76672,26 @@
    "campo": "mis_plataformas",
    "nuevo": [
     "Netflix"
+   ],
+   "fecha": "2026-12-05"
+  },
+  {
+   "pelicula": "fu:couture:2025",
+   "titulo": "Couture",
+   "campo": "digital",
+   "nuevo": [
+    "Amazon Video",
+    "Filmin Plus",
+    "Rakuten TV"
+   ],
+   "fecha": "2026-12-05"
+  },
+  {
+   "pelicula": "fu:dau:2026",
+   "titulo": "DAU",
+   "campo": "mis_plataformas",
+   "nuevo": [
+    "Filmin"
    ],
    "fecha": "2026-12-05"
   }
