@@ -1,5 +1,5 @@
 /* Cine: funciona sin conexión con lo último que se vio. Datos: primero la red. Carteles: primero la caché. */
-const V = "cine-v11";
+const V = "cine-v12";
 const CASCARA = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "iconos/icono-180.png", "iconos/icono-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(CASCARA.map(u => new Request(u, { cache: "reload" }))))); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== "cine-img").map(k => caches.delete(k))))); self.clients.claim(); });

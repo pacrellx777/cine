@@ -95,7 +95,7 @@ function donde(p) {
   const enCines = p.cines?.length && (fc ? dias(fc) > -150 && dias(fc) <= 0 : (p.anio || 0) >= AÑO);
   if (enCines) return { tipo: "cine", txt: "En cines", clase: "donde-cine" };
   if (p.mis_plataformas?.length) return { tipo: "casa", txt: "En " + p.mis_plataformas[0], clase: "donde-casa" };
-  if (p.digital?.length) return { tipo: "stremio", txt: "Stremio · ya en digital", clase: "donde-stremio" };
+  if (p.digital?.length) return { tipo: "stremio", txt: "En Stremio", clase: "donde-stremio" };
   return null;
 }
 
@@ -128,7 +128,7 @@ function imagenPoster(p, cls = "") {
     : `<div class="sin-poster">${esc(p.titulo)}</div>`;
 }
 const chipEstado = p => `<span class="estado ${claseEstado(estadoDe(p))}">${esc(estadoDe(p) || "Sin veredicto aún")}</span>`;
-const chipFA = p => p.fa?.nota ? `<span class="nota-fa">FA ${num(p.fa.nota)}</span>` : "";
+const chipFA = p => p.fa?.nota ? `<span class="nota-fa"><small>FA</small> ${num(p.fa.nota)}</span>` : "";
 const dirs = p => (p.directores || []).slice(0, 2).join(" y ");
 function primeraFrase(t) { const m = String(t || "").match(/^.+?[.!?](\s|$)/); return m ? m[0].trim() : t || ""; }
 
@@ -146,8 +146,9 @@ function pase(p, i, n) {
       <div class="pie"><span class="chip ${d.clase}">${esc(d.txt)}</span>${chipEstado(p)}${chipFA(p)}</div>
     </div></button>`;
 }
-const cartel = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}</div>
-  <div class="t">${esc(p.titulo)}</div>${chipEstado(p)}</button>`;
+// La etiqueta del veredicto va sobre el póster (solo las que importan); debajo, título y año con la nota de FilmAffinity
+const cartel = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
+  <div class="t">${esc(p.titulo)}</div><div class="m">${[p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).map(esc).join(", ")}</div></button>`;
 function fila(titulo, sub, lista) {
   if (!lista.length) return "";
   return `<section class="bloque"><h3>${esc(titulo)}</h3>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}
@@ -156,7 +157,7 @@ function fila(titulo, sub, lista) {
 function falta(d) { const n = dias(d); return n === 0 ? "hoy" : n === 1 ? "mañana" : n < 0 ? `hace ${-n} días` : `en ${n} días`; }
 function filaEstreno(p, d, extra = "") {
   return `<button class="estreno" data-k="${esc(p.k)}"><div class="mini">${imagenPoster(p)}</div>
-    <div><div class="t">${esc(p.titulo)}</div><div class="m">${chipEstado(p)}${extra ? " · " + esc(extra) : ""}</div></div>
+    <div><div class="t">${esc(p.titulo)}</div><div class="m">${chipEstado(p)}${extra ? `<span>${esc(extra)}</span>` : ""}</div></div>
     <span class="falta">${d ? esc(falta(d)) : chipFA(p)}</span></button>`;
 }
 
@@ -261,7 +262,7 @@ function fuentesDe(p) {
   const o = p.origen || [], out = [];
   if (o.includes("sensacine") || p.sc) out.push({ tipo: "sensacine", texto: "SensaCine" + (p.sc?.papel === "principal" ? "" : " (de pasada)") });
   if (o.includes("watchlist")) out.push({ tipo: "tuya", texto: "Tu watchlist de Letterboxd" });
-  if (p.oscars) out.push({ tipo: "festival", texto: `Oscars 2027: n.º ${p.oscars} de tu ranking` });
+  if (p.oscars) out.push({ tipo: "premios", texto: `Oscars 2027: n.º ${p.oscars} de tu ranking` });
   (p.fuentes || []).forEach(f => out.push(f));
   return out;
 }
@@ -281,35 +282,43 @@ function abrirFicha(k) {
   const casas = [];
   if (d?.tipo === "cine") casas.push(`<span class="chip donde-cine">En cines${p.cines?.length ? ": " + esc(p.cines.filter(x => x !== "Entradas").slice(0, 3).join(", ")) : ""}</span>`);
   (p.mis_plataformas || []).forEach(x => casas.push(`<span class="chip donde-casa">En ${esc(x)}</span>`));
-  if (p.digital?.length) casas.push(p.imdb ? `<a class="chip donde-stremio" href="https://web.stremio.com/#/detail/movie/${esc(p.imdb)}" target="_blank" rel="noopener">Stremio · ya en digital</a>` : `<span class="chip donde-stremio">Ya en digital</span>`);
+  if (p.digital?.length) casas.push(p.imdb ? `<a class="chip donde-stremio" href="https://web.stremio.com/#/detail/movie/${esc(p.imdb)}" target="_blank" rel="noopener">En Stremio</a>` : `<span class="chip donde-stremio">Ya en digital</span>`);
   if (!casas.length) casas.push(`<span class="chip">Aún no se puede ver en España</span>`);
   const filasF = [["En cines", f.cines || f.cines_limitado || f.preestreno], ["Digital", f.digital], ["Blu-ray", f.fisico]]
     .filter(x => x[1]).map(([t, x]) => `<div><span>${t}</span><span>${esc(fmt(fecha(x), { day: "numeric", month: "long", year: "numeric" }))}</span></div>`).join("");
   const ya = !!local.vistas[p.k];
+  // Botón principal (el único con color): ir a verla donde se pueda hoy
+  const flecha = `<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg>`;
+  let principal = "";
+  if (d?.tipo === "stremio" && p.imdb) principal = `<a class="boton principal" href="https://web.stremio.com/#/detail/movie/${esc(p.imdb)}" target="_blank" rel="noopener">${flecha}Ver en Stremio</a>`;
+  else if (d?.tipo === "casa" && p.jw) principal = `<a class="boton principal" href="${esc(p.jw)}" target="_blank" rel="noopener">${flecha}Ver en ${esc(p.mis_plataformas[0])}</a>`;
+  else if (d?.tipo === "cine") principal = `<a class="boton principal" href="https://www.google.com/search?q=${encodeURIComponent((p.titulo_es || p.titulo) + " cartelera horarios")}" target="_blank" rel="noopener">${flecha}Buscar sesiones</a>`;
   $("#ficha").innerHTML = `
     <div class="tirador"><i></i></div>
     <div class="portada">${p.fondo || p.poster ? `<img src="${esc(p.fondo || p.poster)}" alt="">` : ""}
       <button class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
-    <div class="cab"><div class="poster">${imagenPoster(p)}</div>
-      <div><h2>${esc(p.titulo)}</h2>${p.titulo_es && norm(p.titulo_es) !== norm(p.titulo) ? `<p class="es">En España: ${esc(p.titulo_es)}</p>` : ""}<p class="orig">${[dirs(p), p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(esc).join(", ")}</p></div></div>
-    <div class="veredicto">${chipEstado(p)}
+    <div class="cab"><h2>${esc(p.titulo)}</h2>${dirs(p) ? `<p class="orig">${esc(dirs(p))}</p>` : ""}
+      ${p.titulo_es && norm(p.titulo_es) !== norm(p.titulo) ? `<p class="es">En España: ${esc(p.titulo_es)}</p>` : ""}
+      <div class="datos">${chipEstado(p)}${[p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(x => `<span class="dato">${esc(x)}</span>`).join("")}${p.fa?.nota ? `<span class="dato"><small>FA</small> ${num(p.fa.nota)}</span>` : ""}</div></div>
+    <div class="acciones">${principal}
+      <button class="boton vista-btn ${ya ? "hecha" : ""}" data-vista-k="${esc(p.k)}">${ya ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto"}</button></div>
+    <div class="veredicto"><h3 class="bloque-v">Veredicto</h3>
       <p>${esc(v.resumen || "Todavía sin veredicto: la rutina de cada mañana lo escribirá pronto.")}</p>
       ${v.estado_antes && v.estado_antes !== v.estado ? `<p class="antes">Antes: ${esc(v.estado_antes)}</p>` : ""}
       ${v.fecha ? `<p class="antes">Revisado el ${esc(fmt(fecha(v.fecha), { day: "numeric", month: "long" }))}</p>` : ""}</div>
     <section><h3>Dónde verla</h3><div class="donde">${casas.join("")}</div></section>
-    ${fuentesDe(p).length ? `<section><h3>Fuentes</h3><ul class="fuentes">${fuentesDe(p).map(f => `<li class="f-${esc(f.tipo)}">${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.texto)}</a>` : esc(f.texto)}</li>`).join("")}</ul></section>` : ""}
-    ${sc ? `<section><h3>SensaCine</h3><div class="cita"><q>${esc(sc.linea)}</q>${sc.contexto ? `<p>${esc(sc.contexto)}</p>` : ""}</div></section>` : ""}
-    <section><h3>Qué dicen</h3><div class="cifras">
-      <div class="cifra fa"><b>${num(p.fa?.nota)}</b><span>FilmAffinity${p.fa?.votos ? `<br>${Number(p.fa.votos).toLocaleString("es-ES")} votos` : ""}</span></div>
-      <div class="cifra"><b>${num(lbMedia, 2)}</b><span>Letterboxd</span></div>
-      <div class="cifra"><b>${num(p.imdb_nota)}</b><span>IMDb${p.imdb_votos ? `<br>${Number(p.imdb_votos).toLocaleString("es-ES")} votos` : ""}</span></div></div>
-      ${c.critica ? `<p class="critica">${esc(c.critica)}</p>` : ""}</section>
+    ${fuentesDe(p).length ? `<section><h3>Por qué está en la lista</h3><div class="etiquetas">${fuentesDe(p).map(f => f.url ? `<a class="chip" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.texto)}</a>` : `<span class="chip">${esc(f.texto)}</span>`).join("")}</div></section>` : ""}
+    <section><h3>Qué dicen</h3><div class="etiquetas notas">
+      ${[["FilmAffinity", p.fa?.nota, 1, p.fa?.votos], ["IMDb", p.imdb_nota, 1, p.imdb_votos], ["Letterboxd", lbMedia, 2, null]].filter(x => x[1] != null)
+        .map(([n, x, dec, vot]) => `<span class="chip"><b>${num(x, dec)}</b> ${n}${vot ? ` <small>${Number(vot).toLocaleString("es-ES")} votos</small>` : ""}</span>`).join("") || `<span class="chip">Aún sin notas</span>`}</div>
+      ${c.critica ? `<p class="critica">${esc(c.critica)}</p>` : ""}
+      ${sc ? `<p class="critica"><b>SensaCine:</b> ${esc(String(sc.linea || "").replace(/[.\s]+$/, ""))}.${sc.contexto ? ` <span class="tenue">${esc(String(sc.contexto).replace(/[.s]+$/, ""))}.</span>` : ""}</p>` : ""}</section>
     ${e.texto ? `<section class="encaje"><h3>Por qué a ti</h3><p>${esc(e.texto)}</p><ul>
       ${(e.a_favor || []).map(x => `<li class="si">${esc(x)}</li>`).join("")}${(e.en_contra || []).map(x => `<li class="no">${esc(x)}</li>`).join("")}</ul></section>` : ""}
     ${filasF ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF}</div></section>` : ""}
     ${p.sinopsis ? `<section><h3>De qué va</h3><p class="sinopsis">${esc(p.sinopsis)}</p></section>` : ""}
     <section><h3>Enlaces</h3><div class="enlaces">${enl.join("")}</div></section>
-    <button class="vista-btn ${ya ? "hecha" : ""}" data-vista-k="${esc(p.k)}">${ya ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto"}</button>`;
+`;
   const fi = $("#ficha"), ve = $("#velo");
   fi.hidden = ve.hidden = false; fi.scrollTop = 0;
   requestAnimationFrame(() => requestAnimationFrame(() => { fi.classList.add("abierta"); ve.classList.add("abierto"); }));
