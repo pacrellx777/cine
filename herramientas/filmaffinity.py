@@ -12,7 +12,8 @@ desde el PC de casa funciona. Por eso corre en el PC.
 Uso: python herramientas/filmaffinity.py [--todas] [--max N] [--subir]
   sin --todas: solo las que no tienen nota o la tienen con < 500 votos o de hace más de 7 días.
   --subir: al terminar, commit y push de datos/filmaffinity.json.
-Solo biblioteca estándar. Una búsqueda cada ~3 s (unas 400 películas, ~25 min).
+Solo biblioteca estándar. Una búsqueda cada ~9 s (a ~3 s FilmAffinity corta tras ~100): 400 películas, ~1 h.
+Si corta (429), guarda, espera 15 min y sigue (hasta 4 veces).
 """
 import argparse, datetime as dt, html, json, os, random, re, subprocess, sys, time, unicodedata
 import urllib.parse, urllib.request
@@ -112,16 +113,23 @@ def main():
     print(f"{len(lista)} películas que mirar (de {len(peliculas())}).", flush=True)
     bien = sin = fallos = 0
     for i, (k, p) in enumerate(lista[:a.max], 1):
-        r = None
-        try:
-            for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
-                r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
-                time.sleep(2.5 + random.random())
-                if r: break
-        except Exception as e:  # una que falla no para las demás
-            fallos += 1; print(f"  {i:>3} ERROR {k}: {type(e).__name__}: {e}", flush=True)
-            if "403" in str(e) or "429" in str(e):
-                print("  FilmAffinity ha cortado: se para aquí y se guarda lo hecho."); break
+        r, cortes = None, 0
+        while True:
+            try:
+                for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
+                    r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
+                    time.sleep(7 + 4 * random.random())  # despacio: a ~3 s FilmAffinity corta (429) tras ~100
+                    if r: break
+                break
+            except Exception as e:
+                if ("429" in str(e) or "403" in str(e)) and cortes < 4:
+                    cortes += 1; guardar(fa)
+                    print(f"  FilmAffinity corta ({e}): espera 15 min y sigue ({cortes}/4)", flush=True)
+                    time.sleep(900); continue
+                r = "error"; break
+        if r == "error":  # una que falla no para las demás
+            fallos += 1; print(f"  {i:>3} ERROR {k}", flush=True)
+            if cortes >= 4: print("  FilmAffinity sigue cortando: se para y se guarda lo hecho."); break
             continue
         if r and r["nota"] is not None:
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
