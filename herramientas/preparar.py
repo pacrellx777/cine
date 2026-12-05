@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Veredictos de cine, paso 1 (5-dic-2026): elige qué películas necesitan veredicto hoy y junta,
+de cada una, todo lo que ya se sabe sin buscar en la web:
+  - SensaCine: lo que dijo Alejandro G. Calvo (u otro colaborador) en cada vídeo.
+  - Dónde está: cines, plataformas de Pablo, digital y fechas en España (seguimiento.json).
+  - Encaje con Pablo, en DATOS (letterboxd.json): sus notas a ese director, a esos actores, al género
+    y al país, comparadas con la media de Letterboxd. Nunca se afirma un gusto por una sola película:
+    cada dato lleva cuántas películas lo sostienen y «una_sola» si es una.
+La rutina diaria de Claude lee la salida, busca FilmAffinity y la crítica en la web, escribe los
+veredictos y los junta con fusionar.py.
+
+Uso: python3 herramientas/preparar.py [--max 30] [--salida /tmp/candidatos.json] [--clave CLAVE ...]
+Solo usa la biblioteca estándar.
+"""
+import argparse, datetime as dt, json, os, re, statistics, unicodedata
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = lambda n: os.path.join(RAIZ, "datos", n)
+HOY = dt.date.today()
+
+
+def leer(n, defecto):
+    try:
+        return json.load(open(D(n), encoding="utf-8"))
+    except (OSError, ValueError):
+        return defecto
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
+
+
+def fecha(s):
+    try:
+        return dt.date.fromisoformat((s or "")[:10])
+    except ValueError:
+        return None
+
+
+def perfil(lb):
+    """Notas de Pablo con la ficha de cada película."""
+    fich = {f["slug"]: f for f in lb.get("fichas", [])}
+    notas = []
+    for v in lb.get("vistas", []):
+        if v.get("nota") is None: continue
+        f = fich.get(v["slug"], {})
+        notas.append({"slug": v["slug"], "titulo": f.get("titulo") or v["nombre"], "anio": f.get("anio"),
+                      "nota": v["nota"], "media_lb": f.get("media_lb"), "directores": f.get("directores", []),
+                      "reparto": f.get("reparto", []), "generos": f.get("generos", []), "paises": f.get("paises", [])})
+    media = round(statistics.mean(n["nota"] for n in notas), 2) if notas else None
+    return notas, media, fich
+
+
+def grupo(nombre, pelis, tipo):
+    """Resumen de sus notas a un director, actor, género o país."""
+    ns = [p["nota"] for p in pelis]
+    dif = [p["nota"] - p["media_lb"] for p in pelis if p.get("media_lb")]
+    return {"tipo": tipo, "nombre": nombre, "n": len(pelis), "una_sola": len(pelis) == 1,
+            "su_media": round(statistics.mean(ns), 2),
+            "frente_a_letterboxd": round(statistics.mean(dif), 2) if dif else None,
+            "peliculas": [f"{p['titulo']} ({p['anio']}) {p['nota']}★" for p in sorted(pelis, key=lambda p: -p["nota"])][:6]}
+
+
+def encaje(directores, reparto, generos, paises, notas, media):
+    out = []
+    for d in directores or []:
+        ps = [p for p in notas if norm(d) in {norm(x) for x in p["directores"]}]
+        if ps: out.append(grupo(d, ps, "director"))
+    for a in (reparto or [])[:8]:
+        ps = [p for p in notas if norm(a) in {norm(x) for x in p["reparto"]}]
+        if len(ps) >= 2: out.append(grupo(a, ps, "actor"))  # un actor en una sola película no dice nada
+    for g in generos or []:
+        ps = [p for p in notas if g in p["generos"]]
+        if len(ps) >= 5: out.append(grupo(g, ps, "genero"))
+    for c in paises or []:
+        ps = [p for p in notas if c in p["paises"]]
+        if len(ps) >= 3 and c not in ("USA", "UK"): out.append(grupo(c, ps, "pais"))
+    return {"su_media_general": media, "datos": out}
+
+
+def opiniones_sc(sc):
+    """Por título normalizado: todo lo que se dijo de la película en los vídeos de SensaCine."""
+    out = {}
+    for vid, v in sc.get("videos", {}).items():
+        for p in v.get("peliculas", []):
+            op = {"video": vid, "habla": v.get("habla"), "analizado": v.get("analizado"), "papel": p.get("papel"),
+                  "titulo_es": p.get("titulo_es"), "opinion": p.get("opinion"), "tono": p.get("tono"),
+                  "contexto": p.get("contexto"), "estreno_espana": p.get("estreno_espana"), "cita": p.get("cita"),
+                  "director": p.get("director"), "anio": p.get("anio")}
+            for t in {norm(p.get("titulo_original")), norm(p.get("titulo_es"))} - {""}:
+                out.setdefault(t, []).append(op)
+    return out
+
+
+def prioridad(p, ops, fechas):
+    """Cuanto más alta, antes se le da veredicto. Los estrenos mandan; lo antiguo, de relleno."""
+    s, motivos = 0, []
+    anio = p.get("anio") or 0
+    reciente = anio >= HOY.year - 1
+    cines = fecha(fechas.get("cines") or fechas.get("cines_limitado") or fechas.get("preestreno"))
+    if p.get("cines") and reciente: s += 50; motivos.append("en cines")
+    if cines and HOY < cines <= HOY + dt.timedelta(days=120): s += 45; motivos.append(f"se estrena el {cines}")
+    principal = [o for o in ops if o["papel"] == "principal"]
+    if principal: s += 40 + (10 if any(o["tono"] == "entusiasta" for o in principal) else 0); motivos.append("SensaCine")
+    elif ops: s += 8
+    if p.get("oscars"): s += max(5, 35 - p["oscars"]); motivos.append(f"Oscars #{p['oscars']}")
+    if reciente: s += 20; motivos.append("reciente")
+    if p.get("mis_plataformas"): s += 10
+    if p.get("digital"): s += 5
+    if "watchlist" in p.get("origen", []): s += 5
+    return s, motivos
+
+
+def pendiente(v, s, ops):
+    """¿Toca (re)hacer el veredicto? Sin veredicto, siempre; las activas cada semana; el resto, cada 60 días;
+    y siempre que haya un vídeo de SensaCine nuevo desde el último."""
+    if not v: return True
+    hecho = fecha(v.get("fecha")) or dt.date(2000, 1, 1)
+    if any((fecha(o["analizado"]) or hecho) > hecho for o in ops): return True
+    return (HOY - hecho).days >= (7 if s >= 40 else 60)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--max", type=int, default=30)
+    ap.add_argument("--salida", default="/tmp/candidatos.json")
+    ap.add_argument("--clave", nargs="*", help="solo estas claves (para pruebas)")
+    a = ap.parse_args()
+    lb, sc = leer("letterboxd.json", {}), leer("sensacine.json", {"videos": {}})
+    seg, ver = leer("seguimiento.json", {"peliculas": {}}), leer("veredictos.json", {"peliculas": {}})
+    notas, media, fich = perfil(lb)
+    vistas = {v["slug"] for v in lb.get("vistas", [])}
+    # lo ya visto también por título (las de SensaCine y los Oscars no tienen slug de Letterboxd)
+    vistas_t = [(norm(fich.get(v["slug"], {}).get("titulo") or re.sub(r"\s*\(\d{4}\)$", "", v["nombre"])),
+                 fich.get(v["slug"], {}).get("anio")) for v in lb.get("vistas", [])]
+    vista = lambda t, an: any(t and t == vt and (not an or not va or abs(an - va) <= 1) for vt, va in vistas_t)
+    por_titulo = opiniones_sc(sc)
+    cands = []
+    for k, p in seg.get("peliculas", {}).items():
+        if k.startswith("lb:") and k[3:] in vistas: continue
+        if any(vista(norm(t), p.get("anio")) for t in (p.get("titulo"), p.get("jw_titulo"))): continue
+        f = fich.get(k[3:], {}) if k.startswith("lb:") else {}
+        dirs = [x.strip() for d in (p.get("directores") or f.get("directores") or []) for x in re.split(r",| y | & ", d) if x.strip()]
+        ops = []
+        for t in {norm(p.get("titulo")), norm(p.get("jw_titulo")), norm(f.get("titulo"))} - {""}:
+            ops += [o for o in por_titulo.get(t, []) if o not in ops and
+                    (not o["anio"] or not p.get("anio") or abs(o["anio"] - p["anio"]) <= 1)]
+        fechas = p.get("fechas_es") or {}
+        s, motivos = prioridad(p, ops, fechas)
+        v = ver.get("peliculas", {}).get(k)
+        if a.clave and k not in a.clave: continue
+        if not a.clave and not pendiente(v, s, ops): continue
+        cands.append({
+            "clave": k, "prioridad": s, "motivos": motivos,
+            "titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
+            "directores": dirs,
+            "reparto": (p.get("reparto") or f.get("reparto") or [])[:6],
+            "origen": p.get("origen", []), "oscars": p.get("oscars"),
+            "donde": {"cines": p.get("cines", []), "mis_plataformas": p.get("mis_plataformas", []),
+                      "digital": bool(p.get("digital")), "fechas_es": fechas},
+            "letterboxd": {"media": f.get("media_lb"), "votos": f.get("votos_lb")} if f.get("media_lb") else None,
+            "imdb": {"nota": p.get("imdb_nota"), "votos": p.get("imdb_votos")} if p.get("imdb_nota") else None,
+            "sensacine": ops[:4],
+            "encaje": encaje(dirs, p.get("reparto") or f.get("reparto"),
+                             f.get("generos"), f.get("paises"), notas, media),
+            "veredicto_anterior": {x: v.get(x) for x in ("estado", "fecha", "consenso")} if v else None,
+        })
+    cands.sort(key=lambda c: -c["prioridad"])
+    elegidas = cands[:a.max]
+    with open(a.salida, "w", encoding="utf-8") as fh:
+        json.dump({"fecha": HOY.isoformat(), "pendientes_total": len(cands), "peliculas": elegidas},
+                  fh, ensure_ascii=False, indent=1)
+    print(f"{len(elegidas)} películas para hoy (de {len(cands)} pendientes) -> {a.salida}")
+    for c in elegidas:
+        print(f"  {c['prioridad']:>3}  {c['clave']}  {c['titulo']} ({c['anio']})  {', '.join(c['motivos'])}")
+
+
+if __name__ == "__main__":
+    main()
