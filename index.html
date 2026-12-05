@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cine</title><meta name="robots" content="noindex">
+<style>body{font:16px/1.5 -apple-system,system-ui,sans-serif;background:#111;color:#eee;max-width:34rem;margin:3rem auto;padding:0 1.2rem}small{color:#999}</style></head>
+<body><h1>Cine</h1><p>En construcción. Datos actualizados: <span id="f">…</span></p>
+<script>fetch('datos/seguimiento.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{document.getElementById('f').textContent=d.actualizado+' · '+Object.keys(d.peliculas).length+' películas seguidas'}).catch(()=>{document.getElementById('f').textContent='aún no'})</script>
+</body></html>
