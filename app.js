@@ -245,6 +245,16 @@ function pie() {
   return `<p class="pie-datos">Veredictos: ${esc(a || "aún ninguno")} · Cines y plataformas: ${esc(s || "—")}${scTxt}</p>`;
 }
 
+/* Fuentes: por qué está la película en la lista. SensaCine es una más (5-dic-2026, petición de Pablo). */
+function fuentesDe(p) {
+  const o = p.origen || [], out = [];
+  if (o.includes("sensacine") || p.sc) out.push({ tipo: "sensacine", texto: "SensaCine" + (p.sc?.papel === "principal" ? "" : " (de pasada)") });
+  if (o.includes("watchlist")) out.push({ tipo: "tuya", texto: "Tu watchlist de Letterboxd" });
+  if (p.oscars) out.push({ tipo: "festival", texto: `Oscars 2027: n.º ${p.oscars} de tu ranking` });
+  (p.fuentes || []).forEach(f => out.push(f));
+  return out;
+}
+
 /* ---------- Ficha ---------- */
 function abrirFicha(k) {
   const p = PELIS.find(x => x.k === k) || YA_VISTAS.find(x => x.k === k); if (!p) return;
@@ -276,6 +286,7 @@ function abrirFicha(k) {
       ${v.estado_antes && v.estado_antes !== v.estado ? `<p class="antes">Antes: ${esc(v.estado_antes)}</p>` : ""}
       ${v.fecha ? `<p class="antes">Revisado el ${esc(fmt(fecha(v.fecha), { day: "numeric", month: "long" }))}</p>` : ""}</div>
     <section><h3>Dónde verla</h3><div class="donde">${casas.join("")}</div></section>
+    ${fuentesDe(p).length ? `<section><h3>Fuentes</h3><ul class="fuentes">${fuentesDe(p).map(f => `<li class="f-${esc(f.tipo)}">${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.texto)}</a>` : esc(f.texto)}</li>`).join("")}</ul></section>` : ""}
     ${sc ? `<section><h3>SensaCine</h3><div class="cita"><q>${esc(sc.linea)}</q>${sc.contexto ? `<p>${esc(sc.contexto)}</p>` : ""}</div></section>` : ""}
     <section><h3>Qué dicen</h3><div class="cifras">
       <div class="cifra fa"><b>${num(p.fa?.nota)}</b><span>FilmAffinity${p.fa?.votos ? `<br>${Number(p.fa.votos).toLocaleString("es-ES")} votos` : ""}</span></div>

@@ -251,3 +251,14 @@ input { font: 500 16px var(--sans); }
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 1ms !important; animation: none !important; }
 }
+
+/* Fuentes de la ficha (festivales, crítica, FilmAffinity, SensaCine, tu watchlist) */
+.fuentes { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.fuentes li { display: flex; gap: 9px; align-items: baseline; font: 500 14px/1.35 var(--sans); color: var(--pantalla); }
+.fuentes li::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--penumbra); transform: translateY(-1px); }
+.fuentes a { color: inherit; text-decoration-color: var(--moldura); }
+.fuentes .f-festival::before { background: var(--tungsteno); }
+.fuentes .f-critica::before { background: var(--lila); }
+.fuentes .f-filmaffinity::before { background: var(--verdete); }
+.fuentes .f-sensacine::before { background: var(--pantalla); }
+.fuentes .f-tuya::before { background: transparent; border: 1.5px solid var(--tungsteno); }

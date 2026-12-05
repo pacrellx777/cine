@@ -109,6 +109,8 @@ def prioridad(p, ops, fechas):
     if p.get("mis_plataformas"): s += 10
     if p.get("digital"): s += 5
     if "watchlist" in p.get("origen", []): s += 5
+    # festivales, crítica y FilmAffinity (fuentes.py del servidor): premio gordo > listas de críticos > competición
+    if p.get("peso_fuentes"): s += p["peso_fuentes"]; motivos.append(p["fuentes"][0]["texto"])
     return s, motivos
 
 
@@ -163,6 +165,7 @@ def main():
             "directores": dirs,
             "reparto": (p.get("reparto") or f.get("reparto") or [])[:6],
             "origen": p.get("origen", []), "oscars": p.get("oscars"),
+            "fuentes": [f["texto"] for f in p.get("fuentes", [])],
             "donde": {"cines": p.get("cines", []), "mis_plataformas": p.get("mis_plataformas", []),
                       "digital": bool(p.get("digital")), "fechas_es": fechas},
             "letterboxd": {"media": f.get("media_lb"), "votos": f.get("votos_lb")} if f.get("media_lb") else None,
