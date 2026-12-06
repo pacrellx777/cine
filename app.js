@@ -67,6 +67,8 @@ function construir(seg, ver, lb, sc, fa, tit) {
   const FA = fa?.peliculas || {};
   for (const p of out.concat(YA_VISTAS)) {
     const d = FA[p.k], c = p.v?.consenso || {};
+    // Seguimiento usa el estreno español de Silencio (2017); su ficha de FA es de 2016.
+    if (p.imdb === "tt0490215" && !d?.dudosa && d?.anio_fa === 2016) p.anio = d.anio_fa;
     p.fa = d?.dudosa ? null : d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
       : !c.fa_revision && c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos, url: c.fa_url } : null;
   }
