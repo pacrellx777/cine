@@ -7823,13 +7823,386 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:the unknown:2026": {
+   "estado": "En observación",
+   "resumen": "L’Inconnue parte de una premisa inquietante: un fotógrafo despierta en el cuerpo de la mujer que acaba de conocer. El 71 % de crítica y los 70 votos en FilmAffinity aconsejan esperar a que se asiente la recepción.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 70,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 71 % de 38 críticas. The Guardian destaca la atmósfera de terror y cuestiona el desenlace.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film287165.html",
+     "https://letterboxd.com/film/the-unknown-2026/",
+     "https://www.rottentomatoes.com/m/the_unknown_2026",
+     "https://www.theguardian.com/film/2026/may/18/the-unknown-review-lea-seydoux-arthur-harari"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:a woman s life:2026": {
+   "estado": "En observación",
+   "resumen": "La Vie d’une femme sigue a una cirujana cuya rutina se tambalea cuando una novelista empieza a observarla en el hospital. Léa Drucker salió bien parada de Cannes y la crítica es favorable, con un 92 % en Rotten Tomatoes frente al 6,2 de FilmAffinity con 123 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 123,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 92 % de 24 críticas. Cineuropa elogia la precisión del retrato y la interpretación de Drucker.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=172492",
+     "https://letterboxd.com/film/a-womans-life-2026/",
+     "https://www.rottentomatoes.com/m/a_womans_life_2026",
+     "https://cineuropa.org/es/newsdetail/491294/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:back to buenos aires:2026": {
+   "estado": "En observación",
+   "resumen": "Ritorno a Buenos Aires convierte el regreso de un médico para declarar contra sus torturadores en un drama de tensión contenida. Bechis parte de su propio secuestro en 1977 y dos reseñas de Venecia destacan la tensión del relato. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Cineuropa destaca la tensión y la catarsis del relato autobiográfico. Little White Lies subraya la inquietud que acompaña al regreso del protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film850242.html",
+     "https://letterboxd.com/film/back-to-buenos-aires/",
+     "https://cineuropa.org/en/newsdetail/495174/",
+     "https://lwlies.com/venice-film-festival/back-to-buenos-aires-first-look-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:a bit of light:2026": {
+   "estado": "En observación",
+   "resumen": "Kami nour retrata la asfixia de vivir en el Teherán contemporáneo desde un drama íntimo de 87 minutos. Screen Daily encontró esperanza en medio de la desesperación, y FilmAffinity marca un 6,8 con 59 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 59,
+    "letterboxd": null,
+    "critica": "Screen Daily destacó en Venecia la fuerza emocional del retrato de Teherán y los momentos de esperanza que encuentra Asgari.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/award-edition-category.php?cat-id=venice_golden_lion&edition-id=venice_2026",
+     "https://www.filmaffinity.com/us/film793642.html",
+     "https://letterboxd.com/film/a-bit-of-light-2026/",
+     "https://www.screendaily.com/festivals/a-bit-of-light-review-ali-asgaris-profoundly-affecting-drama-finds-hope-amid-despair-in-contemporary-tehran/5220136.article"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the echo chamber:2026": {
+   "estado": "Pasa",
+   "resumen": "The Echo Chamber recupera el último guion en el que trabajó Bernardo Bertolucci para seguir a una pareja atrapada en un ciclo de rupturas y reencuentros. Cineuropa encontró inertes sus dos horas de encierro emocional y FilmAffinity le da un 5,0 con 71 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 71,
+    "letterboxd": null,
+    "critica": "Cineuropa vio en Venecia un drama de pareja claustrofóbico cuya puesta en escena apenas transmite la tensión de la dependencia emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film645954.html",
+     "https://letterboxd.com/film/the-echo-chamber/",
+     "https://cineuropa.org/en/newsdetail/494939/en/interview"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the fire within you:2026": {
+   "estado": "Pasa",
+   "resumen": "Il fuoco che ti porti dentro reúne en Navidad a un hijo instalado en Milán y a la madre napolitana de la que lleva años distanciado. The Guardian vio en Venecia un drama familiar que fuerza el conflicto y recurre a estereotipos. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "The Guardian criticó el exceso melodramático y los estereotipos familiares en su reseña de Venecia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=155093",
+     "https://www.filmaffinity.com/ar/award-edition-category.php?cat-id=venice_golden_lion&edition-id=venice_2026",
+     "https://letterboxd.com/film/the-fire-within-you/",
+     "https://www.theguardian.com/film/2026/sep/09/the-fire-within-you-review-edoardo-de-angelis-venice-film-festival"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:look back:2026": {
+   "estado": "En observación",
+   "resumen": "Look Back es la adaptación en imagen real de Kore-eda sobre dos chicas que pasan de competir dibujando manga a compartir esa vocación. Tiene un 88 % de 33 críticas en Rotten Tomatoes. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 88 % de 33 críticas para la versión de Hirokazu Kore-eda de 2026.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film483992.html",
+     "https://letterboxd.com/film/look-back-2026/",
+     "https://www.rottentomatoes.com/m/look_back_2026"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:mr nelson did you kill people:2026": {
+   "estado": "En observación",
+   "resumen": "Mr. Nelson, Did You Kill People? sigue a un exmarine que acaba contando en público lo que hizo en Vietnam. La mirada antibélica de Tsukamoto le valió un 4/5 en South China Morning Post, aunque FilmAffinity se queda en 5,6 con 32 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 32,
+    "letterboxd": null,
+    "critica": "South China Morning Post le dio 4/5 en Venecia. Little White Lies encontró estremecedor el relato y echó de menos mayor precisión al retratar la experiencia de Nelson.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/award-edition-category.php?cat-id=venice_golden_lion&edition-id=venice_2026",
+     "https://letterboxd.com/film/mr-nelson-did-you-kill-people/",
+     "https://www.scmp.com/lifestyle/entertainment/article/3366337/venice-2026-mr-nelson-did-you-kill-people-haunting-vietnam-war-drama?pgtype=topic",
+     "https://www.lwlies.com/venice-film-festival/mr-nelson-did-you-kill-people-first-look-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:one minute to midnight:2026": {
+   "estado": "En observación",
+   "resumen": "Un peu avant minuit sigue a un escritor de 49 años que vuelve a ver a gente de la que lleva dos décadas distanciado. Observer le dio 3,5/4 por cómo esas conversaciones revisan su pasado a la luz del #MeToo. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Observer 3,5/4 en Venecia. Cineuropa destaca el cruce entre la revisión íntima y el clima político francés.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film978211.html",
+     "https://letterboxd.com/film/one-minute-to-midnight-2026/",
+     "https://observer.com/2026/09/venice-film-festival-reviews-nicola-parisers-one-minute-to-midnight/",
+     "https://cineuropa.org/en/newsdetail/495118/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the spiral:2026": {
+   "estado": "En observación",
+   "resumen": "L’estranea arranca con la confesión de una madre durante una tormenta y convierte una mentira familiar en terror. Ganó el Méliès de Plata y el premio de interpretación para Jasmine Trinca en Sitges, con un 7,1 de 332 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 332,
+    "letterboxd": null,
+    "critica": "Dos premios en Sitges, incluido el Méliès de Plata. Rotten Tomatoes recoge tres críticas, todavía sin porcentaje agregado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film292944.html",
+     "https://letterboxd.com/film/the-spiral-2026/",
+     "https://sitgesfilmfestival.com/es/edicion/palmares",
+     "https://www.rottentomatoes.com/m/the_spiral_2026"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:at the sea:2026": {
+   "estado": "Pasa",
+   "resumen": "At the Sea sigue a una bailarina interpretada por Amy Adams que intenta recomponer su vida familiar tras la rehabilitación. Cineuropa elogió a Adams, mientras TheWrap y The Upcoming encontraron poco desarrollo dramático. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Recepción desigual en Berlín. Cineuropa destacó a Adams y TheWrap calificó de endeble el drama.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=683931368",
+     "https://letterboxd.com/film/at-the-sea/",
+     "https://cineuropa.org/en/newsdetail/489296/",
+     "https://www.thewrap.com/creative-content/movies/at-the-sea-review-amy-adams-is-wasted/",
+     "https://www.theupcoming.co.uk/2026/02/16/berlin-film-festival-2026-at-the-sea-review/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dao:2026": {
+   "estado": "En observación",
+   "resumen": "Dao entrelaza una boda en Francia con una ceremonia por los muertos en Guinea-Bisáu y mezcla ficción y documental durante 185 minutos. Tiene un 83 % en Rotten Tomatoes sobre 12 críticas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 83 % de 12 críticas. RogerEbert.com elogia el retrato familiar y The Hollywood Reporter cuestiona la duración y la dispersión.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film165732.html",
+     "https://letterboxd.com/film/dao-2026/",
+     "https://www.rottentomatoes.com/m/dao_2026",
+     "https://festival.idfa.nl/en/film/339149c0-d28e-4e3e-a0dc-1bccb754319d/dao/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dust:2026": {
+   "estado": "En observación",
+   "resumen": "Dust sigue las últimas 36 horas de libertad de dos empresarios tecnológicos belgas antes de que su fraude salga a la luz. Pasó por la competición de Berlín y Guido destacó el guion y el reparto. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Guido elogia el guion de Angelo Tijssens y el reparto. La ficha de FilmAffinity recoge una crítica positiva y seis mixtas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film777743.html",
+     "https://letterboxd.com/film/dust-2026/",
+     "https://cineuropa.org/en/newsdetail/488984/",
+     "https://www.guido.be/Nieuws/ArticleDetail/tabid/251/ArticleId/16746/modid/1047/page/6/Default.aspx"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:home stories:2026": {
+   "estado": "En observación",
+   "resumen": "Home Stories cambia de protagonista entre los miembros de una familia reunida en una pensión del este de Alemania. Screen Daily elogió cómo Trobisch enlaza las historias y Cineuropa señaló que parte de su contexto local resulta difícil de captar. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Screen Daily destacó en Berlín la escritura coral. Cineuropa valoró la complejidad del retrato y señaló que algunas claves culturales se pierden para el público internacional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=473511797",
+     "https://letterboxd.com/film/home-stories-2026/",
+     "https://www.screendaily.com/reviews/home-stories-review-eva-trobisch-weaves-an-ambitious-portrait-of-a-modern-german-family/5214046.article",
+     "https://cineuropa.org/en/newsdetail/489407"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:in a whisper:2026": {
+   "estado": "En observación",
+   "resumen": "À voix basse usa el regreso de Lilia a Túnez para el funeral de su tío para sacar a la luz los secretos de tres generaciones. La crítica acompaña con un 93 % en Rotten Tomatoes, y FilmAffinity marca un 6,8 con 76 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 76,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 93 % de 15 críticas. Slant le dio 3,5/4 y destacó las contradicciones que Bouzid encuentra en el afecto familiar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/435198.html",
+     "https://letterboxd.com/film/in-a-whisper-2026/",
+     "https://www.rottentomatoes.com/m/in_a_whisper_2"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 02:09",
+ "actualizado": "2026-12-06 02:15",
  "cuenta": {
   "Imprescindible": 24,
   "Probable": 78,
-  "En observación": 143,
-  "Pasa": 41
+  "En observación": 155,
+  "Pasa": 44
  }
 }
