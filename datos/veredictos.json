@@ -163,33 +163,38 @@
    "estado_antes": null
   },
   "sc:club kid:2026": {
-   "estado": "En observación",
-   "resumen": "Club Kid convierte la vida nocturna queer de Nueva York en una comedia de paternidad cuando un fiestero descubre que tiene un hijo.\nCalvo la cuenta entre las mejores del año y el 98% de 171 reseñas en Rotten Tomatoes respalda el entusiasmo.",
+   "estado": "Imprescindible",
+   "resumen": "Club Kid, debut de Jordan Firstman: comedia dramática queer sobre un promotor de fiestas que afronta la paternidad. Calvo la pone entre las grandes del año y la crítica de Cannes fue casi unánime (ovación de 7 minutos, A24). FA 7,5, aunque con pocos votos aún.",
    "sensacine": {
-    "linea": "Tras su paso por Un Certain Regard en Cannes, Calvo la sitúa entre las grandes del año por cómo mezcla la fiesta y la paternidad sin sentimentalismo.",
+    "linea": "Una de las grandes películas del año: noche queer neoyorquina y emotiva historia de paternidad sin sentimentalismo barato",
+    "contexto": "Presentada en Un Certain Regard de Cannes y adquirida por A24",
     "tono": "entusiasta",
     "video": "uvkDYA1BvVA"
    },
    "consenso": {
-    "filmaffinity": 7.6,
-    "fa_votos": 200,
-    "letterboxd": 4.31,
-    "critica": "Rotten Tomatoes 98% en 171 reseñas. Sight and Sound destaca el humor de la ópera prima de Jordan Firstman.",
+    "filmaffinity": 7.5,
+    "fa_votos": 673,
+    "letterboxd": null,
+    "critica": "Reseñas muy positivas desde Cannes (Screen Daily, Little White Lies, The Film Stage; Awards Watch A-); JoBlo más tibia; sin Metacritic aún.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film525057.html",
-     "https://www.rottentomatoes.com/m/club_kid",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/club-kid-outrageously-funny-crowdpleaser",
-     "https://letterboxd.com/kevinwriter/list/letterboxd-top-10-per-year/detail/"
+     "https://www.screendaily.com/reviews/club-kid-review-jordan-firstmans-queer-drama-is-triumphant-acidic-portrait-of-new-yorks-gay-scene/5216791.article",
+     "https://lwlies.com/cannes-film-festival/club-kid-first-look-review",
+     "https://awardswatch.com/club-kid-review-jordan-firstmans-gay-peter-pan-party-boy-tale-gets-raves-across-the-board-a-cannes/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:wildwood:2026": {
    "estado": "Imprescindible",
@@ -384,38 +389,42 @@
    "estado_antes": "Pasa"
   },
   "sc:bunker:2026": {
-   "estado": "Pasa",
-   "resumen": "Bunker pone a Javier Bardem y Penélope Cruz en una crisis de pareja cuando un magnate encarga un refugio de supervivencia.\nEl reparto y tus 4★ a The Father justifican seguirla, con un 48% de 44 reseñas y un desenlace que a Calvo le pareció demasiado obvio.",
+   "estado": "En observación",
+   "resumen": "Bunker, de Florian Zeller (Venecia 2026, Competición): Bardem y Cruz sostienen un thriller conyugal que muchos ven obvio. Calvo: buena primera media hora, guion y puesta en escena obvios al final. No se estrena hasta el 12-feb-2027; FA 5,7 con solo 21 votos.",
    "sensacine": {
-    "linea": "En Venecia, Calvo destacó la primera media hora, el reparto y el último plano, aunque el guion le pareció cada vez más obvio.",
+    "linea": "Gustó la primera media hora y el reparto; puesta en escena y guion se vuelven obvios al final",
+    "contexto": "Vista en Venecia 2026",
     "tono": "mixto",
     "video": "YGKubT0hQN0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.12,
-    "critica": "Rotten Tomatoes 48% en 44 reseñas. Time Out elogia a Cruz y Bardem, mientras The Guardian critica la falta de profundidad. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 5.7,
+    "fa_votos": 21,
+    "letterboxd": null,
+    "critica": "Venecia dividida: Time Out 4/5, pero Little White Lies, The Film Stage e In Review critican un guion obvio; todos salvan a Bardem y Cruz.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film870640.html",
-     "https://www.rottentomatoes.com/m/bunker_2026",
      "https://www.timeout.com/movies/bunker-review-2026",
-     "https://www.theguardian.com/film/2026/sep/08/the-bunker-review-penelope-cruz-javier-bardem-florian-zeller-venice-film-festival",
-     "https://www.filmdraft.co/movies/bunker"
+     "https://lwlies.com/venice-film-festival/bunker-first-look-review",
+     "https://thefilmstage.com/venice-review-florian-zellers-bunker-is-bad-melodrama-and-curiously-anti-art/"
     ]
    },
    "encaje": {
-    "texto": "Viste una de Florian Zeller (The Father, 4★). Stephen Graham promedia 4,5★ en dos títulos.",
+    "texto": "Viste una de Zeller (The Father, 4★, una sola película) y Bardem te sale a 3,7 de media en 5 películas, algo bajo tu media.",
     "a_favor": [
-     "The Father: 4★.",
-     "Stephen Graham: 5★ en Adolescence y 4★ en Boiling Point."
+     "The Father (2020) 4★ de Zeller"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Bardem: 3,7 de media, 0,31 por debajo de Letterboxd"
+    ]
    },
    "fecha": "2026-12-06",
    "historial": [
     {
      "fecha": "2026-12-05",
+     "estado": "Pasa"
+    },
+    {
+     "fecha": "2026-12-06",
      "estado": "Pasa"
     }
    ],
@@ -1729,24 +1738,22 @@
    "estado_antes": "Pasa"
   },
   "sc:rose:2024": {
-   "titulo": "Rose",
-   "estado": "En observación",
-   "resumen": "Sandra Hüller interpreta a una mujer que se hace pasar por soldado en la Europa del siglo XVII. Su Oso de Plata y las 5★ de Time Out son las razones para seguirle la pista.",
+   "estado": "Probable",
+   "resumen": "Rose, de Markus Schleinzer: drama de época (guerra de los Treinta Años) con Sandra Hüller, Oso de Plata a la mejor interpretación en Berlín 2026. Ritmo deliberadamente lento y cine de autor europeo duro; encaja con tu gusto por festivales. FA 7,2 con solo 820 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.2,
+    "fa_votos": 820,
     "letterboxd": null,
-    "critica": "Oso de Plata a Sandra Hüller en Berlín y 5★ en Time Out. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Screen Berlin jury grid 3,3/4 con cinco ★★★★; Hüller, Oso de Plata; Sight & Sound la llama «quietly mesmerising».",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film941297.html",
-     "https://www.berlinale.de/en/2026/programme/202614656.html",
-     "https://www.timeout.com/movies/rose-review-2026",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/rose-sandra-huller-quietly-mesmerising-this-gender-defying-german-period-drama"
+     "https://www.screendaily.com/news/rose-starring-sandra-huller-finishes-top-of-screens-berlin-jury-grid/5214191.article",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/rose-sandra-huller-quietly-mesmerising-this-gender-defying-german-period-drama",
+     "https://www.thewrap.com/creative-content/movies/rose-sandra-huller-review/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
@@ -1755,9 +1762,13 @@
     {
      "fecha": "2026-12-05",
      "estado": "Probable"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
     }
    ],
-   "estado_antes": "Probable"
+   "estado_antes": "En observación"
   },
   "sc:mi querida senorita:2026": {
    "titulo": "Mi querida señorita",
@@ -9871,13 +9882,675 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:decorado:2025": {
+   "estado": "Probable",
+   "resumen": "Decorado, de Alberto Vázquez: animación adulta, fábula existencialista y muy triste sobre el absurdo de la vida. Calvo la pone mejor animación de 2025; ganó el Forqué y fue candidata en Sitges. La crítica la ve ambiciosa pero a veces recargada (FA 6,5).",
+   "sensacine": {
+    "linea": "La mejor película de animación del año: fábula existencialista, perturbadora y muy triste",
+    "contexto": "Top de mejores películas de 2025; antes, ganas de verla en Sitges",
+    "tono": "entusiasta",
+    "video": "eKqLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 1200,
+    "letterboxd": null,
+    "critica": "Variety (Aguilar) elogia su visión absurda y sombría; Screen Rant 5/10 por falta de cohesión; premio Forqué y nominada a mejor película en Sitges 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film957271.html",
+     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=957271"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:laponia:2026": {
+   "estado": "Pasa",
+   "resumen": "Lapönia, comedia española de David Serrano adaptada del teatro: efectiva y simpática, pero sencilla y con aire teatral. SensaCine media 3,3/5. Cine español, solo si es muy bueno, y esta no lo parece.",
+   "sensacine": {
+    "linea": "Sencilla pero efectiva; traslada bien su origen teatral, con Julián López como motor cómico",
+    "contexto": "Crítica principal tras el Festival de Málaga",
+    "tono": "positivo",
+    "video": "RqGB6Hg0-R0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "SensaCine 3,3/5 (4 críticas); Espinof y El Español: comedia efectiva pero con origen teatral muy visible.",
+    "fuentes": [
+     "https://www.espinof.com/estrenos/festival-malaga-laponia-efectiva-comedia-familiar-julian-lopez-natalia-verbeke-que-sales-sonrisa-te-mantiene-pegado-a-butaca",
+     "https://www.elespanol.com/el-cultural/cine/20260401/laponia-comedia-apuesta-humor-inteligente-no-puede-ocultar-origen-teatral/1003744186857_0.html",
+     "https://www.sensacine.com/peliculas/pelicula-1000024385/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dead man s wire:": {
+   "estado": "Probable",
+   "resumen": "Dead Man's Wire, de Gus Van Sant (Venecia): thriller de secuestro basado en hechos reales de 1977 con Bill Skarsgård. Rotten Tomatoes la dio en torno al 98-100% al estrenarse, aunque Paste (C+) y Little White Lies la ven correcta pero estrecha. Calvo la valora dentro de la filmografía del director.",
+   "sensacine": {
+    "linea": "Propuesta interesante con bordes, valorada positivamente dentro de la obra del director",
+    "contexto": "Festival de Venecia",
+    "tono": "positivo",
+    "video": "uAWnIZhlG0c"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes ~98-100% al debutar; The Playlist: lo mejor de Van Sant en años; Paste C+; LWLies: «watchable» pero sin justificarse.",
+    "fuentes": [
+     "https://rottentomatoes.com/m/dead_mans_wire",
+     "https://theplaylist.net/dead-mans-wire-review-gus-van-sant-delivers-sturdy-simple-thrills-with-his-best-movie-in-years-venice-20250902/",
+     "https://lwlies.com/reviews/dead-mans-wire"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the death of robin hood:2025": {
+   "estado": "Pasa",
+   "resumen": "The Death of Robin Hood, de Michael Sarnoski: Robin Hood crepuscular con Hugh Jackman. Metacritic 62-63 y RT ~65%: la crítica salva a Jackman pero no la dirección. Calvo: planteamiento interesante que se hace tedioso en el último tercio.",
+   "sensacine": {
+    "linea": "Propuesta crepuscular y existencialista interesante que naufraga y se hace tediosa en el tercio final",
+    "contexto": "",
+    "tono": "mixto",
+    "video": "BZmvZuRHhJs"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 62-63 (18 positivas, 15 mixtas, 2 negativas); RT ~65%; Time Out 4/5, The Playlist y CTV en contra.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/the-death-of-robin-hood/critic-reviews",
+     "https://theplaylist.net/the-death-of-robin-hood-review-hugh-jackman-20260611/",
+     "https://www.timeout.com/movies/the-death-of-robin-hood-review-2026"
+    ]
+   },
+   "encaje": {
+    "texto": "Solo Jodie Comer (2 películas, 3,75 de media) y no es suficiente para compensar el consenso flojo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:keeper:2025": {
+   "estado": "En observación",
+   "resumen": "Keeper, de Osgood Perkins: horror íntimo y claustrofóbico sobre violencia de género. Calvo la valora, pero la crítica está partida: Metacritic 59, RT en torno al 50% y IndieWire la llama «lo peor» de Perkins. Terror de autor, pero con señales mezcladas.",
+   "sensacine": {
+    "linea": "Horror íntimo y hermético, claustrofóbico y denso, que aborda la violencia de género con alegoría fantástica",
+    "contexto": "Estreno estrella en cines",
+    "tono": "positivo",
+    "video": "EmoobuHDkrk"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 59 (11 reseñas); RT ~50%; IndieWire «worst movie yet»; otros elogian la atmósfera.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/keeper/critic-reviews",
+     "https://rottentomatoes.com/m/keeper_2025",
+     "https://comicbookmovie.com/horror/keeper-reviews-label-osgood-perkins-latest-his-worst-movie-yet-rotten-tomatoes-score-revealed-a224881"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Perkins. Terror: 3,65 de media en 34 películas.",
+    "a_favor": [
+     "Terror de autor, tu terreno"
+    ],
+    "en_contra": [
+     "Consenso partido"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:caught stealing:2025": {
+   "estado": "En observación",
+   "resumen": "Caught Stealing, de Darren Aronofsky: thriller de enredos en el Nueva York de los 90 con Austin Butler. Calvo: la menos Aronofsky de su carrera, divertida al principio y paródica al final. Metacritic tiene 32 reseñas positivas, 14 mixtas y 1 negativa, así que señales mezcladas.",
+   "sensacine": {
+    "linea": "La menos Aronofsky de su carrera, como un filme menor de Guy Ritchie; divertida media hora, decepcionante al final",
+    "contexto": "",
+    "tono": "mixto",
+    "video": "qFbo4HA78PY"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic: 32 positivas, 14 mixtas, 1 negativa; NPR «divertida y sangrienta»; Time Out 3/5 «olvidable»; The Independent «vacía».",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/caught-stealing/critic-reviews",
+     "https://www.npr.org/2025/09/05/nx-s1-5528749/caught-stealing-review-darren-aronofsky",
+     "https://www.timeout.com/movies/caught-stealing-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Aronofsky (Black Swan, 5★, una sola) y Austin Butler te sale a 4,5 en 2 películas.",
+    "a_favor": [
+     "Black Swan 5★ (una sola de Aronofsky)",
+     "Austin Butler: 4,5 en 2 películas"
+    ],
+    "en_contra": [
+     "Calvo la ve menor y paródica"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:akira": {
+   "estado": "Imprescindible",
+   "resumen": "Akira (1988), de Katsuhiro Otomo: puerta de entrada del anime en Occidente, apocalipsis cyberpunk con imágenes brutales. Calvo la cita como clave. Letterboxd 4,27 y FA 7,6 con 61.000 votos. Culto y extremo: tu terreno.",
+   "sensacine": {
+    "linea": "Puerta de entrada del anime en Occidente: amistad y apocalipsis con imágenes brutales",
+    "contexto": "Top 31 mejores películas de animación",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 61288,
+    "letterboxd": 4.27,
+    "critica": "Culto indiscutible; reestrenada en 4K en cines en 2026 con buena acogida.",
+    "fuentes": [
+     "https://www.gamesradar.com/entertainment/anime-movies/as-akira-heads-back-to-the-big-screen-the-anime-masterpiece-hasnt-lost-any-impact-almost-40-years-later/",
+     "https://www.rottentomatoes.com/m/Akira"
+    ]
+   },
+   "encaje": {
+    "texto": "Acción: 3,75 en 14 películas (Oldboy, 5★); ciencia ficción: 3,52 en 29, algo bajo tu media. No tienes anime en tus notas.",
+    "a_favor": [
+     "Acción 3,75 (Oldboy 5★)"
+    ],
+    "en_contra": [
+     "Ciencia ficción 3,52"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-third-man": {
+   "estado": "Imprescindible",
+   "resumen": "The Third Man (1949), de Carol Reed: thriller en la Viena de posguerra. Gran Premio de Cannes 1949, Metacritic 97 y RT 99%. Calvo la llama «una maravilla». Thriller es tu género fuerte (3,85 en 49).",
+   "sensacine": {
+    "linea": "La llama una maravilla",
+    "contexto": "Gran Premio de Cannes 1949",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 47329,
+    "letterboxd": 4.24,
+    "critica": "Metacritic 97 (29 positivas, 1 mixta); RT 99%; puesto 63 en Sight & Sound 2022.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/the-third-man/critic-reviews",
+     "https://www.rottentomatoes.com/m/the-third-man",
+     "https://www.bfi.org.uk/film/66989662-47c2-5fc6-9085-b0107ca99723/the-third-man"
+    ]
+   },
+   "encaje": {
+    "texto": "Thriller: 3,85 de media en 49 películas; misterio: 3,82 en 25.",
+    "a_favor": [
+     "Thriller 3,85 (n=49)",
+     "Misterio 3,82 (n=25)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:unforgiven": {
+   "estado": "Imprescindible",
+   "resumen": "Unforgiven (1992), de Clint Eastwood: western crepuscular, Oscar a mejor película y director. Metacritic 85, FA 8,2 con 99.000 votos. Calvo la sitúa en la cima de la filmografía de Eastwood.",
+   "sensacine": {
+    "linea": "La sitúa en la cima absoluta de la filmografía de Eastwood y del western",
+    "contexto": "Top 10 personal del director",
+    "tono": "entusiasta",
+    "video": "NzupPwrpw8c"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 99351,
+    "letterboxd": 4.21,
+    "critica": "Metacritic 85 (30 positivas de 34); RT 96%; 4 Oscars (película, director, Hackman, montaje).",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/unforgiven/critic-reviews",
+     "https://www.rottentomatoes.com/m/unforgiven_1992"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:la-dolce-vita": {
+   "estado": "Imprescindible",
+   "resumen": "La Dolce Vita (1960), de Fellini: Palma de Oro en Cannes y Metacritic 95. Calvo la define como obra maestra, exuberante y amarga. Es larga y de ritmo pausado. Del cine italiano tienes 3 notas con 4,3 de media.",
+   "sensacine": {
+    "linea": "Obra maestra absoluta, bisagra entre clasicismo y modernidad; exuberante y desoladora",
+    "contexto": "Programa Tarde de Perros, patrocinado por FlixOlé",
+    "tono": "entusiasta",
+    "video": "ZF2yGySJwQ4"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 26623,
+    "letterboxd": 4.25,
+    "critica": "Metacritic 95 (13 reseñas); Palma de Oro 1960.",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt0053779/criticreviews",
+     "https://www.rottentomatoes.com/m/la_dolce_vita"
+    ]
+   },
+   "encaje": {
+    "texto": "Cine italiano: 4,33 en 3 películas (Cinema Paradiso, 4,5★); drama 3,79 en 98.",
+    "a_favor": [
+     "Cine italiano 4,33 (n=3)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:call-me-by-your-name": {
+   "estado": "Probable",
+   "resumen": "Call Me by Your Name (2017), de Guadagnino: Metacritic 93 y RT 95%. Es un romance contenido y sensual, tu género más flojo (3,5 en 11). Calvo la llama «preciosa». Solo si te apetece algo tranquilo.",
+   "sensacine": {
+    "linea": "Historia de amor absolutamente preciosa",
+    "contexto": "Repaso a la trayectoria de Guadagnino",
+    "tono": "entusiasta",
+    "video": "bAjsY4dWYRI"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 31193,
+    "letterboxd": 3.85,
+    "critica": "Metacritic 93-94 (53 reseñas); RT 95%; Gotham a mejor película.",
+    "fuentes": [
+     "https://www.imdb.de/title/tt5726616/criticreviews",
+     "https://www.rottentomatoes.com/m/call_me_by_your_name"
+    ]
+   },
+   "encaje": {
+    "texto": "Romance: 3,5 en 11 películas, por debajo de tu media; Chalamet 4,5 en 3.",
+    "a_favor": [
+     "Chalamet 4,5 (n=3)"
+    ],
+    "en_contra": [
+     "Romance 3,5, tu género más bajo"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:baby-driver": {
+   "estado": "Probable",
+   "resumen": "Baby Driver (2017), de Edgar Wright: persecuciones sincronizadas con la banda sonora. Metacritic 86; Calvo la ve más heredera de Guy Ritchie que de Wright. FA 6,5. Crimen es de lo que mejor puntúas (3,91 en 27).",
+   "sensacine": {
+    "linea": "Le gusta muchísimo cómo encaja la música con la puesta en escena",
+    "contexto": "Comparación con otras películas",
+    "tono": "entusiasta",
+    "video": "_9OQsPCX_2A"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 33846,
+    "letterboxd": 3.71,
+    "critica": "Metacritic 86 (53 reseñas); RT 92-97%.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/baby_driver",
+     "https://legacy.prod.metacritic.com/movie/baby-driver/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Crimen: 3,91 en 27 películas; acción 3,75 en 14.",
+    "a_favor": [
+     "Crimen 3,91 (n=27)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:scott-pilgrim-vs-the-world": {
+   "estado": "Probable",
+   "resumen": "Scott Pilgrim vs. the World (2010), de Edgar Wright: comedia romántica en clave de videojuego, RT 83%, FA 6,6. Muy estilizada, con romance y humor juvenil, lo que a ti te puntúa más bajo. Para un día ligero.",
+   "sensacine": {
+    "linea": "Tormenta visual y narrativa única: romance juvenil convertido en videojuego caótico",
+    "contexto": "Análisis de la adaptación",
+    "tono": "entusiasta",
+    "video": "hilAJQY0sYI"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 47119,
+    "letterboxd": 3.89,
+    "critica": "RT 83%: guion menos brillante que lo visual, pero rápida e inventiva.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/scott_pilgrim_vs_the_world"
+    ]
+   },
+   "encaje": {
+    "texto": "Romance: 3,5 en 11 películas; comedia: 3,71 en 28.",
+    "a_favor": [
+     "Comedia 3,71"
+    ],
+    "en_contra": [
+     "Romance 3,5"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-thing": {
+   "estado": "Imprescindible",
+   "resumen": "The Thing (1982), de John Carpenter: terror de efectos artesanales y nihilismo. La crítica la masacró al estrenarse (Metacritic 57) y hoy es referencia: RT 84%, Letterboxd 4,35. Calvo y su coloquio: «una de las mejores de la historia». Terror: tu 3,65 en 34 películas.",
+   "sensacine": {
+    "linea": "Considerada unánimemente una de las mejores películas de la historia: puesta en escena, efectos prácticos y nihilismo",
+    "contexto": "Coloquio en «Tarde de perros» tras su proyección en el cine Paz",
+    "tono": "entusiasta",
+    "video": "JAcQ5FFqQsY"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 53523,
+    "letterboxd": 4.35,
+    "critica": "Metacritic 57 de época, RT ~84%; reivindicada como obra maestra del terror.",
+    "fuentes": [
+     "https://denofgeek.com/us/movies/the-thing/232296/john-carpenters-the-thing-had-an-icy-critical-reception",
+     "https://www.rottentomatoes.com/m/1021244_thing"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror 3,65 (n=34), misterio 3,82 (n=25), ciencia ficción 3,52 (n=29).",
+    "a_favor": [
+     "Terror de autor y extremo"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:seven-samurai": {
+   "estado": "Imprescindible",
+   "resumen": "Seven Samurai (1954), de Kurosawa: Metacritic 98, RT 100% y Letterboxd 4,6. Calvo: probablemente el chambara más importante de la historia. Son 3 horas y media, pero tienes subtítulos en español.",
+   "sensacine": {
+    "linea": "Probablemente el chambara más importante de la historia; épica, honor y honestidad",
+    "contexto": "Primera recomendación de la retrospectiva",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 44911,
+    "letterboxd": 4.6,
+    "critica": "Metacritic 98; RT 100%.",
+    "fuentes": [
+     "https://www.imdb.de/title/tt0047478/criticreviews",
+     "https://rottentomatoes.com/m/seven_samurai_1956"
+    ]
+   },
+   "encaje": {
+    "texto": "No tienes notas de Kurosawa. Drama 3,79 (n=98), acción 3,75 (n=14).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:harakiri": {
+   "estado": "Imprescindible",
+   "resumen": "Harakiri (1962), de Masaki Kobayashi: samurái contra un clan entero; Cannes 1963, RT 100% y Letterboxd 4,68 (la más alta de hoy). Calvo la cita como cuarta recomendación y obra definitiva sobre el honor.",
+   "sensacine": {
+    "linea": "Una de las mejores de la historia; obra definitiva sobre el honor del samurái caído",
+    "contexto": "Cuarta recomendación de la retrospectiva",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 8.5,
+    "fa_votos": 15982,
+    "letterboxd": 4.68,
+    "critica": "RT 100% (10 reseñas); Metacritic 85; selección oficial de Cannes 1963.",
+    "fuentes": [
+     "https://rottentomatoes.com/m/harakiri",
+     "https://www.imdb.com/title/tt0056058/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No tienes notas del director. Drama 3,79 (n=98).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:mandy-2018": {
+   "estado": "Probable",
+   "resumen": "Mandy (2018), de Panos Cosmatos: venganza psicodélica con Nicolas Cage desatado; Sundance, Sitges, RT 91%. Calvo la considera de lo mejor del año, pero FA solo 5,7. Es terror extremo y de culto: te encaja, aunque divide.",
+   "sensacine": {
+    "linea": "Una de las grandes del año: diseño estético, violencia y Cage desatado",
+    "contexto": "Cannes y Festival de Sitges 2018",
+    "tono": "entusiasta",
+    "video": "JdWgtaWmba8"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 9396,
+    "letterboxd": 3.6,
+    "critica": "RT 91% (253 reseñas); Metacritic con 27 positivas y 3 mixtas; polariza al público (Popcornmeter 68%).",
+    "fuentes": [
+     "https://rottentomatoes.com/m/mandy_2018",
+     "https://legacy.prod.metacritic.com/movie/mandy/critic-reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror 3,65 (n=34); fantasía 3,57 (n=15).",
+    "a_favor": [
+     "Terror 3,65"
+    ],
+    "en_contra": [
+     "FA 5,7 y Letterboxd 3,6"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:ran": {
+   "estado": "Imprescindible",
+   "resumen": "Ran (1985), de Kurosawa: El rey Lear en el Japón feudal. RT 96%, Letterboxd 4,51. Calvo la llama la última gran película de samuráis de Kurosawa y elogia su color.",
+   "sensacine": {
+    "linea": "La última gran película de samuráis de Kurosawa; elogia su color",
+    "contexto": "Sexta recomendación de la retrospectiva",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 29927,
+    "letterboxd": 4.51,
+    "critica": "RT 96%: debe ser obligatoria para fans de westerns, bélicas o cine de época.",
+    "fuentes": [
+     "https://editorial.rottentomatoes.com/m/ran"
+    ]
+   },
+   "encaje": {
+    "texto": "No tienes notas de Kurosawa; drama 3,79 (n=98).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:shaun-of-the-dead": {
+   "estado": "Probable",
+   "resumen": "Shaun of the Dead (2004), de Edgar Wright: comedia de zombis, Metacritic 76 y RT 92%. FA 6,8. Mezcla terror (3,65) y comedia (3,71), ambos cerca de tu media. Divertida, pero no es cine de autor.",
+   "sensacine": {
+    "linea": "Comedia fantástica e imprescindible, con genial manejo del ritmo visual",
+    "contexto": "Recomendación de las obras clave de Wright",
+    "tono": "entusiasta",
+    "video": "os_M_SClapw"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 46656,
+    "letterboxd": 3.93,
+    "critica": "Metacritic 76 (34 reseñas); RT 92%.",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt0365748/criticreviews/",
+     "https://rottentomatoes.com/m/shaun_of_the_dead"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror 3,65 (n=34); comedia 3,71 (n=28).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:mad-max-fury-road": {
+   "estado": "Probable",
+   "resumen": "Mad Max: Fury Road (2015), de George Miller: Metacritic 90 y RT 97%. Calvo la usa como estándar de oro del frenesí. Acción pura; ciencia ficción te sale a 3,52 (n=29) y Tom Hardy a 3,5 (n=2), algo por debajo de tu media.",
+   "sensacine": {
+    "linea": "Estándar de oro del frenesí cinematográfico",
+    "contexto": "Comparaciones de ritmo",
+    "tono": "entusiasta",
+    "video": "VjfhapV2ERc"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 73377,
+    "letterboxd": 4.17,
+    "critica": "Metacritic 90 (51 reseñas); RT 97%.",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt1392190/criticreviews/",
+     "https://editorial.rottentomatoes.com/article/critics-consensus-mad-max-fury-road-is-certified-fresh/"
+    ]
+   },
+   "encaje": {
+    "texto": "Aventura 3,78 (n=18); acción 3,75 (n=14).",
+    "a_favor": [
+     "Aventura 3,78"
+    ],
+    "en_contra": [
+     "Ciencia ficción 3,52"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:dog-day-afternoon": {
+   "estado": "Imprescindible",
+   "resumen": "Dog Day Afternoon (1975), de Sidney Lumet: atraco hiperrealista con Al Pacino. Letterboxd 4,31; Calvo y su equipo: obra maestra perfecta que da la vuelta al género. Crimen y thriller son tus géneros fuertes (3,91 y 3,85).",
+   "sensacine": {
+    "linea": "Obra maestra perfecta, emocionante e hiperrealista que da la vuelta al género de atracos",
+    "contexto": "Programa de debate «Tarde de perros»",
+    "tono": "entusiasta",
+    "video": "KoYv0FKQIXs"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 23693,
+    "letterboxd": 4.31,
+    "critica": "Éxito de crítica y taquilla en 1975; National Film Registry (2009); nominada a Mejor actor (Pacino) y director (Lumet).",
+    "fuentes": [
+     "https://www.wikipedia.org/wiki/Dog_Day_Afternoon"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Lumet (12 Angry Men, 5★, una sola); crimen 3,91 (n=27).",
+    "a_favor": [
+     "Crimen 3,91 (n=27)",
+     "Thriller 3,85 (n=49)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:apocalypse-now": {
+   "estado": "Imprescindible",
+   "resumen": "Apocalypse Now (1979), de Coppola: Palma de Oro compartida en Cannes, Letterboxd 4,43 y FA 8,2 con 112.000 votos. Calvo y su equipo: «catedral del cine», y la cita entre sus bélicas favoritas. Viste una de Coppola (The Conversation, 4★).",
+   "sensacine": {
+    "linea": "Catedral del cine y obra sensorial deslumbrante, de autenticidad analógica insuperable",
+    "contexto": "Programa Tarde de Perros (S02E01)",
+    "tono": "entusiasta",
+    "video": "3p5PSMj2fas"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 111719,
+    "letterboxd": 4.43,
+    "critica": "Palma de Oro 1979 (ex aequo); 8 nominaciones al Óscar.",
+    "fuentes": [
+     "https://www.imdb.com/event/ev0000147/1979",
+     "https://mubi.com/films/apocalypse-now/awards"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste The Conversation de Coppola (4★, una sola); bélica 3,93 en 7.",
+    "a_favor": [
+     "Bélica 3,93 (n=7)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 03:44",
+ "actualizado": "2026-12-06 07:13",
  "cuenta": {
-  "Imprescindible": 31,
-  "Probable": 91,
-  "En observación": 176,
-  "Pasa": 54
+  "Imprescindible": 42,
+  "Probable": 100,
+  "En observación": 177,
+  "Pasa": 55
  }
 }
