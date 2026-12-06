@@ -991,193 +991,200 @@
   },
   "sc:hopeu:2026": {
    "estado": "Probable",
-   "resumen": "Hope (Na Hong-jin): monstruos, acción y humor coreano del director de The Wailing. Cannes dividido: Screen Daily la ve «atronadoramente entretenida», SCMP le da 2/5. Va con tu gusto por el cine coreano. En cines.",
+   "resumen": "Na Hong-jin convierte el asedio a un pueblo coreano en una comedia de monstruos ultraviolenta. Calvo y The Guardian defienden su energía desatada, con un 6,1 en FilmAffinity.",
    "sensacine": {
-    "linea": "Espectáculo monstruoso, divertidísimo y frenético; mezcla de géneros magistral",
-    "contexto": "Sección Oficial de Cannes 2026",
+    "linea": "Calvo salió entusiasmado de la competición de Cannes 2026 y destaca la primera hora por su ritmo de dibujos animados, su violencia y su humor.",
     "tono": "entusiasta",
     "video": "VjfhapV2ERc"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 3554,
     "letterboxd": null,
-    "critica": "Cannes: Screen Daily y TheWrap muy a favor; SCMP 2/5 «monster mess»; Irish Times alaba solo la primera hora.",
+    "critica": "The Guardian celebra las batallas alienígenas como espectáculo de primera, mientras que South China Morning Post le da 2/5.",
     "fuentes": [
-     "https://www.screendaily.com/reviews/hope-review-a-rural-south-korean-comes-under-attack-in-na-hong-jin-thunderously-entertaining-genre-mash-up/5216856.article",
+     "https://www.filmaffinity.com/es/reviews/1/761467.html",
+     "https://letterboxd.com/film/hope-2026/",
+     "https://www.theguardian.com/film/2026/may/18/hope-review-non-stop-gonzo-alien-battling-is-top-quality-entertainment",
      "https://www.scmp.com/lifestyle/k-drama/k-movies/article/3353931/cannes-2026-hope-movie-review-wailing-director-na-hong-jin-back-monster-mess"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas a Na Hong-jin; tu perfil sube el cine coreano.",
-    "a_favor": [
-     "Perfil: cine coreano"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:teenage sex and death at camp miasma:2026": {
    "estado": "Imprescindible",
-   "resumen": "Teenage Sex and Death at Camp Miasma (Jane Schoenbrun): slasher meta y lynchiano, RT 99% y Metacritic ~89, de Un Certain Regard. Encaja con tu terror de autor. En cines desde el 20-nov.",
+   "resumen": "Jane Schoenbrun usa el intento de resucitar una saga slasher para hacer terror sobre la obsesión de sus fans. El entusiasmo de Calvo, la defensa de Gillian Anderson en The Guardian y el 89 de Metacritic justifican la excepción al 5,5 de FilmAffinity.",
    "sensacine": {
-    "linea": "Formidable, divertidísima y aterradora; slasher meta y lynchiano",
-    "contexto": "Un Certain Regard, Cannes",
+    "linea": "En Un Certain Regard de Cannes, Calvo celebró que el slasher fuera a la vez divertido, aterrador y de imaginación lynchiana.",
     "tono": "entusiasta",
     "video": "o5eVGjSPgQI"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.5,
+    "fa_votos": 1825,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 98-99%, Metacritic ~89; Bloody Disgusting y Empire la elogian, algo más comedia que terror.",
+    "critica": "The Guardian destaca a Gillian Anderson en este slasher queer y Metacritic recoge 38 críticas positivas de 40, con una media de 89.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/teenage_sex_and_death_at_camp_miasma",
-     "https://bloody-disgusting.com/reviews/3962443/teenage-sex-and-death-at-camp-miasma-review-a-vibrant-bloody-sexual-awakening/",
-     "https://www.cinemablend.com/movies/teenage-sex-and-death-at-camp-miasma-reviews-hannah-einbinder-gillian-anderson-slasher"
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=963191&state=ES-M",
+     "https://letterboxd.com/film/teenage-sex-and-death-at-camp-miasma/",
+     "https://www.theguardian.com/film/2026/may/14/teenage-sex-and-death-at-camp-miasma-review-seductive-gillian-anderson-fulfils-a-rapturous-slasher-fan-obsession",
+     "https://www.metacritic.com/movie/teenage-sex-and-death-at-camp-miasma/"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas a Schoenbrun; consenso fortísimo y estilo cercano a tu terror de autor.",
-    "a_favor": [
-     "Perfil: terror de autor"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:frankenstein:2025": {
-   "estado": "En observación",
-   "resumen": "Frankenstein (Guillermo del Toro): SensaCine la vio «aburrida y plomiza» en Venecia; IMDb 7,4. No he encontrado nota de crítica fiable. Está en Netflix, velo sin prisa.",
+   "estado": "Probable",
+   "resumen": "El Frankenstein de Del Toro es un melodrama gótico con tres Óscar por su trabajo visual. Tiene un 6,8 en FilmAffinity y Calvo destaca a Elordi, aunque la narración le resultó pesada.",
    "sensacine": {
-    "linea": "Algo aburrida y plomiza en su apuesta literaria, sin la fuerza visual esperada",
-    "contexto": "Venecia",
+    "linea": "Tras verla en Venecia, Calvo encontró plomizo el enfoque literario. En otros vídeos elogió la estética y a Elordi, y juzgó excesivo a Oscar Isaac.",
     "tono": "mixto",
     "video": "o2TTK0e8ONE"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 28353,
     "letterboxd": null,
-    "critica": "No he conseguido cifras de Metacritic/RT; IMDb 7,4 (350 mil votos).",
+    "critica": "The Guardian elogia su belleza visual y la película ganó los Óscar de diseño de producción, vestuario y maquillaje y peluquería.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/frankenstein_2025",
-     "https://legacy.prod.metacritic.com/movie/frankenstein-2025/critic-reviews"
+     "https://www.filmaffinity.com/es/reviews/1/231576.html",
+     "https://letterboxd.com/film/frankenstein-2025/",
+     "https://www.theguardian.com/film/2025/aug/30/frankenstein-review-guillermo-del-toro-oscar-isaac-jacob-elordi",
+     "https://www.labiennale.org/en/news/frankenstein-guillermo-del-toro-wins-three-academy-awards"
     ]
    },
    "encaje": {
-    "texto": "Oscar Isaac: 2 películas tuyas, media 3,75; sin notas a Del Toro.",
-    "a_favor": [
-     "Oscar Isaac: media 3,75"
-    ],
+    "texto": "Oscar Isaac promedia 3,75★ en tus dos notas, prácticamente tu media de 3,76★.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:mickey 17:2025": {
    "estado": "Probable",
-   "resumen": "Mickey 17 (Bong Joon-ho): sátira de ciencia ficción, RT 77% y Metacritic ~75; larga y bufonesca al final. Bong es lo más alto en tu perfil (Parasite y Memories of Murder, 5★).",
+   "resumen": "Diste 5★ tanto a Parasite como a Memories of Murder. Aquí Bong usa a un trabajador reemplazable por sus propios clones para hacer sátira laboral, con un 6,0 en FilmAffinity y un final que a Calvo le pareció demasiado bufonesco.",
    "sensacine": {
-    "linea": "Primera parte deslumbrante y crítica anticapitalista ácida; larga y bufonesca al final",
-    "contexto": "Reseña de novedades 2025",
+    "linea": "En su reseña de estrenos de 2025, Calvo destacó la primera parte y la sátira anticapitalista, con reservas por la duración y el tono del final.",
     "tono": "positivo",
     "video": "2ywPMC2osdw"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.0,
+    "fa_votos": 19985,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 77% (363 reseñas), Metacritic 74-75; se le reprocha el tramo final.",
+    "critica": "The Guardian celebra el humor de la sátira espacial y el doble papel de Robert Pattinson.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/mickey_17",
-     "https://legacy.prod.metacritic.com/movie/mickey-17/critic-reviews"
+     "https://www.filmaffinity.com/es/film466389.html",
+     "https://letterboxd.com/film/mickey-17/",
+     "https://www.theguardian.com/film/2025/mar/09/mickey-17-bong-joon-ho-review-robert-pattinson-sci-fi-space-clone-satire"
     ]
    },
    "encaje": {
-    "texto": "A Bong le diste 5★ y 5★ (Parasite, Memories of Murder), 0,54 sobre Letterboxd.",
+    "texto": "Bong Joon-ho promedia 5★ en dos películas y Toni Collette, 4,12★ en cuatro.",
     "a_favor": [
-     "Bong Joon-ho: 2 películas, media 5,0"
+     "Parasite y Memories of Murder, ambas 5★."
     ],
     "en_contra": [
-     "Pattinson: media 3,6"
+     "Steven Yeun promedia 2,75★ en dos películas."
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:sense and sensibility:2026": {
-   "estado": "Pasa",
-   "resumen": "Sense and Sensibility (Georgia Oakley): adaptación elegante pero «correcta, no esencial» (Metacritic 72-73). Romance de época, justo lo que sueles puntuar bajo.",
+   "estado": "Probable",
+   "resumen": "La versión de Georgia Oakley se apoya en Daisy Edgar-Jones y Esmé Creed-Miles para contar el desarraigo económico y amoroso de las Dashwood. Tiene un 6,7 en FilmAffinity y Calvo destaca la puesta en escena.",
    "sensacine": {
-    "linea": "Revisión muy arti y preciosista; no llega a la de Ang Lee",
-    "contexto": "Nueva adaptación de Austen",
+    "linea": "Al reseñar la adaptación de Austen, Calvo elogió la elegancia visual y a Esmé Creed-Miles, y situó por encima la versión de Ang Lee.",
     "tono": "positivo",
     "video": "Cu69fl7AzUw"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.7,
+    "fa_votos": 1175,
     "letterboxd": null,
-    "critica": "RT ~80% y Metacritic 72-73; críticos coinciden en que no iguala a la de 1995.",
+    "critica": "RogerEbert.com le da 4/4 por su calidez y ternura, mientras que The Guardian se queda en 3/5.",
     "fuentes": [
-     "https://www.worldofreel.com/blog/2026/9/21/do-we-really-need-another-sense-and-sensibility-critics-say-georgia-oakleys-version-is-fine-not-essential",
-     "https://www.rottentomatoes.com/m/sense_and_sensibility_2026"
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=892018",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=892018",
+     "https://letterboxd.com/film/sense-and-sensibility-2026/"
     ]
    },
    "encaje": {
-    "texto": "Sin datos tuyos concretos; tu perfil baja el romance.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
-    "en_contra": [
-     "Perfil: baja el romance"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:paper tiger:2026": {
-   "estado": "Probable",
-   "resumen": "Paper Tiger (James Gray): thriller criminal en el Queens de los 80, con Adam Driver y Miles Teller; Cannes entusiasta. Se estrena en cines el 12-feb-2027.",
+   "estado": "En observación",
+   "resumen": "James Gray enfrenta a dos hermanos con la mafia rusa en el Queens de los ochenta. Calvo y Screen coinciden en destacar a Adam Driver, y el 6,9 de FilmAffinity se apoya todavía en 118 votos.",
    "sensacine": {
-    "linea": "Le ha encantado por la dirección y Adam Driver; Johansson exagerada",
-    "contexto": "Cannes 2026",
-    "tono": "positivo",
+    "linea": "Calvo elogió la dirección de James Gray y a Adam Driver, y encontró exagerada la interpretación de Scarlett Johansson.",
+    "tono": "entusiasta",
     "video": "dQsJVX9LdS8"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.9,
+    "fa_votos": 118,
     "letterboxd": null,
-    "critica": "Cannes: «raves» (TheWrap); JoBlo 9/10, SCMP 3,5/5; otros ven tonos irregulares.",
+    "critica": "En la competición de Cannes, Screen destacó la tensión creciente entre los hermanos e IndieWire defendió la interpretación de Adam Driver.",
     "fuentes": [
-     "https://www.thewrap.com/creative-content/movies/cannes-paper-tiger-buzz-reviews-reaction/",
-     "https://www.joblo.com/paper-tiger-cannes-review/"
+     "https://www.filmaffinity.com/es/film740724.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=740724",
+     "https://letterboxd.com/film/paper-tiger-2026/",
+     "https://www.screendaily.com/reviews/paper-tiger-review-adam-driver-miles-teller-and-scarlett-johansson-drive-james-grays-textured-1980s-crime-thriller/5216285.article"
     ]
    },
    "encaje": {
-    "texto": "Johansson: 2 películas, media 3,75; sin notas a Gray.",
-    "a_favor": [
-     "Gray: cine criminal de autor"
-    ],
+    "texto": "Scarlett Johansson promedia 3,75★ en tus dos notas, con 4★ para Jojo Rabbit y 3,5★ para Her.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:all-of-a-sudden-2026": {
-   "estado": "Imprescindible",
-   "resumen": "All of a Sudden (Ryusuke Hamaguchi): drama de 196 min con Virginie Efira y Tao Okamoto, premio de interpretación femenina en Cannes. Letterboxd 4,23 y FilmAffinity 7,6 (solo 202 votos). Aún sin fecha en España.",
+   "estado": "En observación",
+   "resumen": "Hamaguchi explora los cuidados y la mortalidad a través del encuentro entre una directora de residencia francesa y una dramaturga japonesa. Calvo la considera una obra maestra y sus primeras 202 notas en FilmAffinity dan un 7,6.",
    "sensacine": {
-    "linea": "Obra maestra absoluta, el Hamaguchi más sutil y bondadoso",
-    "contexto": "Cannes",
+    "linea": "Vista en Cannes, Calvo la considera una obra maestra por la sutileza y la humanidad con que Hamaguchi aborda los cuidados.",
     "tono": "entusiasta",
     "video": "e0-ye6gyGnI"
    },
@@ -1185,63 +1192,67 @@
     "filmaffinity": 7.6,
     "fa_votos": 202,
     "letterboxd": 4.23,
-    "critica": "Cannes: Time Out y SCMP 4/5, Eye for Film 3,5; TheWrap más fría; larga: 196 min.",
+    "critica": "Time Out celebra el drama filosófico de Hamaguchi y The Guardian destaca sus momentos de intimidad, con reservas por la solemnidad.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film982123.html",
-     "https://www.screendaily.com/reviews/all-of-a-sudden-review-virginie-efira-and-tao-okamoto-form-a-magnetic-connection-in-ryusuke-hamaguchis-rich-paris-drama/5216769.article",
-     "https://www.timeout.com/movies/all-of-a-sudden-review-2026"
+     "https://www.timeout.com/movies/all-of-a-sudden-review-2026",
+     "https://www.theguardian.com/film/2026/may/15/all-of-a-sudden-review-care-home-ryusuke-hamaguchi-cannes"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas a Hamaguchi; tu cine francés va a 3,83 (15 películas).",
+    "texto": "El drama está cerca de tu media, con 3,80★ en 97 títulos. Los 15 títulos asociados a Francia promedian 3,83★.",
     "a_favor": [
-     "Francia: media 3,83"
+     "La Bola Negra, 5★, y Resurrection, 4,5★, entre los títulos asociados a Francia."
     ],
-    "en_contra": [
-     "Ritmo lento, 196 min"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Imprescindible"
+    }
+   ],
+   "estado_antes": "Imprescindible"
   },
   "sc:ganeunghan sarang:2026": {
-   "estado": "Imprescindible",
-   "resumen": "Possible Love (Lee Chang-dong): drama de clases del director de Burning, Gran Premio del Jurado en Venecia y Metacritic ~96. Va directo a tu perfil coreano. Ya en Netflix.",
+   "estado": "Probable",
+   "resumen": "Lee Chang-dong vuelve con un drama coreano sobre dos parejas que cruzan sus vidas a través de un documental. Ganó el Gran Premio del Jurado en Venecia, tiene un 7,0 en FilmAffinity y Calvo destaca especialmente los últimos 45 minutos.",
    "sensacine": {
-    "linea": "Muy buena, reflexiva y exigente; primera hora árida, final de 45 minutos espectacular",
-    "contexto": "Competición en Venecia",
+    "linea": "En la competición de Venecia, Calvo encontró árida la primera hora y celebró el tramo final como un canto a la imperfección humana.",
     "tono": "positivo",
     "video": "gIr6DB7adgo"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 1068,
     "letterboxd": null,
-    "critica": "Venecia: León de Plata (Gran Premio del Jurado); Time Out 4/5; Metacritic 96 y RT 100% según Edaily.",
+    "critica": "Gran Premio del Jurado en Venecia y elogio de The Guardian a su retrato de la amistad y la explotación entre dos parejas.",
     "fuentes": [
-     "https://www.koreatimes.co.kr/entertainment/films/20260913/lee-chang-dongs-possible-love-wins-top-prize-at-venice-film-festival",
-     "https://www.timeout.com/movies/possible-love-review-2026",
-     "https://en.edaily.co.kr/news/eda202609085120"
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=240529",
+     "https://letterboxd.com/film/possible-love/",
+     "https://www.theguardian.com/film/2026/sep/06/possible-love-review-a-tale-of-two-couples-is-finely-judged-study-of-exploitation-and-friendship"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas a Lee Chang-dong; tu perfil sube el cine coreano.",
-    "a_favor": [
-     "Perfil: cine coreano"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Imprescindible"
+    }
+   ],
+   "estado_antes": "Imprescindible"
   },
   "lb:nouvelle-vague-2025": {
-   "estado": "Probable",
-   "resumen": "Nouvelle Vague (Richard Linklater): reconstruye el rodaje de À bout de souffle; RT 92%, FilmAffinity 7,0 (4.798 votos). Linklater no es tu fuerte (media 3,5). En Filmin.",
+   "estado": "Imprescindible",
+   "resumen": "Linklater reconstruye el rodaje de À bout de souffle en blanco y negro. El 7,0 de FilmAffinity y el entusiasmo de Calvo por cómo retrata una revolución cinematográfica sostienen la recomendación.",
    "sensacine": {
-    "linea": "Fascinante, un homenaje al cine; cápsula del tiempo de la modernidad",
-    "contexto": "Competición en Cannes",
+    "linea": "En Cannes 2025, Calvo celebró la reconstrucción del rodaje de À bout de souffle y la recuperó entre sus ejemplos destacados de cine de autor del año.",
     "tono": "entusiasta",
     "video": "LpXjqV9BCOQ"
    },
@@ -1249,30 +1260,36 @@
     "filmaffinity": 7.0,
     "fa_votos": 4798,
     "letterboxd": 3.73,
-    "critica": "Rotten Tomatoes 92% (194), Metacritic 34 positivas y 7 mixtas; Slant y Roger Ebert a favor.",
+    "critica": "Compitió en Cannes y reunió un 92% en Rotten Tomatoes. The Guardian enmarca la recreación como una reverencia a Godard.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film885715.html",
      "https://www.rottentomatoes.com/m/nouvelle_vague_2025",
-     "https://legacy.prod.metacritic.com/movie/nouvelle-vague/critic-reviews"
+     "https://www.theguardian.com/film/2025/may/17/nouvelle-vague-richard-linklater-bends-the-knee-to-breathless-and-jean-luc-godard"
     ]
    },
    "encaje": {
-    "texto": "A Linklater le diste 4★ y 3★ (Before Sunrise/Sunset); 0,8 por debajo de Letterboxd.",
-    "a_favor": [],
+    "texto": "Tus dos Linklater promedian 3,5★, con 4★ para Before Sunrise y 3★ para Before Sunset.",
+    "a_favor": [
+     "Los 15 títulos asociados a Francia promedian 3,83★."
+    ],
     "en_contra": [
-     "Linklater: media 3,5"
+     "Linklater queda 0,26★ por debajo de tu media general."
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:disclosure-day": {
    "estado": "Probable",
-   "resumen": "Disclosure Day (Steven Spielberg): ciencia ficción con críticos a favor (RT 86%, Metacritic ~74) pero Letterboxd 3,0 y FilmAffinity 5,8: el público no la ha querido. En digital.",
+   "resumen": "Spielberg convierte la revelación extraterrestre en un thriller de suspense clásico con Emily Blunt y Josh O’Connor. El 5,8 de FilmAffinity pesa, pero Calvo y Screen defienden la película y tus notas a Jaws y E.T. apoyan darle una oportunidad.",
    "sensacine": {
-    "linea": "Le ha encantado por su puesta en escena clásica y mensaje humanista",
-    "contexto": "Crítica de estreno (patrocinada)",
+    "linea": "En su crítica de estreno patrocinada por Peugeot, Calvo celebró la puesta en escena clásica del suspense y el mensaje de empatía.",
     "tono": "entusiasta",
     "video": "Hwyh0O0Mlhk"
    },
@@ -1280,32 +1297,30 @@
     "filmaffinity": 5.8,
     "fa_votos": 15423,
     "letterboxd": 3.0,
-    "critica": "RT 86% (131), Metacritic 73-77; algunos la ven polarizadora, el público no.",
+    "critica": "Screen defiende la intensidad de la ciencia ficción de Spielberg, frente al 5,8 de FilmAffinity y el 3,0 de Letterboxd.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film159411.html",
-     "https://www.rottentomatoes.com/m/disclosure_day",
-     "https://www.darkhorizons.com/?p=192494"
+     "https://www.screendaily.com/reviews/disclosure-day-review-emily-blunt-and-josh-oconnor-face-an-astronomical-truth-in-steven-spielbergs-stirring-sci-fi/5217506.article"
     ]
    },
    "encaje": {
-    "texto": "Spielberg: 4 películas tuyas, media 3,75 (Jaws 4,5★, West Side Story 3★).",
+    "texto": "Spielberg promedia 3,75★ en cuatro películas y tus 48 thrillers promedian 3,86★.",
     "a_favor": [
-     "Spielberg: media 3,75"
+     "Jaws, 4,5★, y E.T. the Extra-Terrestrial, 4★."
     ],
     "en_contra": [
-     "Letterboxd 3,0"
+     "La ciencia ficción promedia 3,55★ en 28 títulos."
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:they-will-kill-you": {
-   "estado": "Pasa",
-   "resumen": "They Will Kill You (Kirill Sokolov): artes marciales y terror demoníaco gamberro. Letterboxd 2,93 y FilmAffinity 5,9; solo SensaCine la defiende. En HBO Max.",
+   "estado": "Probable",
+   "resumen": "Zazie Beetz encabeza una mezcla de artes marciales, terror demoníaco y comedia física. El 5,9 de FilmAffinity aconseja moderar expectativas, aunque Calvo se entusiasmó con la mezcla y Screen destaca la acción.",
    "sensacine": {
-    "linea": "Se lo pasó increíble; cruce gamberro de artes marciales, terror y comedia",
-    "contexto": "Vista en cine",
+    "linea": "Tras verla en el cine, Calvo celebró la combinación gamberra de artes marciales, terror demoníaco y comedia física.",
     "tono": "entusiasta",
     "video": "n5_bKHJBMds"
    },
@@ -1313,30 +1328,33 @@
     "filmaffinity": 5.9,
     "fa_votos": 6283,
     "letterboxd": 2.93,
-    "critica": "Notas de público bajas (Letterboxd 2,93, FA 5,9); no encontré reseñas de peso.",
+    "critica": "Screen destaca la energía de la acción con Zazie Beetz, con medias de público de 5,9 en FilmAffinity y 2,93 en Letterboxd.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film821495.html"
+     "https://www.filmaffinity.com/es/film821495.html",
+     "https://www.screendaily.com/reviews/they-will-kill-you-review-zazie-beetz-fights-back-in-kirill-sokolovs-high-octane-horror/5215129.article"
     ]
    },
    "encaje": {
-    "texto": "Zazie Beetz te encaja (Joker 4,5★) pero el consenso pesa más.",
+    "texto": "Las dos películas que has puntuado con Zazie Beetz promedian 4★. Tus 13 títulos de acción promedian 3,81★.",
     "a_favor": [
-     "Zazie Beetz: media 4,0"
+     "Joker, 4,5★, y Joker: Folie à Deux, 3,5★."
     ],
-    "en_contra": [
-     "Consenso flojo"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "lb:it-was-just-an-accident": {
    "estado": "Imprescindible",
-   "resumen": "It Was Just an Accident (Jafar Panahi): Palma de Oro de Cannes, RT 98%, Letterboxd 4,0. Comedia negra política sobre perdón y venganza. Pases limitados en cines desde el 4-dic y en Filmin.",
+   "resumen": "Panahi convierte la sospecha de haber reconocido a un antiguo torturador en un thriller sobre la venganza, con humor negro. Ganó la Palma de Oro y encaja con tus notas al cine criminal, donde Memories of Murder y GoodFellas tienen 5★.",
    "sensacine": {
-    "linea": "Joya de comedia negra y cine político rodada con pocos medios",
-    "contexto": "Premio en Cannes",
+    "linea": "Al comentar su Palma de Oro, Calvo la celebró como una joya de comedia negra y cine político que examina el perdón frente a la venganza.",
     "tono": "entusiasta",
     "video": "eKQLzFqZsVY"
    },
@@ -1344,111 +1362,114 @@
     "filmaffinity": 6.8,
     "fa_votos": 10795,
     "letterboxd": 4.0,
-    "critica": "Palma de Oro; RT 98% (217 reseñas); Metacritic 39 positivas y 2 mixtas, 0 negativas.",
+    "critica": "Palma de Oro en Cannes 2025 y número 6 del año para Sight and Sound. The Guardian destaca el retrato de la represión iraní.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film531645.html",
-     "https://www.rottentomatoes.com/m/it_was_just_an_accident",
-     "https://legacy.prod.metacritic.com/movie/it-was-just-an-accident/critic-reviews"
+     "https://www.theguardian.com/film/2025/may/20/a-simple-accident-review-jafar-panahi-iran",
+     "https://www.rottentomatoes.com/m/it_was_just_an_accident"
     ]
    },
    "encaje": {
-    "texto": "Tu thriller medio es 3,86 (48 películas); sin notas a Panahi.",
+    "texto": "El cine criminal promedia 3,91★ en 27 títulos y el thriller, 3,86★ en 48.",
     "a_favor": [
-     "Thriller: media 3,86"
+     "Memories of Murder y GoodFellas, ambas 5★."
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:together:2024": {
    "estado": "Probable",
-   "resumen": "Together (Michael Shanks): body horror romántico con Dave Franco y Alison Brie, RT ~99% en el estreno y Metacritic 76. Efectos prácticos. En Prime Video.",
+   "resumen": "Alison Brie y Dave Franco interpretan a una pareja cuya dependencia se vuelve física. The Guardian celebró la premisa en Sundance, Calvo y Ángel Sala destacaron los efectos prácticos y FilmAffinity le da un 6,2.",
    "sensacine": {
-    "linea": "Película pequeña con mucho mimo; fusiona comedia romántica y body horror",
-    "contexto": "Sitges 2024",
+    "linea": "En su comentario de festival, Calvo y Ángel Sala celebraron la combinación de comedia romántica y terror corporal, los efectos prácticos y la pareja protagonista.",
     "tono": "entusiasta",
     "video": "1eW-K_lsjRw"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 7314,
     "letterboxd": null,
-    "critica": "RT 99% (87 reseñas en jul-25), Metacritic 76 con 13 reseñas.",
+    "critica": "The Guardian valora en Sundance cómo Michael Shanks convierte la codependencia en terror corporal con Alison Brie y Dave Franco.",
     "fuentes": [
-     "https://www.comingsoon.net/?p=2010340",
-     "https://m.imdb.com/title/tt31184028/criticreviews"
+     "https://www.filmaffinity.com/co/film781511.html",
+     "https://letterboxd.com/film/together-2025/",
+     "https://www.theguardian.com/film/2025/jan/28/together-review-sundance-horror-film"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
-    "a_favor": [
-     "Perfil: terror extremo"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:good luck have fun don t die:2026": {
    "estado": "Probable",
-   "resumen": "Good Luck, Have Fun, Don't Die (Gore Verbinski): sci-fi episódica con Sam Rockwell, RT 92-93%. Opiniones extremas (Little White Lies: «malísima»). En Prime Video.",
+   "resumen": "Sam Rockwell recluta a desconocidos en un restaurante para frenar una inteligencia artificial. Calvo salió entusiasmado por la estructura de relatos, The Guardian la encontró sobrecargada y FilmAffinity le da un 6,4.",
    "sensacine": {
-    "linea": "Le voló la cabeza: sci-fi divertidísima, aterradora y desbordante de imaginación",
-    "contexto": "Berlín 2026",
+    "linea": "En Berlín, Calvo celebró la escalada de los relatos y la capacidad de Verbinski para hacer una ciencia ficción tan divertida como aterradora.",
     "tono": "entusiasta",
     "video": "ME1dhoqaJ1U"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.4,
+    "fa_votos": 8675,
     "letterboxd": null,
-    "critica": "RT 92-93%; Empire a favor, Little White Lies «gobsmackingly bad»; Rockwell lo mejor.",
+    "critica": "The Guardian celebra la energía de la sátira tecnológica y le reprocha el exceso de ideas y subtramas.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/good_luck_have_fun_dont_die",
-     "https://www.cinemablend.com/movies/what-critics-saying-about-sci-fi-comedy-good-luck-have-fun-dont-die"
+     "https://www.filmaffinity.com/es/film739731.html",
+     "https://letterboxd.com/film/good-luck-have-fun-dont-die/",
+     "https://www.theguardian.com/film/2026/feb/12/good-luck-have-fun-dont-die-movie-review"
     ]
    },
    "encaje": {
-    "texto": "Zazie Beetz: 2 películas, media 4,0.",
+    "texto": "Las dos películas que has puntuado con Zazie Beetz promedian 4★.",
     "a_favor": [
-     "Zazie Beetz: media 4,0"
+     "Joker, 4,5★, y Joker: Folie à Deux, 3,5★."
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:father mother sister brother:2025": {
-   "estado": "Probable",
-   "resumen": "Father Mother Sister Brother (Jim Jarmusch): tríptico familiar, León de Oro en Venecia; RT 83%. Delicada y menor. En HBO Max.",
+   "estado": "Imprescindible",
+   "resumen": "Jarmusch ganó el León de Oro con tres encuentros familiares marcados por los silencios incómodos. Calvo sitúa el episodio final entre lo mejor de su carrera y The Guardian celebra el humor discreto del tríptico.",
    "sensacine": {
-    "linea": "Maravilla episódica; el tercer segmento entre lo mejor de su carrera",
-    "contexto": "Venecia 2025",
+    "linea": "Tras verla en Venecia, Calvo señaló Sister Brother como uno de los puntos altos de Jarmusch y más tarde volvió a defender el tríptico como una obra maestra.",
     "tono": "entusiasta",
     "video": "_ZK-aUG-DPs"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 4118,
     "letterboxd": null,
-    "critica": "León de Oro; RT 83% (128 reseñas); Screen Anarchy: «muy ligera, muy Jarmusch».",
+    "critica": "León de Oro en Venecia 2025 y número 31 del año para Sight and Sound. The Guardian celebra la comedia familiar en tres episodios.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/father_mother_sister_brother",
-     "https://screenanarchy.com/2025/12/father-mother-sister-brother-review.html"
+     "https://www.filmaffinity.com/cl/film788824.html",
+     "https://letterboxd.com/film/father-mother-sister-brother/",
+     "https://www.theguardian.com/film/2025/aug/31/father-mother-sister-brother-review-jim-jarmusch-cate-blanchett-charlotte-rampling-tom-waits"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "sc:the life of chuck:2024": {
    "estado": "En observación",
@@ -9616,11 +9637,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 03:07",
+ "actualizado": "2026-12-06 03:19",
  "cuenta": {
   "Imprescindible": 23,
-  "Probable": 88,
-  "En observación": 181,
-  "Pasa": 60
+  "Probable": 89,
+  "En observación": 182,
+  "Pasa": 58
  }
 }
