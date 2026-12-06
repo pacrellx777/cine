@@ -2532,7 +2532,7 @@
    "estado_antes": null
   },
   "sc:blue moon:2025": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Blue Moon encierra a Ethan Hawke en un bar la noche en que su antiguo socio triunfa con Oklahoma! Calvo la considera un biopic perfecto y Andrew Scott ganó el Oso de Plata por su interpretación de Richard Rodgers.",
    "sensacine": {
     "linea": "En su top de 2025, Calvo la llamó un biopic perfecto por concentrar toda una vida de belleza y melancolía en un bar.",
@@ -2681,8 +2681,8 @@
    "estado_antes": null
   },
   "os:coyote vs acme": {
-   "estado": "Probable",
-   "resumen": "Coyote vs. Acme convierte décadas de trampas fallidas en una demanda del Coyote contra el fabricante. The Guardian y RogerEbert.com celebran cómo el juicio renueva el humor físico de los Looney Tunes.",
+   "estado": "Pasa",
+   "resumen": "Coyote vs. Acme convierte décadas de trampas fallidas en una demanda del Coyote contra el fabricante. The Guardian y RogerEbert.com celebran el humor del juicio, pero es una comedia familiar de franquicia, sin la firma de autor que buscas.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.7,
@@ -2776,7 +2776,7 @@
    "estado_antes": "Probable"
   },
   "lb:the-searchers": {
-   "estado": "Probable",
+   "estado": "Imprescindible",
    "resumen": "The Searchers tiene un 8,0 en FilmAffinity y uno de los papeles de John Wayne que más valora Roger Ebert. La búsqueda de una sobrina secuestrada se convierte en un western sobre el racismo y la obsesión del hombre que dice querer rescatarla.",
    "sensacine": {
     "linea": "Mencionada como referente clásico recomendado y como ejemplo al hablar de formatos de rodaje.",
@@ -2804,7 +2804,7 @@
    "estado_antes": null
   },
   "lb:dream-scenario": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Dream Scenario parte de un profesor al que todo el mundo empieza a ver en sueños y convierte su fama involuntaria en una comedia cruel. Calvo destaca lo patético y trágico de Nicolas Cage, y tus 5★ a Bugonia dan una referencia para el humor incómodo.",
    "sensacine": {
     "linea": "Tras revisitarla, Calvo elogió el guion y a Cage en su faceta más patética y trágica. También la reivindicó como una de las películas más brillantes del siglo.",
@@ -2946,16 +2946,16 @@
    "estado_antes": "Probable"
   },
   "lb:silence": {
-   "estado": "En observación",
-   "resumen": "Silence sigue a dos jesuitas en el Japón del siglo XVII y convierte la persecución en un dilema sobre si renunciar públicamente a la fe puede salvar a otros. Tus cuatro Scorsese promedian 4,25★ y el 7,1 de FilmAffinity se apoya en 418 votos.",
+   "estado": "Probable",
+   "resumen": "Silence sigue a dos jesuitas en el Japón del siglo XVII y convierte la persecución en un dilema sobre si renunciar públicamente a la fe puede salvar a otros. Tus cuatro Scorsese promedian 4,25★ y Sight and Sound la eligió película de la semana.",
    "sensacine": {
     "linea": "En el estreno, Calvo la llamó una obra maestra sobre la fe y el silencio de Dios. En otros comentarios insistió en la crudeza del martirio y la belleza desoladora de la puesta en escena.",
     "tono": "entusiasta",
     "video": "C5QMZxuzq4A"
    },
    "consenso": {
-    "filmaffinity": 7.1,
-    "fa_votos": 418,
+    "filmaffinity": 6.4,
+    "fa_votos": 16543,
     "letterboxd": 4.02,
     "critica": "Sight and Sound la eligió película de la semana y dedicó su crítica al papel de la duda en el relato de Scorsese.",
     "fuentes": [
@@ -9843,9 +9843,9 @@
  },
  "actualizado": "2026-12-06 03:38",
  "cuenta": {
-  "Imprescindible": 28,
-  "Probable": 93,
-  "En observación": 177,
-  "Pasa": 54
+  "En observación": 176,
+  "Imprescindible": 27,
+  "Probable": 94,
+  "Pasa": 55
  }
 }
