@@ -11853,8 +11853,8 @@
    "estado_antes": null
   },
   "sc:the last of us:2025": {
-   "estado": "Probable",
-   "resumen": "Segunda temporada centrada en el trauma, la venganza y las consecuencias morales de la violencia. Su segundo episodio constituye un acontecimiento narrativo especialmente celebrado por Calvo.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo destaca su extraordinaria madurez y la violencia emocional del segundo episodio; análisis tras el final de temporada.",
     "tono": "entusiasta",
@@ -11884,7 +11884,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:muy lejos:2024": {
    "estado": "Probable",
@@ -14372,8 +14372,8 @@
  "actualizado": "2026-12-06 22:31",
  "cuenta": {
   "Imprescindible": 79,
-  "Probable": 147,
+  "Probable": 146,
   "En observación": 176,
-  "Pasa": 72
+  "Pasa": 73
  }
 }
