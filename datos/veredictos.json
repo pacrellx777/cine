@@ -12996,13 +12996,703 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:scream 7:2026": {
+   "estado": "Pasa",
+   "resumen": "Una secuela que recupera la nostalgia de la saga sin renovar su ingenio metacinematográfico. FilmAffinity 5,0 y rechazo contundente de Calvo.",
+   "sensacine": {
+    "linea": "La considera la peor entrega de la saga, con un guion horrible y personajes poco trabajados.",
+    "tono": "negativo",
+    "video": "5ha37NhGo9k"
+   },
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 5046,
+    "fa_titulo": "Scream 7",
+    "fa_titulo_original": "Scream 7",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film675046.html",
+    "letterboxd": 2.2,
+    "critica": "Metacritic 35; Variety cuestiona su falta de ambición y The Guardian destaca su dependencia de la nostalgia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film675046.html",
+     "https://www.filmdraft.co/movies/scream-7",
+     "https://www.theguardian.com/film/2026/feb/26/scream-7-review-neve-campbell"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror comercial está más cerca de The Conjuring: Last Rites (2,5★) que del terror de autor.",
+    "a_favor": [],
+    "en_contra": [
+     "Terror comercial de franquicia"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:scary movie:2026": {
+   "estado": "Pasa",
+   "resumen": "Parodia del terror contemporáneo que ha divertido a Calvo, pero cuyo humor acumula un rechazo considerable. FilmAffinity 4,1 con más de 4.000 votos.",
+   "sensacine": {
+    "linea": "Le sorprende positivamente por sus parodias del terror elevado y las recuelas.",
+    "tono": "positivo",
+    "video": "QWuGrELBkrQ"
+   },
+   "consenso": {
+    "filmaffinity": 4.1,
+    "fa_votos": 4002,
+    "fa_titulo": "Scary Movie",
+    "fa_titulo_original": "Scary Movie",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film831659.html",
+    "letterboxd": 2.33,
+    "critica": "Metacritic 38; Variety reconoce algunos buenos chistes, mientras que IndieWire y The Hollywood Reporter son negativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film831659.html",
+     "https://filmdraft.co/movies/scary-movie",
+     "https://letterboxd.com/film/scary-movie-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:super mario galaxy the movie:2026": {
+   "estado": "Pasa",
+   "resumen": "Animación familiar de ritmo frenético y gran despliegue visual, pero con escasa profundidad narrativa. Su 5,8 en FilmAffinity no justifica priorizarla.",
+   "sensacine": {
+    "linea": "La encuentra enormemente entretenida por su ritmo y animación; la vio con sus hijos.",
+    "tono": "positivo",
+    "video": "RkIPiWaDdVI"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 6573,
+    "fa_titulo": "Super Mario Galaxy: La película",
+    "fa_titulo_original": "The Super Mario Galaxy Movie",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film833222.html",
+    "letterboxd": 2.88,
+    "critica": "Rotten Tomatoes 42%; RogerEbert.com critica su desarrollo superficial y precipitado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film833222.html",
+     "https://www.filmdraft.co/movies/the-super-mario-galaxy-movie",
+     "https://letterboxd.com/rogerebert/film/the-super-mario-galaxy-movie/"
+    ]
+   },
+   "encaje": {
+    "texto": "Anya Taylor-Joy promedia 3,75★ en dos películas tuyas, pero aquí únicamente aporta su voz.",
+    "a_favor": [],
+    "en_contra": [
+     "Animación infantil sin consenso excepcional"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:night of the living dead:1968": {
+   "estado": "Imprescindible",
+   "resumen": "Una pieza fundamental para entender el nacimiento del terror moderno. Romero convierte una película de zombis de presupuesto reducido en una obra de crítica social, violencia y pesimismo radical.",
+   "sensacine": {
+    "linea": "La considera la película canónica del cine de zombis y una revolución visceral del terror moderno.",
+    "tono": "entusiasta",
+    "video": "5kuG0JkZ8Xc"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 37850,
+    "fa_titulo": "La noche de los muertos vivientes",
+    "fa_titulo_original": "Night of the Living Dead",
+    "fa_anio": 1968,
+    "fa_url": "https://www.filmaffinity.com/es/film582638.html",
+    "letterboxd": null,
+    "critica": "Clásico fundacional del género, incluido entre las 100 mejores películas de terror de Variety y primero del ranking de zombis de FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film582638.html",
+     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=582638"
+    ]
+   },
+   "encaje": {
+    "texto": "Su utilización del terror como crítica social conecta con Get Out (4,5★), mientras que su radicalidad encaja con tu interés por el terror de culto.",
+    "a_favor": [
+     "Get Out: 4,5★",
+     "Terror de autor y de culto"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:jurassic world dominion:2022": {
+   "estado": "Pasa",
+   "resumen": "Una superproducción dependiente de la nostalgia y con escaso interés dramático. Su 4,8 en FilmAffinity refleja el desgaste creativo de la franquicia.",
+   "sensacine": {
+    "linea": "Tras el pase de prensa, critica que la nostalgia no funciona y que el tramo final carece de interés.",
+    "tono": "mixto",
+    "video": "6EVFs_Rv3to"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 17457,
+    "fa_titulo": "Jurassic World: Dominion",
+    "fa_titulo_original": "Jurassic World Dominion",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film374795.html",
+    "letterboxd": null,
+    "critica": "Las críticas profesionales reprochan la pérdida del sentido de maravilla, la humanidad y la tensión de la franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film374795.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129"
+    ]
+   },
+   "encaje": {
+    "texto": "Aunque Jaws (4,5★) demuestra tu interés por el suspense de criaturas, aquí predomina el espectáculo digital sobre la tensión.",
+    "a_favor": [],
+    "en_contra": [
+     "Escaso interés autoral"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:predator badlands:2025": {
+   "estado": "Probable",
+   "resumen": "Dan Trachtenberg reformula la franquicia convirtiendo al depredador en protagonista de una aventura de ciencia ficción. Su 6,2 en FilmAffinity y las buenas críticas a Elle Fanning justifican considerarla, aunque es menos radical de lo que podría parecer.",
+   "sensacine": {
+    "linea": "Entretenida visualmente y como aventura, pero demasiado suavizada por sus exigencias comerciales.",
+    "tono": "mixto",
+    "video": "CTHDstI-DLI"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 9729,
+    "fa_titulo": "Predator: Badlands",
+    "fa_titulo_original": "Predator: Badlands",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film330158.html",
+    "letterboxd": 3.49,
+    "critica": "Variety e IndieWire celebran la reinvención de la franquicia y la interpretación de Elle Fanning; Deadline cuestiona su falta de agresividad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film330158.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://www.filmdraft.co/movies/predator-badlands-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:five nights at freddy s 2:2025": {
+   "estado": "Pasa",
+   "resumen": "Terror comercial orientado a los seguidores del videojuego, con problemas de estructura y escasa capacidad para generar tensión. FilmAffinity 4,4 y crítica muy negativa.",
+   "sensacine": {
+    "linea": "Antes del estreno la califica de aburrida, mal estructurada e inferior a la primera entrega.",
+    "tono": "negativo",
+    "video": "HOZT3UfuG7w"
+   },
+   "consenso": {
+    "filmaffinity": 4.4,
+    "fa_votos": 1672,
+    "fa_titulo": "Five Nights at Freddy’s 2",
+    "fa_titulo_original": "Five Nights at Freddy’s 2",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film317674.html",
+    "letterboxd": 2.53,
+    "critica": "19 de las 29 críticas profesionales recopiladas por FilmAffinity son negativas; cuestionan su narrativa y su eficacia como película de terror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/do/film317674.html",
+     "https://moviesranking.com/film/tt30274401-five-nights-at-freddy-s-2-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "Su planteamiento de terror comercial juvenil se acerca al tipo de propuestas que no funcionaron contigo, como The Black Phone (2★).",
+    "a_favor": [],
+    "en_contra": [
+     "Terror comercial juvenil"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tron ares:2025": {
+   "estado": "Pasa",
+   "resumen": "Su principal atractivo es la combinación de imágenes digitales y música de Nine Inch Nails. El guion convencional y su 5,6 en FilmAffinity limitan el interés cinematográfico.",
+   "sensacine": {
+    "linea": "Destaca la banda sonora y algunas secuencias visuales, pero critica la dirección y el humor.",
+    "tono": "mixto",
+    "video": "MQ8biv1yAZE"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 4918,
+    "fa_titulo": "TRON: Ares",
+    "fa_titulo_original": "TRON: Ares",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film257097.html",
+    "letterboxd": 2.59,
+    "critica": "Metacritic 48; The Hollywood Reporter destaca la música, mientras que IndieWire cuestiona su convencionalismo narrativo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film257097.html",
+     "https://filmdraft.co/movies/tron-ares-2025",
+     "https://letterboxd.com/film/tron-ares/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:deliver me from nowhere:2024": {
+   "estado": "Probable",
+   "resumen": "Retrato íntimo de Bruce Springsteen durante la creación de Nebraska, centrado en la depresión y el proceso artístico. Jeremy Allen White sostiene una propuesta que evita parcialmente las convenciones del biopic musical.",
+   "sensacine": {
+    "linea": "Valora el desafío artístico, pero considera mal desarrollada la salud mental y flojo el desenlace.",
+    "tono": "mixto",
+    "video": "QR1Dszvbjj8"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 3969,
+    "fa_titulo": "Springsteen: Deliver Me From Nowhere",
+    "fa_titulo_original": "Springsteen: Deliver Me From Nowhere",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film114100.html",
+    "letterboxd": 3.19,
+    "critica": "Metacritic 59; presentada en Telluride y nominada al Globo de Oro por Jeremy Allen White, cuya interpretación destaca The Hollywood Reporter.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film114100.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://filmdraft.co/movies/springsteen-deliver-me-from-nowhere-2025",
+     "https://www.theguardian.com/film/2025/sep/29/springsteen-deliver-me-from-nowhere-review-biopic-jeremy-allen-white"
+    ]
+   },
+   "encaje": {
+    "texto": "Stephen Graham promedia 4,5★ en dos obras tuyas. Su exploración de la identidad artística y el sufrimiento psicológico tiene puntos de contacto con Sound of Metal (4,5★).",
+    "a_favor": [
+     "Stephen Graham: 4,5★ de media en 2 obras",
+     "Sound of Metal: 4,5★"
+    ],
+    "en_contra": [
+     "Paul Walter Hauser: 3,25★ de media en 2 obras"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:air:2023": {
+   "estado": "Probable",
+   "resumen": "Ben Affleck transforma una negociación empresarial en un relato de suspense construido mediante diálogos e interpretaciones. Su 6,7 en FilmAffinity y el entusiasmo de Calvo respaldan una película comercial especialmente bien ejecutada.",
+   "sensacine": {
+    "linea": "Elogia sus diálogos, su ritmo clásico y su visión melancólica del sueño americano; incluida en su top de 2023.",
+    "tono": "entusiasta",
+    "video": "RUGE1H74oQI"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 19364,
+    "fa_titulo": "Air",
+    "fa_titulo_original": "Air",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film966677.html",
+    "letterboxd": null,
+    "critica": "Nominada al premio del Sindicato de Guionistas; la crítica destaca su eficacia narrativa, aunque The Guardian cuestiona su tratamiento de Nike.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film966677.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=160",
+     "https://www.theguardian.com/film/2023/apr/09/air-review-ben-affleck-slippery-tale-of-how-nike-signed-michael-jordan-matt-damon"
+    ]
+   },
+   "encaje": {
+    "texto": "La negociación bajo presión y la ambición económica tienen puntos de contacto con Marty Supreme (5★) y Uncut Gems (4,5★), aunque su tono es más amable.",
+    "a_favor": [
+     "Marty Supreme: 5★",
+     "Uncut Gems: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:love lies bleeding:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Neo-noir de A24 que mezcla obsesión, violencia, deseo y elementos surrealistas. Rose Glass construye una película de marcada personalidad que Calvo considera destinada a convertirse en cine de culto.",
+   "sensacine": {
+    "linea": "Entusiasmado por su estética pulp, su violencia, su toxicidad y la interpretación de Katy O'Brian.",
+    "tono": "entusiasta",
+    "video": "UEryTwhSDqE"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 9670,
+    "fa_titulo": "Sangre en los labios",
+    "fa_titulo_original": "Love Lies Bleeding",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film391567.html",
+    "letterboxd": null,
+    "critica": "Reconocida entre las películas independientes de 2024 por el National Board of Review; Sergi Sánchez destaca su transformación del romance en un neo-noir alucinatorio.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film391567.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=391567",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Rose Glass, Saint Maud (3,5★). La obsesión corporal, la violencia y la intensidad psicológica conectan especialmente con Black Swan (5★) y Uncut Gems (4,5★).",
+    "a_favor": [
+     "Saint Maud: 3,5★",
+     "Black Swan: 5★",
+     "Uncut Gems: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tenet:2020": {
+   "estado": "Probable",
+   "resumen": "Una de las propuestas conceptualmente más ambiciosas de Nolan, construida alrededor de la inversión temporal. Su experimentación visual merece atención, aunque la complejidad narrativa puede perjudicar tu conexión emocional.",
+   "sensacine": {
+    "linea": "Considera fascinante y revolucionario su tratamiento del tiempo, aunque reconoce que resulta difícil seguirla.",
+    "tono": "entusiasta",
+    "video": "Tl52yuR6pX8"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 40132,
+    "fa_titulo": "Tenet",
+    "fa_titulo_original": "Tenet",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film257249.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejores efectos visuales; la crítica reconoce su innovación formal, aunque cuestiona la inteligibilidad y complejidad de su relato.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film257249.html",
+     "https://www.filmaffinity.com/ec/listtopmovies.php?list_id=127"
+    ]
+   },
+   "encaje": {
+    "texto": "Nolan promedia 3,62★ en cuatro películas tuyas. Inception (3★) es una referencia especialmente relevante por su énfasis en los mecanismos narrativos complejos.",
+    "a_favor": [
+     "Interstellar: 4★",
+     "Dunkirk: 4★",
+     "Robert Pattinson en The Lighthouse: 5★"
+    ],
+    "en_contra": [
+     "Inception: 3★",
+     "Christopher Nolan: 0,58★ por debajo de Letterboxd en tus valoraciones"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wicked:2024": {
+   "estado": "Probable",
+   "resumen": "Un musical de gran ambición visual sostenido por las interpretaciones de Cynthia Erivo y Ariana Grande. Sus diez nominaciones al Óscar y su repercusión cultural justifican considerarlo pese a no pertenecer a tu estilo habitual.",
+   "sensacine": {
+    "linea": "Elogia su capacidad para emocionar, el espectáculo visual y las dos protagonistas; también destaca sus números musicales en el análisis de los Óscar.",
+    "tono": "positivo",
+    "video": "eR6B0XXq6s4"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 10713,
+    "fa_titulo": "Wicked",
+    "fa_titulo_original": "Wicked",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film753623.html",
+    "letterboxd": null,
+    "critica": "Diez nominaciones y dos Óscar; The Guardian elogia el trabajo de sus protagonistas y su capacidad para trasladar el musical al cine.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film753623.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.theguardian.com/film/2024/nov/24/wicked-the-film-review-cynthia-erivo-and-ariana-grande-jon-m-chu-part-one-1"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wonka:2023": {
+   "estado": "Probable",
+   "resumen": "Fantasía musical familiar de Paul King que destaca por su dirección artística, humor y carisma protagonista. Su buena recepción y la presencia de Timothée Chalamet justifican considerarla, aunque su tono es deliberadamente amable.",
+   "sensacine": {
+    "linea": "Tras un pase especial de Warner, celebra su equilibrio entre comedia, drama y musical y la interpretación de Chalamet.",
+    "tono": "entusiasta",
+    "video": "gfjD7oBwbwQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 15784,
+    "fa_titulo": "Wonka",
+    "fa_titulo_original": "Wonka",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film430111.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca su inventiva, su encanto y la interpretación de Chalamet; buena acogida del cine familiar de Paul King.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film430111.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=160",
+     "https://www.theguardian.com/film/2023/dec/10/wonka-review-paul-king-paddington-director-timothee-chalamet-charlie-and-the-chocolate-factory-prequel-roald-dahl-olivia-colman-hugh-grant"
+    ]
+   },
+   "encaje": {
+    "texto": "Timothée Chalamet promedia 4,5★ en tres películas tuyas, aunque aquí trabaja en un registro muy diferente de Marty Supreme y Dune: Part Two.",
+    "a_favor": [
+     "Timothée Chalamet: 4,5★ de media en 3 películas"
+    ],
+    "en_contra": [
+     "Fantasía musical familiar"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the iron claw:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Sean Durkin utiliza la historia real de los hermanos Von Erich para explorar la masculinidad, la presión familiar y la autodestrucción. Un drama deportivo de A24 especialmente centrado en el sufrimiento psicológico y las interpretaciones.",
+   "sensacine": {
+    "linea": "La considera excelente por su sensibilidad estética, inteligencia narrativa y el trabajo de Zac Efron.",
+    "tono": "entusiasta",
+    "video": "kWgBQXMOvEo"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 7024,
+    "fa_titulo": "El clan de hierro",
+    "fa_titulo_original": "The Iron Claw",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film263869.html",
+    "letterboxd": null,
+    "critica": "Buena recepción del drama y de Zac Efron, aunque The Guardian considera que la puesta en escena atenúa parte de la tragedia real.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film263869.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=160",
+     "https://www.theguardian.com/film/2023/dec/12/the-iron-claw-review-zac-efron"
+    ]
+   },
+   "encaje": {
+    "texto": "La exigencia extrema y la destrucción personal conectan con Whiplash (4,5★), mientras que la fragilidad masculina y el drama familiar recuerdan temáticamente a Adolescence (5★).",
+    "a_favor": [
+     "Whiplash: 4,5★",
+     "Adolescence: 5★",
+     "Sound of Metal: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:captain america brave new world:2025": {
+   "estado": "Pasa",
+   "resumen": "Intenta introducir suspense político en Marvel, pero su estructura fragmentada y la falta de tensión reducen su interés. FilmAffinity 4,8 y valoración negativa de Calvo.",
+   "sensacine": {
+    "linea": "Considera que los numerosos cambios durante la producción perjudican al guion, al suspense y al drama.",
+    "tono": "negativo",
+    "video": "m408GDdlbVE"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 9547,
+    "fa_titulo": "Capitán América: Brave New World",
+    "fa_titulo_original": "Captain America: Brave New World",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film642241.html",
+    "letterboxd": 2.4,
+    "critica": "Rotten Tomatoes 46%; Polygon y AV Club cuestionan su narrativa y su dependencia de las convenciones industriales de Marvel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/worstrated.php",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=642241",
+     "https://moviesranking.com/film/tt14513804-captain-america-brave-new-world-2025",
+     "https://www.rottentomatoes.com/m/captain_america_brave_new_world"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:thunderbolts:2025": {
+   "estado": "Probable",
+   "resumen": "Una película de Marvel que introduce la depresión, la soledad y la fragilidad psicológica en su estructura de superhéroes. Florence Pugh y Jake Schreier aportan un interés adicional para tu perfil.",
+   "sensacine": {
+    "linea": "Una sorpresa positiva por su autoconsciencia, Florence Pugh y la resolución poco convencional de su conflicto final.",
+    "tono": "positivo",
+    "video": "pTm7NghClAU"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 13439,
+    "fa_titulo": "Thunderbolts*",
+    "fa_titulo_original": "Thunderbolts*",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film626675.html",
+    "letterboxd": 3.57,
+    "critica": "La crítica especializada destaca su dimensión humana y su menor dependencia de la acción convencional respecto a otras producciones de Marvel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film626675.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://moviesranking.com/film/tt20969586-thunderbolts-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una obra de Jake Schreier, BEEF (4★). Florence Pugh promedia 4,33★ en tres películas tuyas.",
+    "a_favor": [
+     "BEEF: 4★",
+     "Florence Pugh: 4,33★ de media en 3 películas",
+     "Midsommar: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the fantastic four first steps:2025": {
+   "estado": "Probable",
+   "resumen": "Su estética retrofuturista de los años sesenta y su enfoque familiar aportan personalidad a una estructura de superhéroes reconocible. FilmAffinity 6,0 y recepción especializada mayoritariamente positiva.",
+   "sensacine": {
+    "linea": "Disfruta su diseño retrofuturista y su dinámica familiar, aunque encuentra más convencional la segunda mitad.",
+    "tono": "positivo",
+    "video": "pn_t8aEZgZE"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 15744,
+    "fa_titulo": "Los 4 Fantásticos: Primeros pasos",
+    "fa_titulo_original": "The Fantastic Four: First Steps",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film994872.html",
+    "letterboxd": 3.33,
+    "critica": "37 de 47 críticas profesionales positivas en FilmAffinity; The Hollywood Reporter y Deadline destacan el reparto y el diseño de su universo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/film994872.html",
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=994872&state=ES-A",
+     "https://www.filmdraft.co/movies/the-fantastic-four-first-steps-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "Paul Walter Hauser promedia 3,25★ en dos películas tuyas, aunque su papel secundario reduce la relevancia de ese dato.",
+    "a_favor": [],
+    "en_contra": [
+     "Paul Walter Hauser: 3,25★ de media en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the deer hunter:1978": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las grandes obras del Nuevo Hollywood, centrada en la destrucción psicológica y comunitaria provocada por Vietnam. Michael Cimino combina una construcción narrativa paciente, interpretaciones extraordinarias y una intensidad emocional devastadora.",
+   "sensacine": {
+    "linea": "En Tarde de perros la reivindica como una obra maestra épica y humanista sobre los rituales comunitarios destruidos por la guerra.",
+    "tono": "entusiasta",
+    "video": "qCFqNDwyBnk"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 53099,
+    "fa_titulo": "El cazador",
+    "fa_titulo_original": "The Deer Hunter",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/es/film764534.html",
+    "letterboxd": null,
+    "critica": "Ganadora de cinco Óscar, incluidos película y dirección; Roger Ebert reivindica su ambiciosa estructura narrativa y el retrato de sus personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film764534.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=201",
+     "https://www.rogerebert.com/reviews/the-deer-hunter-1979"
+    ]
+   },
+   "encaje": {
+    "texto": "Robert De Niro promedia 4,38★ en cuatro películas tuyas. Su pertenencia al Nuevo Hollywood y su exploración de la alienación y la violencia conectan con Taxi Driver (4,5★).",
+    "a_favor": [
+     "Robert De Niro: 4,38★ de media en 4 películas",
+     "GoodFellas: 5★",
+     "Taxi Driver: 4,5★",
+     "Cine estadounidense de autor de los años setenta"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:jurassic world rebirth:2025": {
+   "estado": "Pasa",
+   "resumen": "Gareth Edwards recupera algunos elementos del cine de aventuras con dinosaurios, pero el resultado sigue condicionado por una fórmula comercial previsible. FilmAffinity 5,1 y escaso entusiasmo de Calvo.",
+   "sensacine": {
+    "linea": "La considera un producto algorítmico con problemas dramáticos y humorísticos, válido únicamente como entretenimiento veraniego.",
+    "tono": "mixto",
+    "video": "qdTmhiHGjRs"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 15521,
+    "fa_titulo": "Jurassic World: El renacer",
+    "fa_titulo_original": "Jurassic World Rebirth",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film116708.html",
+    "letterboxd": 2.61,
+    "critica": "Recepción dividida; The Guardian celebra la recuperación del espectáculo aventurero, pero su aceptación entre los espectadores es modesta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film116708.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://moviesranking.com/film/tt31036941-jurassic-world-rebirth-2025",
+     "https://www.theguardian.com/film/2025/jun/30/jurassic-world-rebirth-review-scarlett-johansson-runs-show-as-near-extinct-franchise-roars-back-to-life"
+    ]
+   },
+   "encaje": {
+    "texto": "Scarlett Johansson promedia 3,75★ en dos películas tuyas, sin representar un incentivo diferencial.",
+    "a_favor": [],
+    "en_contra": [
+     "Escaso interés autoral"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 22:21",
+ "actualizado": "2026-12-06 22:26",
  "cuenta": {
-  "Imprescindible": 72,
-  "Probable": 128,
+  "Imprescindible": 76,
+  "Probable": 136,
   "En observación": 176,
-  "Pasa": 58
+  "Pasa": 66
  }
 }
