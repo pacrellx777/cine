@@ -6347,7 +6347,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6372,7 +6372,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6398,7 +6398,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6423,7 +6423,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6449,7 +6449,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6459,14 +6459,14 @@
   },
   "fu:vulcanizadora:2024": {
    "titulo": "Vulcanizadora",
-   "estado": "Probable",
+   "estado": "En observación",
    "resumen": "Vulcanizadora parte de un pacto inquietante entre dos amigos en un bosque de Michigan y convierte sus consecuencias en humor negro y horror. El 98% de 51 críticas y el 82 de Metacritic respaldan la apuesta por esta rareza de Joel Potrykus.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": 3.5,
-    "critica": "Metacritic 82 con diez críticas y 98% en Rotten Tomatoes. The New York Times destaca el paso de la comedia incómoda al horror. FilmAffinity la indexa, pero la nota y el recuento no se pudieron verificar.",
+    "critica": "Metacritic 82 con diez críticas y 98% en Rotten Tomatoes. The New York Times destaca el paso de la comedia incómoda al horror. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
      "https://www.metacritic.com/movie/vulcanizadora/critic-reviews/",
      "https://www.rottentomatoes.com/m/vulcanizadora",
@@ -6475,7 +6475,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6485,7 +6485,7 @@
   },
   "fu:company:2026": {
    "titulo": "Company",
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "A Calvo le interesó Company como western nevado en Venecia. La estructura de relatos encajados dividió a la prensa y el balance quedó en 47% de críticas positivas y 2,79 en Letterboxd.",
    "sensacine": {
     "linea": "Alejandro G. Calvo la encontró bastante interesante como western nevado en su mención desde Venecia 2026.",
@@ -6505,7 +6505,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6532,7 +6532,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6559,7 +6559,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6586,7 +6586,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6612,7 +6612,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6637,7 +6637,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6647,7 +6647,7 @@
   },
   "fu:lurker:2025": {
    "titulo": "Lurker",
-   "estado": "Probable",
+   "estado": "En observación",
    "resumen": "Lurker convierte la entrada de un dependiente en el círculo de una estrella del pop en un thriller de obsesión y poder. El debut de Alex Russell tiene un 94% de 120 críticas, con una muestra española todavía de 299 votos.",
    "sensacine": null,
    "consenso": {
@@ -6663,7 +6663,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6689,7 +6689,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
