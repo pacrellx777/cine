@@ -21185,13 +21185,703 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the fabelmans:2022": {
+   "estado": "Imprescindible",
+   "resumen": "La película más autobiográfica de Spielberg, que convierte una crisis familiar en una reflexión sobre el poder del cine. Siete nominaciones al Óscar y una secuencia final especialmente reivindicada por Calvo.",
+   "sensacine": {
+    "linea": "Calvo la considera una confesión íntima y poética, coronada por una secuencia final histórica.",
+    "tono": "entusiasta",
+    "video": "R-myVIE95lM"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 18066,
+    "fa_titulo": "Los Fabelman",
+    "fa_titulo_original": "The Fabelmans",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film216826.html",
+    "letterboxd": null,
+    "critica": "Premio del Público en Toronto, siete nominaciones al Óscar y elogios de The Guardian a su dimensión autobiográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2023/jan/29/the-fabelmans-review-steven-spielberg-michelle-williams-paul-dano-lavishly-personal-love-letter-to-cinema"
+    ]
+   },
+   "encaje": {
+    "texto": "Spielberg tiene una media de 3,75★ en tus cuatro películas vistas, con Jaws (4,5★) y E.T. the Extra-Terrestrial (4★) como favoritas.",
+    "a_favor": [
+     "Jaws: 4,5★",
+     "E.T. the Extra-Terrestrial: 4★"
+    ],
+    "en_contra": [
+     "West Side Story: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fantastic beasts the secrets of dumbledore:2022": {
+   "estado": "Pasa",
+   "resumen": "Fantasía comercial que depende del atractivo de Jude Law y Mads Mikkelsen para sostener una narrativa dispersa. El 5,3 de FilmAffinity y las reservas de Calvo justifican dejarla pasar.",
+   "sensacine": {
+    "linea": "Calvo agradece el protagonismo de Dumbledore, pero critica la falta de cohesión y el exceso de personajes.",
+    "tono": "mixto",
+    "video": "SRBYgJ96G44"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 12112,
+    "fa_titulo": "Animales fantásticos: Los secretos de Dumbledore",
+    "fa_titulo_original": "Fantastic Beasts: The Secrets of Dumbledore",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film761907.html",
+    "letterboxd": null,
+    "critica": "Recepción mediocre: El País critica su incapacidad para entretener y The Guardian destaca su diseño de producción con reservas narrativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film761907.html",
+     "https://www.filmaffinity.com/es/topgen.php?chv=0&country=GB&fromyear=2022&genre=&nodoc=1¬vse=1&orderby=rc&toyear=2022",
+     "https://www.theguardian.com/film/2022/apr/05/fantastic-beasts-the-secrets-of-dumbledore-review-good-natured-magical-entertainment"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:blue velvet:1986": {
+   "estado": "Imprescindible",
+   "resumen": "Pieza fundamental del cine de David Lynch: una investigación criminal desemboca en una pesadilla surrealista sobre la perversión escondida bajo la normalidad estadounidense. Su condición de clásico de culto y su perturbadora personalidad visual encajan plenamente contigo.",
+   "sensacine": {
+    "linea": "Calvo la considera la obra que cimentó el universo cinematográfico de Lynch, en una retrocrítica de homenaje al director.",
+    "tono": "entusiasta",
+    "video": "VHcaDyN9gvU"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 57924,
+    "fa_titulo": "Terciopelo azul",
+    "fa_titulo_original": "Blue Velvet",
+    "fa_anio": 1986,
+    "fa_url": "https://www.filmaffinity.com/es/film669035.html",
+    "letterboxd": null,
+    "critica": "Clásico de culto nominado al Óscar a mejor dirección; The New York Times celebró su innovación formal, aunque Roger Ebert cuestionó su tratamiento de la violencia sexual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film669035.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=669035",
+     "https://www.rogerebert.com/reviews/blue-velvet-1986"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la perversión y la violencia mediante imágenes inquietantes conecta con A Clockwork Orange (5★) y The Shining (5★).",
+    "a_favor": [
+     "A Clockwork Orange: 5★",
+     "The Shining: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:road house:2024": {
+   "estado": "Pasa",
+   "resumen": "Remake de acción construido alrededor del carisma de Jake Gyllenhaal y las peleas espectaculares. FilmAffinity le da un 5,3 y hasta Calvo considera que termina resultando aburrida.",
+   "sensacine": {
+    "linea": "Calvo aprecia el carácter autoparódico y las peleas, pero considera excesiva su duración.",
+    "tono": "mixto",
+    "video": "VtoVjHNRfns"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 9077,
+    "fa_titulo": "Road House. De profesión: duro",
+    "fa_titulo_original": "Road House",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film402479.html",
+    "letterboxd": 2.7,
+    "critica": "Metacritic 57; Brian Tallerico critica los giros absurdos y los efectos digitales de los combates, pese al buen trabajo de Gyllenhaal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film402479.html",
+     "https://www.rogerebert.com/reviews/road-house-movie-review-2024",
+     "https://mdblist.com/movie/44d0q-road-house"
+    ]
+   },
+   "encaje": {
+    "texto": "Jake Gyllenhaal promedia 3,5★ en tus dos películas vistas, por debajo de tu media general.",
+    "a_favor": [
+     "Prisoners: 4★"
+    ],
+    "en_contra": [
+     "Nightcrawler: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:malignant:2021": {
+   "estado": "Probable",
+   "resumen": "Terror excesivo y deliberadamente grotesco que mezcla giallo, horror corporal y cine de serie B. Su 5,5 en FilmAffinity aconseja cautela, pero la defensa excepcional de Calvo y su personalidad justifican rescatarla.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre sus películas favoritas del siglo por su originalidad, visceralidad y referencias al terror ochentero.",
+    "tono": "entusiasta",
+    "video": "Q_2Fug4s9-E"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 10658,
+    "fa_titulo": "Maligno",
+    "fa_titulo_original": "Malignant",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film451525.html",
+    "letterboxd": null,
+    "critica": "División entre público y crítica: 17 de las 22 reseñas profesionales recopiladas por FilmAffinity son positivas; The Guardian cuestiona la irregularidad de su propuesta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film451525.html",
+     "https://www.theguardian.com/film/2021/sep/10/malignant-review-lurid-argento-influenced-horror-is-hit-and-miss"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de James Wan, The Conjuring 2 (4★). Su apuesta por el terror extremo es favorable, aunque no garantiza el mismo resultado.",
+    "a_favor": [
+     "The Conjuring 2: 4★",
+     "Terror de género experimental"
+    ],
+    "en_contra": [
+     "FilmAffinity: 5,5"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the wild bunch:1969": {
+   "estado": "Imprescindible",
+   "resumen": "Western crepuscular que revolucionó la representación cinematográfica de la violencia mediante su montaje y su mirada desencantada. El 8 de FilmAffinity y su influencia histórica lo convierten en cine esencial.",
+   "sensacine": {
+    "linea": "Calvo la considera la obra emblemática de Peckinpah y el puente entre el western clásico y el nuevo cine americano.",
+    "tono": "entusiasta",
+    "video": "YK8sT4EI2KY"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 27444,
+    "fa_titulo": "Grupo salvaje",
+    "fa_titulo_original": "The Wild Bunch",
+    "fa_anio": 1969,
+    "fa_url": "https://www.filmaffinity.com/es/film256070.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert la considera un momento decisivo del cine moderno; dos nominaciones al Óscar y premio de fotografía de la National Society of Film Critics.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film256070.html",
+     "https://www.rogerebert.com/reviews/great-movie-the-wild-bunch-1969"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la violencia, los criminales y la lealtad entre compañeros tiene afinidades con GoodFellas (5★) y Reservoir Dogs (4,5★).",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Reservoir Dogs: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:teenage mutant ninja turtles mutant mayhem:2023": {
+   "estado": "Probable",
+   "resumen": "Animación comercial con una identidad visual singular, basada en dibujos deliberadamente imperfectos y una estética urbana cercana al cómic. Su favorable recepción crítica justifica considerarla pese a su orientación juvenil.",
+   "sensacine": {
+    "linea": "Calvo salió entusiasmado de la premiere por su animación híbrida, humor gamberro y retrato adolescente.",
+    "tono": "entusiasta",
+    "video": "ZSuY6U3B6ms"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 5521,
+    "fa_titulo": "Ninja Turtles: Caos mutante",
+    "fa_titulo_original": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film903246.html",
+    "letterboxd": null,
+    "critica": "38 críticas profesionales positivas de 42 recopiladas en FilmAffinity; The Guardian destaca su renovación de la franquicia mediante la animación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film903246.html",
+     "https://www.theguardian.com/film/2023/jul/27/teenage-mutant-ninja-turtles-mutant-mayhem-review-evergreen-superheroes-jackie-chan-ice-cube-giancarlo-esposito"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:lightyear:2022": {
+   "estado": "Pasa",
+   "resumen": "Aventura espacial de Pixar que apuesta por la ciencia ficción clásica, pero sin alcanzar la fuerza narrativa de sus producciones más reconocidas. Su 5,8 en FilmAffinity y la recepción crítica irregular reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo celebra su ritmo, su diversión y su homenaje a la ciencia ficción clásica sin recurrir a la nostalgia fácil.",
+    "tono": "entusiasta",
+    "video": "bJKhWfM_2iA"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 12621,
+    "fa_titulo": "Lightyear",
+    "fa_titulo_original": "Lightyear",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film463196.html",
+    "letterboxd": null,
+    "critica": "Fotogramas le concede 4/5, pero The Guardian cuestiona su falta de personalidad y El País considera rutinaria su aventura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film463196.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2022/jun/19/lightyear-review-a-trudge-through-outer-space"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas vistas con Taika Waititi promedian 3,75★, aunque aquí únicamente participa como actor de voz.",
+    "a_favor": [
+     "Jojo Rabbit: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el dia de la bestia:1995": {
+   "estado": "Imprescindible",
+   "resumen": "Uno de los grandes títulos de culto del cine español, mezcla de satanismo, humor negro, violencia y sátira social. Ganó seis premios Goya y conserva una personalidad autoral extraordinariamente reconocible.",
+   "sensacine": {
+    "linea": "Calvo y sus colaboradores la reivindican como una obra maestra generacional del fantástico español y el esperpento madrileño.",
+    "tono": "entusiasta",
+    "video": "brhj6jOWo-g"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 77444,
+    "fa_titulo": "El día de la bestia",
+    "fa_titulo_original": "El día de la bestia",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film926890.html",
+    "letterboxd": null,
+    "critica": "Seis premios Goya de catorce nominaciones, incluido mejor director; reconocida por su combinación de terror, comedia y crítica social.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film926890.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509Miles"
+    ]
+   },
+   "encaje": {
+    "texto": "La combinación de horror religioso, rituales y humor macabro presenta afinidades con el terror de culto de Midsommar (5★), aunque su tono es mucho más cómico.",
+    "a_favor": [
+     "Midsommar: 5★",
+     "Terror de autor y cine de culto"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dungeons dragons honor among thieves:2023": {
+   "estado": "Probable",
+   "resumen": "Aventura fantástica que recupera el humor y el dinamismo del cine comercial clásico. El 6,5 de FilmAffinity y el entusiasmo de Calvo justifican considerarla como entretenimiento, sin convertirla en una prioridad cinéfila.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las grandes sorpresas comerciales de 2023 por su humor, reparto y espíritu aventurero.",
+    "tono": "entusiasta",
+    "video": "c0POzdj-8k0"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 17076,
+    "fa_titulo": "Dungeons & Dragons: Honor entre ladrones",
+    "fa_titulo_original": "Dungeons & Dragons: Honor Among Thieves",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film363637.html",
+    "letterboxd": null,
+    "critica": "Buena recepción general y nominación al Saturn de mejor película fantástica; The Guardian aprecia su energía, aunque cuestiona algunos recursos humorísticos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film363637.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=160",
+     "https://www.theguardian.com/film/2023/mar/28/dungeons-dragons-honor-among-thieves-review-passable-playful-adventure"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:civil war:2024": {
+   "estado": "Probable",
+   "resumen": "Distopía de Alex Garland que utiliza el periodismo de guerra para explorar la violencia política desde una perspectiva física y moralmente incómoda. Destaca por su diseño sonoro y por el debate que generó su ambigüedad ideológica.",
+   "sensacine": {
+    "linea": "Calvo elogia su realismo y diseño sonoro, lamenta su ausencia en los Óscar y encuentra menos contundente el desenlace.",
+    "tono": "positivo",
+    "video": "e-wJWrThIdQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 25160,
+    "fa_titulo": "Civil War",
+    "fa_titulo_original": "Civil War",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film975245.html",
+    "letterboxd": null,
+    "critica": "Dos premios BIFA; Fotogramas le concede 4/5 y The Guardian destaca su inmersión, aunque cuestiona la distancia emocional de los personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film975245.html",
+     "https://www.theguardian.com/film/2024/mar/15/civil-war-review",
+     "https://www.theguardian.com/film/2024/apr/14/civil-war-review-alex-garland-kirsten-dunst-wagner-moura-cailee-spaeny-stephen-mckinley-henderson-jesse-plemons-nick-offerman"
+    ]
+   },
+   "encaje": {
+    "texto": "La tensión política y la violencia estadounidense presentan cierta afinidad temática con One Battle After Another (4,5★), aunque Garland apuesta por un tono más frío.",
+    "a_favor": [
+     "One Battle After Another: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the holdovers:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Drama humanista de Alexander Payne que recupera la estética y sensibilidad del cine estadounidense de los setenta. Sus interpretaciones, especialmente las de Paul Giamatti y Da'Vine Joy Randolph, sostienen una película extraordinariamente reconocida.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra humanista y un nuevo clásico navideño, cuya estética sirvió de referencia para Los Aitas.",
+    "tono": "entusiasta",
+    "video": "gisO-5f1RXo"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 21245,
+    "fa_titulo": "Los que se quedan",
+    "fa_titulo_original": "The Holdovers",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film119599.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar y victoria de Da'Vine Joy Randolph; The Guardian elogia su melancolía, sensibilidad y construcción de personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/do/film119599.html",
+     "https://www.theguardian.com/film/2024/jan/21/the-holdovers-review-alexander-payne-paul-giamatti-da-vine-joy-randolph"
+    ]
+   },
+   "encaje": {
+    "texto": "Su humanismo y tratamiento de la soledad y los vínculos afectivos conectan con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:conclave:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller de cámara sobre las luchas de poder durante una elección papal, construido mediante diálogos, secretos y giros narrativos. Ganó el Óscar al mejor guion adaptado y convierte un escenario institucional cerrado en suspense cinematográfico.",
+   "sensacine": {
+    "linea": "Calvo celebra su ritmo endiablado, la interpretación de Ralph Fiennes y la eficacia de sus giros durante el análisis de los Óscar.",
+    "tono": "entusiasta",
+    "video": "lqXBi0QF6Rg"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 29635,
+    "fa_titulo": "Cónclave",
+    "fa_titulo_original": "Conclave",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film159138.html",
+    "letterboxd": 3.9,
+    "critica": "Metacritic 79; Óscar al guion adaptado, BAFTA a mejor película y 5/5 de The Guardian.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film159138.html",
+     "https://www.theguardian.com/film/2024/dec/01/conclave-review-ralph-fiennes-is-almighty-in-thrilling-papal-tussle-edward-berger-robert-harris-isabella-rossellini-5-stars",
+     "https://mdblist.com/movie/2whzw-conclave"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tensión dialéctica dentro de un espacio cerrado recuerda a 12 Angry Men (5★). Viste una película de Berger, All Quiet on the Western Front (3,5★).",
+    "a_favor": [
+     "12 Angry Men: 5★",
+     "28 Years Later: 4★"
+    ],
+    "en_contra": [
+     "All Quiet on the Western Front: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:nosferatu:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Terror gótico de Robert Eggers que utiliza la composición visual, el sonido y el deseo reprimido para construir una pesadilla expresionista. Cuatro nominaciones al Óscar y un encaje especialmente fuerte con tus preferencias cinematográficas.",
+   "sensacine": {
+    "linea": "Calvo admira su extraordinaria belleza visual y su terror visceral, aunque considera que el preciosismo puede imponerse al relato.",
+    "tono": "positivo",
+    "video": "mHXlZPOfHss"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 23139,
+    "fa_titulo": "Nosferatu",
+    "fa_titulo_original": "Nosferatu",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film779702.html",
+    "letterboxd": 3.66,
+    "critica": "Cuatro nominaciones al Óscar en apartados técnicos; The Guardian reconoce el minucioso homenaje de Eggers al clásico expresionista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film779702.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.theguardian.com/film/2024/dec/02/nosferatu-review-robert-eggers-lily-rose-depp-bill-skarsgard",
+     "https://popcorngap.com/movie/nosferatu_2024"
+    ]
+   },
+   "encaje": {
+    "texto": "Robert Eggers promedia 4,17★ en tus tres películas vistas. Su terror atmosférico y reconstrucción histórica conectan directamente con The Lighthouse (5★) y The Witch (4★).",
+    "a_favor": [
+     "The Lighthouse: 5★",
+     "The Witch: 4★",
+     "Robert Eggers: media de 4,17★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ambulance:2022": {
+   "estado": "Probable",
+   "resumen": "Michael Bay llevado al extremo mediante persecuciones frenéticas, movimientos de cámara imposibles y montaje acelerado. Su 5,2 en FilmAffinity es una advertencia, pero la defensa de Calvo y su singularidad formal justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo reivindica su exceso audiovisual como un divertimento adrenalínico que funciona precisamente por su desmesura.",
+    "tono": "entusiasta",
+    "video": "nmhClFfC0Zg"
+   },
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": 7053,
+    "fa_titulo": "Ambulance. Plan de huida",
+    "fa_titulo_original": "Ambulance",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film530152.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida, con 14 críticas positivas de 32 en FilmAffinity; The Guardian destaca la desmesura característica de Michael Bay.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film530152.html",
+     "https://www.theguardian.com/film/2022/mar/24/ambulance-review-michael-bay-hijack-thriller-pumped-full-of-radioactive-steroids"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ritmo frenético y tensión sostenida pueden conectar con Uncut Gems (4,5★), aunque aquí predominan la acción espectacular y el exceso visual.",
+    "a_favor": [
+     "Uncut Gems: 4,5★",
+     "Prisoners: 4★",
+     "The Trial of the Chicago 7: 4★"
+    ],
+    "en_contra": [
+     "FilmAffinity: 5,2",
+     "Jake Gyllenhaal: media de 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:triangle of sadness:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Sátira social de Ruben Östlund que utiliza el humor grotesco y la inversión de las jerarquías para desmontar las relaciones de poder económico. Ganadora de la Palma de Oro, provocó un intenso debate sobre su contundencia y falta de sutileza.",
+   "sensacine": {
+    "linea": "Calvo destaca su crueldad satírica y su humor contra la burguesía, aunque prefiere Force Majeure.",
+    "tono": "entusiasta",
+    "video": "uxVEATc5qVA"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 23315,
+    "fa_titulo": "El triángulo de la tristeza",
+    "fa_titulo_original": "Triangle of Sadness",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film968107.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro en Cannes y tres nominaciones al Óscar; Peter Bradshaw cuestionó en The Guardian el carácter excesivamente explícito de su sátira.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film968107.html",
+     "https://www.theguardian.com/film/2022/may/21/the-triangle-of-sadness-review-heavy-handed-satire-on-the-super-rich-loses-its-shape"
+    ]
+   },
+   "encaje": {
+    "texto": "Su sátira de las clases sociales y el poder conecta directamente con Parasite (5★), mientras que su humor incómodo y cruel presenta afinidades con Bugonia (5★).",
+    "a_favor": [
+     "Parasite: 5★",
+     "Bugonia: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:angustia:1987": {
+   "estado": "Probable",
+   "resumen": "Rareza de culto de Bigas Luna que convierte el propio acto de mirar una película de terror en parte de su mecanismo narrativo. Su estructura metacinematográfica y su combinación de horror gráfico y experimentación formal justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo y sus colaboradores la reivindican como una obra pionera que fusiona terror de serie B, cine de autor y reflexión sobre la mirada.",
+    "tono": "entusiasta",
+    "video": "oW_arl0-Djk"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4022,
+    "fa_titulo": "Angustia",
+    "fa_titulo_original": "Angustia",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/es/film136376.html",
+    "letterboxd": null,
+    "critica": "Mención especial en Avoriaz; Time Out destaca su originalidad estructural y Los Angeles Times su reflexión sobre la relación entre espectador y película.",
+    "fuentes": [
+     "https://www.filmaffinity.com/uk/film136376.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1018&page=3&user_id=405442",
+     "https://www.timeout.com/movies/anguish",
+     "https://www.latimes.com/archives/la-xpm-1988-01-29-ca-26428-story.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su horror psicológico y obsesión por la percepción tienen afinidades con Black Swan (5★), además de responder a tu interés por el terror de autor.",
+    "a_favor": [
+     "Black Swan: 5★",
+     "Terror experimental y de culto"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:longlegs:2024": {
+   "estado": "Probable",
+   "resumen": "Thriller criminal y satánico de Osgood Perkins que apuesta por una atmósfera opresiva y una interpretación grotesca de Nicolas Cage. Su 6 en FilmAffinity refleja cierta división, compensada por su repercusión dentro del terror contemporáneo.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las cumbres del terror del siglo por su construcción atmosférica y la interpretación de Cage.",
+    "tono": "entusiasta",
+    "video": "qkaSHH9dHYk"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 16970,
+    "fa_titulo": "Longlegs",
+    "fa_titulo_original": "Longlegs",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film595778.html",
+    "letterboxd": null,
+    "critica": "Fenómeno comercial del terror independiente y Saturn al mejor guion; The Guardian reconoce su atmósfera, pero cuestiona la resolución y la interpretación de Cage.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film595778.html",
+     "https://www.theguardian.com/film/article/2024/jul/10/longlegs-review-nicolas-cage-horror-movie"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal sombría recuerda a Memories of Murder (5★), mientras que la amenaza sobrenatural y la atmósfera ritual conectan con Midsommar (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★",
+     "Midsommar: 5★",
+     "Terror atmosférico"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:king richard:2021": {
+   "estado": "Pasa",
+   "resumen": "Biopic deportivo convencional centrado en la figura del padre de Venus y Serena Williams. Pese al Óscar de Will Smith y su 6,5 en FilmAffinity, la contundente oposición de Calvo a su planteamiento moral reduce considerablemente su interés para ti.",
+   "sensacine": {
+    "linea": "Calvo rechaza su estética de melodrama televisivo y la legitimación narrativa de los métodos autoritarios del padre.",
+    "tono": "negativo",
+    "video": "rbcLZ3XW3kk"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 18665,
+    "fa_titulo": "El método Williams",
+    "fa_titulo_original": "King Richard",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film580527.html",
+    "letterboxd": null,
+    "critica": "Seis nominaciones al Óscar y victoria de Will Smith como mejor actor; The Guardian elogia su interpretación, en contraste con el rechazo de Calvo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=580527",
+     "https://www.theguardian.com/film/2021/oct/15/king-richard-review-will-smith-serves-up-tennis-stardom-for-venus-and-serena",
+     "https://www.theguardian.com/film/2021/nov/21/king-richard-richard-williams-biopic-will-smith-tennis-coach-father-serena-venus"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:no time to die:2021": {
+   "estado": "Probable",
+   "resumen": "Despedida del James Bond de Daniel Craig que combina espectáculo comercial con una dimensión emocional y trágica poco habitual en la saga. Calvo destaca el sello autoral de Fukunaga, aunque encuentra menos eficaz su tramo final.",
+   "sensacine": {
+    "linea": "Calvo aprecia especialmente su primera hora y media, su ritmo y personalidad visual, con reservas sobre el desenlace.",
+    "tono": "positivo",
+    "video": "uLpQS_xF0kE"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 20687,
+    "fa_titulo": "Sin tiempo para morir",
+    "fa_titulo_original": "No Time to Die",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film535533.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor canción original y buena recepción crítica; The Guardian valora su revisión de las convenciones de Bond, con reservas sobre la química romántica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film535533.html",
+     "https://www.filmaffinity.com/es/movie-group.php?chv=list&group-id=4&orderby=pos",
+     "https://www.theguardian.com/film/2021/oct/03/no-time-to-die-review-swan-song-for-a-special-agent-daniel-craig"
+    ]
+   },
+   "encaje": {
+    "texto": "Ralph Fiennes promedia 3,67★ en tus tres películas vistas, aunque aquí su papel es secundario.",
+    "a_favor": [
+     "28 Years Later: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 00:00",
+ "actualizado": "2026-12-07 00:05",
  "cuenta": {
-  "Imprescindible": 171,
-  "Probable": 223,
+  "Imprescindible": 179,
+  "Probable": 231,
   "En observación": 182,
-  "Pasa": 96
+  "Pasa": 100
  }
 }
