@@ -10922,12 +10922,739 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:jurassic-park": {
+   "estado": "Imprescindible",
+   "resumen": "Spielberg convierte la aventura de ciencia ficción en un ejercicio magistral de suspense. Un clásico que revolucionó los efectos visuales y comparte con Jaws la construcción de tensión mediante amenazas que apenas vemos inicialmente.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra y un acontecimiento revolucionario para el cine, aunque cuestiona el deus ex machina final.",
+    "tono": "entusiasta",
+    "video": "u9F26QzEeCk"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 151445,
+    "fa_titulo": "Parque Jurásico (Jurassic Park)",
+    "fa_titulo_original": "Jurassic Park",
+    "fa_anio": 1993,
+    "fa_url": "https://www.filmaffinity.com/es/film152490.html",
+    "letterboxd": 4.13,
+    "critica": "Tres Oscar técnicos; Ebert reconoció sus extraordinarios efectos visuales, aunque cuestionó la profundidad de sus personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film152490.html",
+     "https://www.rogerebert.com/reviews/jurassic-park-1993"
+    ]
+   },
+   "encaje": {
+    "texto": "Jaws (4.5★) es la referencia más cercana por director, suspense y tratamiento de la amenaza.",
+    "a_favor": [
+     "Spielberg: 3.75★ en 4 películas",
+     "Jaws: 4.5★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★ en 29 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:jackie-brown": {
+   "estado": "Imprescindible",
+   "resumen": "El Tarantino más contenido, humano y melancólico, con personajes criminales que sobreviven mediante la inteligencia y la manipulación. Su precisión narrativa compensa una menor presencia de violencia y excentricidades.",
+   "sensacine": {
+    "linea": "Calvo destaca su humanidad, narrativa clásica y extraordinario desenlace agridulce.",
+    "tono": "entusiasta",
+    "video": "pfI3l45VHtg"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 59598,
+    "fa_titulo": "Jackie Brown",
+    "fa_titulo_original": null,
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film895044.html",
+    "letterboxd": 3.88,
+    "critica": "Ebert elogió especialmente la inteligencia de sus personajes y la escritura de Tarantino; nominación al Oscar para Robert Forster.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film895044.html",
+     "https://www.rogerebert.com/reviews/jackie-brown-1997"
+    ]
+   },
+   "encaje": {
+    "texto": "Tarantino promedia 4.17★ en tus tres películas vistas. Comparte con Reservoir Dogs (4.5★) la intriga criminal y la importancia del diálogo.",
+    "a_favor": [
+     "Tarantino: 4.17★",
+     "Robert De Niro: 4.38★ en 4 películas",
+     "Crimen: 3.91★"
+    ],
+    "en_contra": [
+     "Ritmo más pausado y componente romántico"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:kill-bill-vol-1": {
+   "estado": "Imprescindible",
+   "resumen": "Tarantino mezcla cine japonés, artes marciales, anime y violencia estilizada en una historia de venganza convertida en fenómeno de culto. Su radical personalidad visual encaja especialmente con tus preferencias.",
+   "sensacine": {
+    "linea": "Calvo destaca cómo Tarantino añade profundidad a la protagonista mediante la maternidad; también se señala la influencia de Lady Snowblood.",
+    "tono": "positivo",
+    "video": "Czpbyhq8kCQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 190085,
+    "fa_titulo": "Kill Bill. Volumen 1",
+    "fa_titulo_original": "Kill Bill: Volume 1",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film524439.html",
+    "letterboxd": 4.22,
+    "critica": "Premio del público en Sitges, cinco nominaciones BAFTA y una crítica de Ebert especialmente favorable a su virtuosismo cinematográfico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film524439.html",
+     "https://www.rogerebert.com/reviews/kill-bill-volume-1-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "La violencia estilizada y la venganza conectan con Oldboy (5★), mientras que su personalidad autoral enlaza con Reservoir Dogs (4.5★).",
+    "a_favor": [
+     "Tarantino: 4.17★ en 3 películas",
+     "Oldboy: 5★",
+     "Reservoir Dogs: 4.5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-dark-knight": {
+   "estado": "Imprescindible",
+   "resumen": "Un thriller criminal sobre el caos, la moral y los límites del orden social disfrazado de película de superhéroes. La interpretación de Heath Ledger y su influencia sobre el cine comercial contemporáneo justifican verla.",
+   "sensacine": {
+    "linea": "Calvo la sitúa como posible mejor película de superhéroes de la historia, aunque mantiene reservas sobre el hiperrealismo de la trilogía.",
+    "tono": "entusiasta",
+    "video": "CtkPD_h-Di8"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 158827,
+    "fa_titulo": "El caballero oscuro",
+    "fa_titulo_original": "The Dark Knight",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film867354.html",
+    "letterboxd": 4.5,
+    "critica": "Dos Oscar y ocho nominaciones; Ebert la destacó por trascender el género de superhéroes y convertirse en una tragedia moral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film867354.html",
+     "https://www.rogerebert.com/reviews/the-dark-knight-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión criminal y psicológica conecta con Joker (4.5★), aunque Nolan promedia 3.62★ en tus cuatro películas vistas.",
+    "a_favor": [
+     "Joker: 4.5★",
+     "Crimen: 3.91★",
+     "Thriller: 3.85★"
+    ],
+    "en_contra": [
+     "Nolan: 3.62★, 0.58 puntos por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-batman": {
+   "estado": "Probable",
+   "resumen": "Matt Reeves construye un policial detectivesco sombrío, atmosférico y cercano al cine negro. Su exploración de la corrupción y la violencia urbana resulta más interesante que su condición de película de superhéroes.",
+   "sensacine": {
+    "linea": "Calvo quedó entusiasmado por su inmersión en el thriller detectivesco, la interpretación de Pattinson y la dirección de Reeves.",
+    "tono": "entusiasta",
+    "video": "9FjBS4ElSnU"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 39745,
+    "fa_titulo": "The Batman",
+    "fa_titulo_original": "The Batman",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film911057.html",
+    "letterboxd": 4.06,
+    "critica": "Tres nominaciones al Oscar; The Guardian elogió a Pattinson, pero cuestionó la duración y la resolución narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2022/feb/28/the-batman-review-robert-pattinson"
+    ]
+   },
+   "encaje": {
+    "texto": "La investigación criminal conecta con Memories of Murder (5★) y la oscuridad urbana con Joker (4.5★).",
+    "a_favor": [
+     "Memories of Murder: 5★",
+     "Joker: 4.5★",
+     "Crimen: 3.91★"
+    ],
+    "en_contra": [
+     "Robert Pattinson: 3.62★ en 4 películas",
+     "Duración de casi tres horas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:memento": {
+   "estado": "Imprescindible",
+   "resumen": "Un thriller sobre la memoria, la identidad y el autoengaño cuya estructura narrativa reproduce la desorientación del protagonista. La experimentación formal está directamente justificada por su premisa.",
+   "sensacine": {
+    "linea": "Dani Mangas destaca su brillante estructura inversa y cómo convierte la amnesia del protagonista en una experiencia para el espectador.",
+    "tono": "entusiasta",
+    "video": "UBbS6wXTQ14"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 153205,
+    "fa_titulo": "Memento",
+    "fa_titulo_original": "Memento",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film931317.html",
+    "letterboxd": 4.18,
+    "critica": "Dos nominaciones al Oscar, por guion y montaje; El País destacó su ingeniosa construcción narrativa y capacidad de generar intriga.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film931317.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=931317"
+    ]
+   },
+   "encaje": {
+    "texto": "Su misterio psicológico y la reconstrucción de la verdad conectan con Oldboy (5★) y The Sixth Sense (5★), aunque Inception recibió 3★.",
+    "a_favor": [
+     "Oldboy: 5★",
+     "The Sixth Sense: 5★",
+     "Thriller: 3.85★"
+    ],
+    "en_contra": [
+     "Nolan: 3.62★ en 4 películas",
+     "Inception: 3★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:batman-begins": {
+   "estado": "Probable",
+   "resumen": "La reconstrucción psicológica de Batman que ayudó a transformar el cine de superhéroes moderno. Interesa especialmente por el tratamiento del miedo y la identidad, aunque conserva una estructura comercial convencional.",
+   "sensacine": {
+    "linea": "Calvo reconoce su importancia en la evolución de Nolan, pero critica la planificación de las peleas; Lume elogia su reinvención realista del personaje.",
+    "tono": "mixto",
+    "video": "OF2_SkOHHTU"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 113874,
+    "fa_titulo": "Batman Begins",
+    "fa_titulo_original": "Batman Begins",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film943383.html",
+    "letterboxd": 3.85,
+    "critica": "Ebert elogió la profundidad psicológica con la que Nolan reconstruye los orígenes del personaje; nominación al Oscar por fotografía.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film943383.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=112",
+     "https://www.rogerebert.com/reviews/batman-begins-2005"
+    ]
+   },
+   "encaje": {
+    "texto": "El componente criminal y psicológico juega a favor, pero tus valoraciones de Nolan no muestran un entusiasmo especial por su cine.",
+    "a_favor": [
+     "Crimen: 3.91★ en 27 películas"
+    ],
+    "en_contra": [
+     "Nolan: 3.62★",
+     "Cillian Murphy: 3.5★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:gran-torino": {
+   "estado": "Imprescindible",
+   "resumen": "Eastwood examina la culpa, el racismo, la masculinidad y la redención mediante un personaje que cuestiona su propia identidad. Un drama moral de enorme reconocimiento popular y autoral.",
+   "sensacine": {
+    "linea": "Calvo la considera la última gran obra maestra de Eastwood y la relaciona con sus posteriores reflexiones sobre la vejez y la redención.",
+    "tono": "entusiasta",
+    "video": "NzupPwrpw8c"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 151824,
+    "fa_titulo": "Gran Torino",
+    "fa_titulo_original": "Gran Torino",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film539054.html",
+    "letterboxd": 3.85,
+    "critica": "César a mejor película extranjera; Metacritic 73; Carlos Boyero elogió su precisión narrativa, dimensión moral y desenlace.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film539054.html",
+     "https://www.metacritic.com/movie/gran-torino/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de la vejez y las relaciones humanas tiene cierta afinidad temática con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "Drama: 3.79★ en 98 películas"
+    ],
+    "en_contra": [
+     "No hay valoraciones directas de Eastwood"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:terminator-2-judgment-day": {
+   "estado": "Imprescindible",
+   "resumen": "James Cameron combina acción, ciencia ficción y reflexiones sobre la humanidad en una película que redefinió el espectáculo cinematográfico. Sus innovaciones visuales y su condición de clásico de culto trascienden el entretenimiento.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta por su ritmo, violencia, personajes e innovador empleo de efectos digitales.",
+    "tono": "entusiasta",
+    "video": "yUdSkF7VRpY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 132040,
+    "fa_titulo": "Terminator 2: El juicio final",
+    "fa_titulo_original": "Terminator 2: Judgment Day",
+    "fa_anio": 1991,
+    "fa_url": "https://www.filmaffinity.com/es/film576352.html",
+    "letterboxd": 4.3,
+    "critica": "Cuatro Oscar técnicos; Ebert le otorgó 3.5/4 y destacó sus personajes y su eficacia como espectáculo de acción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film576352.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.rogerebert.com/reviews/terminator-2-judgment-day-1991"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de acción y ciencia ficción filosófica guarda afinidad con The Matrix (4★).",
+    "a_favor": [
+     "The Matrix: 4★",
+     "Thriller: 3.85★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★ en 29 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:blade-runner-2049": {
+   "estado": "Imprescindible",
+   "resumen": "Villeneuve desarrolla una ciencia ficción existencial sobre la identidad, la memoria y la naturaleza humana mediante una puesta en escena monumental. Uno de los ejemplos más representativos de blockbuster convertido en cine de autor.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta y destaca su capacidad para ampliar el legado original mediante el existencialismo y la potencia visual.",
+    "tono": "entusiasta",
+    "video": "2jDiTWFx2Dw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 49881,
+    "fa_titulo": "Blade Runner 2049",
+    "fa_titulo_original": "Blade Runner 2049",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film236626.html",
+    "letterboxd": 4.1,
+    "critica": "Dos Oscar, por fotografía y efectos visuales; The Guardian le otorgó la máxima puntuación y la crítica destacó su ambición estética y filosófica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film236626.html",
+     "https://www.metacritic.com/movie/blade-runner-2049/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Dune: Part Two (5★) y 2001: A Space Odyssey (5★) son referencias claras por su escala visual y ambición filosófica.",
+    "a_favor": [
+     "Villeneuve: 4.12★ en 4 películas",
+     "Dune: Part Two: 5★",
+     "2001: A Space Odyssey: 5★"
+    ],
+    "en_contra": [
+     "Dune: 3.5★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-shape-of-water": {
+   "estado": "Probable",
+   "resumen": "Una fábula romántica fantástica que homenajea al cine clásico de monstruos mediante una elaborada dirección artística. Su reconocimiento crítico es considerable, aunque el romanticismo y sentimentalismo de Guillermo del Toro podrían limitar tu disfrute.",
+   "sensacine": {
+    "linea": "Calvo la considera la película más perfecta de Guillermo del Toro, destacando su romance fantástico y homenaje a la serie B.",
+    "tono": "entusiasta",
+    "video": "JZdConDwbMc"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 47683,
+    "fa_titulo": "La forma del agua",
+    "fa_titulo_original": "The Shape of Water",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film383204.html",
+    "letterboxd": 3.69,
+    "critica": "León de Oro en Venecia y cuatro Oscar, incluidos película y dirección; la crítica destacó su expresividad visual y la interpretación de Sally Hawkins.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film383204.html",
+     "https://www.rottentomatoes.com/m/the_shape_of_water_2017"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Guillermo del Toro, Frankenstein (2.5★), que comparte su sensibilidad hacia los monstruos y los marginados.",
+    "a_favor": [
+     "Reconocimiento autoral y fantástico"
+    ],
+    "en_contra": [
+     "Frankenstein: 2.5★, única película valorada del director",
+     "Romance: 3.5★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:gladiator-2000": {
+   "estado": "Imprescindible",
+   "resumen": "Ridley Scott recupera el cine épico histórico mediante una historia de poder, venganza y honor. Su escala visual, la interpretación de Joaquin Phoenix y su influencia en el género justifican su condición de clásico contemporáneo.",
+   "sensacine": {
+    "linea": "Dani Mangas destaca cómo Scott consiguió una película épica y coherente pese a las dificultades de producción; Calvo elogia su textura visual.",
+    "tono": "entusiasta",
+    "video": "UJYAUZ71Hfw"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 193732,
+    "fa_titulo": "Gladiator",
+    "fa_titulo_original": "Gladiator",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film392075.html",
+    "letterboxd": 4.21,
+    "critica": "Cinco Oscar, incluidos película y actor; enorme reconocimiento popular, aunque Ebert cuestionó su estética y profundidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film392075.html",
+     "https://www.rogerebert.com/reviews/gladiator-2000"
+    ]
+   },
+   "encaje": {
+    "texto": "Su monumentalidad y las luchas por el poder conectan con Dune: Part Two (5★); Joaquin Phoenix destaca en Joker (4.5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★",
+     "Joaquin Phoenix: 3.83★ en 3 películas"
+    ],
+    "en_contra": [
+     "Acción: 3.75★ en 14 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:schindlers-list": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las obras fundamentales de Spielberg, con una fotografía en blanco y negro que refuerza su dimensión histórica y moral. Su relevancia cinematográfica y cultural supera cualquier reserva respecto al melodrama.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra indiscutible y un testimonio necesario, pese a las críticas recibidas por su desenlace melodramático.",
+    "tono": "entusiasta",
+    "video": "-GGFOulCphQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.6,
+    "fa_votos": 179227,
+    "fa_titulo": "La lista de Schindler",
+    "fa_titulo_original": "Schindler's List",
+    "fa_anio": 1993,
+    "fa_url": "https://www.filmaffinity.com/es/film656153.html",
+    "letterboxd": 4.55,
+    "critica": "Siete Oscar, incluidos película y dirección; Ebert la consideró la mejor película de Spielberg en el momento de su estreno.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film656153.html",
+     "https://www.rogerebert.com/reviews/schindlers-list-1993"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión histórica y moral encuentra respaldo en tus valoraciones del cine bélico, especialmente 1917 (4★).",
+    "a_favor": [
+     "Cine bélico: 3.93★ en 7 películas",
+     "Spielberg: 3.75★ en 4 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:inglourious-basterds": {
+   "estado": "Imprescindible",
+   "resumen": "Tarantino transforma la historia en una fantasía de venganza mediante diálogos de enorme tensión, humor negro y cinefilia. Christoph Waltz protagoniza una de las interpretaciones más celebradas del cine contemporáneo.",
+   "sensacine": {
+    "linea": "Calvo recuerda con entusiasmo su estreno en Cannes y destaca la capacidad de Tarantino para reescribir la historia; Lume elogia el subtexto de sus diálogos.",
+    "tono": "entusiasta",
+    "video": "jtrP0-HPRAE"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 160678,
+    "fa_titulo": "Malditos bastardos",
+    "fa_titulo_original": "Inglourious Basterds",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film746997.html",
+    "letterboxd": 4.37,
+    "critica": "Oscar y premio de interpretación en Cannes para Christoph Waltz; ocho nominaciones al Oscar y amplio reconocimiento de su escritura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film746997.html",
+     "https://www.metacritic.com/movie/inglourious-basterds/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Reservoir Dogs (4.5★) la tensión verbal y con Once Upon a Time... in Hollywood (4★) la manipulación de la historia mediante la ficción.",
+    "a_favor": [
+     "Tarantino: 4.17★ en 3 películas",
+     "Reservoir Dogs: 4.5★",
+     "Cine bélico: 3.93★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-shawshank-redemption": {
+   "estado": "Imprescindible",
+   "resumen": "Un drama carcelario sobre la esperanza, la amistad y la resistencia frente a la opresión institucional. Su enorme reconocimiento popular se sostiene sobre una construcción narrativa clásica y personajes memorables.",
+   "sensacine": {
+    "linea": "SensaCine la considera una obra maestra carcelaria por su tratamiento de la resiliencia, el miedo y la esperanza.",
+    "tono": "entusiasta",
+    "video": "P5WDKbX8054"
+   },
+   "consenso": {
+    "filmaffinity": 8.6,
+    "fa_votos": 174070,
+    "fa_titulo": "Cadena perpetua",
+    "fa_titulo_original": "The Shawshank Redemption",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film161026.html",
+    "letterboxd": 4.6,
+    "critica": "Siete nominaciones al Oscar; Ebert la incorporó a su selección Great Movies por su extraordinaria capacidad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film161026.html",
+     "https://www.rogerebert.com/reviews/great-movie-the-shawshank-redemption-1994"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus valoraciones de dramas criminales respaldan su candidatura, aunque no hay referencias directas al director ni al subgénero carcelario.",
+    "a_favor": [
+     "Crimen: 3.91★ en 27 películas",
+     "Drama: 3.79★ en 98 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-wolf-of-wall-street": {
+   "estado": "Imprescindible",
+   "resumen": "Scorsese convierte la especulación financiera, la codicia y la adicción al éxito en una comedia criminal frenética. Su retrato del exceso y la ambigüedad moral provocaron un intenso debate sobre la representación de sus protagonistas.",
+   "sensacine": {
+    "linea": "Calvo destaca su ritmo desbordante, la interpretación de DiCaprio y su representación del capitalismo salvaje sin juzgar explícitamente a los personajes.",
+    "tono": "entusiasta",
+    "video": "3c7qGrF9CLY"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 107924,
+    "fa_titulo": "El lobo de Wall Street",
+    "fa_titulo_original": "The Wolf of Wall Street",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film828416.html",
+    "letterboxd": 4.0,
+    "critica": "Cinco nominaciones al Oscar; The Guardian e IndieWire destacaron su energía, mientras su ambigüedad moral generó controversia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film828416.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=828416",
+     "https://www.theguardian.com/film/2014/jan/19/the-wolf-of-wall-street-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Combina la estructura criminal y el exceso de GoodFellas (5★) con la obsesión por el dinero y la adrenalina de Uncut Gems (4.5★).",
+    "a_favor": [
+     "Scorsese: 4.25★ en 4 películas",
+     "GoodFellas: 5★",
+     "Uncut Gems: 4.5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:little-women-2019": {
+   "estado": "Probable",
+   "resumen": "Greta Gerwig reinventa la novela clásica mediante una estructura temporal que contrapone la infancia con las restricciones de la vida adulta. Su perspectiva autoral y sus interpretaciones justifican darle una oportunidad, aunque el drama romántico no sea tu terreno favorito.",
+   "sensacine": {
+    "linea": "Calvo elogia su modernidad, inteligencia narrativa y capacidad emocional sin caer en un melodrama excesivo, destacando también a Florence Pugh.",
+    "tono": "entusiasta",
+    "video": "i3cd-NYfit8"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 18491,
+    "fa_titulo": "Mujercitas",
+    "fa_titulo_original": "Little Women",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film792587.html",
+    "letterboxd": 4.2,
+    "critica": "Seis nominaciones al Oscar y premio al vestuario; The Guardian destacó la frescura de la adaptación y su tratamiento de la independencia femenina.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film792587.html",
+     "https://www.theguardian.com/film/2019/dec/29/little-women-review-greta-gerwig-saoirse-ronan-wendy-ide"
+    ]
+   },
+   "encaje": {
+    "texto": "Florence Pugh y Timothée Chalamet presentan medias elevadas en tus valoraciones, aunque aquí participan en un registro muy diferente.",
+    "a_favor": [
+     "Florence Pugh: 4.33★ en 3 películas",
+     "Timothée Chalamet: 4.5★ en 3 películas"
+    ],
+    "en_contra": [
+     "Romance: 3.5★ en 11 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:portrait-of-a-lady-on-fire": {
+   "estado": "Imprescindible",
+   "resumen": "Portrait de la jeune fille en feu convierte una historia de amor prohibido en una reflexión sobre la mirada, el deseo y la creación artística. Su extraordinario prestigio dentro del cine de autor contemporáneo justifica verla pese a tus reservas con el romance.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las mejores películas del siglo XXI por su sensibilidad, interpretaciones y extraordinaria puesta en escena.",
+    "tono": "entusiasta",
+    "video": "2-vmz5TWsow"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 17032,
+    "fa_titulo": "Retrato de una mujer en llamas",
+    "fa_titulo_original": "Portrait de la jeune fille en feu",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film218131.html",
+    "letterboxd": 4.43,
+    "critica": "Mejor guion en Cannes y puesto 30 en la encuesta de Sight and Sound de 2022; The Guardian destacó su lenguaje visual y sensibilidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film218131.html",
+     "https://www.filmaffinity.com/es/evideos.php?id=218131",
+     "https://www.theguardian.com/film/2020/mar/01/portrait-of-a-lady-on-fire-review-celine-sciamma"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu valoración del cine francés es favorable, pero el romance constituye una reserva. No hay un parecido estilístico suficientemente directo con tus películas valoradas.",
+    "a_favor": [
+     "Cine francés: 3.83★ en 15 películas"
+    ],
+    "en_contra": [
+     "Romance: 3.5★ en 11 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:leviticus:2024": {
+   "estado": "Probable",
+   "resumen": "Terror australiano de autor que utiliza una amenaza sobrenatural para explorar el deseo reprimido y la homofobia religiosa. Su paso por Sundance y el premio a la dirección novel en Sitges respaldan una propuesta con personalidad propia.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 1562,
+    "fa_titulo": "Leviticus",
+    "fa_titulo_original": "Leviticus",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film721730.html",
+    "letterboxd": 3.67,
+    "critica": "Premio a mejor dirección novel en Sitges; The Guardian, Screen Daily y Los Angeles Times destacaron la sensibilidad y personalidad de su debut. Media de Letterboxd obtenida mediante un agregador secundario.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film721730.html",
+     "https://letterboxd.com/film/leviticus-2026/",
+     "https://moviesranking.com/film/tt39143902-leviticus-2026",
+     "https://www.theguardian.com/film/2026/jan/24/leviticus-review",
+     "https://www.screendaily.com/reviews/leviticus-review-striking-performances-and-a-balanced-tone-elevate-unnerving-australian-lgbtq-horror/5217890.article",
+     "https://www.latimes.com/entertainment-arts/movies/story/2026-06-19/leviticus-review-adrian-chiarella-stacy-clausen-joe-bird-mia-wasikowska-horror-neon"
+    ]
+   },
+   "encaje": {
+    "texto": "Su empleo del terror sobrenatural como metáfora social y religiosa guarda afinidad con Get Out (4.5★) y Midsommar (5★).",
+    "a_favor": [
+     "Get Out: 4.5★",
+     "Midsommar: 5★",
+     "Terror de autor con dimensión social"
+    ],
+    "en_contra": [
+     "Componente romántico"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:buddy:2026": {
+   "estado": "Probable",
+   "resumen": "Casper Kelly transforma un programa infantil noventero en una pesadilla surrealista mediante humor negro, violencia y experimentación televisiva. Su premisa poco convencional y el entusiasmo de Calvo justifican verla pese a su moderada recepción popular.",
+   "sensacine": {
+    "linea": "Calvo destaca desde Sitges su mezcla de estética televisiva infantil, humor negro salvaje y terror gore.",
+    "tono": "entusiasta",
+    "video": "IfZbToiRVGY"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 1031,
+    "fa_titulo": "Buddy",
+    "fa_titulo_original": "Buddy",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film617747.html",
+    "letterboxd": 3.08,
+    "critica": "Presentada en Sundance y Sitges; recepción crítica dividida, con una valoración favorable de RogerEbert.com por su experimentación televisiva. Media de Letterboxd obtenida mediante un agregador secundario.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film617747.html",
+     "https://www.filmaffinity.com/us/film617747.html",
+     "https://letterboxd.com/film/buddy-2026/",
+     "https://cinemateca.co/movie/buddy-2026",
+     "https://www.rogerebert.com/reviews/buddy-horror-movie-review-2026"
+    ]
+   },
+   "encaje": {
+    "texto": "La experimentación con formatos televisivos recuerda parcialmente a Bo Burnham: Inside (5★), aunque su propuesta pertenece al terror y la comedia negra.",
+    "a_favor": [
+     "Bo Burnham: Inside: 5★",
+     "Experimentación formal y terror extremo"
+    ],
+    "en_contra": [
+     "Recepción popular moderada"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 21:57",
+ "actualizado": "2026-12-06 22:08",
  "cuenta": {
-  "Imprescindible": 42,
-  "Probable": 106,
+  "Imprescindible": 56,
+  "Probable": 112,
   "En observación": 174,
   "Pasa": 52
  }
