@@ -6300,13 +6300,409 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:amarga navidad:2024": {
+   "titulo": "Amarga Navidad",
+   "estado": "Pasa",
+   "resumen": "Ya viste Amarga Navidad y le diste 3★. Compitió por la Palma de Oro, pero el 5,7 de FilmAffinity con 7.468 votos y tu propia nota le quitan prioridad para un revisionado.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 7468,
+    "letterboxd": 3.14,
+    "critica": "76% de 121 críticas en Rotten Tomatoes. En competición oficial en Cannes 2026.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film310439.html",
+     "https://filmdraft.co/movies/bitter-christmas",
+     "https://www.rottentomatoes.com/m/bitter_christmas"
+    ]
+   },
+   "encaje": {
+    "texto": "Dos películas de Almodóvar promedian 3,25★ frente a tus 3,76★ generales. Esta ya tiene 3★ en tu historial.",
+    "a_favor": [],
+    "en_contra": [
+     "Amarga Navidad: 3★",
+     "Pedro Almodóvar: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:fuori:2025": {
+   "titulo": "Fuori",
+   "estado": "Pasa",
+   "resumen": "Fuori reconstruye la etapa carcelaria de la escritora Goliarda Sapienza con Valeria Golino. Pasó por la competición de Cannes, pero se quedó en 59% de crítica positiva y 5,3 en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 256,
+    "letterboxd": 3.1,
+    "critica": "59% de 17 críticas en Rotten Tomatoes. La prensa discrepa sobre la claridad de su estructura narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=759705",
+     "https://www.flicks.co.uk/movie/fuori/",
+     "https://www.rottentomatoes.com/m/fuori_2025",
+     "https://www.sensacine.com/peliculas/pelicula-1000006106/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:reflection in a dead diamond:2025": {
+   "titulo": "Reflet dans un diamant mort",
+   "estado": "En observación",
+   "resumen": "Reflet dans un diamant mort mezcla los recuerdos de un espía retirado con el montaje frenético del cine de explotación. Ganó el Premio de la Crítica en Sitges, aunque el 78 de Metacritic convive con un 5,4 en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 574,
+    "letterboxd": 3.59,
+    "critica": "Metacritic 78 con nueve críticas. Premio de la Crítica en Sitges y competición por el Oso de Oro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film280639.html",
+     "https://www.metacritic.com/movie/reflection-in-a-dead-diamond/critic-reviews/",
+     "https://europeanscreen.com/titles/reflection-in-a-dead-diamond"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:a place to heal:2026": {
+   "titulo": "15/18",
+   "estado": "En observación",
+   "resumen": "15/18 sigue un triángulo amoroso en una unidad psiquiátrica para adolescentes. The Guardian destacó el realismo con el que retrata el centro y Venecia le concedió el premio Marcello Mastroianni.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.4,
+    "critica": "Premio Marcello Mastroianni en Venecia. The Guardian elogia la combinación de observación clínica y empatía.",
+    "fuentes": [
+     "https://www.labiennale.org/en/cinema/2026/venezia-83-competition/1518-place-heal",
+     "https://www.theguardian.com/film/2026/sep/04/1518-a-place-to-heal-review-heartfelt-docu-realist-study-of-a-french-teen-psychiatric-facility",
+     "https://www.filmaffinity.com/ar/film748012.html",
+     "https://iff.day/film/a-place-to-heal-2026"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:nightborn:2026": {
+   "titulo": "Yön lapsi",
+   "estado": "En observación",
+   "resumen": "Yön lapsi convierte la angustia posparto en terror corporal y pasó por la competición de Berlín. La interpretación de Seidi Haarla destaca en las reseñas, pero el 54 de Metacritic y el 2,60 de Letterboxd moderan la recomendación.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 742,
+    "letterboxd": 2.6,
+    "critica": "72% de 67 críticas en Rotten Tomatoes y 54 en Metacritic. Los elogios se concentran en Haarla y el terror posparto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film693711.html",
+     "https://www.rottentomatoes.com/m/nightborn",
+     "https://filmdraft.co/movies/nightborn"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:hold onto me:2026": {
+   "titulo": "Κράτα Με",
+   "estado": "En observación",
+   "resumen": "Κράτα Με sigue a Iris, una niña de once años que busca a su padre ausente en un astillero chipriota. Ganó el Premio del Público de Sundance y suma 13 críticas positivas de 13, todavía con una muestra pequeña.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.63,
+    "critica": "100% de 13 críticas en Rotten Tomatoes y Premio del Público de World Cinema Dramatic en Sundance 2026.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film389773.html",
+     "https://www.rottentomatoes.com/m/hold_onto_me",
+     "https://letterboxd.com/afisilver/film/hold-onto-me/",
+     "https://filmdraft.co/movies/hold-onto-me"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:vulcanizadora:2024": {
+   "titulo": "Vulcanizadora",
+   "estado": "Probable",
+   "resumen": "Vulcanizadora parte de un pacto inquietante entre dos amigos en un bosque de Michigan y convierte sus consecuencias en humor negro y horror. El 98% de 51 críticas y el 82 de Metacritic respaldan la apuesta por esta rareza de Joel Potrykus.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.5,
+    "critica": "Metacritic 82 con diez críticas y 98% en Rotten Tomatoes. The New York Times destaca el paso de la comedia incómoda al horror. FilmAffinity la indexa, pero la nota y el recuento no se pudieron verificar.",
+    "fuentes": [
+     "https://www.metacritic.com/movie/vulcanizadora/critic-reviews/",
+     "https://www.rottentomatoes.com/m/vulcanizadora",
+     "https://mdblist.com/movies/?q_tag=5305",
+     "https://www.filmaffinity.com/en/media-critics.php?critic-id=223865258"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:company:2026": {
+   "titulo": "Company",
+   "estado": "Pasa",
+   "resumen": "A Calvo le interesó Company como western nevado en Venecia. La estructura de relatos encajados dividió a la prensa y el balance quedó en 47% de críticas positivas y 2,79 en Letterboxd.",
+   "sensacine": {
+    "linea": "Alejandro G. Calvo la encontró bastante interesante como western nevado en su mención desde Venecia 2026.",
+    "tono": "positivo",
+    "video": "YGKubT0hQN0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.79,
+    "critica": "47% de 15 críticas en Rotten Tomatoes. Screen reconoce la atmósfera de gótico americano y cuestiona la estructura enrevesada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film902416.html",
+     "https://www.rottentomatoes.com/m/company_2026",
+     "https://www.screendaily.com/reviews/company-casey-affleck-directs-co-writes-and-stars-in-atmospheric-but-convoluted-slice-of-american-gothic/5220181.article",
+     "https://filmdraft.co/movies/company"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:angh:2026": {
+   "titulo": "Angh",
+   "estado": "En observación",
+   "resumen": "Angh ganó el premio Platform de Toronto con una historia sobre la erosión de la cultura konyak en el Nagaland de 1962. Screen elogió la fuerza de su retrato y Letterboxd marca 3,64.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.64,
+    "critica": "Premio Platform del TIFF 2026. Screen y Outlook India elogiaron el debut de Theja Rio y su retrato del cambio cultural.",
+    "fuentes": [
+     "https://www.filmaffinity.com/uk/film283618.html",
+     "https://www.5talentsmag.com/screen/angh-theja-rio-nagaland-film-christianity-oscars",
+     "https://d1nslcd7m2225b.cloudfront.net/reviews/angh-review-a-vivid-haunting-1960s-set-elegy-for-an-indian-community-facing-cultural-erasure/5220418.article",
+     "https://www.outlookindia.com/art-entertainment/movie-review/angh-review-theja-rios-terrifically-controlled-layered-debut-captures-a-world-turning",
+     "https://www.filmdraft.co/movies/angh/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:2000 meters to andriivka:2025": {
+   "titulo": "2000 метрів до Андріївки",
+   "estado": "Probable",
+   "resumen": "2000 метрів до Андріївки acompaña a un pelotón ucraniano que debe cruzar dos kilómetros de bosque fortificado. Chernov filma la operación desde dentro y el documental reúne un 88 en Metacritic y un 4,3 en Letterboxd.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 435,
+    "letterboxd": 4.3,
+    "critica": "Metacritic 88 con 16 críticas y 94% de 52 críticas en Rotten Tomatoes. Sight and Sound destaca la inmediatez del combate filmado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=502452",
+     "https://www.metacritic.com/movie/2000-meters-to-andriivka/",
+     "https://www.rottentomatoes.com/m/2000_meters_to_andriivka",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/2000-meters-andriivka-intense-moment-account-russias-war-ukraine",
+     "https://en.wikipedia.org/wiki/2000_Meters_to_Andriivka"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:mr scorsese:2025": {
+   "titulo": "Mr. Scorsese",
+   "estado": "Probable",
+   "resumen": "Mr. Scorsese es el retrato de Martin Scorsese en cinco episodios que dirige Rebecca Miller, con entrevistas al director y a colaboradores como Thelma Schoonmaker. Tiene 84 en Metacritic y 8,0 en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 879,
+    "letterboxd": 4.2,
+    "critica": "Metacritic 84 con 26 críticas y 98% en Rotten Tomatoes. Presentada en el New York Film Festival.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film758173.html",
+     "https://www.filmaffinity.com/es/ranking.php?rn=ranking_fa_docs_series",
+     "https://mdblist.com/show/420fq-mr-scorsese",
+     "https://www.rottentomatoes.com/tv/mr_scorsese",
+     "https://www.filmlinc.org/nyff2025/films/mr-scorsese/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:pin de fartie:2025": {
+   "titulo": "Pin de Fartie",
+   "estado": "En observación",
+   "resumen": "Pin de Fartie cruza tres relaciones a través de Fin de partie, de Samuel Beckett. Pasó por Currents del New York Film Festival y Roger Koza destacó la abstracción deliberada de sus espacios.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.4,
+    "critica": "Selección Currents del NYFF. Roger Koza destaca cómo Moguillansky traslada la claustrofobia de Beckett a la puesta en escena.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film725797.html",
+     "https://www.filmlinc.org/nyff2025/films/pin-de-fartie/",
+     "https://www.conlosojosabiertos.com/pin-de-fartie/",
+     "https://letterboxd.com/film/pin-de-fartie/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:rebuilding:2025": {
+   "titulo": "Rebuilding",
+   "estado": "Probable",
+   "resumen": "Rebuilding sigue a un ranchero que pierde su casa en un incendio y acaba en un campamento junto a otros damnificados. El 92% de 95 críticas respalda el drama contenido de Max Walker-Silverman con Josh O’Connor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1458,
+    "letterboxd": 3.62,
+    "critica": "92% de 95 críticas en Rotten Tomatoes, con elogios al retrato de la comunidad que se forma tras el incendio.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/632986.html",
+     "https://www.rottentomatoes.com/m/rebuilding",
+     "https://filmdraft.co/movies/rebuilding-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:lurker:2025": {
+   "titulo": "Lurker",
+   "estado": "Probable",
+   "resumen": "Lurker convierte la entrada de un dependiente en el círculo de una estrella del pop en un thriller de obsesión y poder. El debut de Alex Russell tiene un 94% de 120 críticas, con una muestra española todavía de 299 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 299,
+    "letterboxd": 3.6,
+    "critica": "94% de 120 críticas en Rotten Tomatoes y 78 en Metacritic con 23 reseñas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film946062.html",
+     "https://www.rottentomatoes.com/m/lurker",
+     "https://www.metacritic.com/movie/lurker/",
+     "https://www.flicks.co.uk/movie/lurker/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:nirvanna the band the show the movie:2025": {
+   "titulo": "Nirvanna the Band the Show the Movie",
+   "estado": "Probable",
+   "resumen": "Nirvanna the Band the Show the Movie convierte el empeño de dos amigos por tocar en el Rivoli en una comedia de viajes en el tiempo rodada como falso documental. Tiene 4,20 en Letterboxd y 80 en Metacritic, con un 6,3 en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 461,
+    "letterboxd": 4.2,
+    "critica": "95% en Rotten Tomatoes y 80 en Metacritic. Variety destaca su homenaje a la cultura popular y al vídeo casero.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/902126.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=902126",
+     "https://www.rottentomatoes.com/m/nirvanna_the_band_the_show_the_movie",
+     "https://www.filmdraft.co/movies/nirvanna-the-band-the-show-the-movie/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 01:48",
+ "actualizado": "2026-12-06 01:54",
  "cuenta": {
   "Imprescindible": 23,
-  "Probable": 71,
-  "En observación": 98,
-  "Pasa": 34
+  "Probable": 73,
+  "En observación": 108,
+  "Pasa": 37
  }
 }
