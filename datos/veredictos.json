@@ -14367,13 +14367,723 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the devil wears prada 2:2026": {
+   "titulo": "The Devil Wears Prada 2",
+   "estado": "Pasa",
+   "resumen": "Calvo destaca su retrato de la crisis del periodismo y considera que mejora a la original. Sin embargo, el 5,4 de FilmAffinity y su carácter de secuela comercial no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo la considera superior a la primera y destaca su tratamiento del periodismo contemporáneo.",
+    "tono": "positivo",
+    "video": "S4MCbrMZwNk"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 8072,
+    "fa_titulo": "El diablo viste de Prada 2",
+    "fa_titulo_original": "The Devil Wears Prada 2",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film473851.html",
+    "letterboxd": null,
+    "critica": "Recepción desigual: The Guardian señala su dependencia de la fórmula original pese a la actualización del contexto periodístico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film473851.html",
+     "https://www.filmaffinity.com/es/topgen.php?country=&fromyear=2026&genre=AC&nodoc=1¬vse=1&orderby=rc&toyear=2026",
+     "https://www.theguardian.com/film/2026/apr/29/the-devil-wears-prada-2-review-meryl-streep"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus tres películas con Anne Hathaway promedian 3,5★, por debajo de tu media general de 3,75★.",
+    "a_favor": [],
+    "en_contra": [
+     "Anne Hathaway: 3,5★ en tres películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:moulin rouge:2001": {
+   "titulo": "Moulin Rouge!",
+   "estado": "Probable",
+   "resumen": "Musical de culto que lleva el montaje frenético, el artificio visual y el exceso emocional hasta sus últimas consecuencias. Su audacia formal merece atención, aunque el romance constituye una parte fundamental de la película.",
+   "sensacine": {
+    "linea": "Faty Martín destaca su reinvención del musical cinematográfico; Calvo la utiliza como referencia del estilo frenético de Luhrmann.",
+    "tono": "entusiasta",
+    "video": "_-0CM4Zbaew"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 130985,
+    "fa_titulo": "Moulin Rouge",
+    "fa_titulo_original": "Moulin Rouge!",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film255392.html",
+    "letterboxd": null,
+    "critica": "Dos Oscar y tres Globos de Oro; Roger Ebert destaca su construcción visual y su romanticismo desbordado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film255392.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php",
+     "https://www.rogerebert.com/reviews/moulin-rouge-2001"
+    ]
+   },
+   "encaje": {
+    "texto": "Su maximalismo visual y narrativo conecta con Everything Everywhere All at Once (5★). Nicole Kidman promedia 4★ en dos películas tuyas.",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★.",
+     "Nicole Kidman: 4★ de media en dos películas."
+    ],
+    "en_contra": [
+     "El romance es el núcleo de la historia."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:les chambres rouges:2023": {
+   "titulo": "Les Chambres rouges",
+   "estado": "Imprescindible",
+   "resumen": "Thriller psicológico de autor sobre la fascinación por el crimen, el voyeurismo y la perversidad digital. Su frialdad, tensión y ambigüedad moral encajan con tus preferencias por el cine perturbador.",
+   "sensacine": {
+    "linea": "Calvo la considera el thriller criminal más potente de los últimos años, con motivo de su estreno tardío en España.",
+    "tono": "entusiasta",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4721,
+    "fa_titulo": "Las habitaciones rojas",
+    "fa_titulo_original": "Les chambres rouges",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film923394.html",
+    "letterboxd": null,
+    "critica": "Deadline, The Hollywood Reporter y Screen Daily elogian su tensión psicológica y la interpretación de Juliette Gariépy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film923394.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la obsesión criminal y su atmósfera inquietante conectan con Memories of Murder (5★), The Lighthouse (5★) y Black Swan (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★.",
+     "The Lighthouse: 5★.",
+     "Black Swan: 5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:twilight:2008": {
+   "titulo": "Twilight",
+   "estado": "Pasa",
+   "resumen": "Fenómeno generacional del romance fantástico adolescente, con una estética gótica reconocible. Su importancia cultural no compensa el 4,8 de FilmAffinity ni la distancia respecto al terror psicológico que mejor valoras.",
+   "sensacine": {
+    "linea": "SensaCine reivindica su conexión con la sensibilidad adolescente y el deseo femenino; Calvo destaca las carreras posteriores de sus protagonistas.",
+    "tono": "entusiasta",
+    "video": "g-zdrxA1c0g"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 71009,
+    "fa_titulo": "Crepúsculo (Twilight)",
+    "fa_titulo_original": "Twilight",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film146914.html",
+    "letterboxd": null,
+    "critica": "Fenómeno comercial y cultural, pero Roger Ebert cuestionó la construcción de su romance y sus personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film146914.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=101",
+     "https://www.rogerebert.com/reviews/twilight-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "Robert Pattinson promedia 3,62★ en cuatro películas tuyas, pero el registro romántico de Twilight tiene poco que ver con The Lighthouse (5★).",
+    "a_favor": [],
+    "en_contra": [
+     "Robert Pattinson: 3,62★ de media en cuatro películas.",
+     "Predominio del romance adolescente."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mean girls:2004": {
+   "titulo": "Mean Girls",
+   "estado": "Probable",
+   "resumen": "Aunque FilmAffinity le concede un discreto 5,5, su condición de comedia de culto y la inteligencia satírica del guion de Tina Fey justifican la excepción. Su retrato de las jerarquías sociales adolescentes ha mantenido una influencia cultural extraordinaria.",
+   "sensacine": {
+    "linea": "La redacción reivindica su escritura, su análisis de las jerarquías adolescentes y su enorme impacto generacional.",
+    "tono": "entusiasta",
+    "video": "m4B8g1ryxJU"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 23896,
+    "fa_titulo": "Chicas malas",
+    "fa_titulo_original": "Mean Girls",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film368343.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert elogia su inteligencia cómica; película de culto con una influencia duradera en la cultura popular.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film368343.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=512filmaffinity.com",
+     "https://www.rogerebert.com/reviews/mean-girls-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hable con ella:2002": {
+   "titulo": "Hable con ella",
+   "estado": "Imprescindible",
+   "resumen": "Uno de los trabajos más complejos de Almodóvar, donde la soledad, la obsesión y los dilemas éticos se mezclan con una puesta en escena profundamente personal. Ganó el Oscar al mejor guion original y Calvo la considera la cima de su filmografía.",
+   "sensacine": {
+    "linea": "Número 1 de su clasificación de Almodóvar, considerada su mayor logro dramático y poético.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 57440,
+    "fa_titulo": "Hable con ella",
+    "fa_titulo_original": "Hable con ella",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film780724.html",
+    "letterboxd": null,
+    "critica": "Oscar al guion original, 4/4 de Roger Ebert y elogios de El País y Fotogramas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film780724.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=916"
+    ]
+   },
+   "encaje": {
+    "texto": "Almodóvar promedia 3,25★ en tus dos películas vistas, aunque aquí aborda una ambigüedad moral y psicológica especialmente pronunciada.",
+    "a_favor": [],
+    "en_contra": [
+     "Women on the Verge of a Nervous Breakdown: 3,5★.",
+     "Bitter Christmas: 3★."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la ley del deseo:1987": {
+   "titulo": "La ley del deseo",
+   "estado": "Probable",
+   "resumen": "Melodrama criminal de culto sobre el deseo, la identidad y la obsesión amorosa. Calvo la sitúa como la segunda mejor película de Almodóvar por su importancia en la consolidación de su lenguaje cinematográfico.",
+   "sensacine": {
+    "linea": "Número 2 de su clasificación de Almodóvar; considera que transformó definitivamente la carrera del director.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 12463,
+    "fa_titulo": "La ley del deseo",
+    "fa_titulo_original": "La ley del deseo",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/es/film858909.html",
+    "letterboxd": null,
+    "critica": "Película fundamental del cine queer español; Slate reivindica su exploración del amor incondicional, aunque The New York Times cuestionó algunos elementos del thriller.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film858909.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=515",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=858909"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión destructiva y la transformación del deseo en violencia conectan temáticamente con Obsession (5★), aunque Almodóvar promedia 3,25★ en tus dos películas vistas.",
+    "a_favor": [
+     "Obsession: 5★."
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:todo sobre mi madre:1999": {
+   "titulo": "Todo sobre mi madre",
+   "estado": "Imprescindible",
+   "resumen": "Melodrama fundamental del cine español contemporáneo sobre el duelo, la identidad y la maternidad. Su Oscar, siete Goya y premio a la mejor dirección en Cannes respaldan la reivindicación entusiasta de Calvo.",
+   "sensacine": {
+    "linea": "Número 3 de su clasificación de Almodóvar; destaca su enorme capacidad emocional y el tratamiento del melodrama.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 79391,
+    "fa_titulo": "Todo sobre mi madre",
+    "fa_titulo_original": "Todo sobre mi madre",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film374559.html",
+    "letterboxd": null,
+    "critica": "Oscar a la mejor película de habla no inglesa, mejor dirección en Cannes, 5/5 de Empire y 3,5/4 de Roger Ebert.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film374559.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la identidad, los afectos y la familia conecta con 20,000 Species of Bees (4,5★). Penélope Cruz promedia 4★ en dos películas tuyas.",
+    "a_favor": [
+     "20,000 Species of Bees: 4,5★.",
+     "Penélope Cruz: 4★ de media en dos películas."
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:que he hecho yo para merecer esto:1984": {
+   "titulo": "¿Qué he hecho yo para merecer esto!!",
+   "estado": "Imprescindible",
+   "resumen": "Comedia negra que mezcla precariedad económica, violencia doméstica y humor grotesco dentro de un Madrid popular. Su 7,1 en FilmAffinity y la unanimidad de las críticas profesionales respaldan su condición de clásico de culto.",
+   "sensacine": {
+    "linea": "Número 7 de su clasificación de Almodóvar; destaca la combinación de neorrealismo madrileño, melodrama y humor disparatado.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 18286,
+    "fa_titulo": "¿Qué he hecho yo para merecer esto?",
+    "fa_titulo_original": "¿Qué he hecho yo para merecer esto?",
+    "fa_anio": 1984,
+    "fa_url": "https://www.filmaffinity.com/es/film419370.html",
+    "letterboxd": null,
+    "critica": "Ocho críticas profesionales positivas en FilmAffinity, premio Sant Jordi y reconocimiento de The New York Times a su inteligencia satírica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film419370.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=419370"
+    ]
+   },
+   "encaje": {
+    "texto": "La mezcla de desigualdad social, humor negro y situaciones grotescas conecta con Parasite (5★), aunque tus dos notas a Almodóvar son moderadas.",
+    "a_favor": [
+     "Parasite: 5★."
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:volver:2006": {
+   "titulo": "Volver",
+   "estado": "Imprescindible",
+   "resumen": "Comedia dramática manchega que incorpora secretos familiares, crimen y elementos fantasmales a un retrato de la supervivencia femenina. La interpretación de Penélope Cruz y su recepción en Cannes justifican priorizarla.",
+   "sensacine": {
+    "linea": "Número 8 de su clasificación de Almodóvar; destaca a Penélope Cruz y su retrato de la resiliencia femenina.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 74441,
+    "fa_titulo": "Volver",
+    "fa_titulo_original": "Volver",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film428723.html",
+    "letterboxd": null,
+    "critica": "Mejor guion y premio colectivo a las actrices en Cannes; nominación al Oscar para Penélope Cruz y crítica favorable de Roger Ebert.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film428723.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.rogerebert.com/reviews/volver-2006"
+    ]
+   },
+   "encaje": {
+    "texto": "Sus secretos familiares y su perspectiva femenina conectan con Querer (4,5★). Penélope Cruz promedia 4★ en dos películas tuyas.",
+    "a_favor": [
+     "Querer: 4,5★.",
+     "Penélope Cruz: 4★ de media en dos películas."
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:harry potter and the deathly hallows part 2:2011": {
+   "titulo": "Harry Potter and the Deathly Hallows: Part 2",
+   "estado": "Probable",
+   "resumen": "Cierre de una de las franquicias cinematográficas más importantes del siglo XXI, centrado en la resolución emocional de sus personajes y la batalla final. Su valoración es sólida, pero depende mucho del conocimiento previo de la saga.",
+   "sensacine": {
+    "linea": "Lumee reivindica su cierre catártico y especialmente la resolución del arco narrativo de Severus Snape.",
+    "tono": "entusiasta",
+    "video": "qX9OJGN-c8s"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 70563,
+    "fa_titulo": "Harry Potter y las reliquias de la muerte - Parte 2",
+    "fa_titulo_original": "Harry Potter and the Deathly Hallows: Part 2",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film392189.html",
+    "letterboxd": null,
+    "critica": "Recepción crítica favorable, tres nominaciones técnicas al Oscar y enorme repercusión cultural como cierre de la franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film392189.html",
+     "https://www.filmaffinity.com/bo/listtopmovies.php?list_id=360",
+     "https://www.theguardian.com/film/2011/jul/07/harry-potter-deathly-hallows-part-2-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Ralph Fiennes promedia 3,67★ en tres películas tuyas. No hay notas tuyas que permitan valorar específicamente tu afinidad con esta saga.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the lord of the rings the two towers:2002": {
+   "titulo": "The Lord of the Rings: The Two Towers",
+   "estado": "Imprescindible",
+   "resumen": "Superproducción que marcó un antes y un después en el cine fantástico mediante Gollum, sus efectos visuales y la batalla del Abismo de Helm. Su 8,0 con más de 175.000 votos refleja un consenso extraordinario.",
+   "sensacine": {
+    "linea": "Lumee la considera la mejor de la trilogía por su complejidad narrativa, sus batallas y la revolución tecnológica de Gollum.",
+    "tono": "entusiasta",
+    "video": "seBrzBxncoY"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 175291,
+    "fa_titulo": "El señor de los anillos: Las dos torres",
+    "fa_titulo_original": "The Lord of the Rings: The Two Towers",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film944222.html",
+    "letterboxd": null,
+    "critica": "Dos Oscar técnicos; Roger Ebert reconoce su espectacularidad, aunque cuestiona algunas decisiones de adaptación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film944222.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.rogerebert.com/reviews/lord-of-the-rings-the-two-towers-2002"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción de mundos, ambición audiovisual y épica bélica conectan claramente con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:my name is alfred hitchcock:2022": {
+   "titulo": "My Name Is Alfred Hitchcock",
+   "estado": "Probable",
+   "resumen": "Documental cinéfilo en el que Mark Cousins reconstruye las obsesiones y técnicas de Hitchcock mediante un narrador ficticio que adopta su voz. Su interés reside en el análisis del lenguaje cinematográfico.",
+   "sensacine": {
+    "linea": "Calvo incluye este vídeo ensayo entre sus mejores películas de 2023 y celebra su arriesgado dispositivo narrativo.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 520,
+    "fa_titulo": "Mi nombre es Alfred Hitchcock",
+    "fa_titulo_original": "My Name Is Alfred Hitchcock",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film425432.html",
+    "letterboxd": null,
+    "critica": "The Guardian elogia su capacidad analítica y la selección de fragmentos; 14 críticas positivas de 17 en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film425432.html",
+     "https://www.theguardian.com/film/2023/jul/18/my-name-is-alfred-hitchcock-review-mark-cousins-cheeky-and-insightful-study"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:creatura:2023": {
+   "titulo": "Creatura",
+   "estado": "Imprescindible",
+   "resumen": "Cine de autor español que examina la relación entre el cuerpo, el deseo y las experiencias de infancia mediante una estructura temporal fragmentada. Su premio en la Quincena de Cineastas de Cannes respalda su relevancia.",
+   "sensacine": {
+    "linea": "Calvo destaca la inteligencia con la que Elena Martín conecta la sexualidad femenina con sus dimensiones físicas y psicológicas.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 6556,
+    "fa_titulo": "Creatura",
+    "fa_titulo_original": "Creatura",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film548527.html",
+    "letterboxd": null,
+    "critica": "Premio Europa Cinemas Label en la Quincena de Cineastas de Cannes; Screen Daily destaca la franqueza de su tratamiento psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film548527.html",
+     "https://www.filmaffinity.com/en/film548527.html",
+     "https://www.screendaily.com/reviews/creatura-cannes-review/5181747.article"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aproximación íntima a la identidad, el cuerpo y las relaciones familiares conecta con 20,000 Species of Bees (4,5★) y Querer (4,5★).",
+    "a_favor": [
+     "20,000 Species of Bees: 4,5★.",
+     "Querer: 4,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:anatomie d une chute:2023": {
+   "titulo": "Anatomie d'une chute",
+   "estado": "Imprescindible",
+   "resumen": "Thriller judicial de autor que transforma una investigación criminal en una disección psicológica de una pareja. Su ambigüedad moral, la interpretación de Sandra Hüller y su Palma de Oro la convierten en una prioridad.",
+   "sensacine": {
+    "linea": "Calvo destaca su devastador retrato de una pareja en descomposición, sus secuencias judiciales y la interpretación de Sandra Hüller.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 30296,
+    "fa_titulo": "Anatomía de una caída",
+    "fa_titulo_original": "Anatomie d'une chute",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film108208.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro en Cannes, Oscar al mejor guion original y elogios de The Guardian a Sandra Hüller y su tensión narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/108208.html",
+     "https://www.theguardian.com/film/2023/nov/12/anatomy-of-a-fall-review-justine-triet-cannes-palme-dor-winner-sandra-huller"
+    ]
+   },
+   "encaje": {
+    "texto": "Combina la confrontación argumental de 12 Angry Men (5★) con el análisis de una relación familiar y judicial presente en Querer (4,5★).",
+    "a_favor": [
+     "12 Angry Men: 5★.",
+     "Querer: 4,5★.",
+     "Memories of Murder: 5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:an cailin ciuin:2022": {
+   "titulo": "An Cailín Ciúin",
+   "estado": "Imprescindible",
+   "resumen": "Drama irlandés minimalista que construye su potencia emocional mediante silencios, pequeños gestos y la perspectiva de una niña desatendida. Su 7,3 en FilmAffinity y su nominación al Oscar respaldan un consenso especialmente sólido.",
+   "sensacine": {
+    "linea": "Calvo la considera una película exquisita sobre la infancia, el duelo y la paternidad dentro de su selección de 2023.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 9670,
+    "fa_titulo": "The Quiet Girl",
+    "fa_titulo_original": "An Cailín Ciúin",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/ar/film786159.html",
+    "letterboxd": null,
+    "critica": "Nominada al Oscar a la mejor película internacional; The Guardian destaca su extraordinaria delicadeza formal y emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film786159.html/",
+     "https://www.theguardian.com/film/2022/may/14/the-quiet-girl-review-colm-bairead-catherine-clinch-exquisite-irish-language-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato contenido de los vínculos familiares y los cuidados conecta con How to Make Millions Before Grandma Dies (5★) y 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies: 5★.",
+     "20,000 Species of Bees: 4,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:vanskabte land:2022": {
+   "titulo": "Vanskabte Land",
+   "estado": "Imprescindible",
+   "resumen": "Cine de autor radical sobre un sacerdote danés enfrentado a la naturaleza islandesa, el aislamiento y sus propias contradicciones. Su fotografía, austeridad narrativa y dimensión espiritual ofrecen un encaje especialmente claro con tu interés por Eggers.",
+   "sensacine": {
+    "linea": "Calvo destaca la crudeza y exquisitez de su puesta en escena en su selección de las mejores películas de 2023.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 3123,
+    "fa_titulo": "Godland",
+    "fa_titulo_original": "Vanskabte Land",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film645982.html",
+    "letterboxd": null,
+    "critica": "Seleccionada en Un Certain Regard de Cannes; Peter Bradshaw destaca su composición visual, escala épica y hostilidad ambiental.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=645982",
+     "https://www.theguardian.com/film/2023/apr/05/godland-review-hlynur-palmason",
+     "https://www.rogerebert.com/reviews/godland-movie-review-2023"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aislamiento decimonónico, hostilidad natural y deterioro psicológico conectan con The Lighthouse (5★); su exploración espiritual recuerda a The Seventh Seal (5★).",
+    "a_favor": [
+     "The Lighthouse: 5★.",
+     "The Seventh Seal: 5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:foxcatcher:2014": {
+   "titulo": "Foxcatcher",
+   "estado": "Imprescindible",
+   "resumen": "Drama deportivo convertido en estudio psicológico del poder, la dependencia y la obsesión. Bennett Miller ganó el premio a la mejor dirección en Cannes y Steve Carell ofrece una interpretación particularmente inquietante.",
+   "sensacine": {
+    "linea": "Calvo reivindica su dimensión psicopática y la perturbadora transformación interpretativa de Steve Carell dentro de su selección de cine deportivo.",
+    "tono": "entusiasta",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 16643,
+    "fa_titulo": "Foxcatcher",
+    "fa_titulo_original": "Foxcatcher",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film423489.html",
+    "letterboxd": null,
+    "critica": "Mejor dirección en Cannes y cinco nominaciones al Oscar; The Guardian elogia su perversión del relato deportivo convencional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film423489.html",
+     "https://www.theguardian.com/film/2015/jan/08/foxcatcher-review-undoing-of-underdog-sports-movie"
+    ]
+   },
+   "encaje": {
+    "texto": "La competición, las relaciones abusivas de poder y la obsesión por el rendimiento conectan con Whiplash (4,5★) y Black Swan (5★).",
+    "a_favor": [
+     "Whiplash: 4,5★.",
+     "Black Swan: 5★."
+    ],
+    "en_contra": [
+     "Mark Ruffalo: 3,5★ de media en tres películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the wrestler:2008": {
+   "titulo": "The Wrestler",
+   "estado": "Imprescindible",
+   "resumen": "Retrato devastador de un luchador profesional en decadencia, dirigido por Darren Aronofsky y protagonizado por un Mickey Rourke que ganó el Globo de Oro. Su exploración de la identidad, el sacrificio físico y la autodestrucción encaja especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Calvo destaca su retrato del fracaso y la extraordinaria interpretación de Mickey Rourke, incluyéndola entre sus películas deportivas favoritas.",
+    "tono": "entusiasta",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 47293,
+    "fa_titulo": "El luchador",
+    "fa_titulo_original": "The Wrestler",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film545673.html",
+    "letterboxd": null,
+    "critica": "León de Oro en Venecia, dos nominaciones al Oscar y elogios de Roger Ebert y Carlos Boyero a su retrato del fracaso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film545673.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=545673",
+     "https://www.rogerebert.com/reviews/the-wrestler-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Aronofsky, Black Swan (5★), que comparte la obsesión por el espectáculo y el deterioro físico. También conecta con Sound of Metal (4,5★).",
+    "a_favor": [
+     "Black Swan: 5★, única película valorada de Aronofsky.",
+     "Sound of Metal: 4,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rocky:1976": {
+   "titulo": "Rocky",
+   "estado": "Imprescindible",
+   "resumen": "Clásico del Nuevo Hollywood cuyo núcleo es la dignidad de un perdedor de los barrios obreros de Filadelfia, más que el resultado de un combate. Ganó tres Oscar y estableció una fórmula narrativa decisiva para el cine deportivo posterior.",
+   "sensacine": {
+    "linea": "Calvo reivindica su retrato de un luchador de los bajos fondos; Lumé destaca cómo las limitaciones presupuestarias favorecieron su intimidad.",
+    "tono": "entusiasta",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 94046,
+    "fa_titulo": "Rocky",
+    "fa_titulo_original": "Rocky",
+    "fa_anio": 1976,
+    "fa_url": "https://www.filmaffinity.com/es/film192554.html",
+    "letterboxd": null,
+    "critica": "Tres Oscar, incluyendo película y dirección; Roger Ebert destaca su dimensión humana y su construcción del héroe marginal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film192554.html",
+     "https://www.filmaffinity.com/es/fullcredits.php?movie_id=192554",
+     "https://www.rogerebert.com/reviews/rocky-1976"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de un personaje marginal que busca reconocimiento conecta con la ambición y la competición presentes en Marty Supreme (5★), aunque con un tono más esperanzador.",
+    "a_favor": [
+     "Marty Supreme: 5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 22:31",
+ "actualizado": "2026-12-06 23:17",
  "cuenta": {
-  "Imprescindible": 79,
-  "Probable": 146,
+  "Imprescindible": 92,
+  "Probable": 151,
   "En observación": 176,
-  "Pasa": 73
+  "Pasa": 75
  }
 }
