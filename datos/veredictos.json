@@ -505,407 +505,489 @@
   },
   "os:werwulf": {
    "estado": "En observación",
-   "resumen": "Robert Eggers, terror de autor, tu perfil. Aún sin críticas (embargo hasta mediados de diciembre). Cines el 8 ene 2027: espera a la nota, pero apúntala.",
+   "resumen": "Apunta Werwulf. Eggers vuelve al terror de época y reúne de nuevo a Willem Dafoe y Ralph Ineson. Tus tres películas de Eggers promedian 4,17★, con 5★ para The Lighthouse.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Sin críticas aún; Focus: 'lo más aterrador de Eggers'.",
+    "critica": "Metacritic aún no reúne reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/werwulf"
+     "https://www.filmaffinity.com/es/film399436.html",
+     "https://www.metacritic.com/movie/werwulf/",
+     "https://www.rottentomatoes.com/m/werwulf",
+     "https://letterboxd.com/film/werwulf/reviews/"
     ]
    },
    "encaje": {
-    "texto": "Eggers: 4,17 en 3 (Lighthouse 5★); Dafoe 3,83 en 3.",
+    "texto": "Eggers promedia 4,17★ en tres películas frente a tu media de 3,76★. Con Dafoe promedias 3,83★ en tres.",
     "a_favor": [
-     "Eggers: 4,17 en 3",
-     "Dafoe: 3,83 en 3"
+     "The Lighthouse, 5★",
+     "The Witch, 4★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "os:hoppers": {
-   "estado": "Pasa",
-   "resumen": "Animación familiar de Pixar. Sin interés de autor. Pasa.",
+   "estado": "Probable",
+   "resumen": "Hoppers pasa el filtro de animación familiar por su 94 % en Rotten Tomatoes. La premisa tiene gracia: una activista se infiltra entre castores con un cuerpo robótico.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 7,2 (92.187 votos); animación familiar.",
+    "filmaffinity": 6.6,
+    "fa_votos": 7395,
+    "letterboxd": 3.68,
+    "critica": "Rotten Tomatoes 94 % y Metacritic 73 para la comedia ecologista de Daniel Chong.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/es/film150426.html",
+     "https://www.rottentomatoes.com/m/hoppers",
+     "https://www.metacritic.com/movie/hoppers/critic-reviews/",
+     "https://www.filmdraft.co/movies/hoppers"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "os:fjord": {
-   "estado": "En observación",
-   "resumen": "Mungiu (Cristian), cine de autor rumano; IMDb 7,5. Cines 15 ene 2027. Sin críticas localizadas.",
+   "estado": "Probable",
+   "resumen": "Fjord merece hueco por la Palma de Oro: Cristian Mungiu convierte un conflicto entre una familia religiosa y los servicios de protección infantil noruegos en un drama sobre quién decide qué es cuidar bien de un hijo.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 7,5 (11.490 votos).",
+    "filmaffinity": 7.0,
+    "fa_votos": 502,
+    "letterboxd": 3.71,
+    "critica": "Palma de Oro en Cannes 2026, 91 % en Rotten Tomatoes y 78 en Metacritic.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/mx/movie-showtimes.php?id=986738",
+     "https://www.festival-cannes.com/en/f/fjord/",
+     "https://www.rottentomatoes.com/m/fjord",
+     "https://www.metacritic.com/movie/fjord/",
+     "https://www.filmdraft.co/movies/fjord"
     ]
    },
    "encaje": {
-    "texto": "Renate Reinsve: 3,25 en 2, ligeramente por debajo.",
+    "texto": "Tus dos películas con Renate Reinsve promedian 3,25★ frente a tu media de 3,76★.",
     "a_favor": [],
     "en_contra": [
-     "Reinsve: 3,25 en 2"
+     "Sentimental Value, 3,5★",
+     "Backrooms, 3★"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "os:naza": {
-   "estado": "En observación",
-   "resumen": "Documental británico con buena nota de público (IMDb 8,3), pero pocos datos. En cines desde el 2 oct.",
+   "estado": "Probable",
+   "resumen": "Prioriza NAZA si te apetece un documental de investigación. Filmado de noche desde azoteas de Tel Aviv, examina cómo se contabilizan las víctimas civiles en Gaza. Ganó el Premio Especial del Jurado en Venecia.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.6,
-    "fa_votos": 64,
-    "letterboxd": null,
-    "critica": "FilmAffinity 7,6 con 64 votos; IMDb 8,3.",
+    "filmaffinity": 7.9,
+    "fa_votos": 1295,
+    "letterboxd": 4.54,
+    "critica": "Rotten Tomatoes 100 % con 88 reseñas y Premio Especial del Jurado en Venecia 2026.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=105520",
+     "https://www.rottentomatoes.com/m/naza",
+     "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival",
+     "https://www.filmdraft.co/movies/naza"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:the incomer:2026": {
-   "estado": "Probable",
-   "resumen": "Folk horror con comedia sarcástica, de Sitges tras Sundance. SensaCine, entusiasta. En digital.",
+   "estado": "En observación",
+   "resumen": "Apunta The Incomer por la mezcla de terror folclórico y comedia: un funcionario llega a una isla escocesa para desalojar a sus dos habitantes. Ganó el NEXT Innovator Award en Sundance.",
    "sensacine": {
-    "linea": "Preciosa, inteligente, muy cuidada",
-    "contexto": "Sitges, tras Sundance",
+    "linea": "Calvo la encontró preciosa e inteligente por cómo mezcla terror folclórico, sátira y ternura, tras verla en Sitges.",
     "tono": "entusiasta",
     "video": "wTz7cgW3lOM"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 7,2 (31.702 votos).",
+    "filmaffinity": 6.8,
+    "fa_votos": 211,
+    "letterboxd": 3.71,
+    "critica": "Rotten Tomatoes 95 % con 66 reseñas y Metacritic 62. Sundance premió su propuesta en la sección NEXT.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/en/film243788.html",
+     "https://www.rottentomatoes.com/m/the_incomer",
+     "https://www.metacritic.com/movie/the-incomer/",
+     "https://cineuropa.org/en/film/487989/",
+     "https://filmdraft.co/movies/the-incomer/reviews"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "sc:the social reckoning:2026": {
-   "estado": "En observación",
-   "resumen": "Sorkin sobre Meta; SensaCine, entusiasta, pero IMDb 6,5. Ya en digital.",
+   "estado": "Probable",
+   "resumen": "The Social Reckoning tiene dos razones para entrar en tu lista: las 4★ que diste a The Trial of the Chicago 7 y el entusiasmo de Calvo por su investigación sobre Meta. El 51 de Metacritic rebaja la prioridad.",
    "sensacine": {
-    "linea": "Thriller periodístico que parece terror",
-    "contexto": "Continuación espiritual de La red social",
+    "linea": "En su reseña de estreno, Calvo celebró el ritmo del thriller periodístico y dijo que lo que cuenta sobre Meta resulta terrorífico.",
     "tono": "entusiasta",
     "video": "kcHht8H7Sf0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 6,5 (15.898 votos).",
+    "filmaffinity": 6.4,
+    "fa_votos": 2329,
+    "letterboxd": 2.97,
+    "critica": "Metacritic 51 con 58 reseñas. The Film Verdict destacó el guion y la energía con que Sorkin lo dirige.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/es/mostrated.php",
+     "https://www.imdb.com/title/tt37510326/criticreviews/",
+     "https://editorial.rottentomatoes.com/article/the-social-reckoning-first-reviews/",
+     "https://www.filmdraft.co/movies/the-social-reckoning"
     ]
    },
    "encaje": {
-    "texto": "Viste una de Sorkin (Chicago 7, 4★): un solo dato.",
+    "texto": "Viste una de Aaron Sorkin, The Trial of the Chicago 7, y le diste 4★.",
     "a_favor": [
-     "Chicago 7: 4★ (una sola)"
+     "The Trial of the Chicago 7, 4★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:supergirl:2026": {
    "estado": "Pasa",
-   "resumen": "Superhéroes plana y derivativa: FilmAffinity 5,1. Pasa; está en HBO Max si tienes curiosidad.",
+   "resumen": "Dejaría pasar Supergirl. Calvo rescata el arranque espacial, pero encuentra las peleas oscuras y repetitivas. FilmAffinity se queda en 5,2 con más de 5.000 votos.",
    "sensacine": {
-    "linea": "Muy plana y sencillita",
-    "contexto": "Análisis de la película DC",
+    "linea": "En su análisis de la película de DC, Calvo destacó el arranque espacial y criticó la planitud del resto y la repetición de las peleas.",
     "tono": "negativo",
     "video": "DgRnUS_s7Cs"
    },
    "consenso": {
-    "filmaffinity": 5.1,
-    "fa_votos": 6000,
-    "letterboxd": null,
-    "critica": "FilmAffinity 5,1; prensa mixta.",
+    "filmaffinity": 5.2,
+    "fa_votos": 5309,
+    "letterboxd": 2.91,
+    "critica": "Rotten Tomatoes 52 %. La recepción crítica acompaña el 5,2 de FilmAffinity.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/reviews/3/961978.html"
+     "https://www.filmaffinity.com/es/film961978.html",
+     "https://www.rottentomatoes.com/m/supergirl_2026",
+     "https://www.metacritic.com/movie/supergirl-2026/critic-reviews/",
+     "https://filmdraft.co/movies/supergirl/reviews"
     ]
    },
    "encaje": {
-    "texto": "Viste una de Gillespie (Cruella, 3,5★): un dato.",
+    "texto": "Viste una de Craig Gillespie, Cruella, y le diste 3,5★.",
     "a_favor": [],
     "en_contra": [
-     "Comercial"
+     "Cruella, 3,5★ frente a tu media de 3,76★"
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "os:wicker": {
-   "estado": "En observación",
-   "resumen": "Sin datos de crítica; IMDb 7,3. Cines desde 30 oct (Yelmo). Dejo en observación.",
+   "estado": "Probable",
+   "resumen": "Wicker tiene una premisa rara y clara: Olivia Colman interpreta a una pescadora que se encarga un marido de mimbre. El 94 % en Rotten Tomatoes respalda la apuesta por una fábula romántica tan excéntrica.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 7,3 (14.758 votos); sin críticas localizadas.",
+    "filmaffinity": 6.7,
+    "fa_votos": 660,
+    "letterboxd": 3.64,
+    "critica": "Rotten Tomatoes 94 %. Las primeras reseñas destacaron la química entre Olivia Colman y Alexander Skarsgård.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/en/fullcredits.php?movie_id=180963",
+     "https://www.rottentomatoes.com/m/wicker",
+     "https://editorial.rottentomatoes.com/article/wicker-first-reviews/",
+     "https://www.filmdraft.co/movies/wicker"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "os:ray gunn": {
    "estado": "En observación",
-   "resumen": "Brad Bird, animación adulta noir; Collider da un 9, pero IMDb con solo 435 votos. Digital el 18 dic.",
+   "resumen": "Apunta Ray Gunn si te atrae un noir animado con coches voladores y detectives privados. The Guardian le dio su máxima nota por el diseño de la ciudad y la inventiva visual. IGN encontró el misterio demasiado alargado.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Collider 9/10; críticas mayoritariamente positivas.",
+    "letterboxd": 3.69,
+    "critica": "Metacritic 73 con 21 reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=276777"
+     "https://www.filmaffinity.com/mx/film276777.html",
+     "https://www.imdb.com/title/tt18270542/criticreviews/",
+     "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
+     "https://www.filmdraft.co/movies/ray-gunn/reviews"
     ]
    },
    "encaje": {
-    "texto": "Scarlett Johansson: 3,75 en 2.",
+    "texto": "Tus dos películas con Scarlett Johansson promedian 3,75★, prácticamente tu media de 3,76★.",
     "a_favor": [
-     "Johansson: 3,75 en 2"
+     "Jojo Rabbit, 4★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:the monkey:2025": {
-   "estado": "Pasa",
-   "resumen": "The Monkey (Osgood Perkins): gore cómico muy sangriento. FilmAffinity 5,2 con críticas divididas, así que solo si buscas una fiesta de muertes absurdas. En Prime Video.",
+   "estado": "Probable",
+   "resumen": "The Monkey encaja para una noche de gore cómico: Osgood Perkins adapta a Stephen King con muertes absurdas y humor negro. Calvo salió entusiasmado del preestreno, aunque FilmAffinity se queda en 5,2.",
    "sensacine": {
-    "linea": "Fiesta de exceso divertidísima y ultra sangrienta, ideal para amantes del gore desenfadado",
-    "contexto": "Preestreno en el Cine Paz de Madrid",
+    "linea": "En el preestreno Calvo celebró el gore y el exceso cómico. En su repaso a Perkins volvió a disfrutarla pese a verla como su película menos personal.",
     "tono": "entusiasta",
     "video": "CXQebwE5TOc"
    },
    "consenso": {
     "filmaffinity": 5.2,
-    "fa_votos": 7400,
-    "letterboxd": null,
-    "critica": "FilmAffinity 5,2 con usuarios divididos por ritmo y guion; prensa extranjera más favorable (IGN 9/10, Bloody Disgusting 3,5/5).",
+    "fa_votos": 8463,
+    "letterboxd": 2.59,
+    "critica": "Rotten Tomatoes 77 % con 301 reseñas y Metacritic 62. La prensa fue más favorable que el público de FilmAffinity.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film247371.html",
-     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=247371"
+     "https://www.filmaffinity.com/mx/film247371.html",
+     "https://www.rottentomatoes.com/m/the_monkey",
+     "https://www.metacritic.com/movie/the-monkey/critic-reviews/",
+     "https://www.filmdraft.co/movies/the-monkey-2025"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:a house of dynamite:2025": {
    "estado": "Probable",
-   "resumen": "A House of Dynamite (Kathryn Bigelow): thriller nuclear de tensión en bucle, de Venecia. Metacritic en torno a 75 y RT 80-85%; críticas algo divididas sobre su final. Ya en Netflix.",
+   "resumen": "A House of Dynamite merece hueco por su cuenta atrás nuclear: Kathryn Bigelow repite la misma crisis desde distintos centros de decisión. Sight and Sound la situó en el puesto 21 de 2025 y Calvo salió entusiasmado de Venecia.",
    "sensacine": {
-    "linea": "Thriller político-bélico excelente, tensión asfixiante con estructura en bucle",
-    "contexto": "Visto en el Festival de Venecia",
+    "linea": "En Venecia, Calvo la consideró magnífica por la tensión asfixiante que consigue al contar la amenaza nuclear en bucle.",
     "tono": "entusiasta",
     "video": "GMfxp033FME"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic ~75-77 y RT 80-85% (cayó desde 88-89 tras Venecia); algunos críticos le reprochan un guion poco coherente.",
+    "filmaffinity": 6.1,
+    "fa_votos": 10635,
+    "letterboxd": 2.84,
+    "critica": "Rotten Tomatoes 75 %. La crítica destacó la tensión de la cuenta atrás y se dividió ante la repetición de perspectivas.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film469874.html",
      "https://www.rottentomatoes.com/m/a_house_of_dynamite",
-     "https://legacy.prod.metacritic.com/movie/a-house-of-dynamite/critic-reviews"
+     "https://www.metacritic.com/movie/a-house-of-dynamite/critic-reviews/",
+     "https://www.filmdraft.co/movies/a-house-of-dynamite-2025/reviews"
     ]
    },
    "encaje": {
-    "texto": "Viste dos con Rebecca Ferguson (Dune: Part Two 5★, Dune 3,5★); poco más que ligue.",
+    "texto": "Tus dos películas con Rebecca Ferguson promedian 4,25★. Las dos pertenecen a la saga Dune.",
     "a_favor": [
-     "Rebecca Ferguson: 2 películas, media 4,25"
+     "Dune: Part Two, 5★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:daniela forever:2024": {
-   "estado": "En observación",
-   "resumen": "Daniela Forever (Nacho Vigalondo): ciencia ficción romántica de bajo presupuesto, con reseñas divididas (Variety: «demasiado conceptual»; Roger Ebert: decepción). Solo si te tira Vigalondo. En Filmin.",
+   "estado": "Pasa",
+   "resumen": "Dejaría Daniela Forever para cuando te apetezca ciencia ficción romántica. La terapia de sueños lúcidos para reencontrarse con una pareja muerta tiene gancho, pero Tomás Andrés Guerrero vio poca química entre los protagonistas y Metacritic se quedó en 49.",
    "sensacine": {
-    "linea": "Premisa muy conquistadora pero con patinazo de masculinidad tóxica; poca química entre protagonistas",
-    "contexto": "Festival de Sitges 2024",
+    "linea": "En Sitges, Guerrero valoró la premisa y cuestionó el reparto y la química. Calvo elogió después la intensidad de la historia de amor.",
     "tono": "mixto",
     "video": "VVBqA0RCxU8"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Prensa española favorable (SensaCine 3,5/5), la internacional dura: Variety «baggy e imperfecta», Roger Ebert «decepción desconcertante».",
+    "filmaffinity": 5.6,
+    "fa_votos": 2050,
+    "letterboxd": 3.0,
+    "critica": "Metacritic 49 con 15 reseñas y Rotten Tomatoes 65 %. RogerEbert.com le dio 1,5/4 por cómo desarrolla sus ideas.",
     "fuentes": [
-     "https://variety.com/2025/film/reviews/daniela-forever-review-1236452112",
-     "https://www.ecartelera.com/noticias/critica-daniela-forever-79909/"
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=188443&state=ES-M",
+     "https://www.metacritic.com/movie/daniela-forever/",
+     "https://www.rottentomatoes.com/m/daniela_forever",
+     "https://mooveedb.com/movie/2025/daniela-forever-tt26676914"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:the phoenician scheme:2025": {
    "estado": "Probable",
-   "resumen": "The Phoenician Scheme (Wes Anderson): su estética de siempre aplicada a un thriller de espionaje familiar. Rotten Tomatoes ~77%. Viste solo una suya y la puntuaste con 3,5★, así que es una apuesta tibia. En cines (Kinepolis).",
+   "resumen": "The Phoenician Scheme tiene sentido si te apetece el estilo de Wes Anderson aplicado a una intriga de espionaje familiar. Calvo salió encantado de Cannes. Tus 3,5★ para The Wonderful Story of Henry Sugar aconsejan una prioridad moderada.",
    "sensacine": {
-    "linea": "Muy disfrutable dentro de la estética de Anderson, aunque de tono melancólico e inexpresivo",
-    "contexto": "Cannes 2025",
+    "linea": "En Cannes, Calvo disfrutó el diseño visual de Anderson y su melancolía impasible en una historia de espionaje y negocios familiares.",
     "tono": "entusiasta",
     "video": "H6jUEUdOPkQ"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes ~77%; críticas sueltas entre 70 y 91 en Metacritic.",
+    "filmaffinity": 5.8,
+    "fa_votos": 6015,
+    "letterboxd": 3.54,
+    "critica": "Rotten Tomatoes 77 % con 302 reseñas. Compitió en Cannes 2025 y Sight and Sound la situó en el puesto 48 del año.",
     "fuentes": [
-     "https://www.rottentomatoes.com/critics/iana-murray/movies",
-     "https://www.atomtickets.com/movies/the-phoenician-scheme/361121/reviews"
+     "https://www.filmaffinity.com/es/film746010.html",
+     "https://www.rottentomatoes.com/m/the_phoenician_scheme",
+     "https://www.metacritic.com/movie/the-phoenician-scheme/critic-reviews/",
+     "https://www.filmdraft.co/movies/the-phoenician-scheme-2025"
     ]
    },
    "encaje": {
-    "texto": "Viste una sola de Anderson (The Wonderful Story of Henry Sugar, 3,5★); no es base para un gusto.",
+    "texto": "Viste una de Wes Anderson, The Wonderful Story of Henry Sugar, y le diste 3,5★. Tus dos películas con Mathieu Amalric promedian 4,25★.",
     "a_favor": [
-     "Riz Ahmed: media 3,75 (2 películas)"
+     "Sound of Metal, 4,5★, y A Brighter Tomorrow, 4★, con Mathieu Amalric"
     ],
     "en_contra": [
-     "Anderson: una sola vista, 3,5★ (0,33 bajo Letterboxd)"
+     "The Wonderful Story of Henry Sugar, 3,5★ frente a tu media de 3,76★"
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:die my love:2025": {
-   "estado": "En observación",
-   "resumen": "Die My Love (Lynne Ramsay): retrato brutal de psicosis posparto con Jennifer Lawrence y Robert Pattinson. RT ~74% y SensaCine mixto (final estridente). Señales mezcladas.",
+   "estado": "Pasa",
+   "resumen": "Die My Love tiene atractivo por Jennifer Lawrence y la puesta en escena visceral de Lynne Ramsay. La dejaría en segundo plano: FilmAffinity marca 5,5 y Calvo, que valoró mucho las interpretaciones, encontró el tramo final demasiado estridente.",
    "sensacine": {
-    "linea": "Brutal, asfixiante y visceral, con interpretaciones impresionantes; el tramo final se vuelve estridente",
-    "contexto": "Cannes 2025",
+    "linea": "Desde Cannes, Calvo elogió la adaptación de Ariana Harwicz y el reparto, aunque en su reseña encontró el desenlace demasiado estridente.",
     "tono": "mixto",
     "video": "_erI_kayBps"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 74-76%; Cannes la recibió con división, elogios a Lawrence.",
+    "filmaffinity": 5.5,
+    "fa_votos": 2433,
+    "letterboxd": 3.17,
+    "critica": "Rotten Tomatoes 74 % con 271 reseñas y Metacritic 72. Jennifer Lawrence concentró buena parte de los elogios.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film508016.html",
      "https://www.rottentomatoes.com/m/die_my_love_2025",
-     "https://www.cinemablend.com/movies/critics-seen-die-my-love-jennifer-lawrence-unruly-performance"
+     "https://www.metacritic.com/movie/die-my-love/critic-reviews/",
+     "https://www.filmdraft.co/movies/die-my-love-2025"
     ]
    },
    "encaje": {
-    "texto": "Pattinson: 4 películas tuyas con media 3,6 (The Lighthouse 5★, The Drama 2,5★); irregular.",
+    "texto": "Tus tres películas con LaKeith Stanfield promedian 4,33★. Las cuatro con Robert Pattinson promedian 3,62★.",
     "a_favor": [
-     "Pattinson: The Lighthouse 5★"
+     "Uncut Gems y Get Out, 4,5★ cada una, con LaKeith Stanfield",
+     "The Lighthouse, 5★, con Robert Pattinson"
     ],
     "en_contra": [
-     "Pattinson: The Drama 2,5★"
+     "Pattinson promedia 3,62★ frente a tu media de 3,76★"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:bring her back:2025": {
-   "estado": "Probable",
-   "resumen": "Bring Her Back (Danny y Michael Philippou): terror sombrío de los directores de Talk to Me, RT 89%. Encaja con tu gusto por el terror de autor extremo. En cines (Kinepolis).",
+   "estado": "Imprescindible",
+   "resumen": "Prioriza Bring Her Back. Los Philippou convierten un duelo en terror de rituales y violencia física, con Sally Hawkins como madre de acogida. Calvo destacó la ansiedad que genera y el 89 % de Rotten Tomatoes se sostiene sobre 272 reseñas.",
    "sensacine": {
-    "linea": "Gran terror, sombrío e inmersivo, ansiedad y asfixia extremas con gore gutural",
-    "contexto": "Reseña de terror de 2025",
+    "linea": "En su repaso al terror de 2025, Calvo la consideró una gran película por la asfixia que logra al combinar tragedia familiar y gore visceral.",
     "tono": "entusiasta",
     "video": "0Ov-5DbJ-No"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 89% (270 reseñas); Metacritic 33 positivas, 7 mixtas, 0 negativas; elogios a Sally Hawkins.",
+    "filmaffinity": 6.6,
+    "fa_votos": 13107,
+    "letterboxd": 3.7,
+    "critica": "Rotten Tomatoes 89 % con 272 reseñas y Metacritic 75. The Film Stage destacó cómo el horror extremo da forma al duelo.",
     "fuentes": [
-     "https://rottentomatoes.com/m/bring_her_back",
-     "https://legacy.prod.metacritic.com/movie/bring-her-back/critic-reviews"
+     "https://www.filmaffinity.com/es/film102649.html",
+     "https://www.rottentomatoes.com/m/bring_her_back",
+     "https://www.metacritic.com/movie/bring-her-back/critic-reviews/",
+     "https://moviesranking.com/film/tt32246771-bring-her-back-2025"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas a los Philippou; encaja con tu perfil de terror de autor y extremo.",
-    "a_favor": [
-     "Perfil: terror de autor"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "sc:hopeu:2026": {
    "estado": "Probable",
@@ -9534,11 +9616,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 02:55",
+ "actualizado": "2026-12-06 03:07",
  "cuenta": {
-  "Imprescindible": 22,
-  "Probable": 87,
-  "En observación": 207,
-  "Pasa": 36
+  "Imprescindible": 23,
+  "Probable": 88,
+  "En observación": 181,
+  "Pasa": 60
  }
 }
