@@ -11649,13 +11649,686 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:soudain:2026": {
+   "estado": "En observación",
+   "resumen": "Hamaguchi explora la amistad, la enfermedad y la dignidad humana durante 196 minutos. Premio a mejor actriz en Cannes y entusiasmo absoluto de Calvo, aunque todavía cuenta con pocos votos en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta y la culminación creativa de Hamaguchi; vista en Cannes.",
+    "tono": "entusiasta",
+    "video": "e0-ye6gyGnI"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 206,
+    "fa_titulo": "Soudain",
+    "fa_titulo_original": "Soudain",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film982123.html",
+    "letterboxd": 4.2,
+    "critica": "Metacritic 87; premio a mejor actriz en Cannes y segunda posición en el panel de críticos de Screen. Sight and Sound elogia su profundidad humanista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film982123.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/all-sudden-hamaguchi-questions-philosophies-care-radically-tender-enriching-drama",
+     "https://www.screendaily.com/news/all-of-a-sudden-lands-second-on-screens-cannes-jury-grid-gentle-monster-disappoints/5216797.article",
+     "https://iff.day/tama-cinema-forum/36/film/all-of-a-sudden-2026",
+     "https://www.imdb.com/title/tt36834996/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su sensibilidad ante la enfermedad y los cuidados recuerda a How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the weight:2024": {
+   "estado": "Probable",
+   "resumen": "Thriller de supervivencia ambientado durante la Gran Depresión, con una puesta en escena de aventuras clásicas. Su paso por Sundance y la buena recepción crítica compensan una nota de FilmAffinity moderada.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 514,
+    "fa_titulo": "Oro sin ley",
+    "fa_titulo_original": "The Weight",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film796217.html",
+    "letterboxd": 3.45,
+    "critica": "Metacritic 70 y Rotten Tomatoes 93%; destacan la dirección de McKinley y la interpretación de Ethan Hawke.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/mostrated.php",
+     "https://www.filmaffinity.com/bo/reviews/1/796217.html",
+     "https://www.rottentomatoes.com/m/the_weight_2026",
+     "https://www.filmdraft.co/movies/the-weight"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus cinco películas con Ethan Hawke promedian 3,2★, por debajo de tu media general de 3,75★.",
+    "a_favor": [],
+    "en_contra": [
+     "Ethan Hawke: 3,2★ en cinco películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the rule of jenny pen:2024": {
+   "estado": "Probable",
+   "resumen": "Terror psicológico sobre la vulnerabilidad física y el sadismo dentro de una residencia de ancianos. Su premio interpretativo en Sitges y la singularidad de su premisa justifican darle una oportunidad pese al 5,6 de FilmAffinity.",
+   "sensacine": {
+    "linea": "Tomás Andrés recomienda especialmente su terror geriátrico y la inquietante interpretación de John Lithgow; vista en Sitges 2024.",
+    "tono": "positivo",
+    "video": "xNsjin3RGuY"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 2110,
+    "fa_titulo": "La ley de Jenny Pen",
+    "fa_titulo_original": "The Rule of Jenny Pen",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film502224.html",
+    "letterboxd": 3.1,
+    "critica": "Metacritic 66; premio ex aequo de interpretación para Geoffrey Rush y John Lithgow en Sitges. La crítica destaca su inquietante tratamiento de la vejez.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/502224.html",
+     "https://www.rogerebert.com/reviews/the-rule-of-jenny-pen-shudder-film-review-2025",
+     "https://www.metacritic.com/movie/the-rule-of-jenny-pen/",
+     "https://goodwatch.app/movie/1212742-the-rule-of-jenny-pen"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de encierro, crueldad y deterioro psicológico presenta afinidades con The Lighthouse (5★).",
+    "a_favor": [
+     "The Lighthouse (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the curse of widow s bay:2026": {
+   "estado": "Imprescindible",
+   "resumen": "Comedia de terror sobre una comunidad insular marcada por una maldición. La combinación de humor negro, horror sobrenatural y personajes excéntricos cuenta con una recepción crítica extraordinaria.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las series del año por su guion y su combinación de comedia y terror; vista anticipadamente.",
+    "tono": "entusiasta",
+    "video": "TLbWxDSGUao"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 5251,
+    "fa_titulo": "La maldición de Widow’s Bay",
+    "fa_titulo_original": "Widow’s Bay",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/bo/film839277.html",
+    "letterboxd": null,
+    "critica": "The Guardian le concede 5/5; FilmAffinity recoge 18 críticas profesionales positivas, dos intermedias y ninguna negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/film839277.html",
+     "https://www.theguardian.com/tv-and-radio/2026/apr/29/widows-bay-review-matthew-rhys-intoxicating-comedy-horror-is-an-absolute-blast",
+     "https://www.metacritic.com/tv/widows-bay/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su comunidad aislada y su mitología sobrenatural conectan con Midsommar (5★), aunque desde un registro más cómico.",
+    "a_favor": [
+     "Midsommar (5★)",
+     "The Haunting of Hill House (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:masters of the universe:2026": {
+   "estado": "Pasa",
+   "resumen": "Fantasía comercial que recupera He-Man mediante la autoparodia y la nostalgia ochentera. El humor camp que celebra Calvo no compensa su recepción moderada ni su escaso interés cinematográfico para tu perfil.",
+   "sensacine": {
+    "linea": "Calvo celebra su sentido del humor, su ingenio y su apuesta por la parodia durante su estreno.",
+    "tono": "positivo",
+    "video": "ewaMXYMQzgU"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 7786,
+    "fa_titulo": "He-Man y los Masters del universo",
+    "fa_titulo_original": "Masters of the Universe",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film598734.html",
+    "letterboxd": 3.0,
+    "critica": "Metacritic 52; recepción dividida entre quienes celebran su humor nostálgico y quienes cuestionan su fórmula previsible.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film598734.html",
+     "https://mdblist.com/movie/1kt4-masters-of-the-universe",
+     "https://cinerank.app/movie/masters-of-the-universe-2026-tt0427340?lang=es"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:predator killer of killers:2025": {
+   "estado": "Probable",
+   "resumen": "Antología de animación adulta que reinventa Predator mediante tres escenarios históricos y una acción extremadamente violenta. Destaca por su experimentación visual dentro de una franquicia comercial.",
+   "sensacine": {
+    "linea": "Calvo elogia su animación comparable a Arcane, su contundencia narrativa y sus secuencias de acción gore.",
+    "tono": "entusiasta",
+    "video": "0aqMM_uXTCM"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 5289,
+    "fa_titulo": "Predator: Asesino de asesinos",
+    "fa_titulo_original": "Predator: Killer of Killers",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film552118.html",
+    "letterboxd": 3.75,
+    "critica": "RogerEbert.com le concede 3,5/4; Espinof destaca su capacidad para renovar la franquicia mediante una estructura narrativa arriesgada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film552118.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://www.sensacine.com/peliculas/pelicula-1000014076/criticas-prensa/",
+     "https://moviesranking.com/film/tt36463894-predator-killer-of-killers-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the last of us:2025": {
+   "estado": "Probable",
+   "resumen": "Segunda temporada centrada en el trauma, la venganza y las consecuencias morales de la violencia. Su segundo episodio constituye un acontecimiento narrativo especialmente celebrado por Calvo.",
+   "sensacine": {
+    "linea": "Calvo destaca su extraordinaria madurez y la violencia emocional del segundo episodio; análisis tras el final de temporada.",
+    "tono": "entusiasta",
+    "video": "6rBu2ZR85y0"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 10776,
+    "fa_titulo": "The Last of Us T2",
+    "fa_titulo_original": "The Last of Us - Season 2",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/cl/film845402.html",
+    "letterboxd": null,
+    "critica": "Siete nominaciones a los Emmy; Empire le concede 5/5, mientras Rolling Stone considera que pierde parte de la fuerza de la primera temporada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film845402.html",
+     "https://www.theguardian.com/tv-and-radio/2025/apr/14/the-last-of-us-season-two-review-sky-atlantic-now-tv",
+     "https://www.rottentomatoes.com/tv/the_last_of_us/s02"
+    ]
+   },
+   "encaje": {
+    "texto": "El tratamiento del duelo mediante el terror sobrenatural presenta afinidades con The Haunting of Hill House (5★).",
+    "a_favor": [
+     "The Haunting of Hill House (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:muy lejos:2024": {
+   "estado": "Probable",
+   "resumen": "Ópera prima de Gerard Oms sobre el desarraigo, la identidad y la soledad de un emigrante. Mario Casas sostiene un drama social intimista premiado en Málaga y respaldado unánimemente por la crítica profesional de FilmAffinity.",
+   "sensacine": {
+    "linea": "La intervención recogida destaca su carácter independiente e intimista y la contención interpretativa; parece corresponder a declaraciones del intérprete.",
+    "tono": "entusiasta",
+    "video": "9lcwCIXhBZ0"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 10584,
+    "fa_titulo": "Muy lejos",
+    "fa_titulo_original": "Molt lluny",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film777661.html",
+    "letterboxd": null,
+    "critica": "Premios de la crítica y mejor actor en Málaga; 16 críticas profesionales positivas en FilmAffinity, sin ninguna negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film777661.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su naturalismo y su exploración íntima de la identidad recuerdan a 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "20,000 Species of Bees (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fixated:2025": {
+   "estado": "Pasa",
+   "resumen": "Fixed recupera la animación tradicional en dos dimensiones para una comedia adulta deliberadamente vulgar. Su interés formal y el entusiasmo de Calvo no compensan una recepción general bastante discreta.",
+   "sensacine": {
+    "linea": "Calvo celebra su humor escatológico y la incluye entre sus películas favoritas de 2025.",
+    "tono": "entusiasta",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 683,
+    "fa_titulo": "Despelote",
+    "fa_titulo_original": "Fixed",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film320243.html",
+    "letterboxd": 2.2,
+    "critica": "Metacritic 51 y Rotten Tomatoes 57%; se aprecia su animación artesanal, pero se cuestiona la reiteración de su humor sexual y escatológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=320243",
+     "https://www.rottentomatoes.com/m/fixed_2025",
+     "https://letterboxd.com/film/fixed-2025/",
+     "https://mdblist.com/movie/44i53-fixed"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hamburgo:2024": {
+   "estado": "En observación",
+   "resumen": "Neo-noir español ambientado en los ambientes criminales de la Costa del Sol. Calvo reivindica su dureza y su parentesco con el cine de Enrique Urbizu, pero FilmAffinity todavía reúne una muestra reducida.",
+   "sensacine": {
+    "linea": "Calvo la considera un modelo de cine criminal español por la sequedad de sus personajes y su tratamiento del género.",
+    "tono": "entusiasta",
+    "video": "xC4XI2fq1ps"
+   },
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 98,
+    "fa_titulo": "Hamburgo",
+    "fa_titulo_original": "Hamburgo",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film374355.html",
+    "letterboxd": null,
+    "critica": "Cuatro críticas profesionales positivas, una intermedia y una negativa en FilmAffinity; se valora especialmente su retrato de los márgenes sociales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film374355.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rapture-1979": {
+   "estado": "Imprescindible",
+   "resumen": "Arrebato convierte la obsesión cinematográfica y la adicción en una experiencia de terror experimental y vampírico. Una de las obras de culto más singulares del cine español, reivindicada internacionalmente décadas después de su estreno.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra irrepetible sobre el poder devorador del cine; reivindicada en su selección del mejor cine español.",
+    "tono": "entusiasta",
+    "video": "dcRMmdyMJTs"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 12993,
+    "fa_titulo": "Arrebato",
+    "fa_titulo_original": null,
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film260556.html",
+    "letterboxd": 3.77,
+    "critica": "Reivindicada por el BFI y RogerEbert.com, que destaca su construcción alucinatoria del terror psicológico; recuperada internacionalmente mediante su restauración en 4K.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film260556.html",
+     "https://www.rogerebert.com/reviews/arrebato-movie-review-2021",
+     "https://player.bfi.org.uk/subscription/film/watch-arrebato-1979-online"
+    ]
+   },
+   "encaje": {
+    "texto": "Su descenso hacia la obsesión y la pérdida de contacto con la realidad conecta directamente con The Lighthouse (5★) y Black Swan (5★).",
+    "a_favor": [
+     "The Lighthouse (5★)",
+     "Black Swan (5★)",
+     "Resurrection (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-skin-i-live-in": {
+   "estado": "Imprescindible",
+   "resumen": "La piel que habito lleva a Almodóvar hacia el terror corporal, la identidad y la venganza mediante una construcción narrativa retorcida. Su aproximación al fantástico resulta especialmente adecuada para tus gustos.",
+   "sensacine": {
+    "linea": "Calvo la sitúa cuarta en su clasificación de Almodóvar y celebra su apropiación del terror de Georges Franju.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 59470,
+    "fa_titulo": "La piel que habito",
+    "fa_titulo_original": null,
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film271066.html",
+    "letterboxd": 3.78,
+    "critica": "Competición oficial de Cannes y BAFTA a mejor película de habla no inglesa; reconocida por su arriesgada combinación de melodrama y terror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film271066.html",
+     "https://www.theguardian.com/film/2011/aug/25/the-skin-i-live-in-review",
+     "https://www.rottentomatoes.com/m/the_skin_i_live_in"
+    ]
+   },
+   "encaje": {
+    "texto": "La manipulación corporal, la venganza y las revelaciones narrativas recuerdan a Oldboy (5★) y Black Swan (5★). Almodóvar promedia 3,25★ en tus dos películas vistas.",
+    "a_favor": [
+     "Oldboy (5★)",
+     "Black Swan (5★)"
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:climax-2018": {
+   "estado": "Imprescindible",
+   "resumen": "Gaspar Noé transforma una celebración de bailarines en una pesadilla colectiva mediante coreografías, planos secuencia y una puesta en escena sensorial extrema. Premio Art Cinema en la Quincena de Realizadores de Cannes.",
+   "sensacine": {
+    "linea": "Calvo considera que es uno de los trabajos más inteligentes de Noé y destaca sus secuencias de baile; vista en Cannes 2018.",
+    "tono": "entusiasta",
+    "video": "jyBk0mED2ug"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 11040,
+    "fa_titulo": "Climax",
+    "fa_titulo_original": null,
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film509136.html",
+    "letterboxd": 3.76,
+    "critica": "Premio Art Cinema en Cannes; The Guardian y The Film Stage destacan su potencia sensorial y la expresividad física de los bailarines.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film509136.html",
+     "https://www.sensacine.com/peliculas/pelicula-262933/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror colectivo y alucinógeno conecta con Midsommar (5★), mientras su tensión sostenida recuerda a Uncut Gems (4,5★).",
+    "a_favor": [
+     "Midsommar (5★)",
+     "Uncut Gems (4,5★)",
+     "Black Swan (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:stagecoach:1939": {
+   "estado": "Imprescindible",
+   "resumen": "Obra fundacional del western clásico que utiliza un viaje en diligencia para examinar las tensiones sociales entre personajes enfrentados. Su importancia histórica y su precisión narrativa trascienden completamente el género.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las mejores películas de la historia y la puerta de entrada ideal al western y a John Ford.",
+    "tono": "entusiasta",
+    "video": "U9zd4IZOQTI"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 29504,
+    "fa_titulo": "La diligencia",
+    "fa_titulo_original": "Stagecoach",
+    "fa_anio": 1939,
+    "fa_url": "https://www.filmaffinity.com/es/film288500.html",
+    "letterboxd": null,
+    "critica": "Dos premios Oscar y 12 críticas profesionales positivas de 12 en FilmAffinity; reconocida como la gran revitalización del western cinematográfico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film288500.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción coral y el enfrentamiento de prejuicios dentro de un espacio reducido recuerdan a 12 Angry Men (5★).",
+    "a_favor": [
+     "12 Angry Men (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:barbie:2023": {
+   "estado": "Probable",
+   "resumen": "Greta Gerwig convierte una propiedad comercial en una sátira sobre la identidad, el género y la cultura de consumo. Su condición de fenómeno cinematográfico y el debate que generó justifican verla pese al 5,8 de FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo celebra su inteligencia como comedia musical y Alberto Corona reivindica su trascendencia como fenómeno cultural.",
+    "tono": "entusiasta",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 42062,
+    "fa_titulo": "Barbie",
+    "fa_titulo_original": "Barbie",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film506593.html",
+    "letterboxd": null,
+    "critica": "Ocho nominaciones al Oscar y 61 críticas profesionales positivas en FilmAffinity; especialmente defendida por Desirée de Fez y Luis Martínez.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film506593.html",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=506593"
+    ]
+   },
+   "encaje": {
+    "texto": "Su artificio visual y su ruptura de las convenciones del cine comercial presentan cierta afinidad con Everything Everywhere All at Once (5★).",
+    "a_favor": [
+     "Everything Everywhere All at Once (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:million dollar baby:2004": {
+   "estado": "Imprescindible",
+   "resumen": "Clint Eastwood utiliza el boxeo para construir una tragedia sobre la ambición, la dignidad y los límites morales del cuidado. Cuatro premios Oscar y una de las interpretaciones más reconocidas de Hilary Swank.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las cumbres de Eastwood, destacando su historia de lucha, redención y tragedia.",
+    "tono": "entusiasta",
+    "video": "b5Xtqd8fvFM"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 170960,
+    "fa_titulo": "Million Dollar Baby",
+    "fa_titulo_original": "Million Dollar Baby",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/en/film314359.html",
+    "letterboxd": null,
+    "critica": "Cuatro Oscar, incluidos película y dirección; Roger Ebert la considera una obra maestra y la mejor película de su año.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php",
+     "https://www.filmaffinity.com/en/film314359.html",
+     "https://www.rogerebert.com/reviews/million-dollar-baby-2005"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la ambición, el sacrificio físico y la relación entre maestro y discípulo conecta con Whiplash (4,5★).",
+    "a_favor": [
+     "Whiplash (4,5★)",
+     "Sound of Metal (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dallas buyers club:2013": {
+   "estado": "Probable",
+   "resumen": "Drama independiente sobre la lucha de un enfermo de sida contra las limitaciones del sistema sanitario estadounidense. Su principal atractivo reside en las interpretaciones de Matthew McConaughey y Jared Leto, ambas premiadas con el Oscar.",
+   "sensacine": {
+    "linea": "Un colaborador de SensaCine destaca la transformación física de McConaughey y el cambio de rumbo que supuso para su carrera.",
+    "tono": "entusiasta",
+    "video": "wuEK3iSyO7k"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 59186,
+    "fa_titulo": "Dallas Buyers Club",
+    "fa_titulo_original": "Dallas Buyers Club",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film472295.html",
+    "letterboxd": null,
+    "critica": "Tres Oscar y dos Globos de Oro; Carlos Boyero destaca sus interpretaciones por encima del trabajo de dirección.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film472295.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de la enfermedad y la transformación personal presenta afinidades con Sound of Metal (4,5★).",
+    "a_favor": [
+     "Sound of Metal (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:they live:1988": {
+   "estado": "Imprescindible",
+   "resumen": "John Carpenter convierte una premisa de ciencia ficción aparentemente sencilla en una sátira radical del capitalismo, la publicidad y la manipulación mediática. Su condición de película de culto y su influencia cultural justifican plenamente su recuperación.",
+   "sensacine": {
+    "linea": "Calvo reivindica la lucidez de su crítica al consumismo y a los mecanismos subliminales de control social.",
+    "tono": "entusiasta",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 15032,
+    "fa_titulo": "Están vivos",
+    "fa_titulo_original": "They Live",
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film855019.html",
+    "letterboxd": null,
+    "critica": "Clásico de culto reivindicado por Rolling Stone como obra maestra; Jonathan Rosenbaum destaca el ingenio y la capacidad narrativa de Carpenter.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film855019.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=855019"
+    ]
+   },
+   "encaje": {
+    "texto": "Su utilización del fantástico como instrumento de crítica social conecta con Get Out (4,5★) y Bugonia (5★).",
+    "a_favor": [
+     "Get Out (4,5★)",
+     "Bugonia (5★)",
+     "A Clockwork Orange (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:evil dead burn:2026": {
+   "estado": "Pasa",
+   "resumen": "Terror doméstico y corporal que apuesta por la violencia física y una aproximación más realista a las posesiones demoníacas. La intensidad visual no viene acompañada de suficiente consenso sobre su guion o su capacidad para renovar la saga.",
+   "sensacine": {
+    "linea": "Calvo destaca su realismo y sus agresiones corporales, aunque cuestiona la duración de determinados pasajes.",
+    "tono": "mixto",
+    "video": "zlQSBbbDdF4"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 4351,
+    "fa_titulo": "Posesión infernal: En llamas",
+    "fa_titulo_original": "Evil Dead Burn",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film656353.html",
+    "letterboxd": 3.0,
+    "critica": "Metacritic 54 y Rotten Tomatoes 70%; FilmAffinity reúne 15 críticas positivas, 11 intermedias y cuatro negativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film656353.html",
+     "https://www.filmdraft.co/movies/evil-dead-burn",
+     "https://letterboxd.com/film/evil-dead-burn/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su pertenencia al terror comercial de posesiones supone una señal de cautela tras The Conjuring: Last Rites (2,5★).",
+    "a_favor": [],
+    "en_contra": [
+     "The Conjuring: Last Rites (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mystic river:2003": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller criminal de enorme profundidad psicológica sobre el trauma infantil, la culpa y la violencia enquistada en una comunidad. Eastwood transforma una investigación policial en una tragedia moral con dos interpretaciones premiadas con el Oscar.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra del siglo XXI por su complejidad moral y dramática; Lume reivindica la potencia de su guion.",
+    "tono": "entusiasta",
+    "video": "oH2YLBKe_2Y"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 142406,
+    "fa_titulo": "Mystic River",
+    "fa_titulo_original": "Mystic River",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film121917.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Cannes y seis nominaciones al Oscar, con victorias de Sean Penn y Tim Robbins.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film121917.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal atravesada por la culpa, la violencia social y la ambigüedad moral conecta con Memories of Murder (5★) y Oldboy (5★).",
+    "a_favor": [
+     "Memories of Murder (5★)",
+     "Oldboy (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 22:08",
+ "actualizado": "2026-12-06 22:15",
  "cuenta": {
-  "Imprescindible": 56,
-  "Probable": 112,
-  "En observación": 174,
-  "Pasa": 52
+  "Imprescindible": 64,
+  "Probable": 119,
+  "En observación": 176,
+  "Pasa": 55
  }
 }
