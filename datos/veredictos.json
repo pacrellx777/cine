@@ -16413,13 +16413,732 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:a-quiet-place-2018": {
+   "estado": "Imprescindible",
+   "resumen": "A Quiet Place convierte el silencio en un mecanismo de terror y tensión familiar. Su experimentación sonora y la defensa entusiasta de Calvo justifican verla.",
+   "sensacine": {
+    "linea": "Calvo la considera fabulosa por su tratamiento del sonido, su ritmo y su construcción dramática familiar.",
+    "tono": "entusiasta",
+    "video": "SUi4US9Du08"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 39788,
+    "fa_titulo": "Un lugar tranquilo",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film594338.html",
+    "letterboxd": 3.64,
+    "critica": "Brian Tallerico destacó desde SXSW su economía narrativa y su lenguaje audiovisual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film594338.html",
+     "https://www.rogerebert.com/reviews/a-quiet-place-2018"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Su exploración del terror familiar conecta con The Haunting of Hill House (5★), aunque es una propuesta más comercial.",
+    "a_favor": [
+     "Terror: 3.65★ en 34 películas",
+     "The Haunting of Hill House: 5★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★ en 29 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:wrath-of-man": {
+   "estado": "Probable",
+   "resumen": "Wrath of Man es un thriller criminal de venganza con una estructura narrativa fragmentada y un Guy Ritchie especialmente sobrio. Calvo la incluyó entre sus mejores películas de 2021.",
+   "sensacine": {
+    "linea": "Calvo celebra su precisión como thriller de acción y su clasicismo narrativo.",
+    "tono": "entusiasta",
+    "video": "ISgiIFQiZ30"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 13948,
+    "fa_titulo": "Despierta la furia",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film731110.html",
+    "letterboxd": 3.24,
+    "critica": "The Guardian destaca la contundencia del thriller y la colaboración entre Ritchie y Statham.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film731110.html",
+     "https://www.theguardian.com/film/2021/may/06/wrath-of-man-guy-ritchie-jason-statham"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Su violencia criminal y narrativa de venganza conectan parcialmente con Oldboy (5★), aunque desde un planteamiento menos psicológico.",
+    "a_favor": [
+     "Cine criminal: 3.91★ en 27 películas",
+     "Thriller: 3.85★ en 49 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:psycho": {
+   "estado": "Imprescindible",
+   "resumen": "Psycho es una de las obras fundacionales del terror psicológico moderno. Hitchcock transforma la identificación con los personajes y las expectativas narrativas mediante una puesta en escena revolucionaria.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las grandes obras maestras de la historia del cine.",
+    "tono": "entusiasta",
+    "video": "AMJhYpVw8P0"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 112885,
+    "fa_titulo": "Psicosis",
+    "fa_anio": 1960,
+    "fa_url": "https://www.filmaffinity.com/es/film363992.html",
+    "letterboxd": 4.3,
+    "critica": "Clásico fundamental de Hitchcock; el BFI destaca su construcción psicológica y su doble retrato de personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film363992.html",
+     "https://www.bfi.org.uk/film/18313136-53d5-53d4-a89b-1d19d24a30f2/psycho"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Su terror psicológico y su estudio de una mente perturbada conectan directamente con The Shining (5★) y Black Swan (5★).",
+    "a_favor": [
+     "Black Swan: 5★",
+     "The Sixth Sense: 5★",
+     "Intriga: 3.82★ en 25 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:kill-bill-vol-2": {
+   "estado": "Imprescindible",
+   "resumen": "Kill Bill: Vol. 2 transforma la venganza en un western íntimo construido alrededor de los diálogos, la maternidad y la identidad. Tarantino combina violencia, cine de culto y una personalidad formal inconfundible.",
+   "sensacine": {
+    "linea": "Calvo destaca el subtexto de los diálogos y la complejidad que adquiere Beatrix mediante la búsqueda de su hija.",
+    "tono": "positivo",
+    "video": "u9F26QzEeCk"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 144148,
+    "fa_titulo": "Kill Bill. Volumen 2",
+    "fa_titulo_original": "Kill Bill: Volume 2",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film968175.html",
+    "letterboxd": 4.11,
+    "critica": "Roger Ebert elogia su combinación de ironía, drama y acción; dos nominaciones a los Globos de Oro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film968175.html",
+     "https://www.rogerebert.com/reviews/kill-bill-volume-2-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "Tarantino promedia 4.17★ en tres películas tuyas. Su tratamiento estilizado de la venganza también conecta con Oldboy (5★).",
+    "a_favor": [
+     "Reservoir Dogs: 4.5★",
+     "Pulp Fiction: 4★",
+     "Once Upon a Time... in Hollywood: 4★",
+     "Oldboy: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:heat-1995": {
+   "estado": "Imprescindible",
+   "resumen": "Heat es un policíaco de autor que enfrenta dos personajes obsesionados con sus respectivas profesiones. Michael Mann combina acción realista, aislamiento emocional y una construcción dramática extraordinariamente ambiciosa.",
+   "sensacine": {
+    "linea": "Calvo y los participantes de Tarde de Perros la reivindican como una obra maestra del policíaco estadounidense.",
+    "tono": "entusiasta",
+    "video": "Q-__IvFvE7E"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 56237,
+    "fa_titulo": "Heat",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film267267.html",
+    "letterboxd": 4.33,
+    "critica": "Referente del cine de atracos, reconocido por sus interpretaciones, diálogos y dirección de las secuencias de acción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film267267.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509Miles",
+     "https://www.rogerebert.com/reviews/heat-1995"
+    ]
+   },
+   "encaje": {
+    "texto": "Su estudio de personajes criminales conecta con GoodFellas (5★). Las cuatro películas vistas con Robert De Niro promedian 4.38★.",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Taxi Driver: 4.5★",
+     "Cine criminal: 3.91★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:raging-bull": {
+   "estado": "Imprescindible",
+   "resumen": "Raging Bull utiliza el boxeo para estudiar la autodestrucción, los celos y la masculinidad violenta. Es uno de los trabajos más radicales de Scorsese y contiene una interpretación oscarizada de Robert De Niro.",
+   "sensacine": {
+    "linea": "SensaCine reivindica la transformación interpretativa de De Niro y Calvo la sitúa entre las cumbres de Scorsese.",
+    "tono": "entusiasta",
+    "video": "7a16i0XiRjY"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 56838,
+    "fa_titulo": "Toro salvaje",
+    "fa_titulo_original": "Raging Bull",
+    "fa_anio": 1980,
+    "fa_url": "https://www.filmaffinity.com/es/film789039.html",
+    "letterboxd": 4.2,
+    "critica": "Dos Oscar y ocho nominaciones; Roger Ebert la considera un estudio de los celos patológicos y la necesidad de castigo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=789039",
+     "https://www.rogerebert.com/reviews/great-movie-raging-bull-1980"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese promedia 4.25★ y De Niro 4.38★. Su retrato de un protagonista autodestructivo conecta especialmente con Taxi Driver (4.5★).",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Taxi Driver: 4.5★",
+     "Shutter Island: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-dark-knight-rises": {
+   "estado": "Probable",
+   "resumen": "The Dark Knight Rises cierra la trilogía de Nolan con una superproducción de ambición política, narrativa y visual. El consenso es fuerte, aunque tu valoración habitual del director aconseja moderar las expectativas.",
+   "sensacine": {
+    "linea": "Lume valora positivamente el cierre de la trilogía, aunque considera que su enorme escala perjudica el ritmo.",
+    "tono": "positivo",
+    "video": "_4HHMlvR_zE"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 103542,
+    "fa_titulo": "El caballero oscuro: La leyenda renace",
+    "fa_titulo_original": "The Dark Knight Rises",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film352576.html",
+    "letterboxd": 3.83,
+    "critica": "Recepción favorable por su ambición cinematográfica, con reservas sobre la complejidad y acumulación narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=352576",
+     "https://www.theguardian.com/film/2012/jul/19/the-dark-knight-rises-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Nolan promedia 3.62★ en cuatro películas, sensiblemente por debajo de Letterboxd.",
+    "a_favor": [
+     "Dunkirk: 4★",
+     "Interstellar: 4★",
+     "Cine criminal: 3.91★"
+    ],
+    "en_contra": [
+     "Inception: 3★",
+     "The Odyssey: 3.5★",
+     "Nolan: -0.58★ frente a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:thor-ragnarok": {
+   "estado": "Probable",
+   "resumen": "Thor: Ragnarok introduce la comedia absurda y la estética ochentera de Taika Waititi dentro de Marvel. Su personalidad autoral y la buena recepción crítica la distinguen del cine rutinario de superhéroes.",
+   "sensacine": {
+    "linea": "Calvo celebra su humor, frescura y capacidad para renovar la fórmula de Marvel.",
+    "tono": "entusiasta",
+    "video": "zXbvgLmA-vY"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 34047,
+    "fa_titulo": "Thor: Ragnarok",
+    "fa_titulo_original": "Thor: Ragnarok",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film546383.html",
+    "letterboxd": 3.71,
+    "critica": "32 críticas profesionales positivas de 36 en FilmAffinity; Wendy Ide destaca la personalidad cómica de Waititi.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film546383.html",
+     "https://www.theguardian.com/film/2017/oct/29/thor-ragnarok-review-humour-lightens-marvel-chris-hemsworth"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Waititi, Jojo Rabbit (4★), que comparte su humor irreverente, aunque en un contexto muy diferente.",
+    "a_favor": [
+     "Jojo Rabbit: 4★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★",
+     "Spider-Man: Brand New Day: 3★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:hulk": {
+   "estado": "Probable",
+   "resumen": "Hulk es una adaptación heterodoxa de Ang Lee que convierte al superhéroe en una tragedia familiar sobre la identidad y el trauma. Su montaje inspirado en viñetas y su reivindicación crítica justifican una excepción a su baja nota.",
+   "sensacine": {
+    "linea": "Alberto Corona reivindica su dimensión trágica, su imaginación formal y su condición de adaptación incomprendida.",
+    "tono": "entusiasta",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 4.9,
+    "fa_votos": 51211,
+    "fa_titulo": "Hulk",
+    "fa_titulo_original": "The Hulk",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film647706.html",
+    "letterboxd": 2.53,
+    "critica": "Recepción popular floja, pero Roger Ebert defendió su aproximación reflexiva y dramática al cómic.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film647706.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=101",
+     "https://www.rogerebert.com/reviews/hulk-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Ang Lee, Life of Pi (4★). Su experimentación visual constituye un posible atractivo, pese a la recepción popular negativa.",
+    "a_favor": [
+     "Life of Pi: 4★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★",
+     "Aventura: 3.78★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:iron-man-2008": {
+   "estado": "Probable",
+   "resumen": "Iron Man tiene relevancia histórica por inaugurar el universo cinematográfico de Marvel. Su principal atractivo es la construcción del personaje de Tony Stark mediante el carisma y el sarcasmo de Robert Downey Jr.",
+   "sensacine": {
+    "linea": "Dani Mangas reivindica su accidentada producción y su papel decisivo en el nacimiento del UCM.",
+    "tono": "entusiasta",
+    "video": "1EyniZcQ4pU"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 99055,
+    "fa_titulo": "Iron Man",
+    "fa_titulo_original": "Iron Man",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film201496.html",
+    "letterboxd": 3.82,
+    "critica": "Dos nominaciones al Oscar; Roger Ebert destaca especialmente la interpretación de Downey Jr.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film201496.html",
+     "https://www.rogerebert.com/reviews/iron-man-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay una coincidencia estilística fuerte con tus favoritas. Tu valoración de la acción es de 3.75★ en 14 películas.",
+    "a_favor": [
+     "Acción: 3.75★",
+     "Aventura: 3.78★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:mission-impossible-fallout": {
+   "estado": "Imprescindible",
+   "resumen": "Mission: Impossible – Fallout representa una de las cumbres contemporáneas del cine de acción físico. McQuarrie construye secuencias de una precisión extraordinaria que han convertido la película en un referente del género.",
+   "sensacine": {
+    "linea": "Calvo la considera la culminación del equilibrio entre acción, humor y emoción de la saga.",
+    "tono": "entusiasta",
+    "video": "_d-a8Zxyyi0"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 22480,
+    "fa_titulo": "Misión imposible: Fallout",
+    "fa_titulo_original": "Mission: Impossible - Fallout",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film286514.html",
+    "letterboxd": 4.01,
+    "critica": "Premio Critics Choice a mejor película de acción; Brian Tallerico elogia su extraordinaria fluidez narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film286514.html",
+     "https://www.rogerebert.com/reviews/mission-impossible-fallout-2018"
+    ]
+   },
+   "encaje": {
+    "texto": "Su apuesta por la acción física conecta parcialmente con Nobody (4★) y la dimensión espectacular de Dunkirk (4★).",
+    "a_favor": [
+     "Nobody: 4★",
+     "Dunkirk: 4★",
+     "The Matrix: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-prestige": {
+   "estado": "Probable",
+   "resumen": "The Prestige convierte una rivalidad entre magos en un thriller sobre la obsesión y el sacrificio. Su construcción narrativa exige reinterpretar lo visto, aunque tu valoración de Nolan no garantiza un encaje excepcional.",
+   "sensacine": {
+    "linea": "Calvo destaca el desenlace y su capacidad para transformar retrospectivamente el significado de la película.",
+    "tono": "positivo",
+    "video": "u9F26QzEeCk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 101150,
+    "fa_titulo": "El truco final (El prestigio)",
+    "fa_titulo_original": "The Prestige",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film343841.html",
+    "letterboxd": 4.31,
+    "critica": "Fuerte reconocimiento popular; Roger Ebert mostró reservas sobre la resolución de su elaborado mecanismo narrativo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=343841",
+     "https://www.rogerebert.com/reviews/the-prestige-2007"
+    ]
+   },
+   "encaje": {
+    "texto": "Su obsesión por la perfección recuerda temáticamente a Black Swan (5★), pero Nolan promedia 3.62★ en tus cuatro películas vistas.",
+    "a_favor": [
+     "Black Swan: 5★",
+     "Oldboy: 5★",
+     "Intriga: 3.82★"
+    ],
+    "en_contra": [
+     "Inception: 3★",
+     "Nolan: -0.58★ frente a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spider-man-2": {
+   "estado": "Imprescindible",
+   "resumen": "Spider-Man 2 combina el espectáculo superheroico con un drama sobre la responsabilidad, el fracaso y la renuncia personal. Sam Raimi imprime una personalidad cinematográfica que ha convertido la película en un referente del género.",
+   "sensacine": {
+    "linea": "SensaCine la reivindica como la mejor adaptación cinematográfica de Spider-Man y una de las cumbres del género.",
+    "tono": "entusiasta",
+    "video": "grehSIsr3-U"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 94916,
+    "fa_titulo": "Spider-Man 2",
+    "fa_titulo_original": "Spider-Man 2",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film894731.html",
+    "letterboxd": 3.95,
+    "critica": "Roger Ebert reivindica su humanidad y profundidad dramática; Oscar a mejores efectos visuales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film894731.html?mobile-app=true&theme=dark%2F1000",
+     "https://www.rogerebert.com/reviews/spider-man-2-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de espectáculo y conflicto emocional conecta parcialmente con Everything Everywhere All at Once (5★).",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★",
+     "Acción: 3.75★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-kings-speech": {
+   "estado": "Probable",
+   "resumen": "The King's Speech es un drama histórico clásico centrado en la relación entre Jorge VI y su terapeuta. Sus cuatro Oscar y el trabajo interpretativo de Colin Firth justifican verla, aunque su puesta en escena es relativamente convencional.",
+   "sensacine": {
+    "linea": "Calvo considera superiores varias de las películas con las que compitió por el Oscar.",
+    "tono": "negativo",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 95408,
+    "fa_titulo": "El discurso del Rey",
+    "fa_titulo_original": "The King's Speech",
+    "fa_anio": 2010,
+    "fa_url": "https://www.filmaffinity.com/es/film968462.html",
+    "letterboxd": 3.82,
+    "critica": "Cuatro Oscar, incluyendo película, dirección y actor; The Guardian elogia su tratamiento de la crisis personal e institucional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film968462.html",
+     "https://www.filmaffinity.com/es/tour.php?idtour=35&vm=1",
+     "https://www.theguardian.com/film/2010/oct/21/kings-speech-review-colin-firth"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu valoración del drama histórico es moderada, con Green Book (4★) y The Trial of the Chicago 7 (4★) como referencias cercanas.",
+    "a_favor": [
+     "Green Book: 4★",
+     "The Trial of the Chicago 7: 4★"
+    ],
+    "en_contra": [
+     "Cine histórico: 3.69★ en ocho películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:godzilla-vs-kong": {
+   "estado": "Pasa",
+   "resumen": "Godzilla vs. Kong ofrece espectáculo de monstruos gigantes, pero concede escasa profundidad a sus personajes humanos. Su 5.3 en FilmAffinity y su planteamiento prioritariamente espectacular reducen su interés para tu perfil.",
+   "sensacine": {
+    "linea": "Celebra los enfrentamientos entre monstruos, pero critica la falta de desarrollo humano y la previsibilidad narrativa.",
+    "tono": "mixto",
+    "video": "ym6lw9sGya0"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 12797,
+    "fa_titulo": "Godzilla vs. Kong",
+    "fa_titulo_original": "Godzilla vs. Kong",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film451274.html",
+    "letterboxd": 2.85,
+    "critica": "The Guardian elogia la espectacularidad y claridad visual de los combates, sin que ello compense su discreta recepción popular.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film451274.html",
+     "https://www.theguardian.com/film/2021/apr/03/godzilla-vs-kong-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables por estilo. La ciencia ficción es uno de tus géneros relativamente peor valorados.",
+    "a_favor": [],
+    "en_contra": [
+     "Ciencia ficción: 3.52★ en 29 películas",
+     "Acción: 3.75★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-terminator": {
+   "estado": "Imprescindible",
+   "resumen": "The Terminator combina ciencia ficción distópica, terror y acción mediante una narrativa de serie B extraordinariamente eficaz. Su influencia sobre el cine fantástico posterior y la defensa de Calvo la convierten en un clásico prioritario.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las grandes películas de la historia del cine y una obra excepcional de serie B.",
+    "tono": "entusiasta",
+    "video": "Cao7r6iFhFQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 145768,
+    "fa_titulo": "Terminator",
+    "fa_titulo_original": "The Terminator",
+    "fa_anio": 1984,
+    "fa_url": "https://www.filmaffinity.com/es/film304107.html",
+    "letterboxd": 3.88,
+    "critica": "Diez críticas profesionales positivas de diez en FilmAffinity; Peter Bradshaw le concede cinco estrellas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film304107.html",
+     "https://www.filmaffinity.com/uk/pro-reviews.php?movie-id=304107"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de persecución, amenaza tecnológica y ciencia ficción de culto conecta con The Matrix (4★) y la tensión de Jaws (4.5★).",
+    "a_favor": [
+     "The Matrix: 4★",
+     "Jaws: 4.5★",
+     "Thriller: 3.85★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3.52★"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:blade-runner": {
+   "estado": "Imprescindible",
+   "resumen": "Blade Runner es un neo-noir filosófico sobre la identidad y la condición humana que redefinió la estética de la ciencia ficción. Su condición de película de culto y su ambigüedad narrativa encajan directamente con tus intereses cinematográficos.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra que marcó a una generación y configuró la estética de la ciencia ficción moderna.",
+    "tono": "entusiasta",
+    "video": "atWFQ7hrd48"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 140978,
+    "fa_titulo": "Blade Runner",
+    "fa_anio": 1982,
+    "fa_url": "https://www.filmaffinity.com/es/film358476.html",
+    "letterboxd": 4.09,
+    "critica": "Incluida en las votaciones históricas del BFI, que destaca su influencia decisiva en la estética y las preocupaciones filosóficas del género.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film358476.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.bfi.org.uk/film/ec064a2a-f7a8-536a-afa2-ed076aad151f/blade-runner"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ciencia ficción contemplativa y filosófica conecta especialmente con 2001: A Space Odyssey (5★) y Resurrection (4.5★).",
+    "a_favor": [
+     "2001: A Space Odyssey: 5★",
+     "A Clockwork Orange: 5★",
+     "Resurrection: 4.5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-pianist": {
+   "estado": "Imprescindible",
+   "resumen": "The Pianist retrata la supervivencia durante el Holocausto mediante una puesta en escena austera y una interpretación excepcional de Adrien Brody. La Palma de Oro y sus tres Oscar respaldan su condición de gran drama histórico de autor.",
+   "sensacine": {
+    "linea": "Calvo considera superiores Punch-Drunk Love e Irreversible entre las competidoras de Cannes.",
+    "tono": "mixto",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 157222,
+    "fa_titulo": "El pianista",
+    "fa_titulo_original": "The Pianist (Le Pianiste)",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film112475.html",
+    "letterboxd": 4.41,
+    "critica": "Palma de Oro en Cannes y tres Oscar; Roger Ebert destaca su retrato contenido de la supervivencia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/gt/film112475.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=112475",
+     "https://www.rogerebert.com/reviews/the-pianist-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "Su perspectiva individual sobre la guerra conecta parcialmente con 1917 (4★) y su tratamiento del aislamiento con Sound of Metal (4.5★).",
+    "a_favor": [
+     "Cine bélico: 3.93★ en siete películas",
+     "1917: 4★",
+     "La Bola Negra: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-silence-of-the-lambs": {
+   "estado": "Imprescindible",
+   "resumen": "The Silence of the Lambs es una combinación magistral de investigación criminal, terror psicológico y estudio de personajes. Jonathan Demme convierte la relación entre Clarice Starling y Hannibal Lecter en uno de los grandes duelos interpretativos del cine.",
+   "sensacine": {
+    "linea": "Calvo reivindica su hibridación de géneros, la construcción de Clarice y la interpretación icónica de Anthony Hopkins.",
+    "tono": "entusiasta",
+    "video": "g8JcAcrWaqE"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 179982,
+    "fa_titulo": "El silencio de los corderos",
+    "fa_anio": 1991,
+    "fa_url": "https://www.filmaffinity.com/es/film768790.html",
+    "letterboxd": 4.34,
+    "critica": "Ganadora de los cinco grandes Oscar; Roger Ebert destaca la identificación emocional con Clarice y la precisión de su suspense.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film768790.html",
+     "https://www.rogerebert.com/reviews/great-movie-the-silence-of-the-lambs-1991"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal y su exploración de la oscuridad psicológica conectan especialmente con Memories of Murder (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★",
+     "Black Swan: 5★",
+     "Cine criminal: 3.91★",
+     "Thriller: 3.85★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saving-private-ryan": {
+   "estado": "Imprescindible",
+   "resumen": "Saving Private Ryan transforma el cine bélico mediante su tratamiento físico de la violencia y una reflexión moral sobre el valor de la vida humana. Sus cinco Oscar y su influencia audiovisual justifican su condición de clásico imprescindible.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra profundamente antibelicista que convierte la guerra en una experiencia física.",
+    "tono": "entusiasta",
+    "video": "pD2IdiG4nJk"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 145126,
+    "fa_titulo": "Salvar al soldado Ryan",
+    "fa_anio": 1998,
+    "fa_url": "https://www.filmaffinity.com/es/film824508.html",
+    "letterboxd": 4.26,
+    "critica": "Cinco Oscar, incluido mejor director; Roger Ebert destaca cómo Spielberg expresa una reflexión filosófica sobre la guerra mediante la acción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film824508.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509",
+     "https://www.rogerebert.com/reviews/saving-private-ryan-1998"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento inmersivo del combate conecta con Dunkirk (4★) y 1917 (4★). Spielberg promedia 3.75★ en cuatro películas.",
+    "a_favor": [
+     "Jaws: 4.5★",
+     "Dunkirk: 4★",
+     "1917: 4★",
+     "Cine bélico: 3.93★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:26",
+ "actualizado": "2026-12-06 23:30",
  "cuenta": {
-  "Imprescindible": 114,
-  "Probable": 167,
+  "Imprescindible": 126,
+  "Probable": 174,
   "En observación": 176,
-  "Pasa": 77
+  "Pasa": 78
  }
 }
