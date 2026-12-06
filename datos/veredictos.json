@@ -2505,433 +2505,483 @@
   },
   "sc:a minecraft movie:2025": {
    "estado": "Pasa",
-   "resumen": "Adaptación del videojuego: Metacritic ~47-49 y Calvo la llama decepción de chistes flojos. Solo para ir con niños. Pasa. En Netflix.",
+   "resumen": "A Minecraft Movie apuesta por los guiños al videojuego y la energía de Jack Black. El 4,4 de FilmAffinity y las críticas al humor y a la historia le quitan prioridad.",
    "sensacine": {
-    "linea": "Le parece una decepción con chistes muy flojos y una historia insulsa, aunque los niños le den un diez y funcione visualmente para los fans.",
-    "contexto": "Vista en la premiere con sus hijos",
+    "linea": "Vista en la premiere con sus hijos, Calvo encontró chistes flojos y una historia insulsa, aunque entendió el atractivo visual para los fans.",
     "tono": "negativo",
     "video": "nzQoB4Y7nyc"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 4.4,
+    "fa_votos": 6802,
     "letterboxd": null,
-    "critica": "Metacritic 47-49, Rotten Tomatoes ~48%; el público (87%) la quiere mucho más que la crítica.",
+    "critica": "The Guardian la ve como una adaptación prefabricada y Sight and Sound rescata algunos momentos de humor familiar.",
     "fuentes": [
-     "https://legacy.prod.metacritic.com/movie/a-minecraft-movie/critic-reviews"
+     "https://www.filmaffinity.com/es/film979252.html",
+     "https://www.theguardian.com/film/2025/apr/05/a-minecraft-movie-review-jared-hess-jack-black-jason-momoa-live-action-video-game-spin-off",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/minecraft-movie-videogame-block-buster-has-moments-cross-generational-joy"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:blue moon:2025": {
-   "estado": "Probable",
-   "resumen": "Linklater con Ethan Hawke como Lorenz Hart, toda la película en un bar: Rotten Tomatoes ~90% y en el top 2025 de SensaCine («biopic perfecto»). FilmAffinity más fría (6,3). Es muy dialogada: necesitas subtítulos. Aún sin plataforma; mira digital.",
+   "estado": "Imprescindible",
+   "resumen": "Blue Moon encierra a Ethan Hawke en un bar la noche en que su antiguo socio triunfa con Oklahoma! Calvo la considera un biopic perfecto y Andrew Scott ganó el Oso de Plata por su interpretación de Richard Rodgers.",
    "sensacine": {
-    "linea": "Un biopic perfecto que condensa el sentido de la vida en un bar, lleno de belleza y melancolía.",
-    "contexto": "Top de mejores películas de 2025",
+    "linea": "En su top de 2025, Calvo la llamó un biopic perfecto por concentrar toda una vida de belleza y melancolía en un bar.",
     "tono": "entusiasta",
     "video": "eKQLzFqZsVY"
    },
    "consenso": {
     "filmaffinity": 6.3,
-    "fa_votos": 3765,
+    "fa_votos": 3799,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes ~90%; Metacritic con 37 reseñas positivas, 6 mixtas y 0 negativas; Hawke candidato a premios.",
+    "critica": "Sight and Sound y The Guardian destacan a Hawke. Andrew Scott ganó el Oso de Plata a la mejor interpretación de reparto.",
     "fuentes": [
-     "https://rottentomatoes.com/m/blue_moon_2025",
-     "https://legacy.prod.metacritic.com/movie/blue-moon-2025/critic-reviews",
-     "https://www.filmaffinity.com/us/film105548.html"
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/blue-moon-ethan-hawke-feels-unstoppable-richard-linklaters-loving-broadway-biopic",
+     "https://www.theguardian.com/film/2025/oct/16/blue-moon-review-ethan-hawke-richard-linklater-broadway-hart-rodgers",
+     "https://www.berlinale.de/media/en/download/awards-juries/berlinale-preise-2025.pdf#page=5"
     ]
    },
    "encaje": {
-    "texto": "De Linklater viste dos: Before Sunrise (4★) y Before Sunset (3★), media 3,5, unos 0,8 por debajo de Letterboxd. Ethan Hawke: 5 películas, media 3,2.",
+    "texto": "Le diste 4★ a Before Sunrise y 3★ a Before Sunset. Hawke promedia 3,2★ en cinco títulos.",
     "a_favor": [
-     "Estética de autor, un solo escenario"
+     "Before Sunrise, 4★"
     ],
     "en_contra": [
-     "Tus notas a Linklater y a Hawke están por debajo de la media"
+     "Linklater, 3,5★ en dos películas",
+     "Hawke, 3,2★ en cinco títulos"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "sc:warfare:2025": {
    "estado": "Probable",
-   "resumen": "Garland y Ray Mendoza: bélica realista y agónica, Rotten Tomatoes ~94% y en el top 2025 de SensaCine. FilmAffinity 6,6. Es de sensaciones, no de trama. En Prime Video.",
+   "resumen": "Warfare reconstruye en tiempo real una misión fallida en Irak a partir del recuerdo de los soldados. Calvo destaca la angustia física del combate y The Guardian señala que el estruendo acaba sepultando el mensaje.",
    "sensacine": {
-    "linea": "Una película bélica irrespirable y agónica que busca el realismo físico extremo de una misión fallida real.",
-    "contexto": "Top de mejores películas de 2025",
-    "tono": "positivo",
-    "video": "eKQLzFqZsVY"
-   },
-   "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 10234,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes ~94%; «de las más realistas sobre el combate», aunque NPR la ve estrecha.",
-    "fuentes": [
-     "https://rottentomatoes.com/m/warfare",
-     "https://www.filmaffinity.com/us/film431234.html"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
-    "a_favor": [],
-    "en_contra": []
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:the ugly stepsister:2025": {
-   "estado": "Imprescindible",
-   "resumen": "Body horror cruel sobre la belleza, premio a mejor película en Sitges 2025 y estreno en Midnight de Sundance; Rotten Tomatoes ~95%. FilmAffinity 6,5 con 8.485 votos. Terror de autor para ti. En HBO Max.",
-   "sensacine": {
-    "linea": "Una obra de puro body horror grotesco y distorsión extrema sobre el deseo de aceptación y los ideales de belleza.",
-    "contexto": "Ganadora en el Festival de Sitges",
+    "linea": "En su top de 2025, Calvo la describió como una experiencia agónica por el realismo físico con que recrea una misión fallida.",
     "tono": "positivo",
     "video": "eKQLzFqZsVY"
    },
    "consenso": {
     "filmaffinity": 6.5,
-    "fa_votos": 8485,
+    "fa_votos": 10687,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes ~95%; mejor película en Sitges 2025; Sundance Midnight; comparada con La sustancia.",
+    "critica": "The Guardian reconoce la eficacia de la reconstrucción de Alex Garland y el veterano Ray Mendoza, con reservas sobre el alcance de su discurso.",
     "fuentes": [
-     "https://en.ara.cat/culture/cinderella-s-stepsister-triumphs-in-the-sitges-kingdom-of-terror_1_5533151.html",
-     "https://www.sundance.org/blogs/the-ugly-stepsister-a-cinderella-body-horror-story-that-will-leave-a-crowd-in-shambles/",
-     "https://www.filmaffinity.com/es/reviews/1/288125.html"
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://www.theguardian.com/film/2025/mar/28/warfare-review-alex-garlands-message-gets-lost-in-the-deafening-blizzard-of-battle",
+     "https://www.rogerebert.com/reviews/warfare-a24-film-review-2025"
     ]
    },
    "encaje": {
-    "texto": "Sin notas tuyas comparables en datos; decido por el consenso y por el festival de terror.",
-    "a_favor": [
-     "Premio en Sitges, terror de autor"
-    ],
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the ugly stepsister:2025": {
+   "estado": "Imprescindible",
+   "resumen": "Den stygge stesøsteren convierte Cenicienta en terror corporal al seguir a la hermanastra que se somete a procedimientos grotescos para conquistar al príncipe. Ganó el premio a mejor película en Sitges 2025 y Calvo destaca cómo lleva al extremo el deseo de aceptación.",
+   "sensacine": {
+    "linea": "Al comentar a la ganadora de Sitges, Calvo destacó el terror corporal grotesco con el que retrata la presión por ser bella.",
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 8499,
+    "letterboxd": null,
+    "critica": "Mejor película en Sitges 2025. Sight and Sound y The Guardian destacan cómo Emilie Blichfeldt convierte los ideales de belleza del cuento en violencia física.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=164",
+     "https://sitgesfilmfestival.com/en/noticies/ugly-stepsister-emilie-blichfeldt-best-feature-film-award-sitges-2025",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/ugly-stepsister-cinderella-body-horror-cruel-fairytale",
+     "https://www.theguardian.com/film/2025/apr/22/the-ugly-stepsister-review-body-horror-take-on-cinderella-is-ingenious-reworking-of-fairy-tale"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:friendship:2024": {
    "estado": "Probable",
-   "resumen": "Tim Robinson y Paul Rudd, comedia cringe: Calvo la pone comedia del año y Rotten Tomatoes ~88%, pero FilmAffinity ronda 5,5-5,8 y A.V. Club le da B-. Señales mezcladas; humor muy específico. Solo en digital.",
+   "resumen": "Friendship convierte el empeño de Tim Robinson por hacerse amigo de su vecino en una espiral de humillación. El 5,5 de FilmAffinity aconseja cautela, aunque Calvo la llamó la comedia del año y Sight and Sound celebró su rareza.",
    "sensacine": {
-    "linea": "La comedia del año sobre el cringe elevado y la catástrofe social protagonizada por un inadaptado Tim Robinson.",
-    "contexto": "Top de mejores películas de 2025",
+    "linea": "En su top de 2025, Calvo la llamó la comedia del año por cómo Tim Robinson lleva la incomodidad social hasta la catástrofe.",
     "tono": "entusiasta",
     "video": "eKQLzFqZsVY"
    },
    "consenso": {
-    "filmaffinity": 5.8,
+    "filmaffinity": 5.5,
     "fa_votos": 1023,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes ~88%, Metacritic ~80 en reseñas sueltas; A.V. Club B-, Variety: para fans de Robinson.",
+    "critica": "Sight and Sound elogia su comedia absurda y su ritmo, con reservas por la estructura de sketches. The Guardian advierte de lo divisivo de su humor.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/friendship_2024",
-     "https://www.filmaffinity.com/en/film147683.html"
+     "https://www.filmaffinity.com/es/film147683.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/friendship-quest-companionship-spirals-out-control-this-funny-torturous-take-buddy-movie",
+     "https://www.theguardian.com/film/2025/jul/16/friendship-review-tim-robinson-paul-rudd-andrew-deyoung"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "os:iron boy": {
    "estado": "En observación",
-   "resumen": "Animación para adultos de Louis Clichy: Premio Especial del Jurado en Un Certain Regard (Cannes 2026) y triple premio en Annecy; Variety 10, Screen Daily 9. FilmAffinity 7,4 pero solo ~160 votos. Interesante, aún poca nota. En cines desde el 20-nov-2026.",
+   "resumen": "Le Corset sigue a un niño que, obligado a llevar un corsé ortopédico, empieza a imaginar una vida fuera de la granja familiar. Variety defiende la delicadeza del retrato y FilmAffinity arranca con un 7,4 sobre 176 votos.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.4,
-    "fa_votos": 167,
+    "fa_votos": 176,
     "letterboxd": null,
-    "critica": "eCartelera 8,0 sobre 18 medios; Variety 10, Screen Daily 9, Espinof muy elogiosa; Screen Daily reprocha la narración.",
+    "critica": "Variety le da 100/100 en Metacritic por su retrato de la búsqueda de identidad. RogerEbert.com destaca la inventiva visual de Louis Clichy.",
     "fuentes": [
-     "https://www.screendaily.com/reviews/iron-boy-review-belgian-animator-louis-clichys-first-feature-is-striking-personal-study-of-a-challenging-childhood/5217837.article",
-     "https://www.ecartelera.com/peliculas/iron-boy/"
+     "https://www.filmaffinity.com/es/film947062.html",
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=1254",
+     "https://www.metacritic.com/movie/iron-boy/critic-reviews/",
+     "https://www.rogerebert.com/reviews/iron-boy-french-animated-film-review-2026"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "os:coyote vs acme": {
-   "estado": "Pasa",
-   "resumen": "Comedia live action de Looney Tunes: críticas buenas (RT ~95%, Metacritic 75-77) pero es familiar y de nostalgia. Sin interés de autor para ti. Pasa.",
+   "estado": "Probable",
+   "resumen": "Coyote vs. Acme convierte décadas de trampas fallidas en una demanda del Coyote contra el fabricante. The Guardian y RogerEbert.com celebran cómo el juicio renueva el humor físico de los Looney Tunes.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.7,
-    "fa_votos": 3530,
+    "fa_votos": 3108,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes ~95%, Metacritic 75-77; Variety la ve «domesticada».",
+    "critica": "The Guardian elogia el giro judicial y RogerEbert.com destaca los chistes que salen de enfrentar a un personaje de dibujos con una gran empresa.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/coyote_vs_acme",
-     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=523116"
+     "https://www.filmaffinity.com/es/theater-showtimes.php?id=543",
+     "https://www.theguardian.com/film/2026/aug/19/coyote-vs-acme-review-wile-e-coyote-roadrunner",
+     "https://www.rogerebert.com/reviews/coyote-vs-acme-looney-tunes-will-forte-john-cena-film-review-2026"
     ]
    },
    "encaje": {
-    "texto": "De P.J. Byrne viste dos películas (media 3,5); dato irrelevante para decidir.",
+    "texto": "Las dos películas que has puntuado con P. J. Byrne promedian 3,5★.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "P. J. Byrne, 3,5★ entre Green Book y The End of Oak Street"
+    ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:toy story 5:2026": {
    "estado": "Pasa",
-   "resumen": "Secuela de Pixar: Rotten Tomatoes ~93% (la más baja de la saga), Metacritic ~74 y Calvo la llama prescindible, reciclada. Animación familiar. Pasa.",
+   "resumen": "Toy Story 5 enfrenta a Jessie y los juguetes con una tableta que se queda con la atención de Bonnie. El 6,7 de FilmAffinity es sólido, pero Calvo ve una secuela repetitiva y The Guardian cree que Pixar desaprovecha la premisa.",
    "sensacine": {
-    "linea": "Ejemplo de éxito sorpresa en taquilla tras la pandemia.",
-    "contexto": "Éxitos recientes de taquilla post-pandemia en cines",
-    "tono": "positivo",
-    "video": "JrnYgIrBnO0"
+    "linea": "En su crítica de estreno, Calvo la vio como una secuela prescindible que recicla ideas pese al cariño por los personajes. En otro vídeo destacó su éxito de taquilla.",
+    "tono": "mixto",
+    "video": "tNVZ44-PoKc"
    },
    "consenso": {
     "filmaffinity": 6.7,
-    "fa_votos": 10400,
+    "fa_votos": 11101,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes ~93%, la nota más baja de la franquicia; Slant 2/4.",
+    "critica": "FilmAffinity reúne 29 críticas profesionales positivas, 10 mixtas y 5 negativas. The Guardian cuestiona el desarrollo del conflicto con la tableta.",
     "fuentes": [
-     "https://comicbookmovie.com/disney/toy-story-5s-rotten-tomatoes-score-revealed-and-it-sets-an-unfortunate-franchise-record-a228342",
-     "https://www.filmaffinity.com/us/film356200.html"
+     "https://www.filmaffinity.com/pe/film356200.html",
+     "https://www.theguardian.com/film/2026/jun/16/toy-story-5-review-pixar-franchise-needs-new-batteries"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:videodrome": {
-   "estado": "Probable",
-   "resumen": "Cronenberg en su cumbre del body horror: Calvo la elogia por visionaria y violenta. FilmAffinity 6,6 (15.417 votos), Metascore 58, así que la crítica de época fue tibia. Terror y ciencia ficción te gustan (3,69 y 3,55). En Filmin.",
+   "estado": "Imprescindible",
+   "resumen": "Videodrome convierte la adicción de un programador de televisión a una señal clandestina en una mutación física. Calvo la sitúa en la cima de Cronenberg y el BFI destaca la vigencia de su visión sobre cómo los medios moldean lo que percibimos.",
    "sensacine": {
-    "linea": "Una crítica visionaria y muy violenta con mucho body horror sobre la adicción a los medios y cómo la tecnología reemplaza la realidad.",
-    "contexto": "Cine de terror de los 80 de David Cronenberg.",
+    "linea": "En su repaso al terror ochentero de Cronenberg, Calvo destacó su violencia corporal y su visión de la tecnología sustituyendo la realidad. En otros repasos la señaló como su favorita del director.",
     "tono": "entusiasta",
     "video": "3XB2vu8lVsk"
    },
    "consenso": {
     "filmaffinity": 6.6,
     "fa_votos": 15417,
-    "letterboxd": null,
-    "critica": "Metascore 58; culto del body horror y la crítica de los medios.",
+    "letterboxd": 3.86,
+    "critica": "El BFI la sitúa entre las obras más influyentes de Cronenberg y The Guardian reivindica su terror tecnológico cuarenta años después.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film741689.html",
-     "https://www.imdb.com/list/ls567909339"
+     "https://www.bfi.org.uk/film/d39bc836-34af-52ee-9974-7ff63b333688/videodrome",
+     "https://www.theguardian.com/film/2023/feb/04/videodrome-at-40-david-cronenbergs-singular-tech-horror-remains-relevant"
     ]
    },
    "encaje": {
-    "texto": "Terror: 32 películas, media 3,69; ciencia ficción: 28, media 3,55. De Cronenberg no hay datos.",
+    "texto": "El misterio promedia 3,83★ en 24 títulos. Tus 5★ a Obsession y Bugonia dan referencias concretas para su mezcla de terror y ciencia ficción.",
     "a_favor": [
-     "Terror y ciencia ficción con buena media"
+     "Obsession y Bugonia, 5★ cada una"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Ciencia ficción, 3,55★ en 28 títulos frente a tu media de 3,76★"
+    ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:the-searchers": {
    "estado": "Probable",
-   "resumen": "Clásico del western de John Ford, FilmAffinity 8,0 con 35.135 votos. Sin SensaCine ni notas tuyas de westerns. Es cine clásico, ritmo lento. En Filmin.",
-   "sensacine": null,
+   "resumen": "The Searchers tiene un 8,0 en FilmAffinity y uno de los papeles de John Wayne que más valora Roger Ebert. La búsqueda de una sobrina secuestrada se convierte en un western sobre el racismo y la obsesión del hombre que dice querer rescatarla.",
+   "sensacine": {
+    "linea": "Mencionada como referente clásico recomendado y como ejemplo al hablar de formatos de rodaje.",
+    "tono": "sin opinion",
+    "video": "001WdGkvQqk"
+   },
    "consenso": {
-    "filmaffinity": 8.0,
+    "filmaffinity": 8,
     "fa_votos": 35135,
-    "letterboxd": null,
-    "critica": "FilmAffinity 8,0 e IMDb 7,8; considerado clásico canónico del western.",
+    "letterboxd": 3.94,
+    "critica": "El BFI destaca su peso en la encuesta de Sight and Sound. Ebert elogia a Wayne y discute cómo la película representa el racismo de su protagonista.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film591096.html",
-     "https://www.filmaffinity.com/es/film591096.html"
+     "https://www.bfi.org.uk/film/cc32fc72-48ae-5450-886d-0d032a6986c5/the-searchers",
+     "https://www.rogerebert.com/reviews/great-movie-the-searchers-1956"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:dream-scenario": {
-   "estado": "Probable",
-   "resumen": "Sátira ácida de Kristoffer Borgli con Nicolas Cage; Calvo la deja «totalmente sorprendido». FilmAffinity 6,4. De Borgli viste una sola (The Drama, 2,5★). En Prime Video.",
+   "estado": "Imprescindible",
+   "resumen": "Dream Scenario parte de un profesor al que todo el mundo empieza a ver en sueños y convierte su fama involuntaria en una comedia cruel. Calvo destaca lo patético y trágico de Nicolas Cage, y tus 5★ a Bugonia dan una referencia para el humor incómodo.",
    "sensacine": {
-    "linea": "Muy divertida pero también muy ácida, deja totalmente sorprendidos.",
-    "contexto": "",
-    "tono": "positivo",
-    "video": "Hz7uOOIdS8k"
+    "linea": "Tras revisitarla, Calvo elogió el guion y a Cage en su faceta más patética y trágica. También la reivindicó como una de las películas más brillantes del siglo.",
+    "tono": "entusiasta",
+    "video": "6i8hC6CiKk4"
    },
    "consenso": {
     "filmaffinity": 6.4,
     "fa_votos": 10936,
-    "letterboxd": null,
-    "critica": "Reseñas sueltas elogiosas (THR 90, TheWrap 80); FilmAffinity 6,4.",
+    "letterboxd": 3.41,
+    "critica": "Variety le da 90/100 en Metacritic. Mick LaSalle elogia a Cage y cómo la premisa fantástica deriva en una sátira de la fama.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film451266.html",
-     "https://www.imdb.com/title/tt21942866/criticreviews"
+     "https://www.metacritic.com/movie/dream-scenario/critic-reviews/",
+     "https://www.rogerebert.com/reviews/dream-scenario-movie-review-2023"
     ]
    },
    "encaje": {
-    "texto": "Viste una sola de Borgli (The Drama, 2,5★): dato débil. Comedia: 28 películas, media 3,71.",
+    "texto": "Viste una de Borgli, The Drama, y le diste 2,5★. En comedia fantástica y absurda tienes ejemplos de 5★ como Bugonia y Everything Everywhere All at Once.",
     "a_favor": [
-     "Comedia con buena media"
+     "Bugonia y Everything Everywhere All at Once, 5★ cada una"
     ],
     "en_contra": [
-     "Tu única nota a Borgli es baja (2,5★)"
+     "The Drama, única película puntuada de Borgli, 2,5★"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:mulholland-drive": {
    "estado": "Imprescindible",
-   "resumen": "Lynch en su obra maestra: Metascore 87 y FilmAffinity 7,1 con 79.316 votos; SensaCine la llama obra maestra indiscutible del siglo XXI. Misterio y thriller te gustan (3,83 y 3,86). En Filmin y Prime Video.",
+   "resumen": "Mulholland Drive parte de una actriz recién llegada a Hollywood y una mujer amnésica. Lynch quiebra ese misterio hasta que las identidades y el propio relato empiezan a cambiar. El cruce de thriller y relato enigmático encaja con tus 5★ a Oldboy y The Lighthouse.",
    "sensacine": {
-    "linea": "Considerada una de las indiscutibles obras maestras del cine del siglo XXI.",
-    "contexto": "Comparativa con el cine de David Lynch",
+    "linea": "En el especial Tarde de Perros la celebraron como una obra maestra que desarma la narración clásica para explorar el sueño de Hollywood.",
     "tono": "entusiasta",
-    "video": "9Itn3cM4UUM"
+    "video": "Ar5fvgNwrWo"
    },
    "consenso": {
     "filmaffinity": 7.1,
     "fa_votos": 79316,
-    "letterboxd": null,
-    "critica": "Metascore 87; considerada de las mejores del siglo XXI.",
+    "letterboxd": 4.26,
+    "critica": "Sight and Sound destaca su mezcla de cine negro y surrealismo. The Guardian reivindica la vigencia del misterio en su reestreno.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film178603.html",
-     "https://imdb.de/title/tt0166924/criticreviews/"
+     "https://www.bfi.org.uk/sight-and-sound/features/lethally-perfumed-neo-noir-david-lynchs-mulholland-dr",
+     "https://www.theguardian.com/film/2017/apr/14/mulholland-drive-review-david-lynch"
     ]
    },
    "encaje": {
-    "texto": "Misterio: 24 películas, media 3,83; thriller: 48, media 3,86; drama: 97, media 3,8.",
+    "texto": "El thriller promedia 3,86★ en 48 títulos y el misterio 3,83★ en 24. Oldboy y The Lighthouse tienen 5★.",
     "a_favor": [
-     "Misterio y thriller con buena media"
+     "Oldboy y The Lighthouse, 5★ cada una"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:fallen-leaves-2023": {
-   "estado": "Probable",
-   "resumen": "Kaurismäki, comedia de amor seca y luminosa; Calvo la vio en Cannes 2023 y la llama «barbaridad de película»; RogerEbert.com: la sorpresa del festival. FilmAffinity 6,8. Romance te va regular (3,5). En Filmin, en finés: con subtítulos.",
+   "estado": "Imprescindible",
+   "resumen": "Kuolleet lehdet cuenta en 81 minutos cómo dos trabajadores solitarios tratan de volver a encontrarse en Helsinki. El Premio del Jurado de Cannes y el entusiasmo de Calvo por su humor y su ternura pesan incluso con tu media de 3,5★ en romance.",
    "sensacine": {
-    "linea": "Le parece una barbaridad de película, profundamente hermosa, divertida y luminosa. Destaca su optimismo dentro del retrato habitual de perdedores y la considera de lo mejor del festival.",
-    "contexto": "Vista en el Festival de Cannes 2023",
+    "linea": "En Cannes la puso entre lo mejor del festival por el humor y el optimismo con que Kaurismäki retrata a dos solitarios. En su top de 2023 la llamó una obra maestra.",
     "tono": "entusiasta",
     "video": "JpW_6XrJVB8"
    },
    "consenso": {
     "filmaffinity": 6.8,
     "fa_votos": 14441,
-    "letterboxd": null,
-    "critica": "Muy elogiada en Cannes 2023 (RogerEbert.com: la sorpresa del festival; Cineuropa: la más celebrada).",
+    "letterboxd": 3.8,
+    "critica": "Premio del Jurado en Cannes 2023. Sight and Sound la vincula a la trilogía obrera de Kaurismäki por su atención a las vidas corrientes.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film763381.html",
-     "https://www.rogerebert.com/festivals/cannes-2023-fallen-leaves-club-zero-firebrand"
+     "https://www.festival-cannes.com/en/f/kuolleet-lehdet/",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/fallen-leaves-second-look-review-return-small-ordinary-beauty-kaurismakiland"
     ]
    },
    "encaje": {
-    "texto": "Romance: 11 películas, media 3,5; comedia: 28, media 3,71.",
+    "texto": "El romance promedia 3,5★ en 11 títulos. El drama se sitúa en 3,8★ en 97 y la comedia en 3,71★ en 28.",
     "a_favor": [
-     "Comedia con buena media"
+     "Drama, 3,8★ en 97 títulos"
     ],
     "en_contra": [
-     "Romance: tu media baja a 3,5"
+     "Romance, 3,5★ en 11 títulos"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:close-your-eyes-2023": {
-   "estado": "Probable",
-   "resumen": "Víctor Erice vuelve tras 31 años; Calvo: «le flipa». FilmAffinity 6,7. Cine contemplativo y largo, en español. Cine español de este nivel sí encaja. En Filmin y HBO Max.",
+   "estado": "Imprescindible",
+   "resumen": "Cerrar los ojos arranca con un actor desaparecido durante un rodaje y convierte la búsqueda en una historia sobre la memoria y lo que una película puede devolvernos. Calvo la situó en lo más alto de Cannes y Sight and Sound celebró el regreso de Erice al largometraje.",
    "sensacine": {
-    "linea": "Le flipa la película.",
-    "contexto": "",
+    "linea": "Desde Cannes 2023, Calvo la señaló como la mejor del festival y celebró su reflexión sobre el cine, la memoria y la pérdida.",
     "tono": "entusiasta",
-    "video": "8QK9xJJ0z2E"
+    "video": "xPB2e4_6lq8"
    },
    "consenso": {
     "filmaffinity": 6.7,
     "fa_votos": 7632,
-    "letterboxd": null,
-    "critica": "MUBI la cita entre lo más fuerte de Cannes 2023; primer largo de Erice en 31 años.",
+    "letterboxd": 3.98,
+    "critica": "Sight and Sound celebra el regreso de Erice y The Guardian destaca cómo su cuarto largo dialoga con su propia trayectoria.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film792411.html",
-     "https://mubi.com/notebook/posts/cannes-dispatch-late-style-new-memories"
+     "https://www.bfi.org.uk/sight-and-sound/reviews/close-your-eyes-triumphant-return-victor-erice",
+     "https://www.theguardian.com/film/2024/apr/14/close-your-eyes-review-victor-erice-melancholy-magic-spirit-of-the-beehive"
     ]
    },
    "encaje": {
-    "texto": "Drama: 97 películas, media 3,8; cine español: 16, media 3,56.",
+    "texto": "El misterio promedia 3,83★ en 24 títulos. La Bola Negra tiene 5★ dentro de un grupo de 16 títulos vinculados a España que promedian 3,56★.",
     "a_favor": [
-     "Drama con buena media"
+     "Misterio, 3,83★ en 24 títulos",
+     "La Bola Negra, 5★"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Títulos vinculados a España, 3,56★ en 16 títulos"
+    ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:silence": {
-   "estado": "Probable",
-   "resumen": "Scorsese en Japón, ritmo pausado. De Scorsese tienes 4 películas con media 4,25 (GoodFellas 5★, Taxi Driver 4,5★). FilmAffinity 7,1 (solo 418 votos en lo leído). En Prime Video.",
+   "estado": "En observación",
+   "resumen": "Silence sigue a dos jesuitas en el Japón del siglo XVII y convierte la persecución en un dilema sobre si renunciar públicamente a la fe puede salvar a otros. Tus cuatro Scorsese promedian 4,25★ y el 7,1 de FilmAffinity se apoya en 418 votos.",
    "sensacine": {
-    "linea": "Citada como referente del tipo de tono y tempo más pausado al que se aproxima su nueva película.",
-    "contexto": "Comparación de tono y estilo con Killers of the Flower Moon",
-    "tono": "sin opinion",
-    "video": "7a16i0XiRjY"
+    "linea": "En el estreno, Calvo la llamó una obra maestra sobre la fe y el silencio de Dios. En otros comentarios insistió en la crudeza del martirio y la belleza desoladora de la puesta en escena.",
+    "tono": "entusiasta",
+    "video": "C5QMZxuzq4A"
    },
    "consenso": {
     "filmaffinity": 7.1,
     "fa_votos": 418,
-    "letterboxd": null,
-    "critica": "Sin reseñas leídas; FilmAffinity 7,1 e IMDb 7,2; SensaCine la cita solo como referente de tono.",
+    "letterboxd": 4.02,
+    "critica": "Sight and Sound la eligió película de la semana y dedicó su crítica al papel de la duda en el relato de Scorsese.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film506694.html",
-     "https://www.filmaffinity.com/es/film506694.html"
+     "https://www.bfi.org.uk/sight-and-sound/reviews/film-week-silence-martin-scorseses-journey-through-valley-doubt",
+     "https://www.rogerebert.com/reviews/silence-2016"
     ]
    },
    "encaje": {
-    "texto": "De Scorsese viste 4, media 4,25 (GoodFellas 5★, Taxi Driver 4,5★).",
+    "texto": "Scorsese promedia 4,25★ en cuatro películas, con GoodFellas en 5★ y Taxi Driver en 4,5★. El drama histórico promedia 3,69★ en ocho títulos de la categoría histórica.",
     "a_favor": [
-     "Tu media a Scorsese es muy alta"
+     "Scorsese, 4,25★ en cuatro películas"
     ],
     "en_contra": [
-     "Muy larga y lenta"
+     "Killers of the Flower Moon, 3,5★",
+     "Categoría histórica, 3,69★ en ocho títulos"
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:drive-my-car": {
    "estado": "Probable",
@@ -9791,11 +9841,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 03:33",
+ "actualizado": "2026-12-06 03:38",
  "cuenta": {
-  "En observación": 176,
-  "Imprescindible": 23,
-  "Probable": 98,
-  "Pasa": 55
+  "Imprescindible": 28,
+  "Probable": 93,
+  "En observación": 177,
+  "Pasa": 54
  }
 }
