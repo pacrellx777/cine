@@ -1472,315 +1472,62 @@
    "estado_antes": "Probable"
   },
   "sc:the life of chuck:2024": {
-   "estado": "En observación",
-   "resumen": "The Life of Chuck (Mike Flanagan): drama poético sobre Stephen King, IMDb 7,3. No he encontrado cifras de crítica. Viste una serie suya (Hill House, 5★), poco para saber. En Prime Video.",
+   "titulo": "The Life of Chuck",
+   "estado": "Imprescindible",
+   "resumen": "Flanagan cuenta la vida de un hombre en tres actos y en orden inverso. Ganó el premio del público en Toronto y emocionó a Calvo en Sitges. Tu única referencia del director es The Haunting of Hill House, a la que diste 5★.",
    "sensacine": {
-    "linea": "Tierna, conmovedora y poética; esencia de Whitman y King",
-    "contexto": "Sitges 2025",
+    "linea": "Calvo salió emocionado de Sitges 2025 por cómo Flanagan une la ternura de Stephen King con la idea de Whitman de que cada persona contiene multitudes.",
     "tono": "entusiasta",
     "video": "u7sJDjOL8D0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 10636,
     "letterboxd": null,
-    "critica": "Sin cifras de crítica recuperadas; IMDb 7,3 (82 mil votos).",
+    "critica": "Premio del público en Toronto 2024 y 80 % en Rotten Tomatoes. Sight and Sound celebra la afinidad de Flanagan con King.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film871528.html",
+     "https://www.theguardian.com/film/2024/sep/15/life-of-chuck-wins-toronto-film-festival-award",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/life-chuck-soft-edged-big-hearted-stephen-king-adaptation",
+     "https://www.rottentomatoes.com/m/the_life_of_chuck",
      "https://www.youtube.com/watch?v=u7sJDjOL8D0"
     ]
    },
    "encaje": {
-    "texto": "Viste una sola de Flanagan (The Haunting of Hill House, 5★); no es gusto probado.",
+    "texto": "Viste una de Mike Flanagan, The Haunting of Hill House, y le diste 5★.",
     "a_favor": [
-     "Hill House 5★ (una sola)"
+     "The Haunting of Hill House, 5★."
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:lee cronin s the mummy:2026": {
-   "estado": "Pasa",
-   "resumen": "Lee Cronin's The Mummy: exorcismo gore largo, Metacritic 47 y RT ~52%. Solo la defiende SensaCine; el público la valora más (77%). En HBO Max.",
+   "titulo": "Lee Cronin's The Mummy",
+   "estado": "Probable",
+   "resumen": "Calvo la rescata por el cruce de exorcismo, gore y humor negro. El 5,9 de FilmAffinity y las objeciones a sus 133 minutos aconsejan verla sobre todo si te atrae ese exceso.",
    "sensacine": {
-    "linea": "Personalidad aplastante: exorcismo, gore y humor; dirección atmosférica",
-    "contexto": "Vista en cine en Madrid",
+    "linea": "Tras verla en Madrid, Calvo celebró la personalidad de Cronin, la atmósfera y el riesgo de mezclar exorcismo, gore y humor.",
     "tono": "entusiasta",
     "video": "UP6eyxgWqz0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.9,
+    "fa_votos": 8488,
     "letterboxd": null,
-    "critica": "Metacritic 47 (24 reseñas), RT 45-52%; audiencia 77%.",
+    "critica": "The Guardian le da 2/5 y cuestiona la duración y los sustos. Variety reconoce el atractivo de su gore y critica la acumulación de sobresaltos.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/lee_cronins_the_mummy",
-     "https://legacy.prod.metacritic.com/movie/lee-cronins-the-mummy/critic-reviews"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
-    "a_favor": [],
-    "en_contra": [
-     "Consenso flojo"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:crime 101:2026": {
-   "estado": "En observación",
-   "resumen": "Crime 101 (Bart Layton): thriller policiaco, IMDb 6,8; SensaCine la llama la mejor adaptación de Don Winslow. No he hallado notas de crítica. En Prime Video.",
-   "sensacine": {
-    "linea": "Sin ser perfecta, disfrute absoluto del género; mejor adaptación de Winslow",
-    "contexto": "Tras volver de Berlín",
-    "tono": "entusiasta",
-    "video": "cRwaozTXKMo"
-   },
-   "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Sin cifras de crítica recuperadas; IMDb 6,8 (102 mil votos).",
-    "fuentes": [
-     "https://www.youtube.com/watch?v=cRwaozTXKMo"
-    ]
-   },
-   "encaje": {
-    "texto": "Mark Ruffalo: 3 películas, media 3,5.",
-    "a_favor": [],
-    "en_contra": [
-     "Ruffalo: media 3,5"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:sinners:2025": {
-   "estado": "Imprescindible",
-   "resumen": "Sinners: terror de vampiros y western musical, violento y sexy. Rotten Tomatoes 99 %, Metacritic 83 y Calvo la llama «un disfrute absoluto». Ya está en Netflix, tu plataforma.",
-   "sensacine": {
-    "linea": "Disfrute absoluto: película de género violenta, gore y musical",
-    "contexto": "Top de mejores películas de 2025",
-    "tono": "entusiasta",
-    "video": "TpOMmUVxyZ8"
-   },
-   "consenso": {
-    "filmaffinity": 6.5,
-    "fa_votos": 31845,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 99 %, Metacritic 83 (estreno); FilmAffinity más tibia que la prensa.",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/film699169.html",
-     "https://www.rottentomatoes.com/m/sinners_2025"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas de Coogler; solo Jack O'Connell (28 Years Later, 4★ y 3,5★). Decide el consenso y tu gusto por el género violento.",
-    "a_favor": [
-     "Jack O'Connell: 2 películas tuyas, media 3,75"
-    ],
-    "en_contra": []
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:weapons:2025": {
-   "estado": "Imprescindible",
-   "resumen": "Weapons: terror de autor de Zach Cregger con estructura en zigzag y humor negro. Rotten Tomatoes 94 %; Calvo la pone entre lo mejor del terror del siglo. En Netflix.",
-   "sensacine": {
-    "linea": "Entre las mejores de terror de este siglo; gran estructura y humor negro",
-    "contexto": "Éxito de Zach Cregger",
-    "tono": "entusiasta",
-    "video": "gWUas-L4I_c"
-   },
-   "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 30730,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 94 %; IGN le da 9/10.",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/film809089.html",
-     "https://www.rottentomatoes.com/critics/source/2364"
-    ]
-   },
-   "encaje": {
-    "texto": "De Cregger solo viste Resident Evil (2026, 3★, una sola); Josh Brolin te ha dado 4 de media en 3 películas. Pesa más el terror de autor, que sueles puntuar alto.",
-    "a_favor": [
-     "Josh Brolin: 3 películas, media 4,0"
-    ],
-    "en_contra": [
-     "Viste una de Cregger (Resident Evil, 3★)"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:singular:2024": {
-   "estado": "Pasa",
-   "resumen": "Singular: ciencia ficción minimalista vista en Sitges, a Calvo le «ha encantado». Pero FilmAffinity solo da 4,8 con ~1.000 votos y no he hallado reseñas sólidas. En HBO Max; mírala si te apetece arriesgar.",
-   "sensacine": {
-    "linea": "Fascinante ciencia ficción de ideas con potente drama familiar",
-    "contexto": "Presentada en Sitges",
-    "tono": "entusiasta",
-    "video": "jfE3M01UScw"
-   },
-   "consenso": {
-    "filmaffinity": 4.8,
-    "fa_votos": 1088,
-    "letterboxd": null,
-    "critica": "FilmAffinity 4,8; Cineuropa dice que la segunda mitad se arrastra.",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/film548247.html"
-    ]
-   },
-   "encaje": {
-    "texto": "Patricia López Arnaiz: viste 2 suyas (20,000 Species of Bees 4,5★, Sundays 3,5★).",
-    "a_favor": [
-     "Patricia López Arnaiz: media 4,0 en 2 películas"
-    ],
-    "en_contra": []
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:digger:2026": {
-   "estado": "Pasa",
-   "resumen": "Digger: sátira climática de Iñárritu con Tom Cruise. Metacritic 44-46 y Rotten Tomatoes ~52 %; Calvo la ve «pesada y reiterativa». Solo viste Birdman (3,5★). Se revisa si sube.",
-   "sensacine": {
-    "linea": "Feliniana pero pesada y reiterativa",
-    "contexto": "Nueva de Iñárritu",
-    "tono": "mixto",
-    "video": "UsdJo-vmjUo"
-   },
-   "consenso": {
-    "filmaffinity": 6.5,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic 44-46, Rotten Tomatoes ~52 %; The Telegraph 4/5, Hollywood Reporter: sátira pagada de sí misma.",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/film440322.html",
-     "https://www.rottentomatoes.com/m/digger_2026"
-    ]
-   },
-   "encaje": {
-    "texto": "Viste una sola de Iñárritu (Birdman, 3,5★); Jesse Plemons (media 4,0 en 3) y Riz Ahmed (3,75 en 2) suman algo.",
-    "a_favor": [
-     "Jesse Plemons: media 4,0 (3 películas)"
-    ],
-    "en_contra": [
-     "Iñárritu: una sola (Birdman 3,5★, -0,5 sobre Letterboxd)"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:rose:2024": {
-   "estado": "Probable",
-   "resumen": "Rose: drama de época de Markus Schleinzer; Sandra Hüller ganó el Oso de Plata en Berlín 2026. Time Out le da 5 estrellas. En cines (Yelmo); es en alemán, con subtítulos.",
-   "sensacine": null,
-   "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Berlinale 2026: Oso de Plata a Hüller; primera en la tabla de críticos de Screen; Time Out 5★.",
-    "fuentes": [
-     "https://www.berlinale.de/en/2026/programme/202614656.html",
-     "https://www.timeout.com/movies/rose-review-2026",
-     "https://www.screendaily.com/news/rose-starring-sandra-huller-finishes-top-of-screens-berlin-jury-grid/5214191.article"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decide el consenso de festival.",
-    "a_favor": [],
-    "en_contra": []
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:mi querida senorita:2026": {
-   "estado": "En observación",
-   "resumen": "Mi querida señorita: remake español sobre identidad. Calvo la vio «lo mejor del festival de Málaga», pero El Español la tacha de pedagógica y SensaCine le da 3,5/5. En Netflix.",
-   "sensacine": {
-    "linea": "Magnífica, emocionante y valiente; debut de Elizabeth Martínez",
-    "contexto": "Festival de Málaga",
-    "tono": "entusiasta",
-    "video": "DN9QwYUj-h4"
-   },
-   "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "SensaCine 3,5/5 («Buena»); El Español: «no deja huella», demasiado didáctica.",
-    "fuentes": [
-     "https://www.sensacine.com/peliculas/pelicula-326374/sensacine/",
-     "https://www.elespanol.com/el-cultural/cine/20260309/plomizo-remake-querida-senorita-producido-javis-no-deja-huella-festival-malaga/1003744161134_0.amp.html"
-    ]
-   },
-   "encaje": {
-    "texto": "Nagore Aranburu: Querer 4,5★ y Sundays 3,5★. Cine español: solo si es muy bueno.",
-    "a_favor": [
-     "Nagore Aranburu: media 4,0 (2)"
-    ],
-    "en_contra": [
-     "Opiniones divididas sobre su tono didáctico"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:after the hunt:2025": {
-   "estado": "Pasa",
-   "resumen": "After the Hunt: Guadagnino con Julia Roberts, Venecia 2025. Calvo ve «uno de los grandes cineastas», pero FilmAffinity da 5,6 y IMDb 5,7: gusta a unos y chirría a otros. En Prime Video.",
-   "sensacine": {
-    "linea": "Muy potente, bien dirigida; debate incómodo sobre MeToo",
-    "contexto": "Venecia 2025",
-    "tono": "entusiasta",
-    "video": "4D3ihNjkhdM"
-   },
-   "consenso": {
-    "filmaffinity": 5.6,
-    "fa_votos": 4499,
-    "letterboxd": null,
-    "critica": "FilmAffinity 5,6, IMDb 5,7; usuarios muy divididos (guion pedante vs. dirección).",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/film240564.html"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas de Guadagnino ni del reparto.",
-    "a_favor": [],
-    "en_contra": []
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "sc:good boy:2025": {
-   "estado": "En observación",
-   "resumen": "Good Boy: terror de casa encantada contado desde el perro, vista en Sitges. A Calvo le funciona «que te pasas» por su puesta en escena; IMDb 6,1. No he podido contrastar reseñas hoy. En Filmin.",
-   "sensacine": {
-    "linea": "Muy inteligente: puesta en escena y fuera de campo",
-    "contexto": "Sitges 2025",
-    "tono": "entusiasta",
-    "video": "BvCx6rP2Szw"
-   },
-   "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Sin reseñas contrastadas hoy; IMDb 6,1 con ~39.000 votos.",
-    "fuentes": [
-     "https://www.sensacine.com/"
+     "https://www.filmaffinity.com/es/film126148.html",
+     "https://www.theguardian.com/film/2026/apr/16/the-mummy-review-lee-cronin",
+     "https://au.variety.com/2026/film/news/lee-cronins-the-mummy-review-35508/",
+     "https://www.youtube.com/watch?v=UP6eyxgWqz0"
     ]
    },
    "encaje": {
@@ -1788,125 +1535,473 @@
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
+  },
+  "sc:crime 101:2026": {
+   "titulo": "Crime 101",
+   "estado": "Probable",
+   "resumen": "Un ladrón de joyas y un detective se persiguen por Los Ángeles en un policíaco de cocción lenta. Calvo la considera la mejor adaptación de Don Winslow y Sight and Sound le reprocha que recuerde demasiado a Heat.",
+   "sensacine": {
+    "linea": "Vista al volver de Berlín, Calvo la considera un disfrute del género policíaco y la mejor adaptación de Don Winslow, pese a sus defectos.",
+    "tono": "entusiasta",
+    "video": "cRwaozTXKMo"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 7792,
+    "letterboxd": 3.1,
+    "critica": "The Guardian celebra el pulso del relato de atracos. Sight and Sound considera que la deuda con Heat le resta personalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film960118.html",
+     "https://www.flicks.co.uk/movie/crime-101/",
+     "https://www.theguardian.com/film/2026/feb/11/crime-101-review-chris-hemsworth-barry-keoghan-mark-ruffalo",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/crime-101-all-star-diamond-heist-thriller-feels-like-a-rewarmed-version-michael-manns-heat",
+     "https://www.youtube.com/watch?v=cRwaozTXKMo"
+    ]
+   },
+   "encaje": {
+    "texto": "Las tres obras que has puntuado con Mark Ruffalo promedian 3,5★. Shutter Island es la mejor valorada de las tres con 4★.",
+    "a_favor": [
+     "Shutter Island, 4★."
+    ],
+    "en_contra": [
+     "Mark Ruffalo promedia 3,5★ en tres títulos, por debajo de tu media de 3,76★."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
+  },
+  "sc:sinners:2025": {
+   "titulo": "Sinners",
+   "estado": "Imprescindible",
+   "resumen": "Coogler cruza vampiros, blues y western sureño en una película que convirtió su mezcla de géneros en tema de conversación. Fue segunda en Sight and Sound, ganó cuatro Óscar y Calvo la incluyó entre lo mejor de 2025.",
+   "sensacine": {
+    "linea": "Calvo celebró en su crítica y en su top de 2025 el cruce de vampiros, western, música y violencia. En el repaso de los Óscar matizó que 16 nominaciones le parecían excesivas.",
+    "tono": "entusiasta",
+    "video": "TpOMmUVxyZ8"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 31736,
+    "letterboxd": null,
+    "critica": "Segunda en Sight and Sound en 2025 y cuatro Óscar, incluidos actor para Michael B. Jordan y guion original para Ryan Coogler.",
+    "fuentes": [
+     "https://www.filmaffinity.com/hn/film699169.html",
+     "https://www.bfi.org.uk/sight-and-sound/polls/best-films-2025-all-votes",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/sinners-bracingly-original-african-american-epic",
+     "https://www.oscars.org/oscars/ceremonies/2026",
+     "https://www.youtube.com/watch?v=TpOMmUVxyZ8",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY",
+     "https://www.youtube.com/watch?v=1Uvyhdp1kRQ"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas que has puntuado con Jack O’Connell promedian 3,75★, prácticamente tu media general.",
+    "a_favor": [
+     "28 Years Later, 4★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
-  "sc:the shrouds:2024": {
-   "estado": "En observación",
-   "resumen": "The Shrouds: thriller tecnosexual de Cronenberg sobre el duelo, Cannes 2024. Calvo, entusiasta («testamento»), aunque en Cannes no gustó a todos; IMDb 5,7. En Filmin. Sin reseñas contrastadas hoy.",
+  "sc:weapons:2025": {
+   "titulo": "Weapons",
+   "estado": "Imprescindible",
+   "resumen": "Una clase entera desaparece salvo un alumno y Cregger recompone el caso desde varios puntos de vista. Calvo celebra esa estructura y el humor negro. Amy Madigan ganó el Óscar de reparto.",
    "sensacine": {
-    "linea": "Thriller tecnosexual adulto sobre el duelo; no gustó a todos en prensa",
-    "contexto": "Cannes 2024",
+    "linea": "Calvo celebra cómo la estructura fragmentada y el humor negro sostienen el misterio de la comunidad, y la sitúa entre las mejores películas de terror del siglo.",
     "tono": "entusiasta",
+    "video": "gWUas-L4I_c"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 31513,
+    "letterboxd": 3.6,
+    "critica": "Octava en Sight and Sound en 2025. La revista destaca su construcción de puzle y Amy Madigan ganó el Óscar de reparto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film809089.html",
+     "https://www.flicks.co.uk/movie/weapons/",
+     "https://www.bfi.org.uk/sight-and-sound/polls/best-films-2025-all-votes",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/weapons-gruesome-puzzle-box-horror-jolts-jump-scares",
+     "https://www.oscars.org/oscars/ceremonies/2026",
+     "https://www.youtube.com/watch?v=gWUas-L4I_c",
+     "https://www.youtube.com/watch?v=dzt4jdSQYRk",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Zach Cregger, Resident Evil, y le diste 3★. Las tres películas que has puntuado con Josh Brolin promedian 4★.",
+    "a_favor": [
+     "Josh Brolin, 4★ de media en tres títulos. Dune: Part Two, 5★."
+    ],
+    "en_contra": [
+     "Resident Evil, 3★, tu única nota a Cregger."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:singular:2024": {
+   "titulo": "Singular",
+   "estado": "Pasa",
+   "resumen": "La ciencia ficción de Gastesi sobre duelo e inteligencia artificial entusiasmó a Calvo en Sitges. Cineuropa detecta una caída de ritmo en la segunda mitad y el 4,8 de FilmAffinity inclina la balanza.",
+   "sensacine": {
+    "linea": "Calvo salió entusiasmado de la presentación en Sitges de la película de ciencia ficción de Alberto Gastesi.",
+    "tono": "entusiasta",
+    "video": "jfE3M01UScw"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 1088,
+    "letterboxd": null,
+    "critica": "Cineuropa encuentra potencial en la premisa de ciencia ficción íntima y señala que la segunda mitad pierde impulso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film548247.html",
+     "https://www.filmaffinity.com/es/reviews/2/548247.html",
+     "https://cineuropa.org/es/newsdetail/486509",
+     "https://www.youtube.com/watch?v=jfE3M01UScw"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas que has puntuado con Patricia López Arnaiz promedian 4★.",
+    "a_favor": [
+     "20,000 Species of Bees, 4,5★. Sundays, 3,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:digger:2026": {
+   "titulo": "Digger",
+   "estado": "Probable",
+   "resumen": "Tom Cruise interpreta al magnate petrolero que desencadena una crisis global en la sátira climática de Iñárritu. Tiene un 6,6 en FilmAffinity y dividió a Time Out y The Guardian. Calvo le reprocha que insista demasiado en su discurso.",
+   "sensacine": {
+    "linea": "Calvo encuentra ecos de Fellini en la sátira del capitalismo y la crisis climática de Iñárritu, cuyo discurso le resulta reiterativo.",
+    "tono": "mixto",
+    "video": "UsdJo-vmjUo"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 2553,
+    "letterboxd": null,
+    "critica": "Time Out celebra la comedia negra y la transformación de Cruise. The Guardian rescata algunas imágenes de Lubezki y encuentra la sátira laboriosa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film440322.html",
+     "https://www.timeout.com/movies/digger-review-2026",
+     "https://www.theguardian.com/film/2026/sep/29/digger-review-tom-cruise-satire-alejandro-gonzalez-inarritu",
+     "https://www.youtube.com/watch?v=UsdJo-vmjUo"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Iñárritu, Birdman or (The Unexpected Virtue of Ignorance), y le diste 3,5★. Jesse Plemons promedia 4★ en tres títulos y Riz Ahmed, 3,75★ en dos.",
+    "a_favor": [
+     "Bugonia, 5★. Sound of Metal, 4,5★."
+    ],
+    "en_contra": [
+     "Birdman or (The Unexpected Virtue of Ignorance), 3,5★, tu única nota a Iñárritu."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
+  },
+  "sc:rose:2024": {
+   "titulo": "Rose",
+   "estado": "En observación",
+   "resumen": "Sandra Hüller interpreta a una mujer que se hace pasar por soldado en la Europa del siglo XVII. Su Oso de Plata y las 5★ de Time Out son las razones para seguirle la pista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Oso de Plata a Sandra Hüller en Berlín y 5★ en Time Out. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film941297.html",
+     "https://www.berlinale.de/en/2026/programme/202614656.html",
+     "https://www.timeout.com/movies/rose-review-2026",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/rose-sandra-huller-quietly-mesmerising-this-gender-defying-german-period-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
+  },
+  "sc:mi querida senorita:2026": {
+   "titulo": "Mi querida señorita",
+   "estado": "Probable",
+   "resumen": "El debut de Elisabeth Martínez convenció a Tomás Andrés, que la eligió como lo mejor que vio en Málaga. El 6,3 de FilmAffinity y el 3,5/5 de SensaCine respaldan la recomendación, con reservas sobre el didactismo del guion.",
+   "sensacine": {
+    "linea": "Tomás Andrés la eligió como lo mejor que vio en Málaga y destacó la emoción del relato y el debut de Elisabeth Martínez.",
+    "tono": "entusiasta",
+    "video": "DN9QwYUj-h4"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 2090,
+    "letterboxd": null,
+    "critica": "SensaCine le da 3,5/5. El Cultural encuentra didáctica la reinterpretación de la película de 1972.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film478153.html",
+     "https://www.sensacine.com/peliculas/pelicula-326374/sensacine/",
+     "https://www.elespanol.com/el-cultural/cine/20260309/plomizo-remake-querida-senorita-producido-javis-no-deja-huella-festival-malaga/1003744161134_0.amp.html",
+     "https://cineuropa.org/es/newsdetail/490252",
+     "https://www.youtube.com/watch?v=DN9QwYUj-h4"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos obras que has puntuado con Nagore Aranburu promedian 4★.",
+    "a_favor": [
+     "Querer, 4,5★. Sundays, 3,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
+  },
+  "sc:after the hunt:2025": {
+   "titulo": "After the Hunt",
+   "estado": "Probable",
+   "resumen": "Una acusación de abuso en Yale enfrenta a Julia Roberts y Ayo Edebiri. El 5,6 de FilmAffinity y las críticas al guion pesan, pero la defensa de Calvo en Venecia y el debate sobre cómo Guadagnino aborda el #MeToo justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "En Venecia, Calvo defendió la dirección y las dudas incómodas que abre la acusación. En otro vídeo criticó el título español por evocar el macartismo.",
+    "tono": "entusiasta",
+    "video": "4D3ihNjkhdM"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 4496,
+    "letterboxd": null,
+    "critica": "The Guardian cuestiona la claridad del guion, mientras Associated Press lee el conflicto universitario como una tragedia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film240564.html",
+     "https://www.theguardian.com/film/2025/aug/29/after-the-hunt-review-julia-roberts-luca-guadagnino-ayo-edebiri-andrew-garfield-yale",
+     "https://apnews.com/article/ea42390cb5442a35df1d4985f2cb9632",
+     "https://www.youtube.com/watch?v=4D3ihNjkhdM",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY",
+     "https://www.youtube.com/watch?v=QmhNLkFOWGk"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
+  },
+  "sc:good boy:2025": {
+   "titulo": "Good Boy",
+   "estado": "Probable",
+   "resumen": "Un perro percibe la amenaza de una casa encantada y la cámara se queda a su altura. Pese al 5,5 de FilmAffinity, Calvo y Sight and Sound coinciden en que el fuera de campo y la perspectiva del animal sostienen el terror.",
+   "sensacine": {
+    "linea": "En Sitges, Calvo celebró el fuera de campo y cómo el montaje atribuye emoción a la mirada del perro mediante el efecto Kuleshov.",
+    "tono": "entusiasta",
+    "video": "BvCx6rP2Szw"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 4862,
+    "letterboxd": 3.0,
+    "critica": "Sight and Sound destaca la inquietud que construye con el punto de vista del perro. The Guardian también elogia el ingenio de la premisa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film905016.html",
+     "https://www.joekarlsson.com/reviews/good-boy-2025/",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/good-boy-doggy-ghost-story-goes-creeping-dread-over-shocks",
+     "https://www.theguardian.com/film/2025/oct/02/good-boy-movie-review-supernatural-horror",
+     "https://www.youtube.com/watch?v=BvCx6rP2Szw"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
+  },
+  "sc:the shrouds:2024": {
+   "titulo": "The Shrouds",
+   "estado": "En observación",
+   "resumen": "Cronenberg imagina un cementerio donde los deudos pueden observar la descomposición de sus seres queridos. Compitió en Cannes y Sight and Sound defiende cómo esa premisa convierte el duelo en una obsesión tecnológica.",
+   "sensacine": {
+    "linea": "En Cannes, Calvo celebró el thriller tecnosexual sobre el duelo. En el D’A expresó más reservas y en su balance de 2025 volvió a defender su dimensión testamentaria.",
+    "tono": "positivo",
     "video": "-Kg3hpfItrY"
    },
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Sin reseñas contrastadas hoy; IMDb 5,7; recepción dividida en Cannes según Calvo.",
+    "letterboxd": 3.0,
+    "critica": "Competición de Cannes 2024. Sight and Sound defiende su retrato del duelo y The Guardian encuentra extenuante la intriga. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://www.sensacine.com/"
+     "https://www.filmaffinity.com/es/reviews/2/957199.html",
+     "https://bingebase.com/movies/the-shrouds-2025",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/shrouds-cronenberg-captures-obsessional-force-grief-dystopian-widower-drama",
+     "https://www.theguardian.com/film/article/2024/may/20/the-shrouds-review-cannes-film-festival-2024",
+     "https://www.youtube.com/watch?v=-Kg3hpfItrY",
+     "https://www.youtube.com/watch?v=XZDPvx5NURw",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas de Cronenberg; sí te gusta el terror corporal y extremo.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:havoc:2025": {
-   "estado": "En observación",
-   "resumen": "Havoc: acción ultraviolenta de Gareth Evans con Tom Hardy. Metacritic 58, Rotten Tomatoes 69 %; Calvo: «la burrada que necesitábamos». Es en Netflix y sirve si quieres violencia pura.",
+   "titulo": "Havoc",
+   "estado": "Pasa",
+   "resumen": "El atractivo está en los tiroteos y las peleas coreografiadas por Gareth Evans, que Calvo celebra en su balance de 2025. El 5,3 de FilmAffinity y las críticas a la ejecución del conjunto dejan esa defensa como una razón puntual para verla.",
    "sensacine": {
-    "linea": "Cascada sangrienta de acción; coreografía violenta brillante",
-    "contexto": "Estreno en Netflix",
+    "linea": "En su balance de 2025, Calvo celebró el exceso sangriento y la inventiva de Gareth Evans para coreografiar la violencia.",
     "tono": "entusiasta",
     "video": "eKQLzFqZsVY"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic 58, Rotten Tomatoes 69 %; final celebrado, ritmo criticado.",
+    "filmaffinity": 5.3,
+    "fa_votos": 4638,
+    "letterboxd": 2.6,
+    "critica": "The Guardian cuestiona el efecto del espectáculo de disparos. RogerEbert.com aprecia la destreza de Evans en la acción.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/havoc_2025",
-     "https://legacy.prod.metacritic.com/movie/havoc/critic-reviews"
+     "https://www.filmaffinity.com/es/film453270.html",
+     "https://www.flicks.co.uk/movie/havoc-2025/",
+     "https://www.theguardian.com/film/2025/apr/24/havoc-review-tom-hardys-gonzo-gun-mayhem-misses-the-point",
+     "https://www.rogerebert.com/reviews/havoc-movie-review-2025",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY"
     ]
    },
    "encaje": {
-    "texto": "Tom Hardy: Dunkirk 4★ e Inception 3★.",
+    "texto": "Las dos películas que has puntuado con Tom Hardy promedian 3,5★.",
     "a_favor": [
-     "Tom Hardy: media 3,5, 0,5 bajo Letterboxd"
+     "Dunkirk, 4★."
     ],
     "en_contra": [
-     "Acción pura, sin autor"
+     "Inception, 3★. La media de los dos títulos queda por debajo de tu 3,76★ general."
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:michael:2025": {
+   "titulo": "Michael",
    "estado": "Pasa",
-   "resumen": "Michael: biopic de Michael Jackson. Metacritic 38, Rotten Tomatoes 27-40 %; Calvo la ve hagiografía edulcorada. Lo único que sube es la taquilla (público A-). No encaja con tu perfil.",
+   "resumen": "El 6,7 de FilmAffinity y el éxito de público respaldan el atractivo de la recreación musical. Calvo y Associated Press coinciden en que el biopic evita las zonas más complicadas de Michael Jackson.",
    "sensacine": {
-    "linea": "Hagiografía edulcorada que evita lo oscuro",
-    "contexto": "Taquilla de más de mil millones",
+    "linea": "Calvo reconoce el efecto de los números musicales y el éxito de público, y en su crítica describe el retrato de Jackson como una hagiografía.",
     "tono": "mixto",
     "video": "0ngQONVOSgM"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic 38, Rotten Tomatoes 27-40 %, CinemaScore A-.",
+    "filmaffinity": 6.7,
+    "fa_votos": 11512,
+    "letterboxd": 3.6,
+    "critica": "Associated Press señala que el retrato evita las complicaciones biográficas y RogerEbert.com cuestiona el guion celebratorio.",
     "fuentes": [
-     "https://editorial.rottentomatoes.com/article/michael-first-reviews/",
-     "https://legacy.prod.metacritic.com/movie/michael-2026/critic-reviews"
+     "https://www.filmaffinity.com/es/film547249.html",
+     "https://www.flicks.co.uk/movie/michael-2025/",
+     "https://apnews.com/article/c1c8ba4f0a10421e507934b2d6c92358",
+     "https://www.rogerebert.com/reviews/michael-jackson-biopic-film-review-2026",
+     "https://www.youtube.com/watch?v=0ngQONVOSgM",
+     "https://www.youtube.com/watch?v=JrnYgIrBnO0"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas parecidas.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
-    "en_contra": [
-     "Biopic comercial con críticas malas"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:dracula a love tale:2025": {
+   "titulo": "Dracula: A Love Tale",
    "estado": "Pasa",
-   "resumen": "Dracula: A Love Tale, de Luc Besson: delirio cursi de serie B (Calvo). FilmAffinity 5,4 con unos 5.000 votos. Sin interés de autor; está en Prime Video por si te apetece un capricho.",
+   "resumen": "Besson convierte a Drácula en protagonista de un romance gótico recargado y Caleb Landry Jones sostiene el exceso. Tomás Andrés disfrutó el aire de serie B en Sitges, con reservas sobre los personajes femeninos. FilmAffinity se queda en 5,4.",
    "sensacine": {
-    "linea": "Delirio visual cursi, se disfruta como serie B sin pretensiones",
-    "contexto": "Sitges",
+    "linea": "Tomás Andrés disfrutó en Sitges el exceso visual como cine de serie B y cuestionó la escritura de los personajes femeninos.",
     "tono": "mixto",
     "video": "4qHZ4EBpYoU"
    },
    "consenso": {
     "filmaffinity": 5.4,
-    "fa_votos": 5000,
+    "fa_votos": 5462,
     "letterboxd": null,
-    "critica": "FilmAffinity 5,4; usuarios divididos entre ridícula y divertida.",
+    "critica": "Los Angeles Times subraya el peso de los efectos digitales y The Washington Post encuentra agotadora la relectura de Besson.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/reviews/1/703551.html"
+     "https://www.filmaffinity.com/es/film703551.html",
+     "https://www.latimes.com/entertainment-arts/movies/story/2026-02-06/dracula-review-caleb-landry-jones-christoph-waltz-luc-besson-zoe-bleu",
+     "https://www.washingtonpost.com/entertainment/movies/2026/02/05/dracula-luc-besson-review/",
+     "https://www.youtube.com/watch?v=4qHZ4EBpYoU"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas de Besson.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
-    "en_contra": [
-     "Nota baja, serie B"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
@@ -9637,11 +9732,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 03:19",
+ "actualizado": "2026-12-06 03:27",
  "cuenta": {
-  "En observación": 182,
-  "Imprescindible": 21,
-  "Probable": 90,
-  "Pasa": 59
+  "Imprescindible": 22,
+  "Probable": 95,
+  "En observación": 178,
+  "Pasa": 57
  }
 }
