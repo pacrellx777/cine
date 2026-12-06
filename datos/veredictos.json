@@ -1019,8 +1019,8 @@
    "estado_antes": null
   },
   "sc:teenage sex and death at camp miasma:2026": {
-   "estado": "Imprescindible",
-   "resumen": "Jane Schoenbrun usa el intento de resucitar una saga slasher para hacer terror sobre la obsesión de sus fans. El entusiasmo de Calvo, la defensa de Gillian Anderson en The Guardian y el 89 de Metacritic justifican la excepción al 5,5 de FilmAffinity.",
+   "estado": "Probable",
+   "resumen": "Jane Schoenbrun usa el intento de resucitar una saga slasher para hacer terror sobre la obsesión de sus fans. Calvo salió entusiasmado y The Guardian destaca a Gillian Anderson, aunque el 5,5 de FilmAffinity avisa de que divide al público.",
    "sensacine": {
     "linea": "En Un Certain Regard de Cannes, Calvo celebró que el slasher fuera a la vez divertido, aterrador y de imaginación lynchiana.",
     "tono": "entusiasta",
@@ -1317,8 +1317,8 @@
    "estado_antes": null
   },
   "lb:they-will-kill-you": {
-   "estado": "Probable",
-   "resumen": "Zazie Beetz encabeza una mezcla de artes marciales, terror demoníaco y comedia física. El 5,9 de FilmAffinity aconseja moderar expectativas, aunque Calvo se entusiasmó con la mezcla y Screen destaca la acción.",
+   "estado": "Pasa",
+   "resumen": "Zazie Beetz encabeza una mezcla de artes marciales, terror demoníaco y comedia física. Calvo se entusiasmó y Screen destaca la acción, pero el 5,9 de FilmAffinity y el 2,9 de Letterboxd la dejan en entretenimiento de género menor.",
    "sensacine": {
     "linea": "Tras verla en el cine, Calvo celebró la combinación gamberra de artes marciales, terror demoníaco y comedia física.",
     "tono": "entusiasta",
@@ -1439,7 +1439,7 @@
    "estado_antes": null
   },
   "sc:father mother sister brother:2025": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Jarmusch ganó el León de Oro con tres encuentros familiares marcados por los silencios incómodos. Calvo sitúa el episodio final entre lo mejor de su carrera y The Guardian celebra el humor discreto del tríptico.",
    "sensacine": {
     "linea": "Tras verla en Venecia, Calvo señaló Sister Brother como uno de los puntos altos de Jarmusch y más tarde volvió a defender el tríptico como una obra maestra.",
@@ -9639,9 +9639,9 @@
  },
  "actualizado": "2026-12-06 03:19",
  "cuenta": {
-  "Imprescindible": 23,
-  "Probable": 89,
   "En observación": 182,
-  "Pasa": 58
+  "Imprescindible": 21,
+  "Probable": 90,
+  "Pasa": 59
  }
 }
