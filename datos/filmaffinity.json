@@ -1823,7 +1823,351 @@
    "titulo_fa": "Elsinor",
    "anio_fa": 2026,
    "fecha": "2026-12-06"
+  },
+  "sc:laponia:2026": {
+   "nota": 6.1,
+   "votos": 2750,
+   "url": "https://www.filmaffinity.com/es/film305953.html",
+   "titulo_fa": "Lapönia",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "sc:dead man s wire:": {
+   "nota": 5.9,
+   "votos": 1613,
+   "url": "https://www.filmaffinity.com/es/film706078.html",
+   "titulo_fa": "Prime Crime: A True Story",
+   "anio_fa": 2025,
+   "fecha": "2026-12-06"
+  },
+  "sc:the death of robin hood:2025": {
+   "nota": 5.4,
+   "votos": 2127,
+   "url": "https://www.filmaffinity.com/es/film206518.html",
+   "titulo_fa": "La muerte de Robin Hood",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:fjord": {
+   "nota": 7.0,
+   "votos": 531,
+   "url": "https://www.filmaffinity.com/es/film986738.html",
+   "titulo_fa": "Fjord",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:naza": {
+   "nota": 7.9,
+   "votos": 1333,
+   "url": "https://www.filmaffinity.com/es/film105520.html",
+   "titulo_fa": "Naza",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:being heumann": {
+   "nota": 6.2,
+   "votos": 174,
+   "url": "https://www.filmaffinity.com/es/film123837.html",
+   "titulo_fa": "Siendo Heumann",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:behemoth": {
+   "nota": 6.3,
+   "votos": 21,
+   "url": "https://www.filmaffinity.com/es/film845337.html",
+   "titulo_fa": "¡Behemoth!",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:once upon a time in harlem": {
+   "nota": 6.8,
+   "votos": 29,
+   "url": "https://www.filmaffinity.com/es/film330293.html",
+   "titulo_fa": "Once Upon a Time in Harlem",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:minotaur": {
+   "nota": 7.3,
+   "votos": 378,
+   "url": "https://www.filmaffinity.com/es/film979095.html",
+   "titulo_fa": "Minotauro",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:wicker": {
+   "nota": 6.7,
+   "votos": 679,
+   "url": "https://www.filmaffinity.com/es/film180963.html",
+   "titulo_fa": "Wicker",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:hoppers": {
+   "nota": 6.6,
+   "votos": 7438,
+   "url": "https://www.filmaffinity.com/es/film150426.html",
+   "titulo_fa": "Hoppers",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:tangles": {
+   "nota": 7.9,
+   "votos": 138,
+   "url": "https://www.filmaffinity.com/es/film904968.html",
+   "titulo_fa": "Tangles",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:ray gunn": {
+   "nota": 7.2,
+   "votos": 33,
+   "url": "https://www.filmaffinity.com/es/film276777.html",
+   "titulo_fa": "Ray Gunn",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:iron boy": {
+   "nota": 7.4,
+   "votos": 177,
+   "url": "https://www.filmaffinity.com/es/film947062.html",
+   "titulo_fa": "Iron Boy",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:coward": {
+   "nota": 7.2,
+   "votos": 324,
+   "url": "https://www.filmaffinity.com/es/film833055.html",
+   "titulo_fa": "Cobarde",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:the only living pickpocket in new york": {
+   "nota": 6.7,
+   "votos": 83,
+   "url": "https://www.filmaffinity.com/es/film456402.html",
+   "titulo_fa": "The Only Living Pickpocket in New York",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:misty green": {
+   "nota": 5.7,
+   "votos": 34,
+   "url": "https://www.filmaffinity.com/es/film786006.html",
+   "titulo_fa": "Misty Green",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "os:coyote vs acme": {
+   "nota": 6.6,
+   "votos": 3776,
+   "url": "https://www.filmaffinity.com/es/film523116.html",
+   "titulo_fa": "Coyote vs. Acme",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:silent friend:2025": {
+   "nota": 6.9,
+   "votos": 628,
+   "url": "https://www.filmaffinity.com/es/film975885.html",
+   "titulo_fa": "El amigo silencioso",
+   "anio_fa": 2025,
+   "fecha": "2026-12-06"
+  },
+  "fu:the wizard of the kremlin:2025": {
+   "nota": 6.2,
+   "votos": 1903,
+   "url": "https://www.filmaffinity.com/es/film923268.html",
+   "titulo_fa": "El mago del Kremlin",
+   "anio_fa": 2025,
+   "fecha": "2026-12-06"
+  },
+  "fu:couture:2025": {
+   "nota": 5.3,
+   "votos": 526,
+   "url": "https://www.filmaffinity.com/es/film726152.html",
+   "titulo_fa": "Couture (Alta costura)",
+   "anio_fa": 2025,
+   "fecha": "2026-12-06"
+  },
+  "fu:another day:2026": {
+   "nota": 6.5,
+   "votos": 35,
+   "url": "https://www.filmaffinity.com/es/film782283.html",
+   "titulo_fa": "Another Day",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the birthday party:2026": {
+   "nota": 5.6,
+   "votos": 53,
+   "url": "https://www.filmaffinity.com/es/film228271.html",
+   "titulo_fa": "Historias de la noche (The Birthday Party)",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the dreamed adventure:2026": {
+   "nota": 6.5,
+   "votos": 37,
+   "url": "https://www.filmaffinity.com/es/film754051.html",
+   "titulo_fa": "The Dreamed Adventure",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:gentle monster:2026": {
+   "nota": 5.8,
+   "votos": 155,
+   "url": "https://www.filmaffinity.com/es/film337091.html",
+   "titulo_fa": "Un monstruo amable",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the man i love:2026": {
+   "nota": 6.3,
+   "votos": 167,
+   "url": "https://www.filmaffinity.com/es/film512979.html",
+   "titulo_fa": "The Man I Love",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:a man of his time:2026": {
+   "nota": 6.1,
+   "votos": 97,
+   "url": "https://www.filmaffinity.com/es/film264455.html",
+   "titulo_fa": "Un hombre de nuestro tiempo",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:moulin:2026": {
+   "nota": 6.8,
+   "votos": 39,
+   "url": "https://www.filmaffinity.com/es/film955519.html",
+   "titulo_fa": "Moulin",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:nagi notes:2026": {
+   "nota": 6.1,
+   "votos": 25,
+   "url": "https://www.filmaffinity.com/es/film412925.html",
+   "titulo_fa": "Nagi Notes",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:parallel tales:2026": {
+   "nota": 5.6,
+   "votos": 71,
+   "url": "https://www.filmaffinity.com/es/film970843.html",
+   "titulo_fa": "Historias paralelas",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:sheep in the box:2026": {
+   "nota": 5.8,
+   "votos": 302,
+   "url": "https://www.filmaffinity.com/es/film448187.html",
+   "titulo_fa": "Kakeru",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the unknown:2026": {
+   "nota": 6.1,
+   "votos": 74,
+   "url": "https://www.filmaffinity.com/es/film287165.html",
+   "titulo_fa": "La desconocida",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:a woman s life:2026": {
+   "nota": 6.2,
+   "votos": 123,
+   "url": "https://www.filmaffinity.com/es/film172492.html",
+   "titulo_fa": "La vida de una mujer",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:a bit of light:2026": {
+   "nota": 6.8,
+   "votos": 61,
+   "url": "https://www.filmaffinity.com/es/film793642.html",
+   "titulo_fa": "A Bit of Light",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:company:2026": {
+   "nota": 6.1,
+   "votos": 155,
+   "url": "https://www.filmaffinity.com/es/film902416.html",
+   "titulo_fa": "Company",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the echo chamber:2026": {
+   "nota": 4.9,
+   "votos": 72,
+   "url": "https://www.filmaffinity.com/es/film645954.html",
+   "titulo_fa": "The Echo Chamber",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:a good little soldier:2026": {
+   "nota": 7.3,
+   "votos": 100,
+   "url": "https://www.filmaffinity.com/es/film333741.html",
+   "titulo_fa": "Un bon petit soldat",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:it will happen tonight:2026": {
+   "nota": 6.3,
+   "votos": 121,
+   "url": "https://www.filmaffinity.com/es/film822886.html",
+   "titulo_fa": "Sucederá esta noche",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:look back:2026": {
+   "nota": 7.4,
+   "votos": 624,
+   "url": "https://www.filmaffinity.com/es/film836737.html",
+   "titulo_fa": "Oasis: Don't Look Back in Anger",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:mr nelson did you kill people:2026": {
+   "nota": 5.6,
+   "votos": 33,
+   "url": "https://www.filmaffinity.com/es/film811299.html",
+   "titulo_fa": "Mr. Nelson, Did You Kill People?",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:the spiral:2026": {
+   "nota": 7.1,
+   "votos": 333,
+   "url": "https://www.filmaffinity.com/es/film292944.html",
+   "titulo_fa": "The Spiral",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:woman unknown:2026": {
+   "nota": 7.0,
+   "votos": 169,
+   "url": "https://www.filmaffinity.com/es/film862458.html",
+   "titulo_fa": "Mujer desconocida",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
+  },
+  "fu:dao:2026": {
+   "nota": 6.0,
+   "votos": 53,
+   "url": "https://www.filmaffinity.com/es/film165732.html",
+   "titulo_fa": "Dao",
+   "anio_fa": 2026,
+   "fecha": "2026-12-06"
   }
  },
- "actualizado": "2026-12-06 04:07"
+ "actualizado": "2026-12-06 10:28"
 }
