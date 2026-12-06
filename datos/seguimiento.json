@@ -6626,7 +6626,6 @@
     "Acontra Plus",
     "Amazon Video"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
    "sinopsis": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
    "duracion": 135,
@@ -6652,6 +6651,7 @@
    "fechas_es": {
     "cines": "1965-11-09"
    },
+   "poster": "https://image.tmdb.org/t/p/w342/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
    "poster_de": "tmdb",
    "tmdb_poster_id": "movie/14537"
   },
@@ -15738,7 +15738,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/6jXl6WnmVTsRcsBIWlKQXDBQme9.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/wHdj4rXlmGMUKz89G2xFapjEYJx.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/71302"
   },
   "sc:niu lai:2024": {
    "titulo": "Niu Lai",
@@ -17008,10 +17011,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/6JTL8AQ4jGFmFMTA6H7oVGGKaPp.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/zwJFfKQdfiptK2GY6N8GkZFrAxJ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/7340"
+   "tmdb_poster_id": "tv/288673"
   },
   "sc:the incomer:2026": {
    "titulo": "The Incomer",
@@ -19334,10 +19337,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/pGCCjlq4D6g3JZQdaLQt1FqGTm.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/mInqo4SQCjDgN5dDIJDa52UMETl.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/843843"
+   "tmdb_poster_id": "movie/1476614"
   },
   "sc:teenage sex and death at camp miasma:2026": {
    "titulo": "Teenage Sex and Death at Camp Miasma",
@@ -19748,7 +19751,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/l08yVCNk1IrdyXZb1xhdvsJkbO0.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "movie/1241574"
   },
   "sc:black phone 2:2025": {
    "titulo": "Black Phone 2",
@@ -22299,10 +22305,7 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/41wHrp3eAJlcNogEjLqHoFiSPcg.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/qo7WRoSXkpgvmc9TgaklzrsukLW.jpg",
-   "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/338969"
+   "poster_tmdb_no": "2026-12-06"
   },
   "sc:la sociedad de la nieve:2023": {
    "titulo": "La sociedad de la nieve",
@@ -23933,10 +23936,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/h2DNBh5Zhc18bGwQK8wRcGeyv4l.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/bkdDtzMmd93829k3y9egsiLXFp8.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/m2IDfG0IJphzq5s2kJ7Yvz52OQi.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jbFkZSsmFFLjqZzxQHTBYyQb0RR.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1364659"
+   "tmdb_poster_id": "tv/135251"
   },
   "sc:asteroid city:2023": {
    "titulo": "Asteroid City",
@@ -24585,10 +24588,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/1xhXRBPBwbTYj8AsUHFdhSjj1z7.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ullfy98STkno11rDGi44SK6llwx.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/18491"
+   "tmdb_poster_id": "tv/96316"
   },
   "sc:tar:2022": {
    "titulo": "TÁR",
@@ -28364,10 +28367,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/rEhLntnS2qqZ57O7k5T5XhJvavb.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/ntgpger7OwFNlEldxuvvFHDKzjW.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/raCZsl0tmpNjSSWfmTZHfleECDF.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/maOzDEEudq82nN9lRTumrGo9MvJ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1598"
+   "tmdb_poster_id": "tv/277439"
   },
   "sc:avatar fire and ash:2025": {
    "titulo": "Avatar: Fire and Ash",
@@ -28494,7 +28497,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/pKWuCnx1DAjLFamTdYVRfK0cck6.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/224372"
   },
   "sc:keeper:2025": {
    "titulo": "Keeper",
@@ -29568,10 +29574,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/tbNzGJbyVqxvoTmkQQKeYUYElH9.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/fvUWuX1S9CPd3ojPj2TvY371ln9.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/fL3s9ydeK0kabIOa9CwmhTpIluj.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/2eZle5EPAEy3lHNs1DSzTg6LPhc.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1093215"
+   "tmdb_poster_id": "movie/1782762"
   },
   "sc:something terrible is about to happen:2026": {
    "titulo": "Something Terrible Is About to Happen",
@@ -30660,7 +30666,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/100088"
   },
   "sc:cry macho:2021": {
    "titulo": "Cry Macho",
@@ -30907,10 +30916,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/nter1KTaQjmkGCjvSu5u01FoecP.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/lpZRUK5AuFW4Rw6bISIWOBJhS7P.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1100287"
+   "tmdb_poster_id": "tv/100088"
   },
   "sc:the lord of the rings the rings of power:2022": {
    "titulo": "The Lord of the Rings: The Rings of Power",
@@ -30923,10 +30932,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/pMrFAnnaMRa0jtUl5wxX8smBsdj.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/1mtjTIcwlo6YmGrJEr7fnGeITx3.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1016184"
+   "tmdb_poster_id": "tv/84773"
   },
   "sc:succession:2018": {
    "titulo": "Succession",
@@ -31008,10 +31017,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/cTb0uzmDwcVXoMse1MhT9BNTTVh.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/bNTUgxHYaDmLo1SfRtahcM16XMi.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mW2qLgX1Z336obi5rWKQFaKw98n.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1086497"
+   "tmdb_poster_id": "tv/194764"
   },
   "sc:the voice of hind:2024": {
    "titulo": "The Voice of Hind",
@@ -31447,7 +31456,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/yQGaui0bQ5Ai3KIFBB45nTeIqad.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/zecxlBpLx0aLIjNjX1IOZuaSgo0.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "movie/1412113"
   },
   "sc:marty supreme:2025": {
    "titulo": "Marty Supreme",
@@ -31913,10 +31925,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/lH2HddCYXXNRGomYIby7ZYE8uKL.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/e3cWQzBxHK803AbZGjp1feQFgyS.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1033318",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/83867"
   },
   "sc:the matrix resurrections:2021": {
    "titulo": "The Matrix Resurrections",
@@ -32513,10 +32525,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/dlgJLpgP611bcgMTliPYKx9xf5g.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/d2PLeW7ixM3IpS22yDyMWCQgfP8.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/nGSWzX6i9nXiDpt5O9desGk1MMW.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/zGIsInshYVAcXsqOlvktGZxon9c.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/497901"
+   "tmdb_poster_id": "tv/96005"
   },
   "sc:da 5 bloods:2020": {
    "titulo": "Da 5 Bloods",
@@ -32892,10 +32904,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/gyasYg4xhmmVfbsS96x4CCm6a30.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/l3LJg1N2RpXEW93cIgymspwbAtR.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/cZdsqlIqhRbYNo8ttxb2ThC09Wa.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/llZodlkVKRkTdUsiRxvn8h80hhx.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1478143"
+   "tmdb_poster_id": "tv/249042"
   },
   "sc:3 body problem:2024": {
    "titulo": "3 Body Problem",
@@ -33379,7 +33391,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/66732"
   },
   "sc:juror 2:2024": {
    "titulo": "Juror #2",
@@ -33697,10 +33712,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/1sAyrQb8n5QyeqBEVHZZjrcbTVu.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/jPdfSKtARzOT1ABIIX4e4rpSXJG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/p6kkBc4UX2CearGqOYasq0JMkuD.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/YauN3gyvgqktYhze4gXPWuoZBY.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/714995"
+   "tmdb_poster_id": "tv/97400"
   },
   "sc:historias lamentables:2020": {
    "titulo": "Historias lamentables",
@@ -33827,10 +33842,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/ajzVxjwq4DkzlDq1yk2h6CKkbIP.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/wX1n8ndD7l6PsHSUmo66GRJHcwG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/5kgY14oisiHcJ4zq0Xgq1e97PHm.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/597156"
+   "tmdb_poster_id": "tv/76479"
   },
   "sc:curb your enthusiasm:2020": {
    "titulo": "Curb Your Enthusiasm",
@@ -33843,7 +33858,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/pjRRB1NCFJzCb0euvpia4rKDov1.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/4546"
   },
   "sc:love death robots:2021": {
    "titulo": "Love, Death & Robots",
@@ -33856,7 +33874,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/vL5BQvXH96cJzmNK5n7QliQxy90.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/86831"
   },
   "sc:f9:2021": {
    "titulo": "F9",
@@ -34572,10 +34593,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/37T4lQSp1Vn0ZwYNX1RIdmftmPA.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/qqKQv8sjwY8nmxqU0fheQ4HgR0c.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/vi5RvXvMU1wT7bvNwQ69MPKyjCi.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/999087"
+   "tmdb_poster_id": "tv/114655"
   },
   "sc:blue velvet:1986": {
    "titulo": "Blue Velvet",
@@ -34691,10 +34712,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/5oeLyShu9JK7C8U57xF00zuTovf.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/dS4JR8gmj8UnamjuLEyAkEFoppy.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/923939"
+   "tmdb_poster_id": "tv/203744"
   },
   "sc:pickpocket:1959": {
    "titulo": "Pickpocket",
@@ -34752,10 +34773,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/sA1vD7jYFydP7oBF4IoRIERcF6S.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/9KSckAIVq1SnrdSSerK7eL1V4s2.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/vAo3QL02oOI9Xz90FILQN5vxMsQ.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1119679"
+   "tmdb_poster_id": "tv/198102"
   },
   "sc:scream:2022": {
    "titulo": "Scream",
@@ -34990,10 +35011,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/oss3pdMXDh9kwoCD9YEqv0hZ1vq.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/xY7SwDVZe7NbaVkQDQJ3E7M0ghO.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/AdcfiT5FsjUooyP7CrKzEGmP9K1.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/844251"
+   "tmdb_poster_id": "tv/95557"
   },
   "sc:patria:2020": {
    "titulo": "Patria",
@@ -35263,10 +35284,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/lXBJ0v7rnfhRcSU6FyKEeqy82QR.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/foegemcN2ZS7dQI30NIfWpRl2Ls.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/lmlsqpAfDZnZumcFhbsTrOy9uNZ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1272221",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/84661"
   },
   "sc:loki:2021": {
    "titulo": "Loki",
@@ -35279,10 +35300,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/u10ZfFwbCMB4UrFy7OlHq08fBRr.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/jBUukLTCmXL79itbmK5JtQvImYS.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/846214"
+   "tmdb_poster_id": "tv/84958"
   },
   "sc:rebecca:2020": {
    "titulo": "Rebecca",
@@ -35771,10 +35792,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/zrDwbLPLMxJdGQRxiFucVSx4Muh.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/h1YkKxMB1DyOgmIxTGBEQwvTogx.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jXLhr96JH5DG6TBM8rx8subMpnE.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/6mOK9j99OFlxGc3ird2jWUeUha9.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1165500"
+   "tmdb_poster_id": "tv/114472"
   },
   "sc:pinocchio:2022": {
    "titulo": "Pinocchio",
@@ -36594,10 +36615,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/c0sIhCySZLmBm8cjk961Qx4pbeZ.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/c8jqJ502BzvkCXy2enrao1PuQEE.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mVHpVzGwhB9NBpyS5j6qJsME7lo.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/p3Jmm6d1ShUrJEuU3DYD2K19c66.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1015606"
+   "tmdb_poster_id": "tv/92830"
   },
   "sc:civil war:2024": {
    "titulo": "Civil War",
@@ -36772,10 +36793,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/13Odw0b5r32g4DAw3JSGGKOO1pu.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/z1fzWsGB2ePLFrTJcsynLpP7hnB.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/uNctKf62RRL8RKPTrdyFrcttwT2.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1305642"
+   "tmdb_poster_id": "tv/106379"
   },
   "sc:monkey man:2024": {
    "titulo": "Monkey Man",
@@ -36918,10 +36939,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/3sw8RaHlGBiG965j0xeVL5HDKzc.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/8c3fXdcfKEXijVcvptvp7g6jAkq.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/qmpUDEgZawIlDU5HP3IJ9HjnpI3.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/s1xnjbOIQtwGObPnydTebp74G2c.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1049702"
+   "tmdb_poster_id": "tv/90669"
   },
   "sc:wonka:2023": {
    "titulo": "Wonka",
@@ -37223,10 +37244,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/tBcJQeZ3a3upUFEZQ0kaP4sEvZF.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/kjkKMfpF87C8qcRL3c6sNJ8J83y.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/4ie82rXFa1rAJ9qTWoCvlljglLJ.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/eljErfkQUcFUgQkI4I1soZcH8MW.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1026208"
+   "tmdb_poster_id": "tv/92783"
   },
   "sc:flow:2024": {
    "titulo": "Flow",
@@ -37725,7 +37746,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/r1giiUljMkbKaXcqRjXrVhq1DGX.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/oDNtE32GYBDtVGyxeigIoUa8XHq.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/206510"
   },
   "sc:shazam fury of the gods:2023": {
    "titulo": "Shazam! Fury of the Gods",
@@ -38203,10 +38227,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/4ovEtMHpv1UKDJB6Wq69DB4q8xG.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/wghKvEjM7UzQzQcKnGbDjOyQO13.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/900667"
+   "tmdb_poster_id": "tv/37854"
   },
   "sc:don t look up:2021": {
    "titulo": "Don't Look Up",
@@ -40116,10 +40140,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/bL2IbBfI5q2J7rMlWju8T1rMQkx.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/50EWD1FDmTmQnq90iqDuZNLrZQJ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/587870"
+   "tmdb_poster_id": "tv/96677"
   },
   "sc:history of swear words:2021": {
    "titulo": "History of Swear Words",
@@ -40474,10 +40498,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/f9mG4q3e2XlgogJXbsst4LnI8mG.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/k6sPFsjzLl3i7HO4kHYtM9kmLB6.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/rddTOsGPKsw9c3unOiI9htsVneX.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/8R6xJGZuwr9Qj6dmSeCYw1WRNov.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/686786"
+   "tmdb_poster_id": "tv/99581"
   },
   "sc:bad boys for life:2020": {
    "titulo": "Bad Boys for Life",
@@ -40834,10 +40858,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/HJZRYkkB6EDWwyhKlsd0CXa1b2.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/nE1xW11jSB8yCDc5qqqUf1ZOE1k.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/huDoL86ndIZh0n0aDhoW4e8Px2H.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ga1tBc9eyIcaO6IVUg55aEr6ewq.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/551988"
+   "tmdb_poster_id": "tv/82532"
   },
   "sc:yesterday:2019": {
    "titulo": "Yesterday",
@@ -41463,10 +41487,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/zf7eGmr4l9whGIKzEpLvaoNtn9I.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/cemjdP7HrUyJAry85vRT19Hidbi.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/oQUU8LKVl10ejpxJC0qfsSuPZeF.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/rK4eB1UGp5KXKVWZYtrBwZ6TEdA.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/138"
+   "tmdb_poster_id": "tv/58928"
   },
   "sc:glass:2019": {
    "titulo": "Glass",
@@ -44235,10 +44259,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/b1rkG9lXJLoGsax47QHsZv1H5pV.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/tKt4lYTA4YmfBUH5Vtd7qqgqGBW.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/xxxcjcIoK4OuVjchnnpUuSSE8Ks.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/490121",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/46434"
   },
   "sc:spider man into the spider verse:2018": {
    "titulo": "Spider-Man: Into the Spider-Verse",
@@ -44792,10 +44816,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/1lAxvdtv8lAlDgUnMikkh6bmZ8b.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/608558",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/87108"
   },
   "sc:el reino:2018": {
    "titulo": "El reino",
@@ -45164,10 +45188,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/bQ1fT5xjhFesHqKe1NgY088yOT8.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/dH7ia3vtkYCa3CBvDnvVjqm9uiQ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/fh2CStc3fKFYhkKOFyUHBGksRWj.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/13183"
+   "tmdb_poster_id": "tv/79788"
   },
   "sc:fast furious presents hobbs shaw:2019": {
    "titulo": "Fast & Furious Presents: Hobbs & Shaw",
@@ -45397,10 +45421,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/qO6zz7DXTm6FDPKujGODaBymw6w.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/78kyaS397KywhGINuDJj4JHzI6W.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/k9ibdbWVF0qptcQQN6nqz4NlRhC.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/6iGEQZUYugExJjmT5KWVKKNUxKA.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1216452"
+   "tmdb_poster_id": "tv/242907"
   },
   "sc:the lord of the rings the fellowship of the ring:2001": {
    "titulo": "The Lord of the Rings: The Fellowship of the Ring",
@@ -46349,10 +46373,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/9MEu8dmdMDFDXp6nx2O8R44ysEl.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/81URkpcjgbU4wG3lFwvJ6F6pkrW.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/2JWIUUGf8AfEYNtCjxwMS79JUqw.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1271108"
+   "tmdb_poster_id": "tv/196322"
   },
   "sc:dragon ball daima:2024": {
    "titulo": "Dragon Ball Daima",
@@ -46570,10 +46594,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/lWLG2kce730evunmN9roQhrwNpN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/ikqZFo86jGxjd19ZtxeXvLTJ2bc.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/5bkxQ4fXDMhfF8CAToNxmz0gC7O.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1829239",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/216619"
   },
   "sc:say nothing:2024": {
    "titulo": "Say Nothing",
@@ -46602,10 +46626,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/5W6DqWuQDjkiuHPJutt9xbO2I9m.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1546475",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/241539"
   },
   "sc:x men 97:2024": {
    "titulo": "X-Men '97",
@@ -46618,10 +46642,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/9ugvRgNnWreFQUryf5z4Xl89yh7.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/cWCJQO0x7qt4ua14ioGLCDLnpAq.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/oudLzoZ9vqcH7BQAOAeHeC7bcjT.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1275606"
+   "tmdb_poster_id": "tv/138502"
   },
   "sc:dune prophecy:2024": {
    "titulo": "Dune: Prophecy",
@@ -46666,10 +46690,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/j5twv98upInPxHzTxmiw4QxGsVN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/i5C8WaWBSImmQ3LgMcgbvdoL3iz.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/zxprUqcYanTstDcxuvZOMuOoJ1e.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1239231",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/238106"
   },
   "sc:ripley:2024": {
    "titulo": "Ripley",
@@ -46682,10 +46706,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/psJm3haNg6kBpGxfQ1rxckpfF74.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/mP5UGdueYU21rBetATHOnTOzm0M.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/Av4ku3UIoWBbxNxKjXrFohMS6xi.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1319558"
+   "tmdb_poster_id": "tv/94028"
   },
   "sc:samuel:2024": {
    "titulo": "Samuel",
@@ -46698,10 +46722,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/canCdj3s7ZgxmeLhxdCtPUDc80a.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/eHIAIATuYwtPKMAnoGSYFYB1Cau.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/qW8sa5evzMOEZ5ZhFfCQGMLx6fm.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ApNKsvgkqMo1F5rU1M5N8IZvjW6.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1256221"
+   "tmdb_poster_id": "tv/248664"
   },
   "sc:d argent et de sang:2023": {
    "titulo": "D'argent et de sang",
@@ -46746,10 +46770,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/b4Opt68J6ttgQuxplV2vecmGQX6.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/mc7tt8Xenubu31lW6W1j54rfKgI.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/uIoDvVOQaKjSfz2oihkVS8M7l1v.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/34546"
+   "tmdb_poster_id": "tv/126308"
   },
   "sc:masters of the air:2024": {
    "titulo": "Masters of the Air",
@@ -46778,10 +46802,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/erVSSngu2wx33Z9fo2oSlq8Soqv.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/uC9LsVTMxW177WrMtEplJoOAgcI.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/71FNKjMSWWsWEt7RkDGw0jCQ2lW.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1400391",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/238480"
   },
   "sc:mr mrs smith:2024": {
    "titulo": "Mr. & Mrs. Smith",
@@ -46911,7 +46935,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/fVXSyFnTHKflLhYmwb9vvCES6qr.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/pfq6LJ2XgmALbsqgfRkVLdWcqHS.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/282606"
   },
   "sc:suicide squad:2016": {
    "titulo": "Suicide Squad",
@@ -50262,7 +50289,6 @@
    ],
    "enlaces": {},
    "digital": [],
-   "poster": "https://image.tmdb.org/t/p/w342/jckxbsErHTAGqDjrqivSyJFBjcD.jpg",
    "fondo": "https://images.justwatch.com/backdrop/355669276/s1440/nueva-york-bajo-el-terror-de-los-zombies.webp",
    "sinopsis": "A Nueva York llega un barco sin rumbo, cuando llega la policía descubren que en el interior del barco se alberga un zombie. A partir de ese momento la hija del dueño del barco, con la ayuda de un periodista, buscará a su padre que se encuentra en una isla plagada de zombies sedientos de carne.",
    "duracion": 91,
@@ -50284,6 +50310,7 @@
    "imdb_votos": 34056,
    "mirado": "2026-12-06",
    "fechas_es": {},
+   "poster": "https://image.tmdb.org/t/p/w342/jckxbsErHTAGqDjrqivSyJFBjcD.jpg",
    "poster_de": "tmdb",
    "tmdb_poster_id": "movie/7219"
   },
@@ -54324,7 +54351,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster_tmdb_no": "2026-12-06"
+   "poster": "https://image.tmdb.org/t/p/w342/z01Dc0Ly2GmCpLe6Scx4d3dPP1S.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/xGexTKCJDkl12dTW4YCBDXWb1AD.jpg",
+   "poster_de": "tmdb",
+   "tmdb_poster_id": "tv/71446"
   },
   "sc:jungle cruise:2021": {
    "titulo": "Jungle Cruise",
@@ -54754,10 +54784,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/pNxknNeFelJd3JFZnhDLwjtEyrj.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/na17QbhoGqwM1X5an2uRA8k94eG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/5AHnvXfW0mtsm047OP54n4pnV0R.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/1uegR4uAxRxiMyX4nQnpzbXhrTw.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/964943"
+   "tmdb_poster_id": "tv/92749"
   },
   "sc:the witcher:2019": {
    "titulo": "The Witcher",
@@ -58464,10 +58494,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/mPU8cxFqDRLPx9GvY6aC9kKhfYQ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/9WN7hVLAx7LEhLn5ZPylUEghM4m.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/uyNSskEsn8rQdHmsbw2udfiAh.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/845953",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/101918"
   },
   "sc:elite:2018": {
    "titulo": "Élite",
@@ -58480,10 +58510,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/pkPuLliBUL0M3dnhqutoqC4wjVU.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/eNwr5UbRWn6724zvY1i7oV74Iog.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/c07WqB99Igco0rua794q9k9QJYm.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/1qOA3kMtQO8bjnW8M2smjA8tp10.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/348060"
+   "tmdb_poster_id": "tv/76669"
   },
   "sc:stranger things:2016": {
    "titulo": "Stranger Things",
@@ -59523,7 +59553,6 @@
    "enlaces": {},
    "digital": [],
    "poster": "https://images.justwatch.com/poster/320626893/s332/the-birds-the-bees-and-the-italians.webp",
-   "fondo": "https://image.tmdb.org/t/p/w1280/cIBAsszLhD1tvE6GQ6FYLAPOS1s.jpg",
    "sinopsis": "En una pequeña localidad del Véneto suceden tres historias. Un \"donjuán\" empedernido visita a un médico amigo suyo para consultarle un falso problema de impotencia; su propósito es mantenerlo ocupado para poder seducir a su mujer. Un frustrado empleado de banca, casado con una mujer déspota y agobiante, sueña con fugarse con una cajera de la que está enamorado. Sin embargo, la mujer intuye los planes de su marido y provoca un escándalo. Una joven campesina que llega a la ciudad para ir de compras se deja engañar ingenuamente por un grupo de hombres, que se aprovechan de ella. El padre de la chica, presentará una denuncia porque ella es menor de edad",
    "duracion": 115,
    "generos_jw": [
@@ -59544,6 +59573,7 @@
    "imdb_votos": 2026,
    "mirado": "2026-12-06",
    "fechas_es": {},
+   "fondo": "https://image.tmdb.org/t/p/w1280/cIBAsszLhD1tvE6GQ6FYLAPOS1s.jpg",
    "fondo_de": "tmdb"
   },
   "sc:blow up:1966": {
@@ -61753,10 +61783,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/wBkdKValTGR64hvciuWX3O8fwUe.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/s15olg5LwRqTjgDd5KIfVXhcoqs.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/uTFX9V2dct1nKjG6zhNiThPm8Tp.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jx8IkywRO8uLAz4r2C5rxGJHf4D.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/760883"
+   "tmdb_poster_id": "tv/117023"
   },
   "sc:sex education:2019": {
    "titulo": "Sex Education",
@@ -64743,10 +64773,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/fInotL9UO1AZaup34p5RxzEh4SJ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/9roBnijagXG23eFSpe4Q7FD33DV.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/w8rTBScgj2MON7eGN7raoU5qChJ.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/965982",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/89905"
   },
   "sc:veneno:2020": {
    "titulo": "Veneno",
@@ -64759,10 +64789,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/aRb7QlcaHPXrKSH2JD0sKAo4hYJ.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/cfhQhM7wVTstZrZx3UlsUu7qPUm.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/cXVbEJ88JmIkibl84F80irRVe6.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/yjpmy5JIjH1wzKgkVIyt44WSnuA.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/900459"
+   "tmdb_poster_id": "tv/100834"
   },
   "sc:i may destroy you:2020": {
    "titulo": "I May Destroy You",
@@ -64791,10 +64821,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/qaBdQAa61jE3HYj5WF5zSEKxa0w.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/gy3ZWhNom6hZ1NsUDwfOKS7YDrx.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/i0Z2BDyuvALdAYQAdXVsyUiDvCp.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/kY0h95L73t7a6ev6Rv0aHSCtN7y.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/9816"
+   "tmdb_poster_id": "tv/79525"
   },
   "sc:genndy tartakovsky s primal:2019": {
    "titulo": "Genndy Tartakovsky's Primal",
@@ -64879,10 +64909,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/2rULKnGJw4BvJ87xNMg4Ipv2arB.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/fVz0obxgjGG7fvueUlwvygOqT4z.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/33btSKKmjmc24hK9Vj1sRWQGfyh.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ioxGhd9jtJT8qGQHuhuodlqaGmX.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/852926"
+   "tmdb_poster_id": "tv/88713"
   },
   "sc:gangs of london:2020": {
    "titulo": "Gangs of London",
@@ -64895,10 +64925,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/qI4Rw83LxKq07xIjM3RcbKcWpAM.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/zbLbjvbDph2eTYhAWWH1rbM0cP5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/mFTVdpzjwhp6A5hRJPhmK1KQI52.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/9aJ6KwLASA38WzdMRVjk7ILpuTv.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/621191"
+   "tmdb_poster_id": "tv/85021"
   },
   "sc:how to with john wilson:2020": {
    "titulo": "How To with John Wilson",
@@ -65080,10 +65110,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/8po7XhT9xY1aMkeGAcLRf432GRN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/gp2LneVGFlMxoU7N4uUc0OmnKHB.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/r7eGdrN6Zt7YjhQl2UEOfBk0xgP.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1742998",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/66806"
   },
   "sc:the umbrella academy:2019": {
    "titulo": "The Umbrella Academy",
@@ -67178,10 +67208,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/kKZnljlSpvkg42QAKeOIBhAQGgy.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/239414",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/2316"
   },
   "sc:la llamada:2017": {
    "titulo": "La llamada",
@@ -67301,10 +67331,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/tYsQmYOQYHqhQkgWX4RQl1ClNac.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/r1hZsGevjtdiuHIuEkAf4Dwa7H5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/9dtm1ExRh6ihPGYIaAxEygOnl6G.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/wrbaPpqAeHHPiYDcSwYTDPXBsiE.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/926361"
+   "tmdb_poster_id": "tv/66939"
   },
   "sc:vis a vis:2015": {
    "titulo": "Vis a vis",
@@ -67317,10 +67347,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/43WclWdRTm8Y0wyYAL3JAzo0tU.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/aRY3dGFN8TBksCeS01q3Blc6Zyb.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/7mfPWKrNInkTbjVwp0EkaFYRHqD.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/iukGFUQQWUdgwTGGDLb1Pw3GoZP.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/529888"
+   "tmdb_poster_id": "tv/62455"
   },
   "sc:it:2017": {
    "titulo": "It",
@@ -67969,10 +67999,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/9jAqM2mxW3hOktYGmJGQIVJtkRm.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/7idI44ET7rBUSlkKdPkGSKKn4y8.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/pK6FGopOvZn5I5AVH4guKv6EWsm.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/rfK7BGBUoqXc2EiKGbKuzaeSDjW.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/546290"
+   "tmdb_poster_id": "tv/76719"
   },
   "sc:13 reasons why:2017": {
    "titulo": "13 Reasons Why",
@@ -69978,10 +70008,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/3NSeL6kdni2lIxkLGmNcGWuixar.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/hHlFspcHTLGFo8BwOSCsX9eHtbY.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jN4x0pgxKD0cWayIfySPhsopXIp.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jkyjkLuKxKa2PXaTcPDfrBUHxi8.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/21208"
+   "tmdb_poster_id": "tv/207411"
   },
   "fu:silent friend:2025": {
    "titulo": "Silent Friend",
@@ -70286,10 +70316,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/zcKrASLdgOcXvUCz2pKQegkFSIQ.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/t4zYsLPtQLD3lT6ZJSkxMKgp1ZL.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/n493br0MLJHASsqEsUwG5PvxDkN.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1563489"
+   "tmdb_poster_id": "tv/237150"
   },
   "fu:the blue trail:2025": {
    "titulo": "The Blue Trail",
@@ -70783,10 +70813,10 @@
    "peso_fuentes": 30,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/a8EHyQa32m70EL76bShBf6D5zFX.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/8WjdmuuWDhxXJGQrxiZiV3Q9MdN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/vOQK93ALWtmVuiVSzvDHZCAfa0D.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/lFBWf5TgvWpoQivn8M6YuEl1xe1.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1604106"
+   "tmdb_poster_id": "movie/1421153"
   },
   "fu:the message:2025": {
    "titulo": "The Message",
@@ -70972,10 +71002,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/1LG21kpsw291yMcpRp9TNijyQn6.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/sJY1nxg2sa6Gfjh0ROwt68yeq65.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/zcEKH98TM6ZGzWsinyiwZabH3pW.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1266809"
+   "tmdb_poster_id": "movie/1692939",
+   "fondo_tmdb_no": "2026-12-06"
   },
   "fu:timestamp:2025": {
    "titulo": "Timestamp",
@@ -70996,10 +71026,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/b49YNh0qTTBbxS7IP4sWdypTKoP.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/zZRJD5mVrpEFGbPcgLMWtqscbS5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/dQjthlr9atzXLxE67toKRRYCBxF.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/f18FOP5wKaUbWfBkmAGD8RN9nGW.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1421157"
+   "tmdb_poster_id": "tv/278551"
   },
   "fu:what marielle knows:2025": {
    "titulo": "What Marielle Knows",
@@ -71467,9 +71497,9 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/68bokLtEYM9jb1tPvIrAF3RIhZn.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/sNUbNpGlUjGw9vfIHPwPZK5eHZc.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1540337",
+   "tmdb_poster_id": "movie/1517994",
    "fondo_tmdb_no": "2026-12-06"
   },
   "fu:franz:2025": {
@@ -72149,10 +72179,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/2CqpoQkL1IQwwr3FQtqiEiedoOd.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/lqdclGrg9FKthcV5XH1Dg6vdKWX.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/kS7INJW1sMoWA5SqGHatpJ5pyks.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/5a8KDGTF7rvKeddC2qiiS4wjZuY.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1828161"
+   "tmdb_poster_id": "tv/282224"
   },
   "fu:the birthday party:2026": {
    "titulo": "The Birthday Party",
@@ -72619,9 +72649,9 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/cUp9YRHmqRsWiebGHP3T06nY68t.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/9pmd8Tu9drnpMNPeMFhZPCqbCbE.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1667643",
+   "tmdb_poster_id": "tv/74891",
    "fondo_tmdb_no": "2026-12-06"
   },
   "fu:a woman s life:2026": {
@@ -72718,10 +72748,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/aDq9jqXr9WCl9U0Srfj1JObvJUv.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/vbBZlmeeg8TJwMzfdFuSMwMV7SB.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/8kb96ECYdM6u02BuVDMNJxMY2sK.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/kpXBFnbHvEe99vQfhn0TDZW47LU.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/952869"
+   "tmdb_poster_id": "movie/1736490"
   },
   "fu:company:2026": {
    "titulo": "Company",
@@ -72742,10 +72772,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/dNBs879sh9cH22NUxmF4LwvlV96.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/9oLrsekWm3sfEGw5HOav6roW1h7.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/kWRbJ7OuAlaJsJOF5B10gCmqk8k.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/fSe1NT7FnASgT5et0HUDJXsudmO.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/3132"
+   "tmdb_poster_id": "movie/1733908"
   },
   "fu:dau:2026": {
    "titulo": "DAU",
@@ -72979,10 +73009,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/yGPEQdlYbAINCK7DbhhEY0UUycS.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/2okfik8YwzSfdETpT5cUClSiGFO.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1244492"
+   "tmdb_poster_id": "movie/1591675"
   },
   "fu:mr nelson did you kill people:2026": {
    "titulo": "Mr. Nelson, Did You Kill People?",
@@ -73080,10 +73110,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/lYVzIpNTZ6pTfWziotMfFYhwyWj.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/8c6v9bzll4Pc4JT2ROTnlgg7TKy.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/qnvVGdpMkzWNJErEEbgoCbw25IC.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1607468"
+   "tmdb_poster_id": "tv/52761",
+   "fondo_tmdb_no": "2026-12-06"
   },
   "fu:woman unknown:2026": {
    "titulo": "Woman Unknown",
@@ -73122,7 +73152,6 @@
    "enlaces": {},
    "digital": [],
    "poster": "https://images.justwatch.com/poster/351067954/s332/woman-unknown.webp",
-   "fondo": "https://image.tmdb.org/t/p/w1280/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
    "sinopsis": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
    "duracion": 124,
    "generos_jw": [
@@ -73135,6 +73164,7 @@
    "imdb_nota": 6.9,
    "imdb_votos": 95,
    "mirado": "2026-12-06",
+   "fondo": "https://image.tmdb.org/t/p/w1280/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
    "fondo_de": "tmdb"
   },
   "fu:at the sea:2026": {
@@ -73204,10 +73234,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/mfWPUc2izmwjLvljMDvuYhcUDLL.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/AecGG1XVCmkk7fT10ko3FC0dLIP.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/6pqmO3velcP5OGZUERzSCmLQfsF.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1043197"
+   "tmdb_poster_id": "tv/229116",
+   "fondo_tmdb_no": "2026-12-06"
   },
   "fu:everybody digs bill evans:2026": {
    "titulo": "Everybody Digs Bill Evans",
@@ -73717,10 +73747,10 @@
    "peso_fuentes": 35,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/kr7PbK7uGYyNyc4nvuqn6wvnQnu.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/hXCd9FUT7ZjoB390cGioVhEiXOB.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/jCMhSzE3V2cerUaSlJPyjLBqrNS.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/534"
+   "tmdb_poster_id": "tv/70513"
   },
   "fu:yellow letters:2026": {
    "titulo": "Yellow Letters",
@@ -73880,10 +73910,10 @@
    "peso_fuentes": 28,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/Pq9YCayI788MXeLnCcOJijWNZD.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/2Tqc8DosWxihBOu1iiWdpDAuhxL.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/upckcK7TF3YUNPToaijHquxGYC5.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/874157"
+   "tmdb_poster_id": "movie/1422441"
   },
   "fu:the bad father:2026": {
    "titulo": "The Bad Father",
@@ -73930,10 +73960,10 @@
    "peso_fuentes": 30,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/kVBP3VZBDSYgHqBQ9nGzborFEtV.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/2LtjLdQwy4VPW8ajCFbgf90KOE6.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/nObgV3L6W1kf9va8SYVePBWU1JP.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/1kz1M6pTI9XI54vIOL81fxPPH8l.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1121956"
+   "tmdb_poster_id": "tv/64031"
   },
   "fu:brace your heart:2026": {
    "titulo": "Brace Your Heart",
@@ -73983,10 +74013,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/nCt4MlA6pAFcQS1VUgZjlIewGLS.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/4M9osi8FJTc7dPGLFQlPPlGAVED.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/yMt59KZr0OewyRs31Vd3zWuneeW.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/heV7FqcSbz9zWerL0Uj8dAoyIXP.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1447206"
+   "tmdb_poster_id": "tv/303796"
   },
   "fu:glaxo:2026": {
    "titulo": "Glaxo",
@@ -74113,10 +74143,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/5otVCeEMZeFmI7nRH6N3EZaSmdH.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/x5B0Y2yvMmLFNcj08V724oMu9am.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/xavHGCzcYrAsrevxLnwDKUnJhzd.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1786158",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/228272"
   },
   "fu:les miserables:2026": {
    "titulo": "Les Misérables",
@@ -74267,10 +74297,7 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/uKmNTSRB9fPWgGXA3Uhzfy7W7Tj.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/4kmNLwmVeT3xMciSRefE6SCi2hX.jpg",
-   "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1027073"
+   "poster_tmdb_no": "2026-12-06"
   },
   "fu:what remains:2026": {
    "titulo": "What Remains",
@@ -74291,10 +74318,10 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/zibk3vcd78ABJEFaxkEjpWOf6nj.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/bzrZ4X7KX0IntJko33JkxfdVoKd.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/cUKCD3LlqLBSw2ORPwl0O1b7P9C.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1568210",
-   "fondo_tmdb_no": "2026-12-06"
+   "tmdb_poster_id": "tv/57857"
   },
   "fu:angh:2026": {
    "titulo": "Angh",
@@ -77968,10 +77995,10 @@
    "peso_fuentes": 25,
    "no_encontrada": true,
    "mirado": "2026-12-06",
-   "poster": "https://image.tmdb.org/t/p/w342/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/pWxGu2Is2J0kReGDbQazGvrxJI9.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/Agwx9Ob4vhgZwTSiDg9HQurfhtn.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/ikU9een11dr6UFy0XzQMJv3YJQq.jpg",
    "poster_de": "tmdb",
-   "tmdb_poster_id": "movie/1241052"
+   "tmdb_poster_id": "tv/117378"
   },
   "fu:serpent s path:2024": {
    "titulo": "Serpent's Path",
