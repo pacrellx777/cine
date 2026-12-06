@@ -76,7 +76,14 @@ def problema_ficha(p, c, fa, exigir=False):
     if not id_ficha(c.get("fa_url")):
         return "falta un enlace directo válido a la ficha de FilmAffinity"
     if not coincide(p, {"titulo": c.get("fa_titulo"), "titulo_original": c.get("fa_titulo_original"), "anio": c.get("fa_anio")}):
-        return "el título o el año de la ficha no coincide con el catálogo"
+        # 6-dic-2026: FA da el título en español o en el idioma original («Soudain», «Mujer desconocida») y el
+        # catálogo a menudo solo lo tiene en inglés. Si el año cuadra (±1) y hay enlace a la ficha, vale; solo
+        # se para el lote si el año no cuadra.
+        try:
+            if p.get("anio") and c.get("fa_anio") and abs(int(p["anio"]) - int(c["fa_anio"])) > 1:
+                return "el año de la ficha no coincide con el catálogo"
+        except (TypeError, ValueError):
+            return "el año de la ficha no coincide con el catálogo"
     if oficial(p, fa) and id_ficha(fa["url"]) != id_ficha(c["fa_url"]):
         return "la URL identifica una película distinta de la ficha oficial"
     return None
