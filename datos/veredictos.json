@@ -228,28 +228,34 @@
    "estado_antes": null
   },
   "sc:tender loving care:2026": {
+   "titulo": "Tender Loving Care",
    "estado": "En observación",
-   "resumen": "Tender Loving Care ganó la Concha de Oro y el premio al guion por un retrato de los cuidados en la Inglaterra posterior al Brexit.\nFue la favorita de Calvo en San Sebastián y Kate O’Flynn compartió la Concha de Plata a la mejor interpretación protagonista.",
+   "resumen": "Prioridad alta: ganó la Concha de Oro, el premio al guion y el de interpretación protagonista en San Sebastián. Calvo la considera la mejor película del festival y posiblemente sea la despedida cinematográfica de Mike Leigh.",
    "sensacine": {
-    "linea": "Fue la favorita de Calvo en la Sección Oficial de San Sebastián por la sencillez con que Mike Leigh trata el amor y la resiliencia.",
+    "linea": "Película favorita de la sección oficial de San Sebastián; considera extraordinaria su capacidad para abordar cuestiones complejas desde la sencillez.",
     "tono": "entusiasta",
     "video": "T4qYCj1bYHA"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.85,
-    "critica": "Rotten Tomatoes 100% en 58 reseñas y tres premios en San Sebastián, incluida la Concha de Oro.",
+    "filmaffinity": 7.2,
+    "fa_votos": 189,
+    "fa_titulo": "Tender Loving Care",
+    "fa_titulo_original": "Tender Loving Care",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film782578.html",
+    "letterboxd": 3.87,
+    "critica": "Metacritic 85; IndieWire y The Hollywood Reporter celebran su humanidad y la interpretación de Kate O'Flynn. Variety considera menos satisfactorio su desarrollo dramático.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/tender_loving_care_2026",
-     "https://sansebastianfestival.com/2026/news/1/23683/in",
-     "https://mooveedb.com/movie/2026/tender-loving-care-tt35638092"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/us/film782578.html",
+     "https://www.timeout.com/movies/tender-loving-care-review-2026",
+     "https://www.filmdraft.co/movies/tender-loving-care/reviews"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "Su tratamiento de los cuidados familiares y la fragilidad humana comparte sensibilidad con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "Drama humanista y emocional"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -767,25 +773,30 @@
    "estado_antes": "En observación"
   },
   "os:ray gunn": {
+   "titulo": "Ray Gunn",
    "estado": "En observación",
-   "resumen": "Apunta Ray Gunn si te atrae un noir animado con coches voladores y detectives privados. The Guardian le dio su máxima nota por el diseño de la ciudad y la inventiva visual. IGN encontró el misterio demasiado alargado.",
+   "resumen": "Brad Bird recupera un proyecto concebido hace décadas y mezcla animación, cine negro y ciencia ficción retrofuturista. Su 7,2 inicial en FilmAffinity y las críticas favorables a su diseño visual justifican seguirla.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.69,
-    "critica": "Metacritic 73 con 21 reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 7.2,
+    "fa_votos": 33,
+    "fa_titulo": "Ray Gunn",
+    "fa_titulo_original": null,
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film276777.html",
+    "letterboxd": 3.72,
+    "critica": "Metacritic 73. RogerEbert.com y Time Out celebran su imaginación retrofuturista; Variety e IndieWire encuentran menos convincente el guion.",
     "fuentes": [
-     "https://www.filmaffinity.com/mx/film276777.html",
-     "https://www.imdb.com/title/tt18270542/criticreviews/",
+     "https://www.filmaffinity.com/es/film276777.html",
      "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
+     "https://www.timeout.com/movies/ray-gunn-review-2026",
      "https://www.filmdraft.co/movies/ray-gunn/reviews"
     ]
    },
    "encaje": {
-    "texto": "Tus dos películas con Scarlett Johansson promedian 3,75★, prácticamente tu media de 3,76★.",
+    "texto": "Has valorado dos películas con Scarlett Johansson con una media de 3,75★, exactamente tu media general.",
     "a_favor": [
-     "Jojo Rabbit, 4★"
+     "Jojo Rabbit: 4★"
     ],
     "en_contra": []
    },
@@ -1190,30 +1201,40 @@
    "estado_antes": "Probable"
   },
   "lb:all-of-a-sudden-2026": {
+   "titulo": "All of a Sudden",
    "estado": "En observación",
-   "resumen": "Hamaguchi explora los cuidados y la mortalidad a través del encuentro entre una directora de residencia francesa y una dramaturga japonesa. Calvo la considera una obra maestra.",
+   "resumen": "Prioridad muy alta: 4,23 en Letterboxd, 90 en Metacritic y premio de interpretación femenina en Cannes. Calvo considera que Hamaguchi alcanza su plenitud creativa en este drama filosófico de 196 minutos.",
    "sensacine": {
-    "linea": "Vista en Cannes, Calvo la considera una obra maestra por la sutileza y la humanidad con que Hamaguchi aborda los cuidados.",
+    "linea": "Obra maestra absoluta que sitúa a Hamaguchi en su cénit creativo, según su crítica desde Cannes.",
     "tono": "entusiasta",
     "video": "e0-ye6gyGnI"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.6,
+    "fa_votos": 206,
+    "fa_titulo": "Soudain",
+    "fa_titulo_original": "Soudain",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film982123.html",
     "letterboxd": 4.23,
-    "critica": "Time Out celebra el drama filosófico de Hamaguchi y The Guardian destaca sus momentos de intimidad, con reservas por la solemnidad.",
+    "critica": "Sight and Sound y Time Out celebran su profundidad humanista; segunda mejor valorada por el jurado de críticos de Screen en Cannes. The Guardian cuestiona algunos excesos de solemnidad.",
     "fuentes": [
+     "https://www.filmaffinity.com/us/film982123.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/all-sudden-hamaguchi-questions-philosophies-care-radically-tender-enriching-drama",
      "https://www.timeout.com/movies/all-of-a-sudden-review-2026",
-     "https://www.theguardian.com/film/2026/may/15/all-of-a-sudden-review-care-home-ryusuke-hamaguchi-cannes"
-    ],
-    "fa_revision": true
+     "https://www.theguardian.com/film/2026/may/15/all-of-a-sudden-review-care-home-ryusuke-hamaguchi-cannes",
+     "https://www.screendaily.com/news/all-of-a-sudden-lands-second-on-screens-cannes-jury-grid-gentle-monster-disappoints/5216797.article"
+    ]
    },
    "encaje": {
-    "texto": "El drama está cerca de tu media, con 3,80★ en 97 títulos. Los 15 títulos asociados a Francia promedian 3,83★.",
+    "texto": "El drama está ligeramente por encima de tu media habitual (3,79★ en 98 películas). Su humanismo conecta con How to Make Millions Before Grandma Dies (5★), aunque su enfoque es mucho más discursivo.",
     "a_favor": [
-     "La Bola Negra, 5★, y Resurrection, 4,5★, entre los títulos asociados a Francia."
+     "Drama: 3,79★ en 98 películas",
+     "Cine francés: 3,83★ en 15 películas"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Duración de 196 minutos y predominio del diálogo"
+    ]
    },
    "fecha": "2026-12-06",
    "historial": [
@@ -1883,36 +1904,56 @@
   },
   "sc:the shrouds:2024": {
    "titulo": "The Shrouds",
-   "estado": "En observación",
-   "resumen": "Cronenberg imagina un cementerio donde los deudos pueden observar la descomposición de sus seres queridos. Compitió en Cannes y Sight and Sound defiende cómo esa premisa convierte el duelo en una obsesión tecnológica.",
+   "estado": "Probable",
+   "resumen": "El 5,2 de FilmAffinity aconseja cautela, pero su presencia entre las mejores películas de 2025 de Sight and Sound y la defensa de Calvo justifican verla. Cronenberg convierte el duelo en terror corporal, obsesión tecnológica y paranoia.",
    "sensacine": {
-    "linea": "En Cannes, Calvo celebró el thriller tecnosexual sobre el duelo. En el D’A expresó más reservas y en su balance de 2025 volvió a defender su dimensión testamentaria.",
+    "linea": "Entusiasta en Cannes por su complejidad tecnosexual; posteriormente más reservado, aunque reivindica su dimensión testamentaria y personal.",
     "tono": "positivo",
-    "video": "-Kg3hpfItrY"
+    "video": "-Kg3hpfItrY",
+    "videos_adicionales": [
+     "XZDPvx5NURw",
+     "eKQLzFqZsVY"
+    ]
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.2,
+    "fa_votos": 2167,
+    "fa_titulo": "Los sudarios",
+    "fa_titulo_original": "The Shrouds",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film957199.html",
     "letterboxd": 3.0,
-    "critica": "Competición de Cannes 2024. Sight and Sound defiende su retrato del duelo y The Guardian encuentra extenuante la intriga.",
+    "critica": "Puesto 35 de Sight and Sound en 2025. The New Yorker reivindica su reflexión sobre la explotación tecnológica del duelo; The Guardian cuestiona su intriga.",
     "fuentes": [
-     "https://bingebase.com/movies/the-shrouds-2025",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=957199",
      "https://www.bfi.org.uk/sight-and-sound/reviews/shrouds-cronenberg-captures-obsessional-force-grief-dystopian-widower-drama",
+     "https://www.newyorker.com/magazine/2025/04/21/the-shrouds-movie-review",
      "https://www.theguardian.com/film/article/2024/may/20/the-shrouds-review-cannes-film-festival-2024",
      "https://www.youtube.com/watch?v=-Kg3hpfItrY",
      "https://www.youtube.com/watch?v=XZDPvx5NURw",
      "https://www.youtube.com/watch?v=eKQLzFqZsVY"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "La transformación del duelo en horror físico y psicológico conecta con Midsommar (5★), aunque Cronenberg apuesta por una narración mucho más fría y cerebral.",
+    "a_favor": [
+     "Terror de autor",
+     "Obsesión psicológica",
+     "Experimentación corporal"
+    ],
+    "en_contra": [
+     "Narración deliberadamente fría",
+     "Recepción popular floja"
+    ]
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:havoc:2025": {
    "titulo": "Havoc",
@@ -3484,25 +3525,30 @@
    "estado_antes": null
   },
   "fu:yellow letters:2026": {
-   "titulo": "Gelbe Briefe",
+   "titulo": "Yellow Letters",
    "estado": "En observación",
-   "resumen": "Una actriz y un dramaturgo pierden sus empleos en Turquía y empiezan a discrepar sobre cuánto ceder ante la presión política.\nEl Oso de Oro de Berlín da peso a este drama de pareja, con un respaldo crítico más moderado de 66 en Metacritic.",
+   "resumen": "Oso de Oro de Berlín 2026 y un prometedor 7,0 en FilmAffinity. Explora cómo la represión política destruye la estabilidad económica y familiar de una pareja de artistas turcos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 180,
+    "fa_titulo": "Cartas de Estado (Yellow Letters)",
+    "fa_titulo_original": "Gelbe Briefe",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film487202.html",
     "letterboxd": 3.5,
-    "critica": "Oso de Oro en Berlín 2026 y Metacritic 66 (9 reseñas), con elogios al conflicto matrimonial y reparos al desarrollo político.",
+    "critica": "Oso de Oro en Berlín. Screen Daily destaca su atmósfera claustrofóbica e IndieWire su contundencia política; Slant encuentra irregular su desarrollo.",
     "fuentes": [
-     "https://www.metacritic.com/movie/yellow-letters/critic-reviews/",
-     "https://www.berlinale.de/media/download/preise-jurys/berlinale-preise-2026.pdf#page=4",
-     "https://evenitto.com/es/es/movies/yellow-letters"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/en/film487202.html",
+     "https://www.filmaffinity.com/es/topcat.php?id=upc_th_es&page=2",
+     "https://iff.day/film/yellow-letters-2026"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "El conflicto familiar atravesado por problemas sociales y éticos presenta afinidades con Querer (4,5★), aunque desde una perspectiva política.",
+    "a_favor": [
+     "Drama social y dilemas morales"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -3881,25 +3927,28 @@
    "estado_antes": null
   },
   "fu:sheep in the box:2026": {
-   "titulo": "Hako no naka no hitsuji",
+   "titulo": "Sheep in the Box",
    "estado": "Pasa",
-   "resumen": "Kore-eda lleva a Cannes una historia de duelo en la que una pareja adopta un robot con el rostro de su hijo. La premisa tiene más fuerza que su desarrollo según The Guardian, y el 43 % en Rotten Tomatoes la deja abajo en la lista.",
+   "resumen": "La premisa de unos padres que sustituyen a su hijo fallecido por un humanoide resulta atractiva, pero FilmAffinity le concede un 5,8 y la crítica cuestiona su profundidad emocional. Una recepción especialmente discreta para Kore-eda.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.8,
+    "fa_votos": 263,
+    "fa_titulo": "Sheep in the Box",
+    "fa_titulo_original": "Hako no Naka no Hitsuji",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/mx/film448187.html",
     "letterboxd": 3.0,
-    "critica": "Metacritic 53 y Rotten Tomatoes 43 %. Las reseñas más frías cuestionan la fuerza emocional del drama y lo que aporta su reflexión sobre la IA.",
+    "critica": "Metacritic 53. Sight and Sound considera excesivamente sentimental su tratamiento del duelo y The Guardian cuestiona su exploración de la inteligencia artificial.",
     "fuentes": [
-     "https://goodwatch.app/movie/1553969-sheep-in-the-box",
-     "https://www.metacritic.com/movie/sheep-in-the-box/critic-reviews/",
-     "https://www.rottentomatoes.com/m/sheep_in_the_box",
-     "https://www.theguardian.com/film/2026/may/20/sheep-in-the-box-review-a-bland-baffling-tale-of-ai-children-from-hirokazu-kore-eda"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/mx/film448187.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/sheep-box-jarringly-sentimental-exploration-ai-grief",
+     "https://www.theguardian.com/film/2026/may/20/sheep-in-the-box-review-a-bland-baffling-tale-of-ai-children-from-hirokazu-kore-eda",
+     "https://www.rottentomatoes.com/m/sheep_in_the_box"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -3998,25 +4047,32 @@
   },
   "fu:if i had legs i d kick you:2025": {
    "titulo": "If I Had Legs I'd Kick You",
-   "estado": "En observación",
-   "resumen": "Rose Byrne ganó el Oso de Plata por interpretar a una terapeuta al límite mientras intenta cuidar a su hija enferma. El 92 % en Rotten Tomatoes avala una comedia negra que convierte esa presión en tensión de thriller.",
+   "estado": "Imprescindible",
+   "resumen": "Drama psicológico asfixiante producido por A24, con Rose Byrne premiada en Berlín y situado entre las 50 mejores películas de 2025 de Sight and Sound. Su acumulación de ansiedad, humor negro y caos cotidiano encaja especialmente bien contigo.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 3093,
+    "fa_titulo": "Si pudiera, te patearía",
+    "fa_titulo_original": "If I Had Legs I'd Kick You",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/co/film194845.html",
     "letterboxd": 3.6,
-    "critica": "Rotten Tomatoes 92 % de 229 reseñas y Metacritic 78. Byrne y la puesta en escena asfixiante concentran los elogios.",
+    "critica": "Metacritic 78 y puesto 26 de Sight and Sound en 2025. La interpretación de Rose Byrne y la construcción audiovisual de la ansiedad concentran los elogios.",
     "fuentes": [
-     "https://bingebase.com/movies/if-i-had-legs-i-d-kick-you-2025",
+     "https://www.filmaffinity.com/co/film194845.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/if-i-had-legs-id-kick-you-mary-bronstein-pushes-lifes-daily-irritations-limit-this-dark-maternal-drama",
      "https://www.rottentomatoes.com/m/if_i_had_legs_id_kick_you",
-     "https://www.metacritic.com/movie/if-i-had-legs-id-kick-you/critic-reviews/",
      "https://www.berlinale.de/en/2025/programme/202504383.html"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
-    "a_favor": [],
+    "texto": "Muy próximo a Uncut Gems (4,5★) por su ansiedad acumulativa y a Black Swan (5★) por la desintegración psicológica de su protagonista.",
+    "a_favor": [
+     "Tensión psicológica asfixiante",
+     "Humor negro",
+     "Cine independiente de A24"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -4024,9 +4080,13 @@
     {
      "fecha": "2026-12-06",
      "estado": "Probable"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
     }
    ],
-   "estado_antes": "Probable"
+   "estado_antes": "En observación"
   },
   "fu:les miserables:2026": {
    "titulo": "Les Misérables",
@@ -4167,29 +4227,36 @@
    "estado_antes": null
   },
   "sc:the mandalorian grogu:2026": {
-   "titulo": "The Mandalorian and Grogu",
+   "titulo": "The Mandalorian & Grogu",
    "estado": "Pasa",
-   "resumen": "Calvo disfrutó su mezcla de western y cine de samuráis. El 60 % en Rotten Tomatoes y las reservas sobre la estructura episódica pesan más que la química del dúo.",
+   "resumen": "FilmAffinity le concede un 6,2 y Calvo disfruta de su combinación de western y aventuras de samuráis. Sin embargo, su estructura episódica y su carácter de entretenimiento de franquicia ofrecen poco interés para tus prioridades cinematográficas.",
    "sensacine": {
-    "linea": "Tras verla durante su estancia en Cannes, Calvo la recomendó como aventura pequeña y entretenida por su mezcla de western y samuráis. La mención anterior era previa al visionado.",
+    "linea": "Aventura entretenida y de dimensiones modestas que conserva la identidad de western y cine de samuráis de la serie; vista durante Cannes.",
     "tono": "positivo",
-    "video": "MWObR_cvYnQ"
+    "video": "MWObR_cvYnQ",
+    "videos_adicionales": [
+     "VjfhapV2ERc"
+    ]
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 9603,
+    "fa_titulo": "The Mandalorian and Grogu",
+    "fa_titulo_original": "Star Wars: The Mandalorian and Grogu",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/uy/film986518.html",
     "letterboxd": 3.07,
-    "critica": "Rotten Tomatoes 60 % de 336 críticas. Se valora la acción y la química del dúo, con reservas sobre el argumento episódico.",
+    "critica": "IndieWire critica su carácter genérico y The Hollywood Reporter considera insuficiente su ambición cinematográfica, pese a la eficacia de las aventuras.",
     "fuentes": [
+     "https://www.filmaffinity.com/uy/film986518.html",
      "https://www.filmdraft.co/movies/star-wars-the-mandalorian-and-grogu/reviews",
      "https://www.rottentomatoes.com/m/star_wars_the_mandalorian_and_grogu",
      "https://www.youtube.com/watch?v=MWObR_cvYnQ",
      "https://www.youtube.com/watch?v=VjfhapV2ERc"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -4479,27 +4546,41 @@
   },
   "fu:silent friend:2025": {
    "titulo": "Silent Friend",
-   "estado": "En observación",
-   "resumen": "Respaldo crítico unánime. Las 17 reseñas de Metacritic son positivas y le dan un 90. Enyedi enlaza tres épocas a través de un mismo ginkgo.",
+   "estado": "Probable",
+   "resumen": "El 6,9 de FilmAffinity ya supera los 500 votos y está respaldado por un 90 en Metacritic. Enyedi utiliza un árbol como vínculo entre tres épocas para cuestionar la percepción humana y nuestra relación con la naturaleza.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.9,
-    "fa_votos": 317,
-    "letterboxd": null,
-    "critica": "Metacritic 90 con 17 críticas positivas. Variety y Vulture destacaron cómo la película altera la perspectiva humana para observar el mundo vegetal.",
+    "fa_votos": 628,
+    "fa_titulo": "El amigo silencioso",
+    "fa_titulo_original": null,
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film975885.html",
+    "letterboxd": 3.8,
+    "critica": "Metacritic 90, premio Marcello Mastroianni en Venecia y puesto 36 de Sight and Sound en 2025. Destaca por su exploración de perspectivas no humanas.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film975885.html",
-     "https://www.metacritic.com/movie/silent-friend/critic-reviews/"
+     "https://www.metacritic.com/movie/silent-friend/critic-reviews/",
+     "https://www.rottentomatoes.com/m/silent_friend",
+     "https://iff.day/film/silent-friend-2025"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos aportados.",
-    "a_favor": [],
+    "texto": "Su dimensión filosófica y la búsqueda de perspectivas ajenas al ser humano presentan afinidades conceptuales con 2001: A Space Odyssey (5★), aunque su ritmo y lenguaje son distintos.",
+    "a_favor": [
+     "Cine filosófico",
+     "Narrativa no convencional"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:the ice tower:2025": {
    "titulo": "La Tour de glace",
@@ -4578,26 +4659,33 @@
    "estado_antes": null
   },
   "fu:woman unknown:2026": {
-   "titulo": "Kvinde Ukendt",
+   "titulo": "Woman Unknown",
    "estado": "En observación",
-   "resumen": "León de Oro y premio a Mathilde Arcel en Venecia. La historia de una empleada doméstica cuyo pasado amenaza con salir a la luz durante su compromiso tiene 84 en Metacritic.",
+   "resumen": "Ganadora del León de Oro y del premio a mejor actriz en Venecia 2026. Un drama psicológico sobre la vergüenza, la supervivencia y la culpabilidad colectiva en la Dinamarca de posguerra.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 169,
+    "fa_titulo": "Mujer desconocida",
+    "fa_titulo_original": "Kvinde Ukendt",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film862458.html",
     "letterboxd": null,
-    "critica": "Metacritic 84. The Guardian destacó la paranoia de posguerra y Sight and Sound encontró tensión en la puesta en escena, con menos fuerza en el fondo.",
+    "critica": "The Guardian le concede 4/5 y destaca su dureza moral. Sight and Sound aprecia la tensión de su puesta en escena, aunque cuestiona su profundidad.",
     "fuentes": [
-     "https://www.imdb.com/title/tt34888026/criticreviews/",
-     "https://www.theguardian.com/film/2026/sep/12/woman-unknown-wins-venice-film-festival-as-naza-takes-special-jury-prize",
-     "https://www.theguardian.com/film/2026/sep/06/woman-unknown-review-kvinde-ukendt-may-el-toukhy",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/woman-unknown-may-el-toukhys-elegant-postwar-drama-thrums-with-tension-rarely-connects-anything-deeper"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/us/film862458.html",
+     "https://www.filmaffinity.com/es/topcat.php?id=upc_th_es&page=2",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/woman-unknown-may-el-toukhys-elegant-postwar-drama-thrums-with-tension-rarely-connects-anything-deeper",
+     "https://www.rottentomatoes.com/m/woman_unknown",
+     "https://letterboxd.com/film/woman-unknown/"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos aportados.",
-    "a_favor": [],
+    "texto": "La exploración de la hipocresía colectiva y la opresión de una mujer presenta afinidades temáticas con Dogville (4,5★).",
+    "a_favor": [
+     "Psicodrama moral",
+     "Crítica social"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -4605,24 +4693,27 @@
    "estado_antes": null
   },
   "fu:growth of the soil:2026": {
-   "titulo": "Markens grøde",
+   "titulo": "Growth of the Soil",
    "estado": "En observación",
-   "resumen": "Screen destaca la pareja protagonista, Herbert Nordrum y Asta Kamma August, en una historia de supervivencia que avanza al ritmo de los años.",
+   "resumen": "Epopeya rural noruega de 155 minutos, premiada dos veces en San Sebastián y con un 7,3 inicial en FilmAffinity. Screen Daily destaca la fuerza de sus protagonistas y su retrato de la supervivencia a través de los años.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.3,
+    "fa_votos": 58,
+    "fa_titulo": "La bendición de la tierra",
+    "fa_titulo_original": "Markens grøde",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film687752.html",
     "letterboxd": null,
-    "critica": "Rotten Tomatoes recoge cuatro críticas y todavía no muestra porcentaje. Screen elogia a los protagonistas y Variety subraya el clasicismo de la adaptación.",
+    "critica": "El Mundo le concede 4/5 y reivindica su dimensión épica; Variety y Screen Daily celebran su clasicismo y riqueza interpretativa.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/growth_of_the_soil",
+     "https://www.filmaffinity.com/es/film687752.html",
      "https://www.screendaily.com/reviews/growth-of-the-soil-review-herbert-nordrum-and-asta-kamma-august-are-exceptional-in-visceral-norwegian-period-drama/5220699.article",
-     "https://sansebastianfestival.com/2026/secciones_y_peliculas/7/741897/es"
-    ],
-    "fa_revision": true
+     "https://letterboxd.com/film/growth-of-the-soil-2026/"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos aportados.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -4869,23 +4960,28 @@
    "estado_antes": null
   },
   "fu:the dreamed adventure:2026": {
-   "titulo": "Das geträumte Abenteuer",
+   "titulo": "The Dreamed Adventure",
    "estado": "En observación",
-   "resumen": "Valeska Grisebach ganó el Premio del Jurado de Cannes 2026 con un wéstern pausado sobre negocios turbios en la frontera búlgara. La ficha de FilmAffinity todavía aparece sin nota pública en el resultado consultado.",
+   "resumen": "Premio del Jurado en Cannes 2026 y novena mejor película del año para The Film Stage. Grisebach transforma un entorno fronterizo búlgaro en un western contemporáneo de tensiones soterradas y ambigüedad moral.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.5,
+    "fa_votos": 37,
+    "fa_titulo": "The Dreamed Adventure",
+    "fa_titulo_original": null,
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film754051.html",
     "letterboxd": null,
-    "critica": "Premio del Jurado de Cannes 2026. Sight and Sound destaca la tensión gradual de su wéstern fronterizo y cinematografía rural.",
+    "critica": "Premio del Jurado de Cannes. Sight and Sound reivindica la construcción gradual de la tensión y la revisión del western desde la Bulgaria rural.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film754051.html",
      "https://www.festival-cannes.com/en/f/das-getraumte-abenteuer/",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/dreamed-adventure-valeska-grisebachs-haunting-slow-burn-western-unearths-dirty-dealings-rural-bulgaria"
+     "https://www.bfi.org.uk/sight-and-sound/reviews/dreamed-adventure-valeska-grisebachs-haunting-slow-burn-western-unearths-dirty-dealings-rural-bulgaria",
+     "https://letterboxd.com/film/the-dreamed-adventure/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que permitan estimar el encaje.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -5325,24 +5421,33 @@
    "estado_antes": null
   },
   "fu:salvation:2026": {
+   "titulo": "Salvation",
    "estado": "En observación",
-   "resumen": "Kurtuluş ganó el Gran Premio del Jurado en Berlín con una disputa por la tierra que deriva en paranoia religiosa.\nScreen Daily destacó cómo Emin Alper entrelaza las profecías y la rivalidad entre clanes.",
+   "resumen": "Gran Premio del Jurado de Berlín 2026. Emin Alper mezcla rivalidades territoriales, superstición, sueños y paranoia colectiva en un thriller rural que desemboca en una reflexión sobre el origen de la violencia.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.4,
+    "fa_votos": 45,
+    "fa_titulo": "Salvación",
+    "fa_titulo_original": "Kurtulus",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film113234.html",
     "letterboxd": null,
-    "critica": "Oso de Plata al Gran Premio del Jurado en Berlín. Screen Daily destaca el cruce entre profecía, paranoia y venganzas rurales.",
+    "critica": "Oso de Plata al Gran Premio del Jurado. Variety destaca su atmósfera y la ambigüedad entre realidad y sueño; Screen Daily señala la capacidad de sus elementos oníricos para desorientar.",
     "fuentes": [
+     "https://www.filmaffinity.com/mx/countcat.php?id=new_th_mx",
+     "https://www.filmaffinity.com/cl/pro-reviews.php?movie-id=113234",
      "https://www.screendaily.com/reviews/salvation-review-emin-alper-weaves-timely-tale-of-prophecy-paranoia-and-blood-feuds-in-rural-turkey/5213899.article",
-     "https://sinekatalog.com/es/films/salvation.html",
+     "https://www.berlinale.de/en/2026/programme/202616780.html",
      "https://letterboxd.com/film/salvation-2026/"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
-    "a_favor": [],
+    "texto": "La superstición rural y la paranoia colectiva recuerdan temáticamente a Midsommar (5★), mientras que su estudio de la violencia comunitaria presenta afinidades con Dogville (4,5★).",
+    "a_favor": [
+     "Atmósfera perturbadora",
+     "Violencia colectiva y superstición"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -5375,29 +5480,40 @@
    "estado_antes": null
   },
   "fu:the love that remains:2025": {
-   "estado": "En observación",
-   "resumen": "Ástin sem eftir er retrata una separación a lo largo de cuatro estaciones, a través de la convivencia con los tres hijos de la pareja.\nEl 95 % de Rotten Tomatoes respalda la mezcla de humor y observación familiar. Su 6,3 de FilmAffinity procede de 460 votos.",
+   "titulo": "The Love That Remains",
+   "estado": "Probable",
+   "resumen": "El 6,1 de FilmAffinity refleja una acogida popular moderada, pero Sight and Sound la sitúa entre las 30 mejores películas de 2025. Pálmason retrata una separación familiar mediante humor absurdo, imágenes surrealistas y el transcurso de las estaciones.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.3,
-    "fa_votos": 460,
+    "filmaffinity": 6.1,
+    "fa_votos": 704,
+    "fa_titulo": "El amor que permanece",
+    "fa_titulo_original": null,
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film272684.html",
     "letterboxd": 3.6,
-    "critica": "Rotten Tomatoes 95 % con 65 reseñas y Metacritic 76. La crítica destaca el humor inesperado y el uso de las estaciones para contar la separación.",
+    "critica": "Puesto 27 de Sight and Sound en 2025 y Metacritic 76. El BFI destaca su equilibrio entre melancolía, comedia y experimentación formal.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film272684.html",
+     "https://www.bfi.org.uk/reviews/the-love-that-remains-family-breakdown-treated-with-light-tragicomic-touch-hlynur-palmasons-impressive-directorial-balancing-act",
      "https://www.rottentomatoes.com/m/the_love_that_remains",
-     "https://www.metacritic.com/movie/the-love-that-remains/critic-reviews/",
-     "https://bingebase.com/movies/the-love-that-remains-2025"
+     "https://www.timeout.com/movies/the-love-that-remains-review-2026",
+     "https://letterboxd.com/film/the-love-that-remains/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:my father s shadow:2025": {
    "estado": "En observación",
@@ -5474,25 +5590,32 @@
    "estado_antes": null
   },
   "fu:living the land:2025": {
+   "titulo": "Living the Land",
    "estado": "En observación",
-   "resumen": "Shengxi zhidì sigue a un niño de diez años en una aldea china de 1991, cuando la emigración empieza a separar a las familias. Huo Meng ganó el Oso de Plata a la dirección y suma 27 críticas positivas en Rotten Tomatoes.",
+   "resumen": "Oso de Plata a mejor dirección en Berlín 2025 y un 6,9 en FilmAffinity. Retrata cuatro generaciones de una familia campesina china durante la modernización del país, con especial atención al paso del tiempo y la pérdida de las tradiciones.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.9,
+    "fa_votos": 384,
+    "fa_titulo": "Vivir la tierra",
+    "fa_titulo_original": "Sheng xi zhi di",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film330727.html",
     "letterboxd": null,
-    "critica": "100% en Rotten Tomatoes (27 críticas) y 75 en Metacritic (5 críticas); RogerEbert.com destaca la convivencia del duelo y la alegría en el retrato rural.",
+    "critica": "El Mundo, ABC, Cinemanía y La Vanguardia le conceden 4/5. RogerEbert.com destaca la convivencia de las celebraciones cotidianas, el duelo y las transformaciones sociales.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/living_the_land",
+     "https://www.filmaffinity.com/es/film330727.html",
+     "https://www.rogerebert.com/reviews/living-the-land-movie-review-2026",
      "https://www.metacritic.com/movie/living-the-land/critic-reviews/",
-     "https://www.cinemasight.com/contender-living-the-land-2026/",
-     "https://letterboxd.com/film/living-the-land/crew/"
-    ],
-    "fa_revision": true
+     "https://www.rottentomatoes.com/m/living_the_land"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "La importancia de los vínculos familiares y las diferencias generacionales conecta temáticamente con How to Make Millions Before Grandma Dies (5★), aunque adopta un enfoque más contemplativo y colectivo.",
+    "a_favor": [
+     "Drama familiar intergeneracional",
+     "Cine asiático humanista"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -5500,18 +5623,23 @@
    "estado_antes": null
   },
   "fu:nina roza:2026": {
+   "titulo": "Nina Roza",
    "estado": "En observación",
-   "resumen": "Nina Roza ganó el Oso de Plata al guion por una historia sobre un emigrante que vuelve a Bulgaria para tasar los cuadros de una niña prodigio. The Hollywood Reporter encontró emoción en ese regreso tras casi 30 años y Screen International criticó la solemnidad del relato.",
+   "resumen": "Oso de Plata al mejor guion en Berlín 2026. Explora el regreso de un comisario artístico a Bulgaria después de décadas de exilio, utilizando el arte para abordar la identidad y las heridas familiares.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.4,
+    "fa_votos": 49,
+    "fa_titulo": "Nina Roza",
+    "fa_titulo_original": null,
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film472676.html",
     "letterboxd": null,
-    "critica": "82% en Rotten Tomatoes (11 críticas); Berlín premió el guion. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Premio al mejor guion de Berlín. Cineuropa destaca la exploración de una identidad reprimida y las heridas emocionales que resurgen al regresar al país de origen.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film472676.html",
+     "https://cineuropa.org/en/newsdetail/489312",
      "https://www.rottentomatoes.com/m/nina_roza",
-     "https://www.berlinale.de/en/archive/awards-juries/awards.html",
      "https://letterboxd.com/film/fleur-bleue-1/"
     ]
    },
@@ -5680,25 +5808,37 @@
    "estado_antes": null
   },
   "fu:5 more minutes:2026": {
+   "titulo": "5 More Minutes",
    "estado": "En observación",
-   "resumen": "5 minutos más convierte un bucle temporal en una comedia negra rodada en planos secuencia de cinco minutos. Javier Cámara ganó la Concha de Plata de reparto y Cineuropa encontró ingenio en los diálogos e irregularidad en el bucle.",
+   "resumen": "Una pareja atrapada en un bucle apocalíptico de cinco minutos, con Berto Romero, Belén Cuesta y Javier Cámara. Su 7,2 en FilmAffinity, el premio a Cámara en San Sebastián y el premio del público en Fantastic Fest justifican una prioridad alta.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.2,
+    "fa_votos": 378,
+    "fa_titulo": "5 minutos más",
+    "fa_titulo_original": "5 minutos más",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film836838.html",
     "letterboxd": null,
-    "critica": "Cineuropa destaca el humor negro y señala fallos en el mecanismo temporal.",
+    "critica": "El Mundo le concede 4/5 y destaca su inventiva. Fotogramas valora el humor negro, mientras Caimán cuestiona la coherencia interna del dispositivo temporal.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film836838.html",
+     "https://www.filmaffinity.com/es/topgen.php?country=ES&fromyear=2026&nodoc=1¬vse=1&toyear=2026",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=836838",
      "https://cineuropa.org/es/newsdetail/495645/",
-     "https://sansebastianfestival.com/2026/premios_y_jurados/1/23725/es",
      "https://letterboxd.com/film/5-more-minutes-2026/"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "Su combinación de una premisa fantástica, caos narrativo y conflictos familiares conecta con Everything Everywhere All at Once (5★), aunque el artificio fantástico por sí solo no garantiza el encaje.",
+    "a_favor": [
+     "Premisa original y definida",
+     "Humor negro",
+     "Experimentación narrativa"
+    ],
+    "en_contra": [
+     "Riesgo de que el mecanismo narrativo domine sobre los personajes, como en It's What's Inside (2,5★)"
+    ]
    },
    "fecha": "2026-12-06",
    "historial": [],
@@ -5956,18 +6096,24 @@
    "estado_antes": null
   },
   "fu:at work:2025": {
+   "titulo": "At Work",
    "estado": "En observación",
-   "resumen": "À pied d’œuvre sigue a un fotógrafo que abandona su carrera para escribir y acaba encadenando trabajos precarios. Ganó el premio al guion en Venecia, con un respaldo más moderado de 61 en Metacritic.",
+   "resumen": "Premio al mejor guion en Venecia 2025, aunque con un discreto 6,1 en FilmAffinity. Su retrato de un escritor que abandona una carrera estable y acaba dependiendo de trabajos precarios plantea cuestiones sobre vocación y supervivencia económica.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 392,
+    "fa_titulo": "Por la mañana escribo",
+    "fa_titulo_original": null,
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film467009.html",
     "letterboxd": null,
-    "critica": "Metacritic: 61 con 6 reseñas. Mejor guion en Venecia 2025. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Metacritic 61. Cineuropa elogia a Bastien Bouillon y su reflexión sobre la escritura; Screen Daily considera que el drama resulta demasiado modesto.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=467009",
+     "https://www.filmaffinity.com/es/film467009.html",
      "https://www.metacritic.com/movie/at-work/",
-     "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/%C3%A0-pied-d%E2%80%99%C5%93uvre-work",
+     "https://cineuropa.org/en/newsdetail/482594/",
+     "https://www.screendaily.com/reviews/at-work-review-a-french-writer-joins-the-gig-economy-in-valerie-donzellis-muted-drama/5208353.article",
      "https://letterboxd.com/film/at-work-2025/"
     ]
    },
@@ -6056,25 +6202,36 @@
    "estado_antes": null
   },
   "fu:what does that nature say to you:2025": {
+   "titulo": "What Does That Nature Say to You",
    "estado": "En observación",
-   "resumen": "Geu jayeoni nege mworago hani pasa un día con un poeta que conoce a los padres de su pareja y se queda a beber con ellos. El 96% de Rotten Tomatoes respalda el minimalismo de Hong Sang-soo, que llevó la película a competición en Berlín.",
+   "resumen": "Hong Sang-soo utiliza el encuentro entre un joven poeta y los padres de su pareja para explorar las diferencias de clase, la inseguridad y las convenciones sociales. FilmAffinity le concede un 6,7 y Sight and Sound la incluye entre las mejores de 2025.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.7,
+    "fa_votos": 306,
+    "fa_titulo": "¿Qué te dice esa naturaleza?",
+    "fa_titulo_original": null,
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film167385.html",
     "letterboxd": null,
-    "critica": "Rotten Tomatoes: 96% con 26 reseñas. Metacritic: 76 con 7 reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Puesto 49 de Sight and Sound en 2025. The Guardian celebra la complejidad y el humor del enfrentamiento generacional; Screen Daily destaca su continuidad estilística con el resto de la filmografía de Hong.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film167385.html",
+     "https://www.filmaffinity.com/es/film167385.html",
+     "https://www.theguardian.com/film/2025/jul/22/what-does-that-nature-say-to-you-review-hong-sang-soo-south-korea",
+     "https://www.screendaily.com/reviews/what-does-that-nature-say-to-you-review-long-chats-and-fast-zooms-with-hong-sangsoo/5202265.article",
      "https://www.rottentomatoes.com/m/what_does_that_nature_say_to_you",
-     "https://www.metacritic.com/movie/what-does-that-nature-say-to-you/",
      "https://letterboxd.com/film/what-does-that-nature-say-to-you/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "Comparte con Parasite (5★) la atención a las diferencias de clase, pero Hong Sang-soo trabaja desde el minimalismo conversacional y no desde la tensión narrativa de Bong Joon-ho.",
+    "a_favor": [
+     "Cine de autor coreano",
+     "Observación de las jerarquías sociales"
+    ],
+    "en_contra": [
+     "Minimalismo narrativo y abundancia de conversaciones"
+    ]
    },
    "fecha": "2026-12-06",
    "historial": [],
@@ -6154,21 +6311,24 @@
    "estado_antes": null
   },
   "fu:a good little soldier:2026": {
+   "titulo": "A Good Little Soldier",
    "estado": "En observación",
-   "resumen": "Un bon petit soldat pone a Alba Rohrwacher al frente de Recursos Humanos en una aseguradora y convierte la cultura laboral en el centro del drama. Ganó el premio al guion en Venecia y suma un 92% en Rotten Tomatoes con 13 reseñas.",
+   "resumen": "Premio al mejor guion en Venecia 2026 y un 7,3 inicial en FilmAffinity. Stéphane Brizé examina la contradicción entre el discurso empresarial sobre el bienestar de los trabajadores y las exigencias de rentabilidad.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.3,
+    "fa_votos": 91,
+    "fa_titulo": "A Good Little Soldier",
+    "fa_titulo_original": "Un bon petit soldat",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/en/film333741.html",
     "letterboxd": null,
-    "critica": "Mejor guion en Venecia 2026. Rotten Tomatoes: 92% con 13 reseñas.",
+    "critica": "Mejor guion en Venecia y mejor actriz en Seminci. Screen Daily destaca a Alba Rohrwacher y la combinación de tensión laboral y comedia; Variety cuestiona la originalidad de su crítica empresarial.",
     "fuentes": [
+     "https://www.filmaffinity.com/en/film333741.html",
      "https://www.rottentomatoes.com/m/a_good_little_soldier",
-     "https://www.screendaily.com/reviews/a-good-little-soldier-review-a-magnetic-alba-rohrwacher-anchors-stephane-brizes-study-of-toxic-workplace-culture/5220231.article",
-     "https://www.gaumont.com/en/news/venice-film-festival-best-screenplay-award-for-a-good-little-soldier",
      "https://letterboxd.com/film/a-good-little-soldier/"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -10570,11 +10730,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 20:56",
+ "actualizado": "2026-12-06 21:46",
  "cuenta": {
-  "Imprescindible": 42,
-  "Probable": 99,
-  "En observación": 178,
+  "Imprescindible": 43,
+  "Probable": 102,
+  "En observación": 174,
   "Pasa": 55
  }
 }
