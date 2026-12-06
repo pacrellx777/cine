@@ -21875,13 +21875,688 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:shazam:2019": {
+   "estado": "Pasa",
+   "resumen": "Comedia superheroica que recupera el espíritu de las aventuras juveniles de los ochenta. Aunque Calvo la defiende, su 5,8 en FilmAffinity y su orientación familiar reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo destaca su humor, su espíritu ochentero y su carácter refrescante dentro de DC.",
+    "tono": "positivo",
+    "video": "0xcZW0LnWpI"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 18799,
+    "fa_titulo": "¡Shazam!",
+    "fa_titulo_original": "Shazam!",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film583362.html",
+    "letterboxd": null,
+    "critica": "Rolling Stone le concede 4/5 y The Guardian destaca su encanto retro y familiar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=380742490",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=583362",
+     "https://www.theguardian.com/film/2019/mar/23/shazam-review-zachary-levi-dc-comics-universe"
+    ]
+   },
+   "encaje": {
+    "texto": "Mark Strong registra una media de 3,75★ en dos películas, exactamente tu media general.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:three billboards outside ebbing missouri:2017": {
+   "estado": "Imprescindible",
+   "resumen": "Humor negro, violencia, personajes moralmente ambiguos y un conflicto social que evita las respuestas fáciles. Sus dos Óscar, el 7,6 en FilmAffinity y el entusiasmo de Calvo justifican una prioridad máxima.",
+   "sensacine": {
+    "linea": "Calvo considera brillante su combinación de drama, humor negro y retrato de la América profunda.",
+    "tono": "entusiasta",
+    "video": "3YS4XbsfNRg"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 57036,
+    "fa_titulo": "Tres anuncios en las afueras",
+    "fa_titulo_original": "Three Billboards Outside Ebbing, Missouri",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film652266.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar interpretativos, premio al guion en Venecia y elogios de The Guardian a su retrato social y humor negro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film652266.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2018/jan/12/three-billboards-outside-ebbing-missouri-review-frances-mcdormand"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de investigación criminal, crítica institucional y ambigüedad moral conecta con Memories of Murder (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:logan:2017": {
+   "estado": "Probable",
+   "resumen": "James Mangold transforma el cine de superhéroes en un western crepuscular sobre la vejez, la violencia y la pérdida. Su nominación al Óscar al guion adaptado acredita una ambición poco habitual en el género.",
+   "sensacine": {
+    "linea": "Calvo la considera magnífica y destaca su potencia cinematográfica al repasar la trayectoria de Mangold.",
+    "tono": "entusiasta",
+    "video": "m0FsNd9YGYc"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 38914,
+    "fa_titulo": "Logan",
+    "fa_titulo_original": "Logan",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film176022.html",
+    "letterboxd": null,
+    "critica": "Nominada al Óscar al guion adaptado; Quim Casas reivindica su dimensión ética y su tratamiento del western.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film176022.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=122",
+     "https://www.theguardian.com/film/2017/feb/17/logan-review-hugh-jackmans-wolverine-enters-a-winter-of-x-men-discontent"
+    ]
+   },
+   "encaje": {
+    "texto": "Su reinterpretación adulta y desencantada del superhéroe tiene puntos de contacto con Joker (4,5★).",
+    "a_favor": [
+     "Joker: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the lego movie 2 the second part:2019": {
+   "estado": "Pasa",
+   "resumen": "Secuela animada con humor autorreferencial y una reflexión sobre los estereotipos de género. Su 5,8 en FilmAffinity y la pérdida de originalidad señalada por Calvo desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Calvo la encuentra divertida, pero claramente inferior a la primera entrega en ingenio y capacidad de sorpresa.",
+    "tono": "positivo",
+    "video": "8Kr75bVzIxM"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 3606,
+    "fa_titulo": "La LEGO película 2",
+    "fa_titulo_original": "The Lego Movie 2: The Second Part",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film586052.html",
+    "letterboxd": null,
+    "critica": "The Guardian elogia su abundancia de gags; Luis Martínez le concede 3/5 y señala su carácter repetitivo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-group.php?chv=list&group-id=3550&orderby=pos",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=480272561",
+     "https://www.filmaffinity.com/uk/fullcredits.php?movie_id=586052",
+     "https://www.theguardian.com/film/2019/jan/28/the-lego-movie-2-the-second-part-review-chris-pratt"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:alita battle angel:2019": {
+   "estado": "Probable",
+   "resumen": "Robert Rodriguez y James Cameron construyen un universo cyberpunk de gran personalidad visual. Su 6,4 en FilmAffinity respalda una aventura cuyo principal inconveniente es la convencional trama romántica adolescente.",
+   "sensacine": {
+    "linea": "Calvo elogia el diseño de producción y la acción mecánica, pero cuestiona el romance y el tono adolescente.",
+    "tono": "mixto",
+    "video": "DWH-VMBl4mc"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 21271,
+    "fa_titulo": "Alita: Ángel de combate",
+    "fa_titulo_original": "Alita: Battle Angel",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film504830.html",
+    "letterboxd": null,
+    "critica": "Metacritic 53; IndieWire la defiende con entusiasmo y Fotogramas destaca su inventiva visual pese a los clichés narrativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film504830.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=126",
+     "https://www.imdb.com/es/title/tt0437086/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "La construcción de un universo fantástico puede conectar con Dune: Part Two (5★), aunque su tratamiento juvenil y romántico es muy distinto.",
+    "a_favor": [
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": [
+     "Preferencia reducida por el romance"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:first man:2018": {
+   "estado": "Probable",
+   "resumen": "Chazelle convierte la llegada a la Luna en un drama íntimo sobre el duelo y la obsesión profesional. Su aproximación sensorial y psicológica tiene más interés autoral que el habitual espectáculo espacial.",
+   "sensacine": {
+    "linea": "Calvo reivindica su intimismo, su influencia bressoniana y su retrato poco convencional de Neil Armstrong.",
+    "tono": "entusiasta",
+    "video": "Dc7hSQuQ6w4"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 19095,
+    "fa_titulo": "First Man (El primer hombre)",
+    "fa_titulo_original": "First Man",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film996587.html",
+    "letterboxd": null,
+    "critica": "Inauguró Venecia, ganó el Óscar a los efectos visuales y recibió elogios de Variety por su realismo dramático.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=996587",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=996587"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Damien Chazelle, Whiplash (4,5★), también centrada en el sacrificio personal y la obsesión por alcanzar un objetivo.",
+    "a_favor": [
+     "Damien Chazelle: 4,5★ en una película"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:glass:2019": {
+   "estado": "Probable",
+   "resumen": "Shyamalan plantea una deconstrucción cerebral del género superheroico mediante el thriller psicológico. Su planteamiento formal y el entusiasmo retrospectivo de Calvo compensan una recepción crítica dividida.",
+   "sensacine": {
+    "linea": "Aunque inicialmente cuestionó su ritmo, Calvo terminó reivindicándola como una película brillante y fundamental para su análisis de la puesta en escena.",
+    "tono": "entusiasta",
+    "video": "7_6mJ6yaEH0"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 27092,
+    "fa_titulo": "Glass (Cristal)",
+    "fa_titulo_original": "Glass",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film271893.html",
+    "letterboxd": null,
+    "critica": "Recepción polarizada; Eulàlia Iglesias reivindica su exploración de lo extraordinario dentro de la realidad cotidiana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=170696534",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=271893",
+     "https://www.theguardian.com/film/2019/jan/17/glass-review-m-night-shyamalan-samuel-l-jackson-james-mcavoy"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Shyamalan, The Sixth Sense (5★). Bruce Willis registra además una media de 4,5★ en dos películas.",
+    "a_favor": [
+     "M. Night Shyamalan: 5★ en una película",
+     "Bruce Willis: 4,5★ en dos películas",
+     "Thriller psicológico con elementos sobrenaturales"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rambo last blood:2019": {
+   "estado": "Pasa",
+   "resumen": "La violencia extrema de su desenlace puede resultar atractiva, pero Calvo reconoce que la mayor parte del metraje es floja. El 5,5 en FilmAffinity y las críticas negativas limitan su interés.",
+   "sensacine": {
+    "linea": "Calvo disfruta de su tramo final extremadamente violento, pero considera deficiente la primera hora larga.",
+    "tono": "mixto",
+    "video": "Erzgcva3RW8"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 8817,
+    "fa_titulo": "Rambo: La última misión",
+    "fa_titulo_original": "Rambo: Last Blood",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film304456.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica su falta de estilo y su tratamiento caricaturesco del conflicto fronterizo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/co/movietopic.php?chv=list&nodoc=&orderby=title&p=42&topic=326213",
+     "https://www.filmaffinity.com/cr/reviews/1/304456.html",
+     "https://www.theguardian.com/film/2019/sep/19/rambo-last-blood-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:avengers infinity war:2018": {
+   "estado": "Probable",
+   "resumen": "Un acontecimiento cinematográfico que culminó diez años de construcción narrativa de Marvel. Su 7,5 en FilmAffinity y el impacto cultural de su desenlace justifican verla pese al predominio del espectáculo comercial.",
+   "sensacine": {
+    "linea": "Calvo la destaca como una de las grandes propuestas del fantástico épico de 2018 y elogia el desarrollo dramático de Thor.",
+    "tono": "positivo",
+    "video": "jyBk0mED2ug"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 47768,
+    "fa_titulo": "Vengadores: Infinity War",
+    "fa_titulo_original": "Avengers: Infinity War",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film827414.html",
+    "letterboxd": null,
+    "critica": "Metacritic 68; Peter Bradshaw le concede 4/5 y reconoce la eficacia de su espectáculo multitudinario.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film827414.html?mobile-app=true&theme=wiki",
+     "https://www.imdb.com/title/tt4154756/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Josh Brolin registra 3,88★ en cuatro películas, pero tus notas a Spider-Man: No Way Home y Spider-Man: Brand New Day son de 3★.",
+    "a_favor": [
+     "Josh Brolin: 3,88★ en cuatro películas"
+    ],
+    "en_contra": [
+     "Spider-Man: No Way Home: 3★",
+     "Spider-Man: Brand New Day: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pokemon detective pikachu:2019": {
+   "estado": "Pasa",
+   "resumen": "La integración de los Pokémon en una ciudad de estética detectivesca constituye su principal atractivo. Su 5,6 en FilmAffinity y la pérdida de interés narrativo señalada por Calvo la dejan fuera de las prioridades.",
+   "sensacine": {
+    "linea": "Calvo elogia la construcción del universo durante la primera media hora, pero encuentra aburrido el desarrollo posterior.",
+    "tono": "mixto",
+    "video": "IE3WPItdMT0"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 13063,
+    "fa_titulo": "Pokémon: Detective Pikachu",
+    "fa_titulo_original": "Pokémon Detective Pikachu",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film351741.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca su atractivo visual y retro, sin que exista un consenso autoral excepcional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film351741.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=351741",
+     "https://www.theguardian.com/film/2019/may/12/pokemon-detective-pikachu-review-ryan-reynolds"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:doctor sleep:2019": {
+   "estado": "Probable",
+   "resumen": "Mike Flanagan combina el terror sobrenatural con una historia sobre el trauma, las adicciones y la redención. Su conexión directa con The Shining y The Haunting of Hill House proporciona un encaje especialmente prometedor.",
+   "sensacine": {
+    "linea": "Calvo reconoce el mérito de conciliar a King y Kubrick, aunque considera que funciona mejor con sus propias ideas que mediante los homenajes.",
+    "tono": "mixto",
+    "video": "JwzFPsjaCqI"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 18935,
+    "fa_titulo": "Doctor Sueño",
+    "fa_titulo_original": "Doctor Sleep",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film140751.html",
+    "letterboxd": null,
+    "critica": "Crítica dividida: se reconoce el esfuerzo por reconciliar las visiones de King y Kubrick, pero The Guardian cuestiona su ritmo y dispersión narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film140751.html",
+     "https://www.theguardian.com/film/2019/oct/30/doctor-sleep-review-ewan-mcgregor-the-shining-sequel"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una serie de Mike Flanagan, The Haunting of Hill House (5★), y puntuaste The Shining con 5★. Rebecca Ferguson tiene una media de 4,25★ en dos películas.",
+    "a_favor": [
+     "The Haunting of Hill House: 5★",
+     "The Shining: 5★",
+     "Rebecca Ferguson: 4,25★ en dos películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:star wars the last jedi:2017": {
+   "estado": "Probable",
+   "resumen": "Rian Johnson cuestiona la mitología de Star Wars y el papel de sus héroes mediante decisiones narrativas que dividieron profundamente al público. Su dimensión autoral, el entusiasmo de Calvo y el debate que generó justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo la considera magnífica por su dirección arriesgada y por hacer evolucionar dramáticamente a los personajes pese al rechazo de numerosos aficionados.",
+    "tono": "entusiasta",
+    "video": "NZ6RHROKyiA"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 44569,
+    "fa_titulo": "Star Wars: Los últimos Jedi",
+    "fa_titulo_original": "Star Wars: The Last Jedi",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film668878.html",
+    "letterboxd": null,
+    "critica": "Peter Bradshaw la elogia en The Guardian; su revisión de los mitos de la franquicia provocó una fuerte polarización entre los espectadores.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=398691532",
+     "https://www.theguardian.com/film/2017/dec/12/star-wars-the-last-jedi-review-episode-viii-rian-johnson"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Rian Johnson, Knives Out (4★). Oscar Isaac registra una media inferior a la tuya de 3,33★ en tres producciones.",
+    "a_favor": [
+     "Rian Johnson: 4★ en una película"
+    ],
+    "en_contra": [
+     "Oscar Isaac: 3,33★ en tres producciones"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the predator:2018": {
+   "estado": "Pasa",
+   "resumen": "Shane Black apuesta por la violencia y el humor irreverente, pero su 4,2 en FilmAffinity refleja una recepción muy floja. Calvo disfruta de su condición de divertimento sin considerarla una película destacada.",
+   "sensacine": {
+    "linea": "Calvo encuentra entretenidos sus personajes y su violencia cómica, aunque posteriormente critica el exceso de efectos digitales.",
+    "tono": "mixto",
+    "video": "OGkHs9qwrF8"
+   },
+   "consenso": {
+    "filmaffinity": 4.2,
+    "fa_votos": 11024,
+    "fa_titulo": "Predator",
+    "fa_titulo_original": "The Predator",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film178921.html",
+    "letterboxd": null,
+    "critica": "Presentada en Toronto; The Guardian aprecia su entretenimiento retro, insuficiente para compensar su débil recepción general.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film178921.html",
+     "https://www.theguardian.com/film/2018/sep/07/the-predator-review-reboot-shane-black"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a ghost story:2017": {
+   "estado": "Imprescindible",
+   "resumen": "David Lowery convierte una premisa sobrenatural minimalista en una reflexión radical sobre el tiempo, el duelo y la existencia. Su paso por Sundance y Sitges, su personalidad formal y la consideración de obra maestra de Calvo justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra por su puesta en escena radical y su reflexión sobre la pérdida, tras verla en Sitges.",
+    "tono": "entusiasta",
+    "video": "PEp5OJ1SpK0"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 12910,
+    "fa_titulo": "A Ghost Story",
+    "fa_titulo_original": "A Ghost Story",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film802633.html",
+    "letterboxd": null,
+    "critica": "26 de las 29 críticas profesionales recopiladas por FilmAffinity son positivas; The Guardian destaca su singularidad y su dimensión espectral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film802633.html",
+     "https://www.theguardian.com/film/2017/aug/10/a-ghost-story-review-rooney-mara-casey-affleck-david-lowery"
+    ]
+   },
+   "encaje": {
+    "texto": "Su experimentación formal y dimensión metafísica conectan con Resurrection (4,5★), The Lighthouse (5★) y 2001: A Space Odyssey (5★).",
+    "a_favor": [
+     "Resurrection: 4,5★",
+     "The Lighthouse: 5★",
+     "2001: A Space Odyssey: 5★"
+    ],
+    "en_contra": [
+     "Ritmo contemplativo y narración poco convencional"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fantastic beasts the crimes of grindelwald:2018": {
+   "estado": "Pasa",
+   "resumen": "Fantasía oscura que depende excesivamente de la construcción de una franquicia y acumula personajes y conflictos sin resolver. Su 5,7 en FilmAffinity coincide con las reservas narrativas de Calvo.",
+   "sensacine": {
+    "linea": "Calvo reconoce su atmósfera mágica y sus interpretaciones, pero critica la acumulación de subtramas y la falta de fluidez.",
+    "tono": "mixto",
+    "video": "PPnvtWvGCmw"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 21637,
+    "fa_titulo": "Animales fantásticos: Los crímenes de Grindelwald",
+    "fa_titulo_original": "Fantastic Beasts: The Crimes of Grindelwald",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film735081.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica el predominio de las disputas internas del universo mágico sobre la propia aventura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=502453761",
+     "https://www.filmaffinity.com/cl/reviews/19/735081.html",
+     "https://www.theguardian.com/film/2018/nov/18/fantastic-beasts-the-crimes-of-grindelwald-review",
+     "https://www.rottentomatoes.com/m/fantastic_beasts_the_crimes_of_grindelwald"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:aladdin:2019": {
+   "estado": "Pasa",
+   "resumen": "Remake musical de Disney que conserva gran parte de la estructura del original sin aportar una visión autoral significativa. Aunque alcanza un 6,2 en FilmAffinity, Calvo rechaza expresamente su estética y su carácter de encargo.",
+   "sensacine": {
+    "linea": "Calvo cuestiona duramente el remake y su estética digital, aunque reconoce el esfuerzo cómico de Will Smith.",
+    "tono": "negativo",
+    "video": "CCImgdqfKO0"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 25938,
+    "fa_titulo": "Aladdin",
+    "fa_titulo_original": "Aladdin",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film505341.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida; Steve Rose reconoce la eficacia del relato original, pero las reseñas cuestionan la necesidad y la inventiva del remake.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film505341.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=913882410",
+     "https://www.gamespot.com/articles/aladdin-2019-review-roundup/1100-6467116/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": [
+     "Preferencia reducida por el romance"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:onward:2020": {
+   "estado": "Probable",
+   "resumen": "Pixar utiliza una aventura fantástica inspirada en los juegos de rol para explorar el duelo y las relaciones fraternales. Su 6,8 en FilmAffinity, la nominación al Óscar y el entusiasmo de Calvo justifican considerarla pese a su orientación familiar.",
+   "sensacine": {
+    "linea": "Calvo destaca su originalidad, su fondo dramático y la inteligencia emocional de su desenlace.",
+    "tono": "entusiasta",
+    "video": "WddCX6bgwNk"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 17123,
+    "fa_titulo": "Onward",
+    "fa_titulo_original": "Onward",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film648804.html",
+    "letterboxd": null,
+    "critica": "Nominada al Óscar a la mejor película de animación; The Guardian reivindica su tratamiento del duelo infantil y la fraternidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film648804.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=251117542",
+     "https://www.theguardian.com/film/2020/feb/21/onward-review-pixar-tom-holland-chris-pratt"
+    ]
+   },
+   "encaje": {
+    "texto": "Tom Holland registra una media de 3,17★ en tres películas, aunque aquí únicamente participa como actor de voz.",
+    "a_favor": [],
+    "en_contra": [
+     "Tom Holland: 3,17★ en tres películas, con relevancia limitada al tratarse de doblaje"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:coco:2017": {
+   "estado": "Imprescindible",
+   "resumen": "Una exploración de la muerte, la memoria familiar y la identidad cultural mexicana mediante una animación visualmente ambiciosa. Su 8,0 en FilmAffinity, sus dos Óscar y la defensa de Calvo constituyen un consenso excepcional.",
+   "sensacine": {
+    "linea": "Calvo la considera una película extraordinaria para cualquier edad por su ambientación mexicana, su potencia visual y su desenlace emocional.",
+    "tono": "entusiasta",
+    "video": "_Zzae6VkdY4"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 59665,
+    "fa_titulo": "Coco",
+    "fa_titulo_original": "Coco",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film893369.html",
+    "letterboxd": null,
+    "critica": "Óscar a la mejor película de animación y canción original; The Guardian destaca su representación de la muerte y su ambición visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film893369.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=893369",
+     "https://www.theguardian.com/film/2017/nov/21/coco-review-pixar-disney-mexico"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la muerte, los vínculos familiares y la memoria conecta temáticamente con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the mule:2018": {
+   "estado": "Probable",
+   "resumen": "Clint Eastwood firma un relato criminal crepuscular sobre un anciano que intenta reconciliarse con sus errores familiares. Su 6,6 en FilmAffinity y la reivindicación de Calvo respaldan una propuesta de clasicismo cinematográfico.",
+   "sensacine": {
+    "linea": "Calvo elogia su economía narrativa, su antihéroe políticamente incorrecto y su condición de relato de redención.",
+    "tono": "entusiasta",
+    "video": "b5Xtqd8fvFM"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 30241,
+    "fa_titulo": "Mula",
+    "fa_titulo_original": "The Mule",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film817075.html",
+    "letterboxd": null,
+    "critica": "Wendy Ide reconoce en The Guardian la coherencia entre el estilo clásico de Eastwood y su protagonista, aunque cuestiona su ritmo pausado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=817075",
+     "https://www.theguardian.com/film/2019/jan/27/the-mule-review-clint-eastwood"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:toy story 4:2019": {
+   "estado": "Probable",
+   "resumen": "Una secuela que utiliza la animación familiar para explorar la identidad, la libertad individual y el sentido de la existencia. Su Óscar, el 7,0 en FilmAffinity y el amplio respaldo crítico compensan las importantes reservas de Calvo.",
+   "sensacine": {
+    "linea": "Calvo disfrutó inicialmente de sus nuevos personajes, pero criticó la repetición de debates existenciales y posteriormente expresó un rechazo mucho más rotundo.",
+    "tono": "negativo",
+    "video": "tNVZ44-PoKc"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 30999,
+    "fa_titulo": "Toy Story 4",
+    "fa_titulo_original": "Toy Story 4",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film160410.html",
+    "letterboxd": null,
+    "critica": "Óscar a la mejor película de animación, Metacritic 84 y Rotten Tomatoes 96%; 50 de sus 55 críticas profesionales en FilmAffinity son positivas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film160410.html",
+     "https://www.metacritic.com/movie/toy-story-4/",
+     "https://www.rottentomatoes.com/m/toy_story_4",
+     "https://www.theguardian.com/film/2019/jun/13/toy-story-4-review-new-characters-same-old-story-pixar"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 00:05",
+ "actualizado": "2026-12-07 00:10",
  "cuenta": {
-  "Imprescindible": 179,
-  "Probable": 231,
+  "Imprescindible": 182,
+  "Probable": 241,
   "En observación": 182,
-  "Pasa": 100
+  "Pasa": 107
  }
 }
