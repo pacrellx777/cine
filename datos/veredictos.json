@@ -5615,13 +5615,13 @@
   },
   "fu:little amelie:2025": {
    "estado": "Probable",
-   "resumen": "Amélie et la Métaphysique des tubes cuenta la primera infancia de una niña belga en Japón con imágenes surrealistas y momentos de melancolía. El 82 de Metacritic y la nominación al Óscar de animación justifican la excepción.",
+   "resumen": "Amélie et la Métaphysique des tubes cuenta la primera infancia de una niña belga en Japón con imágenes surrealistas y momentos de melancolía. El 82 de Metacritic y la nominación al Óscar de animación respaldan la apuesta.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.2,
     "fa_votos": 1586,
     "letterboxd": null,
-    "critica": "Metacritic: 82 con 20 reseñas. Nominada al Óscar a mejor película de animación. La nota de FilmAffinity procede de la cifra incluida en el lote.",
+    "critica": "Metacritic: 82 con 20 reseñas. Nominada al Óscar a mejor película de animación.",
     "fuentes": [
      "https://www.filmaffinity.com/mx/film210175.html",
      "https://www.imdb.com/title/tt29313285/criticreviews/",
@@ -5671,7 +5671,7 @@
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Metacritic: 61 con 6 reseñas. Mejor guion en Venecia 2025. FilmAffinity tiene ficha, con nota y votos sin verificar.",
+    "critica": "Metacritic: 61 con 6 reseñas. Mejor guion en Venecia 2025. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
      "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=467009",
      "https://www.metacritic.com/movie/at-work/",
@@ -5771,7 +5771,7 @@
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes: 96% con 26 reseñas. Metacritic: 76 con 7 reseñas. FilmAffinity tiene ficha, con nota y votos sin verificar.",
+    "critica": "Rotten Tomatoes: 96% con 26 reseñas. Metacritic: 76 con 7 reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
      "https://www.filmaffinity.com/us/film167385.html",
      "https://www.rottentomatoes.com/m/what_does_that_nature_say_to_you",
@@ -5780,7 +5780,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en este lote.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -5869,7 +5869,7 @@
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Mejor guion en Venecia 2026. Rotten Tomatoes: 92% con 13 reseñas. La ficha de FilmAffinity consultada todavía carecía de nota visible.",
+    "critica": "Mejor guion en Venecia 2026. Rotten Tomatoes: 92% con 13 reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film333741.html",
      "https://www.rottentomatoes.com/m/a_good_little_soldier",
@@ -5892,14 +5892,15 @@
    "resumen": "Miséricorde arranca con el funeral de un panadero y deriva hacia una desaparición, un cura de intenciones extrañas y humor negro rural. El 83 de Metacritic se apoya en 24 reseñas positivas de 25.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.6,
+    "fa_votos": 592,
     "letterboxd": null,
-    "critica": "Metacritic: 83 con 25 reseñas. La crítica destaca la mezcla de humor y suspense. Nota y votos de FilmAffinity sin verificar para la película de Guiraudie.",
+    "critica": "Metacritic: 83 con 25 reseñas. La crítica destaca la mezcla de humor y suspense. FilmAffinity: 6,6 con unos 590 votos.",
     "fuentes": [
      "https://www.metacritic.com/movie/misericordia/critic-reviews/",
      "https://www.europeanfilmacademy.org/misericordia/",
-     "https://letterboxd.com/film/misericordia-2024/"
+     "https://letterboxd.com/film/misericordia-2024/",
+     "https://www.filmaffinity.com/es/film535701.html"
     ]
    },
    "encaje": {
