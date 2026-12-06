@@ -15077,12 +15077,648 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:campeones:2018": {
+   "estado": "Probable",
+   "resumen": "Ganadora del Goya a mejor película, con un reparto no profesional que aporta autenticidad a su comedia social. Calvo reconoce sus virtudes, aunque no pertenece a su vertiente favorita del cine de Fesser.",
+   "sensacine": {
+    "linea": "Elogian el guion, la autenticidad del reparto y su capacidad para romper prejuicios; Calvo prefiere otras facetas de Fesser.",
+    "tono": "positivo",
+    "video": "TqxB_T1Ki9I"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 39780,
+    "fa_titulo": "Campeones",
+    "fa_titulo_original": "Campeones",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film206800.html",
+    "letterboxd": null,
+    "critica": "Tres Goya, incluido mejor película; Fotogramas le otorgó 4/5 y destacó su humor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film206800.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=206800"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:she wore a yellow ribbon:1949": {
+   "estado": "Imprescindible",
+   "resumen": "Western melancólico sobre la vejez y el final de una etapa vital. Calvo la considera una de las películas visualmente más hermosas de John Ford, respaldada por su Óscar a la fotografía.",
+   "sensacine": {
+    "linea": "Una de las películas visualmente más bellas de Ford, de inspiración pictórica y profundamente melancólica.",
+    "tono": "entusiasta",
+    "video": "U9zd4IZOQTI"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 8343,
+    "fa_titulo": "La legión invencible",
+    "fa_titulo_original": "She Wore a Yellow Ribbon",
+    "fa_anio": 1949,
+    "fa_url": "https://www.filmaffinity.com/es/film223776.html",
+    "letterboxd": null,
+    "critica": "Óscar a la fotografía y siete críticas profesionales positivas de siete recogidas en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film223776.html",
+     "https://www.timeout.com/movies/she-wore-a-yellow-ribbon"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:palm springs:2020": {
+   "estado": "Probable",
+   "resumen": "Comedia romántica que utiliza un bucle temporal para explorar el nihilismo, la soledad y el compromiso. Su ingenio narrativo y sus preguntas existenciales justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo y Marta Medina celebran desde Sundance su brillante juego con los bucles temporales y la química protagonista.",
+    "tono": "entusiasta",
+    "video": "VtibmwwyaJc"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 18253,
+    "fa_titulo": "Palm Springs",
+    "fa_titulo_original": "Palm Springs",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film357802.html",
+    "letterboxd": null,
+    "critica": "Excelente recepción en Sundance; SlashFilm destacó su ingenio cómico y Cinemanía su capacidad para renovar la comedia romántica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=357802",
+     "https://www.filmaffinity.com/ec/listtopmovies.php?list_id=127"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento existencial de una premisa fantástica tiene cierta afinidad con Everything Everywhere All at Once (5★), aunque aquí predomina el romance.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:harry potter and the prisoner of azkaban:2004": {
+   "estado": "Probable",
+   "resumen": "Alfonso Cuarón transforma una franquicia juvenil en una aventura de atmósfera gótica, con mayor personalidad visual y una reflexión sobre la pérdida de la inocencia.",
+   "sensacine": {
+    "linea": "Destacan cómo Cuarón introduce sensibilidad autoral, madurez y experimentación temporal dentro de una gran franquicia.",
+    "tono": "entusiasta",
+    "video": "YAB5D9EWdoI"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 86143,
+    "fa_titulo": "Harry Potter y el prisionero de Azkaban",
+    "fa_titulo_original": "Harry Potter and the Prisoner of Azkaban (Harry Potter 3)",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film832057.html",
+    "letterboxd": null,
+    "critica": "20 de 21 críticas profesionales positivas; Rolling Stone y The New York Times destacaron su personalidad visual y emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film832057.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the mask:1994": {
+   "estado": "Probable",
+   "resumen": "Comedia de culto construida alrededor de la expresividad de Jim Carrey y la traslación de la estética de los dibujos animados a imagen real. Su importancia técnica supera la profundidad de su argumento.",
+   "sensacine": {
+    "linea": "Celebran su extravagancia, la innovación de sus efectos especiales y su importancia en la carrera de Jim Carrey.",
+    "tono": "entusiasta",
+    "video": "ik7nQ_JylDo"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 76917,
+    "fa_titulo": "La máscara",
+    "fa_titulo_original": "The Mask",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film471324.html",
+    "letterboxd": null,
+    "critica": "Premiada por sus efectos visuales en Sitges; Roger Ebert le dio 3/4, aunque Chicago Reader cuestionó su simplicidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film471324.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mad max:1979": {
+   "estado": "Probable",
+   "resumen": "Película de culto australiana que combina western, distopía y violencia con una extraordinaria economía de medios. El montaje y la energía visual de George Miller justifican su importancia histórica.",
+   "sensacine": {
+    "linea": "Destacan su obsesión por la violencia en carretera y cómo una producción de presupuesto reducido terminó haciendo historia.",
+    "tono": "entusiasta",
+    "video": "n7eag9y_rJQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 67494,
+    "fa_titulo": "Mad Max. Salvajes de autopista",
+    "fa_titulo_original": "Mad Max",
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film414907.html",
+    "letterboxd": null,
+    "critica": "Premio Especial del Jurado en Avoriaz; Empire 4/5 y elogios de El Mundo a la inventiva de Miller.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film414907.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mad max 2:1981": {
+   "estado": "Imprescindible",
+   "resumen": "Uno de los títulos fundamentales para entender el cine de acción moderno. Su construcción visual del mundo posapocalíptico y su extraordinario dominio del movimiento trascienden el entretenimiento comercial.",
+   "sensacine": {
+    "linea": "La consideran una obra maestra que redefinió el antihéroe y el cine de acción mediante sus persecuciones y su tono.",
+    "tono": "entusiasta",
+    "video": "n7eag9y_rJQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 25023,
+    "fa_titulo": "Mad Max 2. El guerrero de la carretera",
+    "fa_titulo_original": "Mad Max 2: The Road Warrior",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film652388.html",
+    "letterboxd": null,
+    "critica": "Mejor película en Avoriaz y mejor película extranjera para los críticos de Los Ángeles; Roger Ebert 3,5/4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film652388.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:smile:2022": {
+   "estado": "Probable",
+   "resumen": "Terror psicológico sobre el trauma que apuesta por los sobresaltos y la violencia explícita. Su 5,9 en FilmAffinity invita a moderar expectativas, pero el entusiasmo reiterado de Calvo y la buena recepción especializada justifican la excepción.",
+   "sensacine": {
+    "linea": "Calvo la define como una magnífica película de terror, sencilla, eficaz, salvaje y superior a su secuela.",
+    "tono": "entusiasta",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 18355,
+    "fa_titulo": "Smile",
+    "fa_titulo_original": "Smile",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film441844.html",
+    "letterboxd": null,
+    "critica": "Cinemanía 4/5; Bloody Disgusting elogia su eficacia, aunque Katie Rife cuestiona su estructura convencional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film441844.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror sobrenatural convencional presenta cierto riesgo por The Black Phone (2★). Rob Morgan promedia 2,75★ en tus dos películas vistas, aunque es un secundario.",
+    "a_favor": [],
+    "en_contra": [
+     "Rob Morgan: 2,75★ de media en 2 películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:jusannin no shikaku:2010": {
+   "estado": "Imprescindible",
+   "resumen": "Takashi Miike combina la tradición del cine de samuráis con su particular sensibilidad hacia la violencia extrema y la crueldad. Calvo la sitúa entre las grandes obras contemporáneas del género y The Guardian volvió a reivindicarla en noviembre de 2026.",
+   "sensacine": {
+    "linea": "Una de las mejores películas de Miike y del cine de samuráis del siglo XXI, con un extraordinario enfrentamiento final.",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 10542,
+    "fa_titulo": "13 asesinos",
+    "fa_titulo_original": "Jûsan-nin no shikaku (13-nin no shikaku) (13 assassins)",
+    "fa_anio": 2010,
+    "fa_url": "https://www.filmaffinity.com/es/film238356.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert 3,5/4; Time Out la reivindicó como una de las grandes recuperaciones modernas del cine de samuráis.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=225288981",
+     "https://www.rogerebert.com/reviews/13-assassins-2011",
+     "https://www.timeout.com/movies/13-assassins",
+     "https://www.theguardian.com/film/2026/nov/11/japan-takashi-miikes-13-assasins-samurai-remake-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de autoría asiática, violencia extrema y dilemas morales puede conectar con Oldboy (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dr jekyll and mr hyde:1931": {
+   "estado": "Imprescindible",
+   "resumen": "Clásico del terror psicológico anterior al Código Hays, particularmente atrevido en su tratamiento de la represión sexual y la dualidad humana. Calvo lo sitúa entre las mejores películas de terror de la historia.",
+   "sensacine": {
+    "linea": "Calvo reivindica la película como una de las grandes obras históricas del terror y recuerda el Óscar de Fredric March.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 2163,
+    "fa_titulo": "El hombre y el monstruo",
+    "fa_titulo_original": "Dr. Jekyll and Mr. Hyde",
+    "fa_anio": 1931,
+    "fa_url": "https://www.filmaffinity.com/es/film388608.html",
+    "letterboxd": null,
+    "critica": "Óscar a Fredric March y primera película proyectada en la historia del Festival de Venecia, en 1932.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film388608.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1100&user_id=420416",
+     "https://www.rottentomatoes.com/m/1006207-dr_jekyll_and_mr_hyde"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la identidad fragmentada y la transformación corporal tiene afinidad temática con Black Swan (5★) y The Lighthouse (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the informer:1935": {
+   "estado": "Imprescindible",
+   "resumen": "Tragedia moral de John Ford sobre la traición, la culpa y la supervivencia en el Dublín revolucionario. Sus cuatro Óscar y su fotografía expresionista respaldan su relevancia histórica, aunque algunos críticos cuestionan su solemnidad.",
+   "sensacine": {
+    "linea": "Calvo celebra efusivamente tanto la dirección de Ford como la interpretación de Victor McLaglen.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 4066,
+    "fa_titulo": "El delator",
+    "fa_titulo_original": "The Informer",
+    "fa_anio": 1935,
+    "fa_url": "https://www.filmaffinity.com/es/film792857.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar, incluidos director y actor; Time Out cuestiona su excesivo énfasis dramático pese a su histórica aclamación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=792857",
+     "https://www.timeout.com/movies/the-informer",
+     "https://www.imdb.com/title/tt0026529/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:marty:1955": {
+   "estado": "Imprescindible",
+   "resumen": "Retrato íntimo de la soledad y la inseguridad afectiva, alejado del romanticismo idealizado de Hollywood. Su excepcional doblete de Palma de Oro y Óscar a mejor película justifica descubrirla.",
+   "sensacine": {
+    "linea": "Calvo destaca la extraordinaria interpretación de Ernest Borgnine y recuerda su histórico doblete Cannes-Óscar.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 7121,
+    "fa_titulo": "Marty",
+    "fa_titulo_original": "Marty",
+    "fa_anio": 1955,
+    "fa_url": "https://www.filmaffinity.com/es/film370698.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro, cuatro Óscar y nueve críticas profesionales positivas de nueve; El País destaca especialmente a Borgnine.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film370698.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:amadeus:1984": {
+   "estado": "Imprescindible",
+   "resumen": "Forman convierte la rivalidad musical en una tragedia sobre la envidia, la mediocridad y la obsesión por la excelencia. Ocho Óscar y un antecedente tuyo de 4,5★ con el director hacen que sea una apuesta especialmente sólida.",
+   "sensacine": {
+    "linea": "Calvo considera que F. Murray Abraham se adueña de la película interpretando a Salieri.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 79487,
+    "fa_titulo": "Amadeus",
+    "fa_titulo_original": "Amadeus",
+    "fa_anio": 1984,
+    "fa_url": "https://www.filmaffinity.com/es/film491709.html",
+    "letterboxd": null,
+    "critica": "Ocho Óscar, incluidos película y dirección; Roger Ebert la incorporó a su colección Great Movies.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film491709.html",
+     "https://www.rogerebert.com/reviews/great-movie-amadeus-1984"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Forman, One Flew Over the Cuckoo's Nest (4,5★). Su exploración de la obsesión artística también conecta con Whiplash (4,5★).",
+    "a_favor": [
+     "Miloš Forman: One Flew Over the Cuckoo's Nest (4,5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:training day:2001": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller urbano de enorme tensión que concentra en una jornada la corrupción policial y la degradación moral de sus protagonistas. Denzel Washington ganó el Óscar por una interpretación que Calvo reivindica con entusiasmo.",
+   "sensacine": {
+    "linea": "Calvo la considera brutal y destaca la capacidad de David Ayer para escribir personajes violentos y moralmente ambiguos.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 66843,
+    "fa_titulo": "Día de entrenamiento",
+    "fa_titulo_original": "Training Day",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film564897.html",
+    "letterboxd": null,
+    "critica": "Óscar a Denzel Washington; Roger Ebert 3/4 y elogios de Los Angeles Times a la interpretación protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/hn/film564897.html",
+     "https://www.rogerebert.com/reviews/training-day-2001",
+     "https://www.latimes.com/archives/la-xpm-2001-oct-05-ca-53522-story.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ambiente criminal y la tensión moral pueden conectar con GoodFellas (5★) y Uncut Gems (4,5★). Ethan Hawke presenta una media inferior a la tuya general.",
+    "a_favor": [],
+    "en_contra": [
+     "Ethan Hawke: 3,2★ de media en 5 películas."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:annie hall:1977": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las comedias de autor más influyentes del siglo XX. Sus rupturas de la cuarta pared, la estructura fragmentada y la exploración de las neurosis sentimentales justifican verla pese a su componente romántico.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las grandes obras maestras de Woody Allen del siglo XX.",
+    "tono": "entusiasta",
+    "video": "gFg4hfYJcq8"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 75718,
+    "fa_titulo": "Annie Hall",
+    "fa_titulo_original": "Annie Hall",
+    "fa_anio": 1977,
+    "fa_url": "https://www.filmaffinity.com/es/film487991.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar, incluidos película y dirección; Roger Ebert la incorporó a Great Movies por su riqueza intelectual y narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=487991",
+     "https://www.rogerebert.com/reviews/great-movie-annie-hall-1977"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:las ninas:2020": {
+   "estado": "Probable",
+   "resumen": "Ópera prima de Pilar Palomero que retrata la adolescencia femenina y la educación religiosa en la España de 1992. Ganó el Goya a mejor película y Calvo la incluyó entre sus favoritas del año.",
+   "sensacine": {
+    "linea": "Calvo la situó novena en su selección, destacando la delicadeza de la puesta en escena y sus jóvenes intérpretes.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 13521,
+    "fa_titulo": "Las niñas",
+    "fa_titulo_original": "Las niñas",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film779034.html",
+    "letterboxd": null,
+    "critica": "Cuatro Goya y Biznaga de Oro en Málaga; SensaCine reivindicó su sensibilidad y su retrato generacional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film779034.html",
+     "https://www.filmaffinity.com/ec/listtopmovies.php?list_id=127",
+     "https://www.sensacine.com/peliculas/pelicula-255868/sensacine/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su naturalismo, intimidad familiar y perspectiva infantil guardan afinidad con 20,000 Species of Bees (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:genndy tartakovsky s primal:2019": {
+   "estado": "Imprescindible",
+   "resumen": "Animación adulta, prácticamente sin diálogos, que combina violencia extrema, fantasía y narración visual. Ganadora del Emmy a mejor producción animada y reivindicada por Calvo como una de las mejores series de su año.",
+   "sensacine": {
+    "linea": "Calvo sitúa su primera temporada séptima en su selección y celebra su animación fantástica, feroz y sangrienta.",
+    "tono": "entusiasta",
+    "video": "T_B_cjGyDcQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 4053,
+    "fa_titulo": "Primal (Serie de TV)",
+    "fa_titulo_original": "Primal",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film169730.html",
+    "letterboxd": null,
+    "critica": "Emmy en 2021, dos premios Annie en 2020 y quince críticas profesionales positivas de quince.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film169730.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Los datos de Adam Sandler corresponden a Hotel Transylvania 3, no a Primal.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "correccion_identidad": {
+    "titulo": "Primal",
+    "anio": 2019,
+    "tipo": "serie",
+    "motivo": "El candidato mezcla los metadatos de Hotel Transylvania 3 con la serie Primal recomendada por Calvo. El veredicto corresponde exclusivamente a Primal."
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:eyes wide shut:1999": {
+   "estado": "Imprescindible",
+   "resumen": "La última película de Kubrick es una pesadilla hipnótica sobre el deseo, los celos, el poder y las convenciones sociales. Has puntuado con 5★ las tres películas suyas que has visto: el encaje es excepcional.",
+   "sensacine": {
+    "linea": "Calvo celebra su complejidad moral, su exploración del deseo y el rigor obsesivo de la puesta en escena.",
+    "tono": "entusiasta",
+    "video": "gjqOFVurKXk"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 67786,
+    "fa_titulo": "Eyes Wide Shut",
+    "fa_titulo_original": "Eyes Wide Shut",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film639471.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert 3,5/4 y premio del Sindicato de Críticos de Cine Franceses a mejor película extranjera; obra de culto ampliamente reinterpretada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film639471.html?origen=app",
+     "https://www.rogerebert.com/reviews/eyes-wide-shut-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "Kubrick promedia 5★ en tus tres películas vistas: The Shining, A Clockwork Orange y 2001: A Space Odyssey. Nicole Kidman también supera tu media general.",
+    "a_favor": [
+     "Stanley Kubrick: 5★ de media en 3 películas.",
+     "Nicole Kidman: 4★ de media en 2 películas."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:coraline:2009": {
+   "estado": "Imprescindible",
+   "resumen": "Cuento de terror gótico realizado mediante stop-motion, con una inquietante exploración de los deseos infantiles y la identidad familiar. Su personalidad estética y su oscuridad la alejan de la animación infantil convencional.",
+   "sensacine": {
+    "linea": "Calvo la considera uno de los mejores retratos cinematográficos de la infancia desde una perspectiva no infantilizada.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 53802,
+    "fa_titulo": "Los mundos de Coraline",
+    "fa_titulo_original": "Coraline",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film629275.html",
+    "letterboxd": null,
+    "critica": "Nominada al Óscar a mejor animación; Roger Ebert 3/4 y Time Out destacó su originalidad y atmósfera perturbadora.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film629275.html",
+     "https://www.rogerebert.com/reviews/coraline-2009",
+     "https://www.timeout.com/movies/coraline"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror doméstico, la construcción de una realidad inquietante y la amenaza familiar pueden conectar con The Haunting of Hill House (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the lego movie:2014": {
+   "estado": "Probable",
+   "resumen": "Una película de animación comercial que convierte su propia condición de producto en una reflexión metanarrativa sobre la creatividad y el conformismo. Calvo la considera una de sus favoritas del siglo XXI, suficiente para no descartarla por su apariencia infantil.",
+   "sensacine": {
+    "linea": "Calvo ha reiterado en varias ocasiones que es una de sus películas favoritas del siglo, especialmente por su ingenio metanarrativo.",
+    "tono": "entusiasta",
+    "video": "lRqpMpG2qSQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 26379,
+    "fa_titulo": "La LEGO película",
+    "fa_titulo_original": "The Lego Movie",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film419538.html",
+    "letterboxd": null,
+    "critica": "BAFTA a mejor película de animación y Annie a mejor guion; Jordi Costa destacó en El País su capacidad para trascender la publicidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film419538.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de esta pareja de directores, Project Hail Mary (3,5★), ligeramente por debajo de tu media general.",
+    "a_favor": [],
+    "en_contra": [
+     "Phil Lord y Christopher Miller: Project Hail Mary (3,5★), único antecedente."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:17",
+ "actualizado": "2026-12-06 23:21",
  "cuenta": {
-  "Imprescindible": 92,
-  "Probable": 151,
+  "Imprescindible": 104,
+  "Probable": 159,
   "En observación": 176,
   "Pasa": 75
  }
