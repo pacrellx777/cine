@@ -2113,7 +2113,7 @@
     "filmaffinity": 6.6,
     "fa_votos": 10600,
     "letterboxd": null,
-    "critica": "Competición oficial de Cannes 2025. The Guardian elogió el tratamiento del sida y Sight and Sound, el cruce entre realidad y fantasía. Recuento de FilmAffinity redondeado.",
+    "critica": "Competición oficial de Cannes 2025. The Guardian elogió el tratamiento del sida y Sight and Sound, el cruce entre realidad y fantasía.",
     "fuentes": [
      "https://www.filmaffinity.com/us/film162277.html",
      "https://www.festival-cannes.com/en/f/romeria/",
@@ -2185,7 +2185,7 @@
     "filmaffinity": 6.5,
     "fa_votos": 12000,
     "letterboxd": null,
-    "critica": "The Guardian celebró el espectáculo y RogerEbert.com cuestionó el peso de la exposición. Recuento de FilmAffinity redondeado.",
+    "critica": "The Guardian celebró el espectáculo y RogerEbert.com cuestionó el peso de la exposición.",
     "fuentes": [
      "https://www.filmaffinity.com/us/film923082.html",
      "https://www.theguardian.com/film/2025/may/14/mission-impossible-the-final-reckoning-review-tom-cruise-wildly-entertaining-adventure",
@@ -2207,8 +2207,8 @@
    "estado_antes": "Pasa"
   },
   "sc:dangerous animals:2025": {
-   "estado": "Probable",
-   "resumen": "Dangerous Animals junta a un asesino en serie y a los tiburones en un thriller de 98 minutos seleccionado por la Quincena de Cineastas. El 5,7 de FilmAffinity pesa, pero Calvo la destacó entre las más divertidas del género y Brian Tallerico defendió la precisión con la que Sean Byrne rueda la acción.",
+   "estado": "Pasa",
+   "resumen": "Dangerous Animals junta a un asesino en serie y a los tiburones en un thriller de 98 minutos seleccionado por la Quincena de Cineastas. Calvo la destacó entre las más divertidas del género y Brian Tallerico defendió su puesta en escena, pero el 5,7 de FilmAffinity la deja para fans del terror.",
    "sensacine": {
     "linea": "Calvo destacó su premisa de serie B en la Quincena de Cannes y después la citó entre las películas de asesinos en serie más divertidas del año.",
     "tono": "positivo",
@@ -9793,9 +9793,9 @@
  },
  "actualizado": "2026-12-06 03:33",
  "cuenta": {
-  "Imprescindible": 23,
-  "Probable": 99,
   "En observación": 176,
-  "Pasa": 54
+  "Imprescindible": 23,
+  "Probable": 98,
+  "Pasa": 55
  }
 }
