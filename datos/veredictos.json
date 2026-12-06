@@ -5538,13 +5538,385 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:hedda:2025": {
+   "estado": "En observación",
+   "resumen": "Hedda convierte el matrimonio asfixiante de Ibsen en un duelo entre Tessa Thompson y Nina Hoss. El 90% de la crítica en Rotten Tomatoes y el 5,0 de FilmAffinity dejan una recepción muy dividida.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 333,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 90% con 157 reseñas. El consenso destaca a Thompson y la actualización de Ibsen.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film572982.html",
+     "https://www.rottentomatoes.com/m/hedda_2025",
+     "https://letterboxd.com/film/hedda-2025/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:peter hujar s day:2025": {
+   "estado": "En observación",
+   "resumen": "Peter Hujar's Day reconstruye una conversación de 1974 entre un fotógrafo y su amiga en 76 minutos. El formato de dos intérpretes convenció a la crítica con un 82 en Metacritic, mientras que FilmAffinity marca 5,4 con 243 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 243,
+    "letterboxd": null,
+    "critica": "Metacritic: 82 con 32 reseñas para el retrato de la escena artística neoyorquina de Ira Sachs.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film725768.html",
+     "https://www.metacritic.com/movie/peter-hujars-day/",
+     "https://letterboxd.com/film/peter-hujars-day/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the president s cake:2026": {
+   "estado": "Probable",
+   "resumen": "En The President's Cake, una niña de nueve años tiene que conseguir huevos, harina y azúcar para el cumpleaños de Sadam Husein en pleno periodo de escasez. La ópera prima ganó la Caméra d’Or en Cannes y tiene un 99% en Rotten Tomatoes.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 2407,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 99% con 87 reseñas. Metacritic: 84 con 17 reseñas. Caméra d’Or en Cannes 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film888907.html",
+     "https://www.rottentomatoes.com/m/the_presidents_cake",
+     "https://www.imdb.com/title/tt36580119/criticreviews/",
+     "https://www.festival-cannes.com/f/the-president-s-cake/",
+     "https://letterboxd.com/film/the-presidents-cake/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Pesa el consenso crítico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:little amelie:2025": {
+   "estado": "Probable",
+   "resumen": "Amélie et la Métaphysique des tubes cuenta la primera infancia de una niña belga en Japón con imágenes surrealistas y momentos de melancolía. El 82 de Metacritic y la nominación al Óscar de animación justifican la excepción.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 1586,
+    "letterboxd": null,
+    "critica": "Metacritic: 82 con 20 reseñas. Nominada al Óscar a mejor película de animación. La nota de FilmAffinity procede de la cifra incluida en el lote.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film210175.html",
+     "https://www.imdb.com/title/tt29313285/criticreviews/",
+     "https://www.timeout.com/movies/little-amelie-or-the-character-of-rain-review-2026",
+     "https://letterboxd.com/film/little-amelie-or-the-character-of-rain/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Pesa el consenso crítico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:eagles of the republic:2025": {
+   "estado": "Probable",
+   "resumen": "En Eagles of the Republic, un actor egipcio acepta rodar propaganda para el Gobierno y queda atrapado en su círculo de poder. Compitió en Cannes y el 76% de Rotten Tomatoes respalda la mezcla de suspense y sátira política.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 842,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 76% con 58 reseñas. Metacritic: 67 con 12 reseñas para el cierre de la trilogía cairota de Tarik Saleh.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film314137.html",
+     "https://www.rottentomatoes.com/m/eagles_of_the_republic",
+     "https://www.metacritic.com/movie/eagles-of-the-republic/",
+     "https://letterboxd.com/film/eagles-of-the-republic/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:at work:2025": {
+   "estado": "En observación",
+   "resumen": "À pied d’œuvre sigue a un fotógrafo que abandona su carrera para escribir y acaba encadenando trabajos precarios. Ganó el premio al guion en Venecia, con un respaldo más moderado de 61 en Metacritic.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic: 61 con 6 reseñas. Mejor guion en Venecia 2025. FilmAffinity tiene ficha, con nota y votos sin verificar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=467009",
+     "https://www.metacritic.com/movie/at-work/",
+     "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/%C3%A0-pied-d%E2%80%99%C5%93uvre-work",
+     "https://letterboxd.com/film/at-work-2025/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the wizard of the kremlin:2025": {
+   "estado": "Pasa",
+   "resumen": "The Wizard of the Kremlin cuenta el ascenso de Putin en 156 minutos desde la perspectiva de un asesor político ficticio. El 44% de aprobación entre 128 reseñas enfría el atractivo de ver a Jude Law como Putin.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 775,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 44% con 128 reseñas. La mezcla de historia y ficción recibió una acogida desigual tras competir en Venecia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film923268.html",
+     "https://www.rottentomatoes.com/m/the_wizard_of_the_kremlin",
+     "https://www.metacritic.com/movie/the-wizard-of-the-kremlin/critic-reviews/",
+     "https://letterboxd.com/film/the-wizard-of-the-kremlin/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dreams:2025": {
+   "estado": "En observación",
+   "resumen": "Dreams usa la relación entre una mecenas estadounidense y un bailarín mexicano para hablar de dinero, poder y frontera. IndieWire le dio 91, mientras que la media de Metacritic quedó en 61.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 407,
+    "letterboxd": null,
+    "critica": "Metacritic: 61 con 23 reseñas. Rotten Tomatoes: 52% con 92 reseñas, pese al reconocimiento de la tensión entre los protagonistas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film629009.html",
+     "https://www.metacritic.com/movie/dreams-2026/critic-reviews/",
+     "https://www.rottentomatoes.com/m/dreams_2025",
+     "https://letterboxd.com/film/dreams-2025/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dreams sex love:2025": {
+   "estado": "Probable",
+   "resumen": "Drømmer sigue a una adolescente que escribe sobre su primer enamoramiento, el que siente por su profesora. Ganó el Oso de Oro y la crítica internacional la respaldó, aunque parte de la prensa española cuestionó su puesta en escena.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 1075,
+    "letterboxd": null,
+    "critica": "Oso de Oro en Berlín 2025 y 91% en el Tomatometer recogido por Apple TV. El País y El Mundo fueron más fríos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film275296.html",
+     "https://www.rogerebert.com/reviews/dreams-sex-love-film-review-2025",
+     "https://tv.apple.com/us/movie/dreams/umc.cmc.1eba55hpezc7pt317drj3qx94",
+     "https://letterboxd.com/film/dreams-2024-5/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:what does that nature say to you:2025": {
+   "estado": "En observación",
+   "resumen": "Geu jayeoni nege mworago hani pasa un día con un poeta que conoce a los padres de su pareja y se queda a beber con ellos. El 96% de Rotten Tomatoes respalda el minimalismo de Hong Sang-soo, que llevó la película a competición en Berlín.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 96% con 26 reseñas. Metacritic: 76 con 7 reseñas. FilmAffinity tiene ficha, con nota y votos sin verificar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film167385.html",
+     "https://www.rottentomatoes.com/m/what_does_that_nature_say_to_you",
+     "https://www.metacritic.com/movie/what-does-that-nature-say-to-you/",
+     "https://letterboxd.com/film/what-does-that-nature-say-to-you/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en este lote.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:couture:2025": {
+   "estado": "Pasa",
+   "resumen": "Coutures cruza las vidas de tres mujeres durante la Semana de la Moda de París. Screen Daily valoró el retrato del trabajo creativo con un 80, pero diez de las diecisiete reseñas de Metacritic fueron mixtas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 769,
+    "letterboxd": null,
+    "critica": "Metacritic: 53 con 17 reseñas, seis positivas. Compitió en San Sebastián 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film726152.html",
+     "https://www.metacritic.com/movie/couture/critic-reviews/",
+     "https://letterboxd.com/film/couture/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:nuremberg:2025": {
+   "estado": "Probable",
+   "resumen": "Nuremberg centra los juicios en el pulso psicológico entre Hermann Göring y un psiquiatra militar estadounidense. Russell Crowe es el punto fuerte según la crítica, y el 6,8 con más de 11.000 votos en FilmAffinity confirma el respaldo del público.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 11110,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 72% con 203 reseñas y 95% de público verificado. La crítica destaca a Crowe y señala el ritmo pausado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film597108.html",
+     "https://www.rottentomatoes.com/m/nuremberg_2025",
+     "https://letterboxd.com/film/nuremberg-2025/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Pesa la respuesta del público.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:atropia:2025": {
+   "estado": "Pasa",
+   "resumen": "Atropia parte de un país ficticio donde el ejército estadounidense ensaya la guerra de Irak con actores. Ganó el Gran Premio del Jurado en Sundance, pero se quedó en el 41% de Rotten Tomatoes y un 4,6 en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 4.6,
+    "fa_votos": 170,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 41% con 61 reseñas. Gran Premio del Jurado de U.S. Dramatic en Sundance 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/hn/film589738.html",
+     "https://www.rottentomatoes.com/m/atropia",
+     "https://www.metacritic.com/movie/atropia/critic-reviews/",
+     "https://www.sundance.org/blogs/2025-sundance-film-festival-award-winners-announced/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:a good little soldier:2026": {
+   "estado": "En observación",
+   "resumen": "Un bon petit soldat pone a Alba Rohrwacher al frente de Recursos Humanos en una aseguradora y convierte la cultura laboral en el centro del drama. Ganó el premio al guion en Venecia y suma un 92% en Rotten Tomatoes con 13 reseñas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Mejor guion en Venecia 2026. Rotten Tomatoes: 92% con 13 reseñas. La ficha de FilmAffinity consultada todavía carecía de nota visible.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film333741.html",
+     "https://www.rottentomatoes.com/m/a_good_little_soldier",
+     "https://www.screendaily.com/reviews/a-good-little-soldier-review-a-magnetic-alba-rohrwacher-anchors-stephane-brizes-study-of-toxic-workplace-culture/5220231.article",
+     "https://www.gaumont.com/en/news/venice-film-festival-best-screenplay-award-for-a-good-little-soldier",
+     "https://letterboxd.com/film/a-good-little-soldier/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:misericordia:2024": {
+   "estado": "Probable",
+   "resumen": "Miséricorde arranca con el funeral de un panadero y deriva hacia una desaparición, un cura de intenciones extrañas y humor negro rural. El 83 de Metacritic se apoya en 24 reseñas positivas de 25.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic: 83 con 25 reseñas. La crítica destaca la mezcla de humor y suspense. Nota y votos de FilmAffinity sin verificar para la película de Guiraudie.",
+    "fuentes": [
+     "https://www.metacritic.com/movie/misericordia/critic-reviews/",
+     "https://www.europeanfilmacademy.org/misericordia/",
+     "https://letterboxd.com/film/misericordia-2024/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Pesa el consenso crítico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 01:38",
+ "actualizado": "2026-12-06 01:44",
  "cuenta": {
   "Imprescindible": 23,
-  "Probable": 57,
-  "En observación": 85,
-  "Pasa": 31
+  "Probable": 63,
+  "En observación": 91,
+  "Pasa": 34
  }
 }
