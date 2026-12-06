@@ -1511,8 +1511,8 @@
   },
   "sc:lee cronin s the mummy:2026": {
    "titulo": "Lee Cronin's The Mummy",
-   "estado": "Probable",
-   "resumen": "Calvo la rescata por el cruce de exorcismo, gore y humor negro. El 5,9 de FilmAffinity y las objeciones a sus 133 minutos aconsejan verla sobre todo si te atrae ese exceso.",
+   "estado": "Pasa",
+   "resumen": "Lee Cronin cruza exorcismo, gore y humor negro, y Calvo la rescata por ese exceso. El 5,9 de FilmAffinity y las críticas a sus 133 minutos y a la acumulación de sustos la dejan para muy cafeteros del terror.",
    "sensacine": {
     "linea": "Tras verla en Madrid, Calvo celebró la personalidad de Cronin, la atmósfera y el riesgo de mezclar exorcismo, gore y humor.",
     "tono": "entusiasta",
@@ -1799,8 +1799,8 @@
   },
   "sc:after the hunt:2025": {
    "titulo": "After the Hunt",
-   "estado": "Probable",
-   "resumen": "Una acusación de abuso en Yale enfrenta a Julia Roberts y Ayo Edebiri. El 5,6 de FilmAffinity y las críticas al guion pesan, pero la defensa de Calvo en Venecia y el debate sobre cómo Guadagnino aborda el #MeToo justifican darle una oportunidad.",
+   "estado": "Pasa",
+   "resumen": "Una acusación de abuso en Yale enfrenta a Julia Roberts y Ayo Edebiri. Calvo la defendió en Venecia y abrió debate por cómo Guadagnino aborda el #MeToo, pero el 5,6 de FilmAffinity y las críticas al guion pesan más.",
    "sensacine": {
     "linea": "En Venecia, Calvo defendió la dirección y las dudas incómodas que abre la acusación. En otro vídeo criticó el título español por evocar el macartismo.",
     "tono": "entusiasta",
@@ -1945,7 +1945,7 @@
   },
   "sc:michael:2025": {
    "titulo": "Michael",
-   "estado": "Pasa",
+   "estado": "Probable",
    "resumen": "El 6,7 de FilmAffinity y el éxito de público respaldan el atractivo de la recreación musical. Calvo y Associated Press coinciden en que el biopic evita las zonas más complicadas de Michael Jackson.",
    "sensacine": {
     "linea": "Calvo reconoce el efecto de los números musicales y el éxito de público, y en su crítica describe el retrato de Jackson como una hagiografía.",
@@ -9734,9 +9734,9 @@
  },
  "actualizado": "2026-12-06 03:27",
  "cuenta": {
-  "Imprescindible": 22,
-  "Probable": 95,
   "En observación": 178,
-  "Pasa": 57
+  "Imprescindible": 22,
+  "Probable": 94,
+  "Pasa": 58
  }
 }
