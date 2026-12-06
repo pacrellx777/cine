@@ -3529,13 +3529,441 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:sheep in the box:2026": {
+   "titulo": "Hako no naka no hitsuji",
+   "estado": "Pasa",
+   "resumen": "Kore-eda lleva a Cannes una historia de duelo en la que una pareja adopta un robot con el rostro de su hijo. La premisa tiene más fuerza que su desarrollo según The Guardian, y el 43 % en Rotten Tomatoes la deja abajo en la lista.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 263,
+    "letterboxd": 3.0,
+    "critica": "Metacritic 53 y Rotten Tomatoes 43 %. Las reseñas más frías cuestionan la fuerza emocional del drama y lo que aporta su reflexión sobre la IA.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film448187.html",
+     "https://goodwatch.app/movie/1553969-sheep-in-the-box",
+     "https://www.metacritic.com/movie/sheep-in-the-box/critic-reviews/",
+     "https://www.rottentomatoes.com/m/sheep_in_the_box",
+     "https://www.theguardian.com/film/2026/may/20/sheep-in-the-box-review-a-bland-baffling-tale-of-ai-children-from-hirokazu-kore-eda"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el ser querido:2026": {
+   "titulo": "El ser querido",
+   "estado": "En observación",
+   "resumen": "Ya le diste 3★. Calvo sitúa su arranque entre los mejores del año y el 85 % de la crítica en Rotten Tomatoes es favorable. Tu nota deja poca razón para priorizar una revisión.",
+   "sensacine": {
+    "linea": "En Cannes elogió secuencias y el duelo Bardem–Luengo, aunque vio el conjunto descompensado. Al hablar de Bunker volvió a destacar su arranque entre los mejores del año.",
+    "tono": "mixto",
+    "video": "bNMV1_3xFdA"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 12084,
+    "letterboxd": 3.84,
+    "critica": "Rotten Tomatoes 85 % de 47 reseñas. El duelo interpretativo y el retrato de un rodaje concentran los elogios.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film223018.html",
+     "https://filmdraft.co/movies/the-beloved/reviews",
+     "https://www.rottentomatoes.com/m/the_beloved_2026",
+     "https://www.youtube.com/watch?v=bNMV1_3xFdA",
+     "https://www.youtube.com/watch?v=YGKubT0hQN0"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu única nota a Sorogoyen es esta película, con 3★, frente a tu media general de 3,76★.",
+    "a_favor": [
+     "Dune: Part Two, con Bardem, tiene 5★ tuyas."
+    ],
+    "en_contra": [
+     "El ser querido tiene 3★ tuyas.",
+     "Tus dos películas con Victoria Luengo tienen 3★ cada una."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:gentle monster:2026": {
+   "titulo": "Gentle Monster",
+   "estado": "En observación",
+   "resumen": "El drama de Marie Kreutzer compitió en Cannes y tiene un 70 % en Rotten Tomatoes, con elogios al trabajo de Léa Seydoux como madre que descubre los secretos de su marido. El 5,8 de FilmAffinity con 68 votos aconseja esperar.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 68,
+    "letterboxd": 3.29,
+    "critica": "Rotten Tomatoes 70 %. La interpretación de Seydoux destaca en las reseñas sobre el derrumbe de la familia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film337091.html",
+     "https://www.filmdraft.co/movies/gentle-monster/reviews",
+     "https://www.rottentomatoes.com/m/gentle_monster"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bucking bastard:2026": {
+   "titulo": "Bucking Fastard",
+   "estado": "En observación",
+   "resumen": "Rooney y Kate Mara hablan al unísono como dos hermanas inseparables. Calvo encontró poesía en el giro abstracto de Herzog y Sight and Sound la sitúa entre sus mejores ficciones recientes. El 60 en Metacritic refleja una recepción más dividida.",
+   "sensacine": {
+    "linea": "En su comentario de Venecia, Calvo y su colaborador destacaron a las hermanas Mara y el paso de comedia triste a abstracción poética, con reservas sobre la irregularidad.",
+    "tono": "entusiasta",
+    "video": "GdZjcvLiRu8"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 93,
+    "letterboxd": 3.26,
+    "critica": "Metacritic 60 y Rotten Tomatoes 69 %. Sight and Sound celebra el experimento de las Mara, en competición oficial en Venecia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film916397.html",
+     "https://filmdraft.co/people/mark-o-halloran",
+     "https://www.imdb.com/title/tt35670577/criticreviews/",
+     "https://www.rottentomatoes.com/m/bucking_fastard",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/bucking-fastard-herzogs-tale-two-sisters-who-speak-unison-his-best-fiction-feature-years",
+     "https://www.labiennale.org/en/cinema/2026/venezia-83-competition/bucking-fastard",
+     "https://www.youtube.com/watch?v=GdZjcvLiRu8"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the history of sound:2024": {
+   "titulo": "The History of Sound",
+   "estado": "En observación",
+   "resumen": "El romance entre dos recolectores de canciones populares dejó devastado a Calvo en Cannes. Metacritic se queda en 64 y la crítica discrepa sobre si el ritmo pausado intensifica la melancolía o enfría la historia.",
+   "sensacine": {
+    "linea": "Vista en Cannes, le dejó devastado y la señaló como posible contendiente a los Óscar.",
+    "tono": "entusiasta",
+    "video": "iuAJD9ERWQE"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 893,
+    "letterboxd": 3.42,
+    "critica": "Metacritic 64 y Rotten Tomatoes 69 %. Se valoran Mescal, O’Connor y la fotografía, con reservas sobre el ritmo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film244936.html",
+     "https://london-cine.info/film/891584/the-history-of-sound/",
+     "https://www.metacritic.com/movie/the-history-of-sound/",
+     "https://www.rottentomatoes.com/m/the_history_of_sound",
+     "https://www.youtube.com/watch?v=iuAJD9ERWQE"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:if i had legs i d kick you:2025": {
+   "titulo": "If I Had Legs I'd Kick You",
+   "estado": "Probable",
+   "resumen": "Rose Byrne ganó el Oso de Plata por interpretar a una terapeuta al límite mientras intenta cuidar a su hija enferma. El 92 % en Rotten Tomatoes avala una comedia negra que convierte esa presión en tensión de thriller.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 3093,
+    "letterboxd": 3.6,
+    "critica": "Rotten Tomatoes 92 % de 229 reseñas y Metacritic 78. Byrne y la puesta en escena asfixiante concentran los elogios.",
+    "fuentes": [
+     "https://www.filmaffinity.com/co/film194845.html",
+     "https://bingebase.com/movies/if-i-had-legs-i-d-kick-you-2025",
+     "https://www.rottentomatoes.com/m/if_i_had_legs_id_kick_you",
+     "https://www.metacritic.com/movie/if-i-had-legs-id-kick-you/critic-reviews/",
+     "https://www.berlinale.de/en/2025/programme/202504383.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:les miserables:2026": {
+   "titulo": "Les Misérables",
+   "estado": "En observación",
+   "resumen": "Vincent Lindon y Tahar Rahim sostienen una adaptación de casi tres horas que convierte la persecución de Valjean en cine de acción. Compitió en San Sebastián y tiene 7,1 en FilmAffinity, todavía con 227 votos en la ficha consultada.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 227,
+    "letterboxd": 3.5,
+    "critica": "Cineuropa destaca la escala y la mezcla de melodrama y acción. Première elogia el reparto y las persecuciones, con reservas sobre el clasicismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film361235.html",
+     "https://evenitto.com/fr/fr/movies/les-miserables",
+     "https://cineuropa.org/en/newsdetail/495585/",
+     "https://www.premiere.fr/node/871981",
+     "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=184626"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:sorry baby:2025": {
+   "titulo": "Sorry, Baby",
+   "estado": "Probable",
+   "resumen": "Eva Victor cuenta las secuelas de una agresión con humor seco y saltos temporales. El 90 en Metacritic y el 4,1★ en Letterboxd le dan respaldo tanto de la crítica como del público.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 2093,
+    "letterboxd": 4.1,
+    "critica": "Metacritic 90 de 36 críticas y Rotten Tomatoes 97 %. Las reseñas celebran cómo el humor convive con el trauma.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film520114.html",
+     "https://bingebase.com/movies/sorry-baby-2025",
+     "https://www.metacritic.com/movie/sorry-baby/critic-reviews/",
+     "https://www.rottentomatoes.com/m/sorry_baby"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:caught by the tides:2024": {
+   "titulo": "Feng liu yi dai",
+   "estado": "Probable",
+   "resumen": "Jia Zhangke monta material rodado durante más de dos décadas para contar la transformación de China a través de Zhao Tao. Calvo la incluyó en su top de 2025 y el 99 % en Rotten Tomatoes respalda la apuesta por el collage.",
+   "sensacine": {
+    "linea": "En su top de 2025, Calvo la celebró como una de las cumbres de Jia por su collage de imágenes y música entre ficción y documental.",
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 826,
+    "letterboxd": 3.7,
+    "critica": "Metacritic 87 y Rotten Tomatoes 99 % de 74 críticas. El montaje de archivo y su retrato de China sostienen el consenso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film234735.html",
+     "https://goodwatch.app/movie/1136837-caught-by-the-tides",
+     "https://www.metacritic.com/movie/caught-by-the-tides/",
+     "https://www.rottentomatoes.com/m/caught_by_the_tides",
+     "https://www.festival-cannes.com/en/f/feng-liu-yi-dai/",
+     "https://www.youtube.com/watch?v=eKQLzFqZsVY"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:pillion:2025": {
+   "titulo": "Pillion",
+   "estado": "Probable",
+   "resumen": "Harry Melling y Alexander Skarsgård protagonizan un romance BDSM que combina humor y un desequilibrio de poder deliberado. El 85 en Metacritic y el 99 % en Rotten Tomatoes la sitúan entre las apuestas de autor del lote.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 3790,
+    "letterboxd": 3.47,
+    "critica": "Metacritic 85 de 39 críticas y Rotten Tomatoes 99 %. Se elogia cómo el debut de Lighton trata el deseo y la sumisión con humor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film363348.html",
+     "https://www.filmdraft.co/movies/pillion",
+     "https://www.metacritic.com/movie/pillion/critic-reviews/",
+     "https://www.rottentomatoes.com/m/pillion"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:la gradiva:2026": {
+   "titulo": "La Gradiva",
+   "estado": "En observación",
+   "resumen": "La ópera prima de Marine Atlan convierte una excursión escolar a Pompeya en un despertar adolescente. Ganó el Gran Premio de la Semana de la Crítica de Cannes y tiene 98 en Metacritic, con solo 294 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 294,
+    "letterboxd": 4.13,
+    "critica": "Metacritic 98 de 10 críticas. The Guardian elogia cómo el viaje a Pompeya concentra el deseo y la tensión del grupo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film269502.html",
+     "https://www.filmdraft.co/movies/la-gradiva/reviews",
+     "https://www.imdb.com/title/tt36107185/criticreviews/",
+     "https://www.rottentomatoes.com/m/la_gradiva",
+     "https://www.theguardian.com/film/2026/may/16/la-gradiva-review-stunning-coming-of-age-story-of-young-love-and-sexual-tension"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the mandalorian grogu:2026": {
+   "titulo": "The Mandalorian and Grogu",
+   "estado": "Pasa",
+   "resumen": "Calvo disfrutó su mezcla de western y cine de samuráis. El 60 % en Rotten Tomatoes y las reservas sobre la estructura episódica la dejan por detrás de las propuestas de autor del lote.",
+   "sensacine": {
+    "linea": "Tras verla durante su estancia en Cannes, Calvo la recomendó como aventura pequeña y entretenida por su mezcla de western y samuráis. La mención anterior era previa al visionado.",
+    "tono": "positivo",
+    "video": "MWObR_cvYnQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 8497,
+    "letterboxd": 3.07,
+    "critica": "Rotten Tomatoes 60 % de 336 críticas. Se valora la acción y la química del dúo, con reservas sobre el argumento episódico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film986518.html",
+     "https://www.filmdraft.co/movies/star-wars-the-mandalorian-and-grogu/reviews",
+     "https://www.rottentomatoes.com/m/star_wars_the_mandalorian_and_grogu",
+     "https://www.youtube.com/watch?v=MWObR_cvYnQ",
+     "https://www.youtube.com/watch?v=VjfhapV2ERc"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the man i love:2026": {
+   "titulo": "The Man I Love",
+   "estado": "En observación",
+   "resumen": "Ira Sachs sigue a un artista neoyorquino durante la crisis del sida de los ochenta. El 93 % en Rotten Tomatoes es una señal fuerte, aunque FilmAffinity marca 6,5 con 106 votos y The Guardian cuestiona la interpretación de Rami Malek.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 106,
+    "letterboxd": 3.31,
+    "critica": "Rotten Tomatoes 93 % de 43 críticas. Variety celebra a Malek y The Guardian considera su actuación demasiado afectada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/uk/film512979.html",
+     "https://www.filmdraft.co/movies/the-man-i-love/reviews",
+     "https://www.rottentomatoes.com/m/the_man_i_love",
+     "https://www.theguardian.com/film/2026/may/20/the-man-i-love-review-rami-malek-ira-sachs"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:moulin:2026": {
+   "titulo": "Moulin",
+   "estado": "En observación",
+   "resumen": "Nemes centra su drama de la Resistencia francesa en la captura y el interrogatorio de Jean Moulin. Screen Daily destaca a Gilles Lellouche y The Guardian encuentra el enfoque más convencional de lo esperado. Metacritic marca 67.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 39,
+    "letterboxd": 3.41,
+    "critica": "Metacritic 67 de 11 críticas. Se elogia la tensión del interrogatorio, con reservas sobre el tratamiento del drama histórico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/award-edition-category.php?cat-id=cannes_golden_palm&edition-id=cannes_2026",
+     "https://filmdraft.co/movies/moulin/reviews",
+     "https://www.metacritic.com/movie/moulin/critic-reviews/",
+     "https://www.theguardian.com/film/2026/may/17/moulin-review-laszlo-nemes-jean-moulin-rfrench-resistance-klaus-barbie",
+     "https://www.screendaily.com/reviews/moulin-review-gilles-lellouche-impresses-in-laszlo-nemes-powerful-french-resistance-drama/5216852.article"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:parallel tales:2026": {
+   "titulo": "Histoires parallèles",
+   "estado": "Pasa",
+   "resumen": "Isabelle Huppert interpreta a una escritora que espía a sus vecinos buscando material. La premisa de voyeurismo llegó a la competición de Cannes, pero se quedó en 41 en Metacritic y 19 % en Rotten Tomatoes.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 66,
+    "letterboxd": 2.94,
+    "critica": "Metacritic 41 y Rotten Tomatoes 19 % de 32 críticas. Sight and Sound destaca el juego entre ficción y realidad y objeta la opacidad de la trama.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film970843.html",
+     "https://www.filmdraft.co/movies/parallel-tales/reviews",
+     "https://www.metacritic.com/movie/parallel-tales/critic-reviews/",
+     "https://www.rottentomatoes.com/m/parallel_tales",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/parallel-tales-asghar-farhadi-plays-with-ideas-artistic-voyeurism-frustratingly-opaque-french-language-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 00:55",
+ "actualizado": "2026-12-06 01:07",
  "cuenta": {
   "Imprescindible": 19,
-  "Probable": 38,
-  "En observación": 38,
-  "Pasa": 26
+  "Probable": 42,
+  "En observación": 46,
+  "Pasa": 29
  }
 }
