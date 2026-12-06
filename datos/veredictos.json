@@ -8966,13 +8966,393 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "os:being heumann": {
+   "estado": "En observación",
+   "resumen": "Being Heumann reconstruye la protesta de 1977 por los derechos de las personas con discapacidad. Ruth Madeley y el reparto convencieron a la crítica de Toronto, aunque el 64 en Metacritic enfría el entusiasmo del 90 % en Rotten Tomatoes.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 161,
+    "letterboxd": 3.57,
+    "critica": "Rotten Tomatoes 90 % y Metacritic 64; Deadline elogia al reparto y The Hollywood Reporter encuentra familiar el tratamiento del biopic.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film123837.html",
+     "https://www.rottentomatoes.com/m/being_heumann",
+     "https://filmdraft.co/movies/being-heumann/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus tres películas con Mark Ruffalo promedian 3,50★, frente a tu media general de 3,76★.",
+    "a_favor": [],
+    "en_contra": [
+     "Shutter Island 4★, Spotlight 3,5★ y Spider-Man: Brand New Day 3★."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:behemoth": {
+   "estado": "En observación",
+   "resumen": "Behemoth! sigue al violonchelista de Pedro Pascal cuando regresa a Los Ángeles tras veinte años. La música es el atractivo principal del drama de Tony Gilroy y The A.V. Club la encuentra más viva que el relato.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.51,
+    "critica": "Rotten Tomatoes 79 % con 159 reseñas, con elogios a la música y reservas sobre el pulso del drama. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film845337.html",
+     "https://www.rottentomatoes.com/m/behemoth_2026",
+     "https://www.filmdraft.co/movies/behemoth"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:nuisance bear": {
+   "estado": "En observación",
+   "resumen": "Nuisance Bear sigue a un oso polar que atraviesa Churchill, Manitoba, entre turistas y agentes de fauna. El Gran Premio del Jurado en Sundance respalda un documental que usa esa convivencia para preguntar quién decide qué animal estorba.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.71,
+    "critica": "Rotten Tomatoes 98 % con 44 reseñas; Variety destaca las imágenes del oso y cuestiona la claridad de algunos temas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/film530223.html",
+     "https://www.rottentomatoes.com/m/nuisance_bear",
+     "https://www.filmdraft.co/movies/nuisance-bear/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:tangles": {
+   "estado": "En observación",
+   "resumen": "Tangles adapta la novela gráfica autobiográfica de Sarah Leavitt sobre el alzhéimer de su madre. Variety destaca cómo la animación traduce el deterioro de la memoria en imágenes y Letterboxd marca 4,19★.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.19,
+    "critica": "Rotten Tomatoes 94 % con 36 reseñas; Deadline destaca el reparto vocal y Variety la expresividad visual. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film904968.html",
+     "https://www.rottentomatoes.com/m/tangles",
+     "https://filmdraft.co/movies/tangles/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:the only living pickpocket in new york": {
+   "estado": "En observación",
+   "resumen": "The Only Living Pickpocket in New York pone a John Turturro a contrarreloj cuando un carterista veterano roba una memoria USB a la persona equivocada. Son 88 minutos de cine criminal con un 97 % en Rotten Tomatoes.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 45,
+    "letterboxd": 3.44,
+    "critica": "Rotten Tomatoes 97 % con 145 reseñas; la recepción crítica es claramente favorable y FilmAffinity suma 45 votos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film456402.html",
+     "https://www.rottentomatoes.com/m/the_only_living_pickpocket_in_new_york",
+     "https://www.filmdraft.co/movies/the-only-living-pickpocket-in-new-york/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "os:misty green": {
+   "estado": "Pasa",
+   "resumen": "Misty Green, de Chris Rock, sigue a una actriz que intenta recuperar su carrera en Hollywood. Rosalind Eleazar convence a The Hollywood Reporter, pero el 62 % en Rotten Tomatoes y el 2,78★ en Letterboxd dejan el respaldo centrado en su interpretación.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 21,
+    "letterboxd": 2.78,
+    "critica": "Rotten Tomatoes 62 %; Variety celebra la observación del ambiente de Hollywood y Rolling Stone señala los tópicos y las conveniencias del guion.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film786006.html",
+     "https://www.imdb.com/title/tt34385184/criticreviews/",
+     "https://filmdraft.co/movies/misty-green",
+     "https://a24films.com/films/misty-green"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dry leaf:2025": {
+   "estado": "En observación",
+   "resumen": "Khmeli potoli (Dry Leaf) es una búsqueda de 186 minutos por campos de fútbol rurales de Georgia, filmada con una cámara de móvil de baja resolución. Sight and Sound la situó novena de 2025 y destacó lo que esa imagen borrosa deja ver de la vida cotidiana.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 95,
+    "letterboxd": null,
+    "critica": "Novena de 2025 para Sight and Sound y en competición en Locarno; la crítica del BFI destaca su observación de lo cotidiano.",
+    "fuentes": [
+     "https://www.filmaffinity.com/py/film575501.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/dry-leaf-alexandre-koberidzes-low-res-road-movie-quietly-political-ode-ordinary",
+     "https://www.librarything.com/award/16822.0.0.2025/Sight-and-Sound-50-best-films-2025",
+     "https://letterboxd.com/film/dry-leaf/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:el conde de montecristo:2024": {
+   "estado": "Probable",
+   "resumen": "Le Comte de Monte-Cristo condensa la fuga, la suplantación y la venganza de Edmond Dantès en 178 minutos. Calvo destaca el pulso de la narración clásica y FilmAffinity le da un 7,2 con más de 14.000 votos.",
+   "sensacine": {
+    "linea": "Alejandro G. Calvo destaca el lujo de la producción, la narración clásica y el respeto por la novela en una mención.",
+    "tono": "positivo",
+    "video": "Xi8hkW_gL5k"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 14417,
+    "letterboxd": null,
+    "critica": "La recepción crítica reunida por Rotten Tomatoes es favorable a la adaptación de aventuras protagonizada por Pierre Niney.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film807937.html",
+     "https://www.rottentomatoes.com/m/the_count_of_monte_cristo_2024",
+     "https://www.youtube.com/watch?v=Xi8hkW_gL5k"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:with hasan in gaza:2025": {
+   "estado": "En observación",
+   "resumen": "With Hasan in Gaza recupera cintas MiniDV de 2001 en las que Kamal Aljafari recorre Gaza con un guía mientras busca a un antiguo compañero de prisión. La International Documentary Association destaca cómo ese viaje personal acaba preservando un retrato de la vida cotidiana.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.6,
+    "critica": "Presentada en Locarno; la International Documentary Association destaca el valor de las imágenes como memoria de la ciudad y sus habitantes. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film968717.html",
+     "https://letterboxd.com/filmfestlocarno/film/with-hasan-in-gaza/",
+     "https://embed.letterboxd.com/idaorg/film/with-hasan-in-gaza/",
+     "https://evenitto.com/es/es/movies/with-hasan-in-gaza"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:on becoming a guinea fowl:2024": {
+   "estado": "En observación",
+   "resumen": "On Becoming a Guinea Fowl usa un funeral familiar en Zambia para sacar a la luz abusos silenciados. Rungano Nyoni ganó ex aequo el premio de dirección de Un Certain Regard en Cannes y la crítica destaca lo que deja entrever en las conversaciones familiares.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 118,
+    "letterboxd": null,
+    "critica": "Metacritic 87 y premio de dirección en Un Certain Regard; las reseñas destacan el manejo del subtexto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film925157.html",
+     "https://www.imdb.com/title/tt32083311/criticreviews/",
+     "https://www.festival-cannes.com/en/f/on-becoming-a-guinea-fowl/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:riefenstahl:2025": {
+   "estado": "Probable",
+   "resumen": "Riefenstahl confronta la versión que la cineasta dio de su relación con el nazismo con documentos de su propio archivo. Metacritic le da 82 y Xan Brooks destaca el rigor con el que examina esa versión.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 809,
+    "letterboxd": null,
+    "critica": "Metacritic 82; The Guardian destaca el rigor de un documental denso que cuestiona el autorretrato de Riefenstahl.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/topgen.php?country=DE&fromyear=2024&genre=&nodoc=1&notvse=1&toyear=2024",
+     "https://www.metacritic.com/movie/riefenstahl/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:wallace gromit vengeance most fowl:2025": {
+   "estado": "Probable",
+   "resumen": "Wallace & Gromit: Vengeance Most Fowl recupera al pingüino Feathers McGraw y convierte un gnomo de jardín robotizado en el motor de la comedia. El 100 % en Rotten Tomatoes y el elogio de SensaCine al trabajo de animación justifican hacerle hueco.",
+   "sensacine": {
+    "linea": "Ario la describe como la culminación de las técnicas de animación que el equipo ha desarrollado durante años, en una mención.",
+    "tono": "positivo",
+    "video": "5DGvMeTMkGk"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 2177,
+    "letterboxd": 3.8,
+    "critica": "Metacritic 83 y Rotten Tomatoes 100 % con 138 reseñas; The Guardian destaca el regreso de Feathers McGraw.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film243249.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=243249",
+     "https://www.metacritic.com/movie/wallace-gromit-vengeance-most-fowl/critic-reviews/",
+     "https://mdblist.com/movie/2v8z7-wallace-gromit-vengeance-most-fowl",
+     "https://www.youtube.com/watch?v=5DGvMeTMkGk"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:grand theft hamlet:2025": {
+   "estado": "En observación",
+   "resumen": "Grand Theft Hamlet documenta el intento de dos actores de montar Hamlet dentro de GTA Online, con todo el metraje grabado en el juego. Ganó el premio del jurado al mejor documental en SXSW y Calvo la destacó entre las rarezas del año.",
+   "sensacine": {
+    "linea": "En su repaso de películas del año, Alejandro G. Calvo destaca el documental rodado en GTA como una de las propuestas más insólitas que vio.",
+    "tono": "positivo",
+    "video": "ixjxrDtDvk4"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 166,
+    "letterboxd": null,
+    "critica": "Metacritic 82 con 25 críticas y Gran Premio del Jurado de documental en SXSW por una puesta en escena enteramente dentro de GTA Online.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film448070.html",
+     "https://www.rottentomatoes.com/m/grand_theft_hamlet",
+     "https://letterboxd.com/film/grand-theft-hamlet/reviews/",
+     "https://www.youtube.com/watch?v=ixjxrDtDvk4"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:grand tour:2024": {
+   "estado": "Probable",
+   "resumen": "Grand Tour sigue a un funcionario británico que huye de su prometida por Asia en 1918 y cruza esa ficción con imágenes documentales actuales. Esa mezcla de épocas y registros le valió a Miguel Gomes el premio de dirección en Cannes.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 855,
+    "letterboxd": null,
+    "critica": "Metacritic 82 y mejor dirección en Cannes; las reseñas destacan cómo Gomes convierte la fuga en una fábula que atraviesa épocas.",
+    "fuentes": [
+     "https://m.filmaffinity.com/es/film906229.html",
+     "https://www.metacritic.com/movie/grand-tour/critic-reviews/",
+     "https://www.imdb.com/title/tt27180099/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:to the victory:2025": {
+   "estado": "En observación",
+   "resumen": "Za peremohu! (To the Victory!) imagina una Ucrania de posguerra en la que un cineasta intenta retomar su carrera mientras su familia permanece en Viena. Ganó el premio Platform de Toronto y Screen Daily destaca cómo Valentyn Vasyanovych mezcla ficción y experiencia personal.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.4,
+    "critica": "Premio Platform en Toronto 2025; Screen Daily destaca el cruce entre realidad y ficción en una Ucrania de futuro cercano. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film833557.html",
+     "https://www.screendaily.com/reviews/to-the-victory-review-torontos-platform-winner-blends-fact-and-fiction-in-a-near-future-ukraine/5209426.article",
+     "https://letterboxd.com/film/to-the-victory/",
+     "https://evenitto.com/pl/en/movies/to-the-victory"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 02:24",
+ "actualizado": "2026-12-06 02:29",
  "cuenta": {
   "Imprescindible": 24,
-  "Probable": 83,
-  "En observación": 180,
-  "Pasa": 44
+  "Probable": 87,
+  "En observación": 190,
+  "Pasa": 45
  }
 }
