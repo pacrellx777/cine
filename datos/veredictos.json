@@ -3086,36 +3086,6 @@
    "historial": [],
    "estado_antes": null
   },
-  "sc:tardes de soledad:2024": {
-   "titulo": "Tardes de soledad",
-   "estado": "Imprescindible",
-   "resumen": "Ya le diste 4★. Serra convierte las corridas de Andrés Roca Rey en una observación física de la violencia y el ritual, con el aliento, la sangre y los silencios en primer plano.\nCalvo la llamó una de las mejores películas que había visto en bastante tiempo.",
-   "sensacine": {
-    "linea": "Calvo la sitúa entre lo mejor que ha visto en bastante tiempo y, en su análisis del documental, la describe como una instalación sobre la barbarie.",
-    "tono": "entusiasta",
-    "video": "4B08a8NfWvc"
-   },
-   "consenso": {
-    "filmaffinity": 6.2,
-    "fa_votos": 3784,
-    "letterboxd": null,
-    "critica": "89 % en Rotten Tomatoes (45 reseñas), con elogios a la inmersión visual y sonora de Serra en el ritual taurino.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/film112826.html",
-     "https://www.rottentomatoes.com/m/afternoons_of_solitude"
-    ]
-   },
-   "encaje": {
-    "texto": "Viste una de Albert Serra, la propia Tardes de soledad (4★).",
-    "a_favor": [
-     "Tardes de soledad · 4★"
-    ],
-    "en_contra": []
-   },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
-  },
   "fu:yellow letters:2026": {
    "titulo": "Gelbe Briefe",
    "estado": "En observación",
@@ -3486,7 +3456,7 @@
   },
   "sc:nickel boys:2024": {
    "titulo": "Nickel Boys",
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "RaMell Ross cuenta la historia de dos chicos en un reformatorio segregado de Florida filmando desde sus puntos de vista.\nEsa elección formal llevó a Calvo a señalarla como la propuesta más arriesgada de sus Óscar y la crítica la respaldó con un 91 en Metacritic.",
    "sensacine": {
     "linea": "En su repaso de los Óscar, Calvo celebra la cámara subjetiva y la considera la propuesta más arriesgada de la edición.",

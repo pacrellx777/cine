@@ -148,11 +148,13 @@ def main():
     # («Amarga Navidad» = «Bitter Christmas»; 6-dic-2026)
     vistas_d = {(norm(d), fich[v["slug"]].get("anio")) for v in lb.get("vistas", []) if v["slug"] in fich
                 for d in fich[v["slug"]].get("directores") or [] if fich[v["slug"]].get("anio")}
+    titulos_en = leer("titulos.json", {})  # {imdb: {"en": título en inglés}}, el que usa Letterboxd
     por_titulo = opiniones_sc(sc)
     cands = []
     for k, p in seg.get("peliculas", {}).items():
         if k.startswith("lb:") and k[3:] in vistas: continue
-        if any(vista(norm(t), p.get("anio")) for t in (p.get("titulo"), p.get("jw_titulo"))): continue
+        if any(vista(norm(t), p.get("anio")) for t in (p.get("titulo"), p.get("jw_titulo"),
+                                                       titulos_en.get(p.get("imdb"), {}).get("en"))): continue
         if p.get("anio") and any((norm(d), p["anio"]) in vistas_d for d in p.get("directores") or []): continue
         f = fich.get(k[3:], {}) if k.startswith("lb:") else {}
         dirs = [x.strip() for d in (p.get("directores") or f.get("directores") or []) for x in re.split(r",| y | & ", d) if x.strip()]
