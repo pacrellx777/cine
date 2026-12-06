@@ -6366,23 +6366,25 @@
   },
   "fu:mouse:2026": {
    "estado": "En observación",
-   "resumen": "Mouse tiene 88 en Metacritic y se presentó en la Berlinale. El centro del drama es el vínculo que una adolescente establece con la madre de su mejor amiga tras una pérdida.",
+   "resumen": "Uno de los dramas independientes estadounidenses mejor recibidos de 2026, con 88 en Metacritic y 4,04 en Letterboxd. Su tratamiento del duelo y la amistad justifica seguirla de cerca, aunque FilmAffinity todavía reúne solo 30 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.1,
+    "fa_votos": 30,
+    "fa_titulo": "Mouse",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film675594.html",
     "letterboxd": 4.04,
-    "critica": "Rotten Tomatoes 100% en 84 reseñas. RogerEbert.com destaca cómo el duelo se expresa a través de personajes complejos. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Metacritic 88; Variety destaca la relación entre sus protagonistas e IndieWire el humanismo de Kelly O'Sullivan y Alex Thompson.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film675594.html",
-     "https://www.rottentomatoes.com/m/mouse_2026",
-     "https://www.filmdraft.co/movies/mouse/reviews",
-     "https://www.rogerebert.com/reviews/mouse-sophie-okonedo-film-review-2026",
-     "https://en.wikipedia.org/wiki/Mouse_%282026_film%29"
-    ]
+     "https://www.filmdraft.co/movies/mouse?m=mouse",
+     "https://www.rottentomatoes.com/m/mouse_2026"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos facilitados.",
+    "texto": "Su tratamiento íntimo del duelo y los vínculos humanos guarda afinidad temática con How to Make Millions Before Grandma Dies (5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -6493,34 +6495,38 @@
    "estado_antes": null
   },
   "fu:the little sister:2025": {
-   "estado": "En observación",
-   "resumen": "La petite dernière sigue a una adolescente musulmana que empieza a explorar su sexualidad al entrar en la universidad. Nadia Melliti ganó el premio a mejor actriz en Cannes y Fotogramas destaca su interpretación, aunque encuentra impersonal la puesta en escena.",
+   "estado": "Probable",
+   "resumen": "Drama de iniciación sobre una adolescente musulmana que explora su identidad sexual. Ganó el premio a mejor actriz y la Queer Palm en Cannes 2025, con un respaldo suficiente de FilmAffinity: 6,5 y más de mil votos.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.5,
     "fa_votos": 1063,
-    "letterboxd": null,
-    "critica": "Metacritic 71 y mejor actriz en Cannes 2025.",
-    "fuentes": [
-     "https://cine.entradas.com/pelicula/la-hija-pequena",
-     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=781408",
-     "https://sinekatalog.com/es/films/the-little-sister.html",
-     "https://www.fotogramas.es/peliculas-criticas/a70706536/la-hija-pequena-critica-pelicula-opinion/",
-     "https://letterboxd.com/film/the-little-sister-2025/"
-    ],
-    "fa_url": "https://www.filmaffinity.com/es/film781408.html",
     "fa_titulo": "La hija pequeña",
     "fa_anio": 2025,
-    "fa_revision": true
+    "fa_url": "https://www.filmaffinity.com/es/film781408.html",
+    "letterboxd": 3.5,
+    "critica": "Metacritic 71; Time Out destaca la delicadeza con que Hafsia Herzi construye la intimidad de su protagonista. Doble reconocimiento en Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film781408.html",
+     "https://www.timeout.com/movies/the-little-sister-review-2025",
+     "https://www.rottentomatoes.com/m/the_little_sister_2025",
+     "https://iff.day/film/the-little-sister-2025"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Comparte con 20,000 Species of Bees (4,5★) la exploración naturalista de la identidad individual dentro de un entorno familiar y social.",
     "a_favor": [],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:two prosecutors:2025": {
    "estado": "Probable",
@@ -6550,23 +6556,26 @@
   },
   "fu:the sun rises on us all:2025": {
    "estado": "En observación",
-   "resumen": "Ri gua zhong tian reúne a dos antiguos amantes años después de que él asumiera la culpa por un delito de ella. Xin Zhilei ganó la Copa Volpi en Venecia, mientras el 69 de Metacritic refleja una acogida más templada para el conjunto.",
+   "resumen": "Melodrama moral chino sobre la culpa y la reconciliación entre dos antiguos amantes. El premio a Xin Zhilei en Venecia 2025 es su principal atractivo, aunque sus 22 votos en FilmAffinity todavía ofrecen poca información.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic 69 en cinco críticas. Variety destaca a Xin Zhilei e IndieWire encuentra más irregular el melodrama. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.6,
+    "fa_votos": 22,
+    "fa_titulo": "The Sun Rises on Us All",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film205713.html",
+    "letterboxd": 3.2,
+    "critica": "Metacritic 69; Copa Volpi a mejor actriz en Venecia 2025. Recepción moderadamente favorable de su melodrama sobre la responsabilidad moral.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/evideos.php?movie_id=205713",
+     "https://www.filmaffinity.com/es/film205713.html",
      "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/ri-gua-zhong-tian-sun-rises-us-all",
-     "https://www.imdb.com/title/tt32907482/criticreviews/",
-     "https://en.wikipedia.org/wiki/The_Sun_Rises_on_Us_All",
-     "https://letterboxd.com/film/the-sun-rises-on-us-all/"
-    ]
+     "https://www.rottentomatoes.com/m/the_sun_rises_on_us_all",
+     "https://iff.day/fr/busan/30/film/the-sun-rises-on-us-all-2025"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos facilitados.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -6912,25 +6921,27 @@
    "estado_antes": null
   },
   "fu:company:2026": {
-   "titulo": "Company",
    "estado": "En observación",
-   "resumen": "A Calvo le interesó Company como western nevado en Venecia. La estructura de relatos encajados dividió a la prensa y el balance quedó en 47% de críticas positivas y 2,79 en Letterboxd.",
+   "resumen": "Western contemporáneo de Casey Affleck con elementos de gótico americano y una estructura narrativa fragmentada. Calvo la recibió positivamente en Venecia, pero las reservas de Variety e IndieWire y su 6,1 en FilmAffinity aconsejan cautela.",
    "sensacine": {
-    "linea": "Alejandro G. Calvo la encontró bastante interesante como western nevado en su mención desde Venecia 2026.",
+    "linea": "Calvo considera bastante interesante su propuesta de western nevado, tras verla en Venecia 2026.",
     "tono": "positivo",
     "video": "YGKubT0hQN0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 155,
+    "fa_titulo": "Company",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film902416.html",
     "letterboxd": 2.79,
-    "critica": "47% de 15 críticas en Rotten Tomatoes. Screen reconoce la atmósfera de gótico americano y cuestiona la estructura enrevesada.",
+    "critica": "Variety cuestiona el interés de la historia e IndieWire considera que su atractiva construcción visual carece de dirección narrativa.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film902416.html",
-     "https://www.rottentomatoes.com/m/company_2026",
-     "https://www.screendaily.com/reviews/company-casey-affleck-directs-co-writes-and-stars-in-atmospheric-but-convoluted-slice-of-american-gothic/5220181.article",
-     "https://filmdraft.co/movies/company"
-    ]
+     "https://www.filmdraft.co/movies/company/reviews",
+     "https://www.rottentomatoes.com/m/company_2026"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -7303,22 +7314,28 @@
   },
   "fu:the birthday party:2026": {
    "estado": "En observación",
-   "resumen": "Histoires de la nuit, de Léa Mysius, convierte una fiesta sorpresa en un thriller de invasión doméstica y compitió en Cannes. La prensa francesa se divide sobre cómo desarrolla la tensión.",
+   "resumen": "Thriller de invasión doméstica de Léa Mysius, presentado en Cannes y premiado por la interpretación de Benoît Magimel en Sitges. Su atmósfera inquietante tiene potencial, pero las críticas al desenlace y el 5,6 de FilmAffinity moderan las expectativas.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.6,
+    "fa_votos": 53,
+    "fa_titulo": "Historias de la noche (The Birthday Party)",
+    "fa_titulo_original": "Histoires de la nuit",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/mx/film228271.html",
     "letterboxd": null,
-    "critica": "Competición de Cannes 2026. Las reseñas de AlloCiné valoran la tensión del encierro y discrepan sobre la eficacia del thriller.",
+    "critica": "Variety encuentra convencional el thriller; IndieWire valora la dirección y Time Out cuestiona el ritmo y el giro final.",
     "fuentes": [
+     "https://www.filmaffinity.com/mx/film228271.html",
+     "https://www.filmaffinity.com/es/award-edition-category.php?cat-id=cannes_golden_palm&edition-id=cannes_2026",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=228271",
      "https://www.festival-cannes.com/en/f/histoires-de-la-nuit/",
-     "https://www.allocine.fr/film/fichefilm-324014/critiques/presse/",
-     "https://letterboxd.com/film/the-birthday-party-2026/"
-    ],
-    "fa_revision": true
+     "https://www.timeout.com/movies/the-birthday-party-review-2026",
+     "https://www.metacritic.com/movie/the-birthday-party-2026/critic-reviews/"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas comparables. Willem Dafoe pertenece a la película homónima de Miguel Ángel Jiménez, no a la dirigida por Léa Mysius.",
     "a_favor": [],
     "en_contra": []
    },
@@ -7731,20 +7748,23 @@
    "estado_antes": null
   },
   "fu:girl:2025": {
-   "estado": "En observación",
-   "resumen": "Nühai (Girl) es el debut de Shu Qi, sobre una niña que encuentra refugio en una amistad en medio de la violencia familiar. Compitió en Venecia y suma un 67 % de críticas positivas sobre 12 reseñas.",
+   "estado": "Pasa",
+   "resumen": "Debut de Shu Qi como directora, centrado en la infancia y la violencia familiar en Taiwán. Ganó el premio a mejor dirección en Busan, pero su 5,6 en FilmAffinity y las reservas de la crítica sobre sus personajes reducen su prioridad.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 67 % (12 críticas). Las reseñas favorables destacan el uso de imágenes abstractas para contar la infancia.",
+    "filmaffinity": 5.6,
+    "fa_votos": 40,
+    "fa_titulo": "Girl",
+    "fa_titulo_original": "Girl",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film365590.html",
+    "letterboxd": 3.2,
+    "critica": "El Mundo le concede 2/5; Variety considera débil el debut, mientras IndieWire reconoce el potencial de Shu Qi como directora.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film365590.html",
      "https://www.rottentomatoes.com/m/girl_2025",
-     "https://venezianews.it/en/what/girl-shu-qi/",
-     "https://letterboxd.com/film/girl-2025-1/"
-    ],
-    "fa_revision": true
+     "https://iff.day/film/girl-2025"
+    ]
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -7752,24 +7772,33 @@
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:orphan:2025": {
    "estado": "En observación",
-   "resumen": "Árva (Orphan) lleva a un niño del Budapest de posguerra a preguntarse quién es su padre cuando un desconocido reclama la paternidad. László Nemes compitió en Venecia con este melodrama, que se quedó en 60 en Metacritic.",
+   "resumen": "László Nemes reconstruye la Hungría de 1957 desde la perspectiva de un niño que busca comprender su pasado familiar. Su ambición visual y su presencia en Venecia justifican mantenerla vigilada, aunque FilmAffinity marca un discreto 5,8.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.8,
+    "fa_votos": 113,
+    "fa_titulo": "Orphan",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film682518.html",
     "letterboxd": 3.2,
-    "critica": "Metacritic 60 (9 críticas). Algunas reseñas valoran el giro hacia un melodrama más directo y otras encuentran irregular su desarrollo.",
+    "critica": "Metacritic 60 con nueve críticas; recepción dividida entre la elaboración formal de Nemes y la eficacia emocional del relato.",
     "fuentes": [
-     "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/orphan",
+     "https://www.filmaffinity.com/es/film682518.html",
      "https://www.metacritic.com/movie/orphan-2025/",
-     "https://www.metacritic.com/movie/orphan-2025/critic-reviews/",
-     "https://www.flicks.com.au/movie/orphan-2025/"
-    ]
+     "https://www.theguardian.com/film/2025/aug/28/orphan-review-laszlo-nemes-fable-of-resentment-and-rage-in-post-uprising-hungary",
+     "https://letterboxd.com/film/orphan-2025/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -7781,20 +7810,23 @@
    "estado_antes": null
   },
   "fu:ari:2025": {
-   "estado": "En observación",
-   "resumen": "Ari sigue a un profesor en prácticas de 27 años que vuelve a ver a viejos amigos tras desmayarse durante una inspección escolar. El retrato generacional gustó a Screen Daily y dejó frío a The Guardian en Berlín.",
+   "estado": "Pasa",
+   "resumen": "Retrato de un joven profesor francés en plena crisis personal, construido mediante encuentros cotidianos y conversaciones. Su 5,6 en FilmAffinity y la recepción desigual en Berlín 2025 no respaldan suficientemente este pequeño drama existencial.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.6,
+    "fa_votos": 40,
+    "fa_titulo": "Ari",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film949165.html",
     "letterboxd": null,
-    "critica": "Screen Daily aprecia su aire rohmeriano y The Guardian encuentra escaso desarrollo en el retrato del profesor.",
+    "critica": "Screen Daily aprecia su sensibilidad cercana a Éric Rohmer; The Guardian considera insuficientemente desarrollado el retrato del protagonista.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film949165.html",
      "https://www.screendaily.com/reviews/ari-review-leonor-serraille-delivers-an-engaging-rohmer-style-drama/5201977.article",
-     "https://www.theguardian.com/film/2025/feb/15/ari-review-a-french-primary-teacher-flunks-out-in-daydreaming-misfire",
-     "https://letterboxd.com/film/ari-2025/"
-    ]
+     "https://www.theguardian.com/film/2025/feb/15/ari-review-a-french-primary-teacher-flunks-out-in-daydreaming-misfire"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -7802,8 +7834,13 @@
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:girls on wire:2025": {
    "estado": "Pasa",
@@ -7832,22 +7869,26 @@
   },
   "fu:hot milk:2025": {
    "estado": "Pasa",
-   "resumen": "Hot Milk adapta a Deborah Levy y cruza la dependencia entre una madre y su hija con el romance que vive la joven en Almería. La recepción fue mixta en Metacritic.",
+   "resumen": "Drama psicológico y romántico ambientado en Almería, con Emma Mackey, Fiona Shaw y Vicky Krieps. Pese a competir en Berlín 2025, su 5,07 en FilmAffinity y la decepción de parte de la crítica no justifican priorizarla.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.07,
+    "fa_votos": 227,
+    "fa_titulo": "Agua salada",
+    "fa_titulo_original": "Hot Milk",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film939594.html",
     "letterboxd": null,
-    "critica": "Metacritic recoge 12 críticas divididas sobre el debut de Rebecca Lenkiewicz, que compitió en Berlín.",
+    "critica": "Cinemanía considera decepcionante el debut de Lenkiewicz; The Guardian encuentra más interés en su ambigüedad psicológica y en Fiona Shaw.",
     "fuentes": [
-     "https://www.metacritic.com/movie/hot-milk/",
-     "https://www.metacritic.com/movie/hot-milk/critic-reviews/",
-     "https://letterboxd.com/film/hot-milk-2025/"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/us/film939594.html",
+     "https://www.filmaffinity.com/es/movietopic.php?chv=list&nodoc=&orderby=ratcount&topic=810643&year=2025",
+     "https://www.20minutos.es/cinemania/noticias/emma-mackey-vicky-krieps-agua-salada-decepcionante-romance-berlinale-5683017/",
+     "https://www.theguardian.com/film/2025/feb/14/hot-milk-review-fiona-shaw-deborah-levy-berlin-film-festival"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas comparables. El componente romántico reduce su afinidad con tu perfil general.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8082,23 +8123,26 @@
   },
   "fu:sai disaster:2025": {
    "estado": "En observación",
-   "resumen": "Sai: Gekijōban enlaza cuatro vidas a través de un desconocido que cambia de identidad y aparece antes de cada muerte. El montaje que compitió en San Sebastián tiene un 3,3 en Letterboxd y tres reseñas de signo dispar en Rotten Tomatoes.",
+   "resumen": "Thriller criminal japonés que explora la naturaleza del mal mediante una estructura enigmática. Su propuesta formal puede interesarte, pero el montaje cinematográfico de la miniserie obtiene únicamente un 5,4 en FilmAffinity.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.4,
+    "fa_votos": 74,
+    "fa_titulo": "Sai: Disaster",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film955210.html",
     "letterboxd": 3.3,
-    "critica": "The Japan Times le da 3/5 y cuestiona el desenlace. FilmAffinity recoge el montaje de cine en la ficha de la miniserie, todavía sin nota a la vista para la película.",
+    "critica": "The Japan Times le concede 3/5: reconoce su estilo visual, pero encuentra frustrante la resolución del misterio. Competición en San Sebastián 2025.",
     "fuentes": [
-     "https://www.filmaffinity.com/cl/film954138.html",
-     "https://www.sansebastianfestival.com/2025/secciones_y_peliculas/seccion_oficial/7/734551/es",
+     "https://www.filmaffinity.com/es/film955210.html",
+     "https://www.japantimes.co.jp/culture/2026/02/12/film/sai-disaster/",
      "https://www.rottentomatoes.com/m/sai_disaster",
-     "https://iff.day/film/sai-disaster-2025",
-     "https://letterboxd.com/film/sai-disaster/"
-    ]
+     "https://iff.day/es/film/sai-disaster-2025"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Su aproximación inquietante al crimen y a la incertidumbre moral presenta cierta afinidad con Memories of Murder (5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -8107,29 +8151,38 @@
    "estado_antes": null
   },
   "fu:two pianos:2025": {
-   "estado": "En observación",
-   "resumen": "Deux pianos lleva a un concertista de vuelta a Lyon para reencontrarse con su mentora y con un amor del pasado. La interpretación de François Civil convenció a Cineuropa.",
+   "estado": "Pasa",
+   "resumen": "Melodrama de Arnaud Desplechin sobre un pianista enfrentado a su pasado sentimental. Pese al respaldo de varios críticos especializados y su competición en San Sebastián, el 5,2 de FilmAffinity y su orientación romántica reducen considerablemente su prioridad.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.2,
+    "fa_votos": 126,
+    "fa_titulo": "Two Pianos",
+    "fa_titulo_original": "Deux pianos",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/en/film152370.html",
     "letterboxd": 2.7,
-    "critica": "Cineuropa elogia el melodrama y a François Civil. Slant cuestiona cómo se desarrolla la trama.",
+    "critica": "RogerEbert.com le concede 3,5/4; Cineuropa elogia a François Civil, mientras Screen Daily encuentra limitado el material dramático.",
     "fuentes": [
+     "https://www.filmaffinity.com/en/film152370.html",
      "https://cineuropa.org/en/newsdetail/483394",
-     "https://www.slantmagazine.com/film/two-pianos-review-charlotte-rampling-arnaud-desplechin/",
-     "https://bobine.art/film/deux-pianos-23741"
-    ],
-    "fa_revision": true
+     "https://www.rottentomatoes.com/m/two_pianos",
+     "https://www.sansebastianfestival.com/2025/secciones_y_peliculas/seccion_oficial/7/730309/es"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas comparables. Su orientación hacia el melodrama romántico juega en contra de tu perfil general.",
     "a_favor": [],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "fu:ungrateful beings eu:2025": {
    "estado": "En observación",
@@ -8209,22 +8262,25 @@
   },
   "fu:another day:2026": {
    "estado": "En observación",
-   "resumen": "Garance sigue a una actriz parisina, interpretada por Adèle Exarchopoulos, a lo largo de ocho años marcados por el alcohol. Compitió en Cannes y la interpretación recibió elogios en una recepción dividida al 50% en Rotten Tomatoes.",
+   "resumen": "Jeanne Herry retrata el alcoholismo cotidiano con Adèle Exarchopoulos como protagonista. Su paso por Cannes y la interpretación central son sus principales avales, aunque la crítica discrepa sobre la profundidad del relato.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.5,
+    "fa_votos": 35,
+    "fa_titulo": "Another Day",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film782283.html",
     "letterboxd": 3.54,
-    "critica": "Metacritic 56 y Rotten Tomatoes 50% con 18 críticas. Las reseñas discrepan sobre el retrato de la adicción y elogian a Exarchopoulos. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Metacritic 56 y Rotten Tomatoes 50%; Variety elogia a Exarchopoulos e IndieWire considera convencional el tratamiento de la adicción.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film782283.html",
-     "https://www.filmdraft.co/movies/another-day/reviews",
-     "https://www.rottentomatoes.com/m/another_day_2026",
-     "https://www.festival-cannes.com/en/2026/the-making-of-garance-another-day-jeanne-herry-tuned-into-reality/"
-    ]
+     "https://filmdraft.co/movies/another-day",
+     "https://www.rottentomatoes.com/m/another_day_2026"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Comparte con Sound of Metal (4,5★) el interés por la adicción y la reconstrucción personal desde una interpretación protagonista.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8234,20 +8290,23 @@
   },
   "fu:nagi notes:2026": {
    "estado": "En observación",
-   "resumen": "Nagi Notes reúne a dos excuñadas en un pueblo japonés, donde una posa para la otra mientras ambas lidian con relaciones terminadas. Compitió en Cannes y obtuvo un 77 en Metacritic por un drama de duelo y vida rural contado a ritmo pausado.",
+   "resumen": "Drama japonés contemplativo sobre los vínculos afectivos y la libertad individual en una pequeña comunidad rural. Su 77 en Metacritic y el respaldo de la crítica en Cannes justifican seguirla, aunque FilmAffinity solo reúne 25 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.21,
-    "critica": "Metacritic 77 y Rotten Tomatoes 92%. The Japan Times destaca la intimidad con que Fukada retrata los ritmos rurales. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.1,
+    "fa_votos": 25,
+    "fa_titulo": "Nagi Notes",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film412925.html",
+    "letterboxd": 3.22,
+    "critica": "Metacritic 77 y Rotten Tomatoes 92%; The Guardian destaca la claridad emocional de Fukada e IndieWire elogia su delicadeza.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film412925.html",
-     "https://www.filmdraft.co/movies/nagi-notes/reviews",
-     "https://www.rottentomatoes.com/m/nagi_notes",
-     "https://www.japantimes.co.jp/culture/2026/09/18/film/nagi-notes/",
-     "https://www.festival-cannes.com/en/f/nagi-notes/"
-    ]
+     "https://www.filmdraft.co/movies/nagi-notes",
+     "https://www.theguardian.com/film/2026/may/13/nagi-notes-review-koji-fukada",
+     "https://www.rottentomatoes.com/m/nagi_notes"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -8260,22 +8319,25 @@
   },
   "fu:the unknown:2026": {
    "estado": "En observación",
-   "resumen": "L’Inconnue parte de una premisa inquietante: un fotógrafo despierta en el cuerpo de la mujer que acaba de conocer. The Guardian destaca la atmósfera de terror y cuestiona el desenlace.",
+   "resumen": "Arthur Harari convierte un intercambio de cuerpos en un misterio psicológico sobre la identidad, con Léa Seydoux como protagonista. Su combinación de cine de autor y elementos sobrenaturales encaja con tu interés por las premisas extrañas, aunque el 6,1 de FilmAffinity invita a esperar.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 71 % de 38 críticas. The Guardian destaca la atmósfera de terror y cuestiona el desenlace.",
+    "filmaffinity": 6.1,
+    "fa_votos": 70,
+    "fa_titulo": "The Unknown",
+    "fa_titulo_original": "L'inconnue",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/en/film287165.html",
+    "letterboxd": 3.24,
+    "critica": "Rotten Tomatoes 71%; IndieWire elogia su construcción hipnótica, The Guardian le concede 3/5 y Variety cuestiona su excesiva solemnidad.",
     "fuentes": [
-     "https://letterboxd.com/film/the-unknown-2026/",
-     "https://www.rottentomatoes.com/m/the_unknown_2026",
-     "https://www.theguardian.com/film/2026/may/18/the-unknown-review-lea-seydoux-arthur-harari"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/en/film287165.html",
+     "https://www.filmdraft.co/movies/the-unknown",
+     "https://www.rottentomatoes.com/m/the_unknown_2026"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "La desestabilización de la identidad recuerda a Black Swan (5★), aunque su abstracción narrativa también supone un riesgo cercano a Holy Motors (2,5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -8409,21 +8471,25 @@
   },
   "fu:look back:2026": {
    "estado": "En observación",
-   "resumen": "Look Back es la adaptación en imagen real de Kore-eda sobre dos chicas que pasan de competir dibujando manga a compartir esa vocación. Tiene un 88 % de 33 críticas en Rotten Tomatoes.",
+   "resumen": "Hirokazu Kore-eda adapta en imagen real el manga de Tatsuki Fujimoto sobre la amistad, la creación artística y la pérdida. Su 4,00 en Letterboxd y la recepción favorable en Venecia la convierten en una incorporación prometedora.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 88 % de 33 críticas para la versión de Hirokazu Kore-eda de 2026.",
+    "fa_titulo": "Look Back",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film483992.html",
+    "letterboxd": 4.0,
+    "critica": "Rotten Tomatoes 89%; IndieWire elogia las posibilidades expresivas de la adaptación y The Film Stage la sitúa entre las mejores obras de Kore-eda. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://letterboxd.com/film/look-back-2026/",
-     "https://www.rottentomatoes.com/m/look_back_2026"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/us/film483992.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=483992",
+     "https://www.filmdraft.co/movies/look-back",
+     "https://www.theguardian.com/film/2026/oct/16/look-back-review-hirokazu-kore-eda"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "La relación entre la creación artística, los recuerdos y la pérdida tiene afinidad temática con Cinema Paradiso (4,5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -8534,19 +8600,23 @@
   },
   "fu:dao:2026": {
    "estado": "En observación",
-   "resumen": "Dao entrelaza una boda en Francia con una ceremonia por los muertos en Guinea-Bisáu y mezcla ficción y documental durante 185 minutos. Tiene un 83 % en Rotten Tomatoes sobre 12 críticas.",
+   "resumen": "Alain Gomis construye un drama familiar de más de tres horas alrededor de una boda y un funeral, entre Francia y Senegal. Su ambición formal y la recepción especializada en Berlín justifican mantenerla vigilada pese al 6,0 de FilmAffinity.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 83 % de 12 críticas. RogerEbert.com elogia el retrato familiar y The Hollywood Reporter cuestiona la duración y la dispersión. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.0,
+    "fa_votos": 53,
+    "fa_titulo": "Dao",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film165732.html",
+    "letterboxd": 3.65,
+    "critica": "Rotten Tomatoes 83%; Variety elogia su construcción como epopeya familiar y RogerEbert.com destaca su tratamiento del tiempo, la cultura y la memoria.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film165732.html",
-     "https://letterboxd.com/film/dao-2026/",
+     "https://www.filmaffinity.com/es/film165732.html",
+     "https://filmdraft.co/movies/dao/reviews",
      "https://www.rottentomatoes.com/m/dao_2026",
-     "https://festival.idfa.nl/en/film/339149c0-d28e-4e3e-a0dc-1bccb754319d/dao/"
-    ]
+     "https://letterboxd.com/film/dao-2026/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -8633,21 +8703,26 @@
   },
   "fu:the loneliest man in town:2026": {
    "estado": "En observación",
-   "resumen": "En Wiener Blues: The Loneliest Man in Town, el músico Al Cook se interpreta a sí mismo ante la pérdida de su piso. El 93 % de Rotten Tomatoes respalda esa mezcla de ficción y retrato.",
+   "resumen": "Retrato de un veterano músico de blues vienés que interpreta una versión ficticia de sí mismo mientras afronta la pérdida de su hogar. Su 7,0 en FilmAffinity y la defensa de Variety hacen especialmente interesante este híbrido entre ficción y realidad.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 74,
+    "fa_titulo": "The Loneliest Man in Town",
+    "fa_titulo_original": "The Loneliest Man in Town",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/en/film187238.html",
     "letterboxd": null,
-    "critica": "Rotten Tomatoes marca un 93 % y las reseñas destacan cómo la ficción retrata al músico real.",
+    "critica": "Variety elogia su melancolía musical; Cineuropa destaca el equilibrio entre humor y tristeza, mientras Screen Daily advierte de su ritmo pausado.",
     "fuentes": [
+     "https://www.filmaffinity.com/en/film187238.html",
+     "https://www.filmaffinity.com/es/reviews/1/187238.html",
      "https://www.rottentomatoes.com/m/the_loneliest_man_in_town",
-     "https://letterboxd.com/film/the-loneliest-man-in-town-2026/"
-    ],
-    "fa_revision": true
+     "https://www.filmdraft.co/movies/the-loneliest-man-in-town"
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Comparte con Sound of Metal (4,5★) la exploración de una identidad construida alrededor de la música y amenazada por la pérdida.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8657,22 +8732,26 @@
   },
   "fu:my wife cries:2026": {
    "estado": "En observación",
-   "resumen": "En Meine Frau weint, un obrero se desploma tras escuchar lo que le ha ocurrido a su mujer. Schanelec cuenta la crisis matrimonial con escenas elípticas y hasta un baile con Leonard Cohen.",
+   "resumen": "Angela Schanelec presenta una crisis matrimonial mediante elipsis, distanciamiento emocional y una puesta en escena radicalmente austera. Su apuesta formal tiene interés cinéfilo, pero el hermetismo señalado por Screen Daily supone un riesgo para ti.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "The Guardian destaca las rupturas de tono y Screen Daily encuentra el drama deliberadamente hermético. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.1,
+    "fa_votos": 33,
+    "fa_titulo": "My Wife Cries",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film750798.html",
+    "letterboxd": 3.1,
+    "critica": "The Guardian aprecia una nueva calidez en el cine de Schanelec; Screen Daily considera particularmente opaca su propuesta narrativa.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/movieimage.php?imageId=558506069",
+     "https://www.filmaffinity.com/es/film750798.html",
      "https://www.theguardian.com/film/2026/nov/16/my-wife-cries-review-angela-schanelec",
      "https://www.screendaily.com/reviews/my-wife-cries-review-a-berlin-couple-attempt-to-connect-in-angela-schanelecs-typically-inscrutable-drama/5213999.article",
-     "https://letterboxd.com/film/my-wife-cries/"
-    ]
+     "https://iff.day/film/my-wife-cries-2026"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "El distanciamiento y la fragmentación narrativa presentan un riesgo similar al hermetismo de Holy Motors (2,5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -8805,23 +8884,26 @@
   },
   "fu:ghost song:2026": {
    "estado": "En observación",
-   "resumen": "Geister abre con la muerte de Farasha, que tiene 40 noches para visitar a Faris en sueños. Sight and Sound y Screen Daily respaldan el romance sobrenatural de Fatih Akin que inauguró San Sebastián.",
+   "resumen": "Romance sobrenatural de Fatih Akin ambientado en Hamburgo que aborda el amor, la muerte y el duelo. La defensa de Sight and Sound y Screen Daily tras su presentación en San Sebastián compensa parcialmente su orientación romántica.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 59,
+    "fa_titulo": "Ghost Song",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film683615.html",
     "letterboxd": null,
-    "critica": "Sight and Sound y Screen Daily destacan la fuerza emocional del romance. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Sight and Sound destaca su ambición metafísica y establece conexiones con Wings of Desire; Screen Daily considera satisfactorio su desarrollo emocional.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=683615",
-     "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/official_selection/7/741866/in",
+     "https://www.filmaffinity.com/es/film683615.html",
      "https://www.bfi.org.uk/sight-and-sound/reviews/ghost-song-fleshed-out-full-blooded-portrayal-youthful-amour-fou",
      "https://www.screendaily.com/reviews/ghost-song-review-fatih-akins-san-sebastian-opener-is-emotionally-satisfying-supernatural-romance/5220597.article",
-     "https://letterboxd.com/film/ghost-song-2026/"
-    ]
+     "https://cineuropa.org/en/newsdetail/495638/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas comparables. El componente sobrenatural aporta interés, aunque el romance es uno de los géneros menos afines a tu perfil.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8855,22 +8937,27 @@
   },
   "fu:in my father s room:2026": {
    "estado": "En observación",
-   "resumen": "Muyou no hito sigue a una mujer que empieza a conocer a su padre después de su muerte. Screen Daily destaca la delicadeza de este debut de 109 minutos de la novelista y comisaria de arte Maha Harada.",
+   "resumen": "Debut cinematográfico de la escritora japonesa Maha Harada sobre una mujer que reconstruye la vida de su padre fallecido mediante sus objetos y recuerdos. Su 6,5 en FilmAffinity y la recepción favorable en San Sebastián respaldan su seguimiento.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Screen Daily valora la delicadeza del debut, presentado en competición en San Sebastián. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.5,
+    "fa_votos": 82,
+    "fa_titulo": "In My Father's Room",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film172317.html",
+    "letterboxd": 3.5,
+    "critica": "Screen Daily valora su sensibilidad estética; The Film Verdict destaca el tratamiento de las tradiciones japonesas sin recurrir al tópico.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/award-edition-movie.php?edition-id=ss_2026&movie-id=172317",
-     "https://www.sansebastianfestival.com/2026/sections_and_films/7/741731/in",
+     "https://www.filmaffinity.com/es/film172317.html",
      "https://www.screendaily.com/reviews/in-my-fathers-room-review-a-woman-gets-to-know-her-late-father-in-delicate-debut-from-japanese-novelist-turned-filmmaker-maha-harada/5220665.article",
-     "https://letterboxd.com/film/in-my-fathers-room/"
-    ]
+     "https://thefilmverdict.com/in-my-fathers-room/",
+     "https://www.caimanediciones.es/in-my-fathers-room-maha-harada-san-sebastian-2026-seccion-oficial/",
+     "https://iff.day/film/in-my-fathers-room-2026"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Su aproximación a la memoria familiar, la pérdida y los pequeños gestos cotidianos tiene afinidad con How to Make Millions Before Grandma Dies (5★).",
     "a_favor": [],
     "en_contra": []
    },
@@ -10730,11 +10817,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 21:46",
+ "actualizado": "2026-12-06 21:52",
  "cuenta": {
   "Imprescindible": 42,
-  "Probable": 103,
-  "En observación": 175,
-  "Pasa": 54
+  "Probable": 104,
+  "En observación": 171,
+  "Pasa": 57
  }
 }
