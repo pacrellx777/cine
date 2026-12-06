@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Notas de FilmAffinity de todas las películas de la app, SIN inteligencia artificial (5-dic-2026).
 
-Busca cada película en el buscador de FilmAffinity (título original y, si no sale, el español),
-elige el resultado del mismo año (±1) y, si hay director, el que coincide, y guarda nota y votos en
+Busca primero por el título español y exige coincidencia de título, año y director cuando consta.
+Conserva las fichas dudosas en la cola y guarda las notas confirmadas en
 datos/filmaffinity.json. La app enseña esa nota en todas las películas (también sin veredicto) y
 preparar.py se la pasa a la rutina de veredictos, que así no tiene que buscarla.
 
@@ -35,8 +35,61 @@ def leer(n, defecto):
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", (s or "").lower())
-    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if not unicodedata.combining(c))).strip()
+    if not isinstance(s, str):
+        return ""
+    s = unicodedata.normalize("NFKD", html.unescape(s).casefold())
+    return " ".join(re.findall(r"[^\W_]+", "".join(c for c in s if not unicodedata.combining(c))))
+
+
+def coincide(p, r):
+    titulos = {norm(p.get(k)) for k in ("titulo", "titulo_es", "jw_titulo")} - {""}
+    if r.get("serie") or not titulos.intersection(norm(r.get(k)) for k in ("titulo", "titulo_original")):
+        return False
+    try:
+        if abs(int(p["anio"]) - int(r["anio"])) > 1:
+            return False
+    except (ValueError, KeyError, TypeError):
+        return False
+    dirs = {norm(d) for d in r.get("directores") or []} - {""}
+    esperados = {norm(x) for d in p.get("directores") or [] for x in re.split(r",| y | & ", d)}
+    return not dirs or bool(dirs & esperados)
+
+
+def oficial(p, h):
+    if not h or h.get("dudosa") or not h.get("nota"):
+        return False
+    return coincide(p, {"titulo": h.get("titulo_fa"), "titulo_original": h.get("titulo_original_fa"),
+                        "anio": h.get("anio_fa"), "directores": h.get("directores_fa")})
+
+
+def id_ficha(url):
+    m = re.fullmatch(r"https?://(?:www[.])?filmaffinity[.]com/[a-z]{2}/film([0-9]+)[.]html", str(url or ""))
+    return m.group(1) if m else None
+
+
+def problema_ficha(p, c, fa, exigir=False):
+    """También sirve para revisar fichas antiguas que ya traen metadatos."""
+    if c.get("filmaffinity") is None:
+        return None
+    if not exigir and not any(c.get(k) for k in ("fa_titulo", "fa_anio", "fa_url")):
+        return None
+    if not id_ficha(c.get("fa_url")):
+        return "falta un enlace directo válido a la ficha de FilmAffinity"
+    if not coincide(p, {"titulo": c.get("fa_titulo"), "titulo_original": c.get("fa_titulo_original"), "anio": c.get("fa_anio")}):
+        return "el título o el año de la ficha no coincide con el catálogo"
+    if oficial(p, fa) and id_ficha(fa["url"]) != id_ficha(c["fa_url"]):
+        return "la URL identifica una película distinta de la ficha oficial"
+    return None
+
+
+def distinta(nota, otra):
+    return isinstance(nota, (int, float)) and isinstance(otra, (int, float)) and abs(round(nota * 100) - round(otra * 100)) >= 30
+
+
+def descargar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.geturl(), resp.read().decode("utf-8", "replace")
 
 
 def buscar(texto, anio=None):
@@ -46,10 +99,8 @@ def buscar(texto, anio=None):
                + f"&fromyear={anio - 1}&toyear={anio + 1}")
     else:
         url = "https://www.filmaffinity.com/es/search.php?stext=" + urllib.parse.quote(texto)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        final, s = r.geturl(), r.read().decode("utf-8", "replace")
-    if "/film" in final and "search.php" not in final:  # un solo resultado: va directo a la ficha
+    final, s = descargar(url)
+    if re.fullmatch(r"/es/film\d+\.html", urllib.parse.urlsplit(final).path):
         return [ficha(final, s)]
     out = []
     for b in s.split('class="row movie-card')[1:]:
@@ -73,20 +124,77 @@ def ficha(url, s):
     votos = re.search(r'id="movie-count-rat"[^>]*>.*?<span[^>]*>([\d.]+)', s, re.S)
     anio = re.search(r'itemprop="datePublished">(\d{4})', s)
     tit = re.search(r'<span itemprop="name">([^<]+)', s)
+    directores = []
+    for raw in re.findall(r"""<script[^>]+type=["']application/ld\+json["'][^>]*>(.*?)</script>""", s, re.S | re.I):
+        try:
+            obj = json.loads(raw)
+        except ValueError:
+            continue
+        nodes = obj if isinstance(obj, list) else obj.get("@graph", [obj]) if isinstance(obj, dict) else []
+        for node in nodes:
+            if not isinstance(node, dict) or node.get("@type") not in ("Movie", "TVMovie", "TVSeries"):
+                continue
+            people = node.get("director") or []
+            for person in people if isinstance(people, list) else [people]:
+                name = person.get("name") if isinstance(person, dict) else person
+                if isinstance(name, str) and name:
+                    directores.append(name)
+    for block in re.findall(r"<dd\b[^>]*>.*?</dd>", s, re.S | re.I):
+        if re.search(r"""itemprop=["']director["']|class=["'][^"']*\bdirectors?\b""", block):
+            names = re.findall(r"""<span[^>]*itemprop=["']name["'][^>]*>([^<]+)""", block)
+            names = names or re.findall(r'<a\b[^>]*title="([^"]+)"', block)
+            directores.extend(html.unescape(d.strip()) for d in names)
+    orig = re.search(r"<dt[^>]*>\s*Título original\s*</dt>\s*<dd[^>]*>\s*([^<]+)", s, re.I)
     return {"url": url, "titulo": html.unescape(tit.group(1)).strip() if tit else "",
             "anio": int(anio.group(1)) if anio else None,
             "nota": float(nota.group(1).replace(",", ".")) if nota else None,
-            "votos": int(votos.group(1).replace(".", "")) if votos else 0, "directores": [], "serie": False}
+            "votos": int(votos.group(1).replace(".", "")) if votos else 0, "directores": list(dict.fromkeys(directores)),
+            "titulo_original": html.unescape(orig.group(1)).strip() if orig else None,
+            "ficha": True, "serie": bool(tit and re.search(r"\((?:mini)?serie de TV\)", tit.group(1), re.I))}
 
 
-def elegir(res, anio, dirs):
-    """El del mismo año (±1); si hay varios, el que comparte director; si no, el de más votos."""
-    res = [r for r in res if not r["serie"]]
-    if anio: res = [r for r in res if r["anio"] and abs(r["anio"] - anio) <= 1]
-    if not res: return None
-    ap = {norm(d).split()[-1] for d in dirs if norm(d)}
-    con_dir = [r for r in res if ap & {norm(d).split()[-1] for d in r["directores"] if norm(d)}]
-    return max(con_dir or res, key=lambda r: (r["anio"] == anio, r["votos"]))
+def elegir(res, p):
+    validas = {r["url"]: r for r in res if coincide(p, r)}
+    if len(validas) == 1:
+        return next(iter(validas.values()))
+    return None
+
+
+def consultar(p):
+    candidatos = {}
+    for titulo in dict.fromkeys(t for t in (p["titulo_es"], p["titulo"]) if t):
+        resultados = buscar(titulo, p["anio"])
+        time.sleep(18 + 8 * random.random())
+        for r in resultados:
+            if r["url"] in candidatos:
+                continue
+            if coincide(p, r) and not r.get("ficha") and not r.get("directores"):
+                r = ficha(*descargar(r["url"]))
+                time.sleep(18 + 8 * random.random())
+            candidatos[r["url"]] = r
+        elegido = elegir(candidatos.values(), p)
+        if elegido:
+            return elegido, list(candidatos.values())
+    return None, list(candidatos.values())
+
+
+def prioridad_fa(h, en_veredictos, ultimo_sin, anio, hoy, forzar):
+    def dias(fecha):
+        return (hoy - dt.date.fromisoformat(fecha or "2000-01-01")).days
+    if h and h.get("revisar_primero"):
+        return -2
+    if h and h.get("dudosa"):
+        if not forzar and dias(h.get("ultimo_intento")) < 3:
+            return None
+        return -1
+    if forzar:
+        return 3
+    if not h or not h.get("nota"):
+        if dias(ultimo_sin) < 3:
+            return None
+        return 0 if en_veredictos else 1
+    cada = 3 if (h.get("votos") or 0) < 500 else 14 if (anio or 0) >= hoy.year - 1 else 90
+    return 2 if dias(h.get("fecha")) >= cada else None
 
 
 def peliculas():
@@ -178,19 +286,12 @@ def main():
     sin_f = os.path.join(os.path.expanduser("~"), "cine-fa-sin.json")
     try: sin_nota = json.load(open(sin_f, encoding="utf-8"))
     except (OSError, ValueError): sin_nota = {}
-    hoy = dt.date.today(); este = hoy.year
-    dias = lambda f: (hoy - dt.date.fromisoformat(f or "2000-01-01")).days
+    hoy = dt.date.today()
     todas = peliculas(); lista = []
     for k, p in todas.items():
-        h = hechas.get(k)
-        if a.todas: prio = 3
-        elif not h or not h.get("nota"):
-            if dias(sin_nota.get(k)) < 3: continue
-            prio = 0 if k in ver else 1
-        else:
-            cada = 3 if (h.get("votos") or 0) < 500 else 14 if (p["anio"] or 0) >= este - 1 else 90
-            if dias(h.get("fecha")) < cada: continue
-            prio = 2
+        prio = prioridad_fa(hechas.get(k), k in ver, sin_nota.get(k), p["anio"], hoy, a.todas)
+        if prio is None:
+            continue
         lista.append((prio, -(p["anio"] or 0), k, p))
     lista.sort(key=lambda x: x[:2])
     print(f"{len(lista)} películas que mirar (de {len(todas)}); hoy, hasta {a.max}.", flush=True)
@@ -198,10 +299,15 @@ def main():
     for i, (_, _, k, p) in enumerate(lista[:a.max], 1):
         r = None
         try:
-            for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
-                r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
+            anterior = hechas.get(k, {})
+            if anterior.get("revisar_primero") and oficial(p, anterior) and id_ficha(anterior.get("url")):
+                r = ficha(*descargar(anterior["url"]))
                 time.sleep(18 + 8 * random.random())
-                if r: break
+                if not coincide(p, r) or not r.get("nota") or not r.get("votos"):
+                    raise ValueError("la actualización de la ficha confirmada no se pudo validar")
+                candidatos = [r]
+            else:
+                r, candidatos = consultar(p)
         except Exception as e:
             if "429" in str(e) or "403" in str(e):
                 print(f"  FilmAffinity corta ({e}): se para y se guarda lo hecho; sigue otro día.", flush=True)
@@ -209,12 +315,21 @@ def main():
             fallos += 1; print(f"  {i:>3} ERROR {k} ({e})", flush=True); continue
         if r and r["nota"] is not None:
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
-                         "anio_fa": r["anio"], "fecha": HOY}
+                         "anio_fa": r["anio"], "titulo_original_fa": r.get("titulo_original"),
+                         "directores_fa": r["directores"], "fecha": HOY}
             sin_nota.pop(k, None)
             bien += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> FA {r['nota']} ({r['votos']} votos) {r['titulo']}", flush=True)
         else:
-            if k in hechas: hechas[k]["fecha"] = HOY
-            else: sin_nota[k] = HOY
+            previo = hechas.get(k, {})
+            if not r:
+                anteriores = previo.get("candidatos", [])
+                if previo.get("nota"):
+                    anteriores = [previo]
+                por_url = {c.get("url"): c for c in anteriores + candidatos}
+                hechas[k] = {"dudosa": True, "ultimo_intento": HOY, "candidatos": list(por_url.values())}
+            else:
+                hechas.pop(k, None)
+            sin_nota[k] = HOY
             sin += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> sin nota todavía", flush=True)
         if i % 20 == 0: guardar(fa)
     guardar(fa)

@@ -67,8 +67,8 @@ function construir(seg, ver, lb, sc, fa, tit) {
   const FA = fa?.peliculas || {};
   for (const p of out.concat(YA_VISTAS)) {
     const d = FA[p.k], c = p.v?.consenso || {};
-    p.fa = d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
-      : c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos } : null;
+    p.fa = d?.dudosa ? null : d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
+      : !c.fa_revision && c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos, url: c.fa_url } : null;
   }
   // Excepciones verificadas por IMDb. Los títulos de España proceden del ICAA
   // y de la cartelera española. Se conservan aunque se renueven los JSON.

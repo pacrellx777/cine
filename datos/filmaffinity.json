@@ -217,12 +217,17 @@
    "fecha": "2026-12-05"
   },
   "lb:man-with-a-movie-camera": {
-   "nota": 8.1,
-   "votos": 6611,
-   "url": "https://www.filmaffinity.com/es/film289269.html",
-   "titulo_fa": "El hombre de la cámara",
-   "anio_fa": 1929,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 8.1,
+     "votos": 6611,
+     "url": "https://www.filmaffinity.com/es/film289269.html",
+     "titulo_fa": "El hombre de la cámara",
+     "anio_fa": 1929,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:battleship-potemkin": {
    "nota": 8.0,
@@ -297,12 +302,17 @@
    "fecha": "2026-12-05"
   },
   "lb:ordet": {
-   "nota": 8.2,
-   "votos": 12594,
-   "url": "https://www.filmaffinity.com/es/film489524.html",
-   "titulo_fa": "Ordet (La palabra)",
-   "anio_fa": 1955,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 8.2,
+     "votos": 12594,
+     "url": "https://www.filmaffinity.com/es/film489524.html",
+     "titulo_fa": "Ordet (La palabra)",
+     "anio_fa": 1955,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:rapture-1979": {
    "nota": 7.1,
@@ -321,12 +331,17 @@
    "fecha": "2026-12-05"
   },
   "lb:all-of-a-sudden-2026": {
-   "nota": 7.6,
-   "votos": 204,
-   "url": "https://www.filmaffinity.com/es/film982123.html",
-   "titulo_fa": "De repente",
-   "anio_fa": 2026,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.6,
+     "votos": 204,
+     "url": "https://www.filmaffinity.com/es/film982123.html",
+     "titulo_fa": "De repente",
+     "anio_fa": 2026,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:fatherland-2026": {
    "nota": 7.0,
@@ -393,12 +408,17 @@
    "fecha": "2026-12-05"
   },
   "lb:monster-2023": {
-   "nota": 5.0,
-   "votos": 8781,
-   "url": "https://www.filmaffinity.com/es/film466610.html",
-   "titulo_fa": "Rebel Moon (Parte uno): La niña del fuego",
-   "anio_fa": 2023,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.0,
+     "votos": 8781,
+     "url": "https://www.filmaffinity.com/es/film466610.html",
+     "titulo_fa": "Rebel Moon (Parte uno): La niña del fuego",
+     "anio_fa": 2023,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:a-most-violent-year": {
    "nota": 6.5,
@@ -681,12 +701,18 @@
    "fecha": "2026-12-05"
   },
   "lb:silence": {
-   "nota": 7.1,
-   "votos": 418,
-   "url": "https://www.filmaffinity.com/es/film506694.html",
-   "titulo_fa": "El silencio es un cuerpo que cae",
-   "anio_fa": 2017,
-   "fecha": "2026-12-05"
+   "nota": 6.4,
+   "votos": 17477,
+   "url": "https://www.filmaffinity.com/es/film556741.html",
+   "titulo_fa": "Silencio",
+   "titulo_original_fa": "Silence",
+   "anio_fa": 2016,
+   "directores_fa": [
+    "Martin Scorsese"
+   ],
+   "fecha": "2026-12-06",
+   "origen": "ficha indexada; recuento pendiente de refrescar",
+   "revisar_primero": true
   },
   "lb:rrr": {
    "nota": 6.9,
@@ -761,12 +787,17 @@
    "fecha": "2026-12-05"
   },
   "lb:the-experiment": {
-   "nota": 7.2,
-   "votos": 28459,
-   "url": "https://www.filmaffinity.com/es/film156441.html",
-   "titulo_fa": "El experimento",
-   "anio_fa": 2001,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.2,
+     "votos": 28459,
+     "url": "https://www.filmaffinity.com/es/film156441.html",
+     "titulo_fa": "El experimento",
+     "anio_fa": 2001,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:mirror": {
    "nota": 7.7,
@@ -785,12 +816,17 @@
    "fecha": "2026-12-05"
   },
   "lb:vertigo": {
-   "nota": 8.2,
-   "votos": 74742,
-   "url": "https://www.filmaffinity.com/es/film647094.html",
-   "titulo_fa": "Vértigo (De entre los muertos)",
-   "anio_fa": 1958,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 8.2,
+     "votos": 74742,
+     "url": "https://www.filmaffinity.com/es/film647094.html",
+     "titulo_fa": "Vértigo (De entre los muertos)",
+     "anio_fa": 1958,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:rear-window": {
    "nota": 8.2,
@@ -817,12 +853,17 @@
    "fecha": "2026-12-05"
   },
   "lb:old-2021": {
-   "nota": 5.5,
-   "votos": 2193,
-   "url": "https://www.filmaffinity.com/es/film320602.html",
-   "titulo_fa": "Una cita con el pasado",
-   "anio_fa": 2022,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.5,
+     "votos": 2193,
+     "url": "https://www.filmaffinity.com/es/film320602.html",
+     "titulo_fa": "Una cita con el pasado",
+     "anio_fa": 2022,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:the-suicide-squad": {
    "nota": 6.3,
@@ -857,12 +898,17 @@
    "fecha": "2026-12-05"
   },
   "lb:the-girl-with-the-dragon-tattoo": {
-   "nota": 6.7,
-   "votos": 45508,
-   "url": "https://www.filmaffinity.com/es/film675920.html",
-   "titulo_fa": "Millennium: Los hombres que no amaban a las mujeres",
-   "anio_fa": 2009,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.7,
+     "votos": 45508,
+     "url": "https://www.filmaffinity.com/es/film675920.html",
+     "titulo_fa": "Millennium: Los hombres que no amaban a las mujeres",
+     "anio_fa": 2009,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:the-gentlemen": {
    "nota": 7.2,
@@ -1073,12 +1119,17 @@
    "fecha": "2026-12-05"
   },
   "lb:the-conjuring": {
-   "nota": 6.8,
-   "votos": 53834,
-   "url": "https://www.filmaffinity.com/es/film233180.html",
-   "titulo_fa": "Expediente Warren: The Conjuring",
-   "anio_fa": 2013,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.8,
+     "votos": 53834,
+     "url": "https://www.filmaffinity.com/es/film233180.html",
+     "titulo_fa": "Expediente Warren: The Conjuring",
+     "anio_fa": 2013,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:climax-2018": {
    "nota": 6.6,
@@ -1481,12 +1532,17 @@
    "fecha": "2026-12-05"
   },
   "lb:jurassic-park": {
-   "nota": 7.1,
-   "votos": 151532,
-   "url": "https://www.filmaffinity.com/es/film152490.html",
-   "titulo_fa": "Parque Jurásico (Jurassic Park)",
-   "anio_fa": 1993,
-   "fecha": "2026-12-05"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.1,
+     "votos": 151532,
+     "url": "https://www.filmaffinity.com/es/film152490.html",
+     "titulo_fa": "Parque Jurásico (Jurassic Park)",
+     "anio_fa": 1993,
+     "fecha": "2026-12-05"
+    }
+   ]
   },
   "lb:raiders-of-the-lost-ark": {
    "nota": 7.8,
@@ -1601,12 +1657,17 @@
    "fecha": "2026-12-06"
   },
   "sc:tender loving care:2026": {
-   "nota": 7.2,
-   "votos": 190,
-   "url": "https://www.filmaffinity.com/es/film782578.html",
-   "titulo_fa": "Todo va a salir bien",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.2,
+     "votos": 190,
+     "url": "https://www.filmaffinity.com/es/film782578.html",
+     "titulo_fa": "Todo va a salir bien",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "sc:heart of the beast:2026": {
    "nota": 6.2,
@@ -1761,20 +1822,30 @@
    "fecha": "2026-12-06"
   },
   "sc:the mandalorian grogu:2026": {
-   "nota": 6.2,
-   "votos": 9648,
-   "url": "https://www.filmaffinity.com/es/film986518.html",
-   "titulo_fa": "The Mandalorian and Grogu",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.2,
+     "votos": 9648,
+     "url": "https://www.filmaffinity.com/es/film986518.html",
+     "titulo_fa": "The Mandalorian and Grogu",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "sc:lee cronin s the mummy:2026": {
-   "nota": 5.9,
-   "votos": 8520,
-   "url": "https://www.filmaffinity.com/es/film126148.html",
-   "titulo_fa": "La momia de Lee Cronin",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.9,
+     "votos": 8520,
+     "url": "https://www.filmaffinity.com/es/film126148.html",
+     "titulo_fa": "La momia de Lee Cronin",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "sc:send help:2026": {
    "nota": 6.0,
@@ -2001,12 +2072,17 @@
    "fecha": "2026-12-06"
   },
   "fu:the birthday party:2026": {
-   "nota": 5.6,
-   "votos": 53,
-   "url": "https://www.filmaffinity.com/es/film228271.html",
-   "titulo_fa": "Historias de la noche (The Birthday Party)",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.6,
+     "votos": 53,
+     "url": "https://www.filmaffinity.com/es/film228271.html",
+     "titulo_fa": "Historias de la noche (The Birthday Party)",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:the dreamed adventure:2026": {
    "nota": 6.5,
@@ -2065,20 +2141,30 @@
    "fecha": "2026-12-06"
   },
   "fu:sheep in the box:2026": {
-   "nota": 5.8,
-   "votos": 302,
-   "url": "https://www.filmaffinity.com/es/film448187.html",
-   "titulo_fa": "Kakeru",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.8,
+     "votos": 302,
+     "url": "https://www.filmaffinity.com/es/film448187.html",
+     "titulo_fa": "Kakeru",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:the unknown:2026": {
-   "nota": 6.1,
-   "votos": 74,
-   "url": "https://www.filmaffinity.com/es/film287165.html",
-   "titulo_fa": "La desconocida",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.1,
+     "votos": 74,
+     "url": "https://www.filmaffinity.com/es/film287165.html",
+     "titulo_fa": "La desconocida",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:a woman s life:2026": {
    "nota": 6.2,
@@ -2113,12 +2199,17 @@
    "fecha": "2026-12-06"
   },
   "fu:a good little soldier:2026": {
-   "nota": 7.3,
-   "votos": 100,
-   "url": "https://www.filmaffinity.com/es/film333741.html",
-   "titulo_fa": "Un bon petit soldat",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.3,
+     "votos": 100,
+     "url": "https://www.filmaffinity.com/es/film333741.html",
+     "titulo_fa": "Un bon petit soldat",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:it will happen tonight:2026": {
    "nota": 6.3,
@@ -2129,12 +2220,17 @@
    "fecha": "2026-12-06"
   },
   "fu:look back:2026": {
-   "nota": 7.4,
-   "votos": 624,
-   "url": "https://www.filmaffinity.com/es/film836737.html",
-   "titulo_fa": "Oasis: Don't Look Back in Anger",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.4,
+     "votos": 624,
+     "url": "https://www.filmaffinity.com/es/film836737.html",
+     "titulo_fa": "Oasis: Don't Look Back in Anger",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:mr nelson did you kill people:2026": {
    "nota": 5.6,
@@ -2153,12 +2249,17 @@
    "fecha": "2026-12-06"
   },
   "fu:woman unknown:2026": {
-   "nota": 7.0,
-   "votos": 169,
-   "url": "https://www.filmaffinity.com/es/film862458.html",
-   "titulo_fa": "Mujer desconocida",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.0,
+     "votos": 169,
+     "url": "https://www.filmaffinity.com/es/film862458.html",
+     "titulo_fa": "Mujer desconocida",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:dao:2026": {
    "nota": 6.0,
@@ -2193,12 +2294,17 @@
    "fecha": "2026-12-06"
   },
   "fu:the loneliest man in town:2026": {
-   "nota": 7.0,
-   "votos": 74,
-   "url": "https://www.filmaffinity.com/es/film187238.html",
-   "titulo_fa": "El hombre más solitario de la ciudad",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.0,
+     "votos": 74,
+     "url": "https://www.filmaffinity.com/es/film187238.html",
+     "titulo_fa": "El hombre más solitario de la ciudad",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:flies:2026": {
    "nota": 6.9,
@@ -2241,20 +2347,30 @@
    "fecha": "2026-12-06"
   },
   "fu:salvation:2026": {
-   "nota": 6.5,
-   "votos": 46,
-   "url": "https://www.filmaffinity.com/es/film113234.html",
-   "titulo_fa": "Salvación",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.5,
+     "votos": 46,
+     "url": "https://www.filmaffinity.com/es/film113234.html",
+     "titulo_fa": "Salvación",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:yellow letters:2026": {
-   "nota": 7.0,
-   "votos": 183,
-   "url": "https://www.filmaffinity.com/es/film487202.html",
-   "titulo_fa": "Cartas de Estado (Yellow Letters)",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.0,
+     "votos": 183,
+     "url": "https://www.filmaffinity.com/es/film487202.html",
+     "titulo_fa": "Cartas de Estado (Yellow Letters)",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:we are all strangers:2026": {
    "nota": 7.0,
@@ -2265,12 +2381,17 @@
    "fecha": "2026-12-06"
   },
   "fu:5 more minutes:2026": {
-   "nota": 7.2,
-   "votos": 383,
-   "url": "https://www.filmaffinity.com/es/film836838.html",
-   "titulo_fa": "5 minutos más",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.2,
+     "votos": 383,
+     "url": "https://www.filmaffinity.com/es/film836838.html",
+     "titulo_fa": "5 minutos más",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:border:2026": {
    "nota": 4.4,
@@ -2305,12 +2426,17 @@
    "fecha": "2026-12-06"
   },
   "fu:growth of the soil:2026": {
-   "nota": 7.4,
-   "votos": 84,
-   "url": "https://www.filmaffinity.com/es/film687752.html",
-   "titulo_fa": "La bendición de la tierra",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 7.4,
+     "votos": 84,
+     "url": "https://www.filmaffinity.com/es/film687752.html",
+     "titulo_fa": "La bendición de la tierra",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:in my father s room:2026": {
    "nota": 6.5,
@@ -2353,12 +2479,17 @@
    "fecha": "2026-12-06"
   },
   "fu:saints:2026": {
-   "nota": 4.6,
-   "votos": 98,
-   "url": "https://www.filmaffinity.com/es/film673578.html",
-   "titulo_fa": "Sants",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 4.6,
+     "votos": 98,
+     "url": "https://www.filmaffinity.com/es/film673578.html",
+     "titulo_fa": "Sants",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:what remains:2026": {
    "nota": 5.4,
@@ -2681,12 +2812,17 @@
    "fecha": "2026-12-06"
   },
   "sc:the shrouds:2024": {
-   "nota": 5.2,
-   "votos": 2235,
-   "url": "https://www.filmaffinity.com/es/film957199.html",
-   "titulo_fa": "Los sudarios",
-   "anio_fa": 2024,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.2,
+     "votos": 2235,
+     "url": "https://www.filmaffinity.com/es/film957199.html",
+     "titulo_fa": "Los sudarios",
+     "anio_fa": 2024,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "sc:the surfer:2024": {
    "nota": 5.2,
@@ -2801,12 +2937,17 @@
    "fecha": "2026-12-06"
   },
   "sc:a minecraft movie:2025": {
-   "nota": 4.4,
-   "votos": 6862,
-   "url": "https://www.filmaffinity.com/es/film979252.html",
-   "titulo_fa": "Una película de Minecraft",
-   "anio_fa": 2025,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 4.4,
+     "votos": 6862,
+     "url": "https://www.filmaffinity.com/es/film979252.html",
+     "titulo_fa": "Una película de Minecraft",
+     "anio_fa": 2025,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "sc:caught stealing:2025": {
    "nota": 6.1,
@@ -2977,12 +3118,17 @@
    "fecha": "2026-12-06"
   },
   "fu:girl:2025": {
-   "nota": 6.3,
-   "votos": 21,
-   "url": "https://www.filmaffinity.com/es/film993535.html",
-   "titulo_fa": "Chica y lobo",
-   "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.3,
+     "votos": 21,
+     "url": "https://www.filmaffinity.com/es/film993535.html",
+     "titulo_fa": "Chica y lobo",
+     "anio_fa": 2026,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:jay kelly:2025": {
    "nota": 5.9,
@@ -3049,12 +3195,17 @@
    "fecha": "2026-12-06"
   },
   "fu:hot milk:2025": {
-   "nota": 5.1,
-   "votos": 229,
-   "url": "https://www.filmaffinity.com/es/film939594.html",
-   "titulo_fa": "Agua salada",
-   "anio_fa": 2025,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.1,
+     "votos": 229,
+     "url": "https://www.filmaffinity.com/es/film939594.html",
+     "titulo_fa": "Agua salada",
+     "anio_fa": 2025,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:the ice tower:2025": {
    "nota": 5.5,
@@ -3065,12 +3216,17 @@
    "fecha": "2026-12-06"
   },
   "fu:if i had legs i d kick you:2025": {
-   "nota": 6.2,
-   "votos": 3157,
-   "url": "https://www.filmaffinity.com/es/film194845.html",
-   "titulo_fa": "Si pudiera, te daría una patada",
-   "anio_fa": 2025,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.2,
+     "votos": 3157,
+     "url": "https://www.filmaffinity.com/es/film194845.html",
+     "titulo_fa": "Si pudiera, te daría una patada",
+     "anio_fa": 2025,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:kontinental 25:2025": {
    "nota": 6.4,
@@ -3081,12 +3237,17 @@
    "fecha": "2026-12-06"
   },
   "fu:living the land:2025": {
-   "nota": 6.9,
-   "votos": 392,
-   "url": "https://www.filmaffinity.com/es/film330727.html",
-   "titulo_fa": "Vivir la tierra",
-   "anio_fa": 2025,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 6.9,
+     "votos": 392,
+     "url": "https://www.filmaffinity.com/es/film330727.html",
+     "titulo_fa": "Vivir la tierra",
+     "anio_fa": 2025,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:the message:2025": {
    "nota": 5.4,
@@ -3225,12 +3386,17 @@
    "fecha": "2026-12-06"
   },
   "fu:two pianos:2025": {
-   "nota": 5.2,
-   "votos": 126,
-   "url": "https://www.filmaffinity.com/es/film152370.html",
-   "titulo_fa": "Deux pianos",
-   "anio_fa": 2025,
-   "fecha": "2026-12-06"
+   "dudosa": true,
+   "candidatos": [
+    {
+     "nota": 5.2,
+     "votos": 126,
+     "url": "https://www.filmaffinity.com/es/film152370.html",
+     "titulo_fa": "Deux pianos",
+     "anio_fa": 2025,
+     "fecha": "2026-12-06"
+    }
+   ]
   },
   "fu:atropia:2025": {
    "nota": 4.6,
@@ -3313,5 +3479,5 @@
    "fecha": "2026-12-06"
   }
  },
- "actualizado": "2026-12-06 20:41"
+ "actualizado": "2026-12-06 20:56"
 }

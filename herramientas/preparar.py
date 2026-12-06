@@ -14,6 +14,8 @@ Solo usa la biblioteca estándar.
 """
 import argparse, datetime as dt, json, os, re, statistics, unicodedata
 
+from filmaffinity import distinta, oficial, problema_ficha
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda n: os.path.join(RAIZ, "datos", n)
 HOY = dt.date.today()
@@ -116,15 +118,36 @@ def prioridad(p, ops, fechas):
     return s, motivos
 
 
-def pendiente(v, s, ops, fa=None):
+def revision_fa(v, p, fa):
+    if not v:
+        return None
+    c = v.get("consenso") or {}
+    if c.get("fa_revision"):
+        return "revisar ficha de FilmAffinity"
+    problema = problema_ficha(p, c, fa)
+    if problema:
+        return problema
+    if not oficial(p, fa):
+        if fa and (fa.get("nota") or fa.get("dudosa")) and c.get("filmaffinity") and not c.get("fa_url"):
+            return "comprobar la identidad de la ficha"
+        return None
+    if not c.get("filmaffinity"):
+        return "ha llegado la nota oficial"
+    if (c.get("fa_votos") or 0) < 500 <= (fa.get("votos") or 0):
+        return "FilmAffinity ha alcanzado los 500 votos"
+    if distinta(fa["nota"], c["filmaffinity"]):
+        return "la nota oficial difiere al menos 0,3"
+    return None
+
+
+def pendiente(v, s, ops, fa=None, p=None):
     """¿Toca (re)hacer el veredicto? Sin veredicto, siempre; las activas cada semana; el resto, cada 60 días;
     siempre que haya un vídeo de SensaCine nuevo desde el último; y cuando aparece la nota de FilmAffinity
     (filmaffinity.json, leída desde el PC) o pasa de < 500 a 500+ votos desde el último veredicto."""
     if not v: return True
     hecho = fecha(v.get("fecha")) or dt.date(2000, 1, 1)
     if any((fecha(o["analizado"]) or hecho) > hecho for o in ops): return True
-    c = v.get("consenso") or {}
-    if fa and fa.get("nota") and (not c.get("filmaffinity") or ((c.get("fa_votos") or 0) < 500 <= (fa.get("votos") or 0))):
+    if revision_fa(v, p or {}, fa):
         return True
     return (HOY - hecho).days >= (7 if s >= 40 else 60)
 
@@ -167,9 +190,12 @@ def main():
         v = ver.get("peliculas", {}).get(k)
         if a.clave and k not in a.clave: continue
         fa = fas.get(k)
-        if not a.clave and not pendiente(v, s, ops, fa): continue
+        if not a.clave and not pendiente(v, s, ops, fa, p): continue
+        revision = revision_fa(v, p, fa)
+        if revision:
+            motivos.insert(0, revision)
         cands.append({
-            "clave": k, "prioridad": s, "motivos": motivos,
+            "clave": k, "prioridad": s, "revision_fa": revision, "motivos": motivos,
             "titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
             "directores": dirs,
             "reparto": (p.get("reparto") or f.get("reparto") or [])[:6],
@@ -179,14 +205,14 @@ def main():
                       "digital": bool(p.get("digital")), "fechas_es": fechas},
             "letterboxd": {"media": f.get("media_lb"), "votos": f.get("votos_lb")} if f.get("media_lb") else None,
             # nota leída directamente de FilmAffinity (desde el PC): si viene, no hace falta buscarla
-            "filmaffinity": {x: fa.get(x) for x in ("nota", "votos", "url", "fecha")} if fa and fa.get("nota") else None,
+            "filmaffinity": {x: fa.get(x) for x in ("nota", "votos", "url", "fecha", "titulo_fa", "titulo_original_fa", "anio_fa")} if oficial(p, fa) else None,
             "imdb": {"nota": p.get("imdb_nota"), "votos": p.get("imdb_votos")} if p.get("imdb_nota") else None,
             "sensacine": ops[:4],
             "encaje": encaje(dirs, p.get("reparto") or f.get("reparto"),
                              f.get("generos"), f.get("paises"), notas, media),
             "veredicto_anterior": {x: v.get(x) for x in ("estado", "fecha", "consenso")} if v else None,
         })
-    cands.sort(key=lambda c: -c["prioridad"])
+    cands.sort(key=lambda c: (not c["revision_fa"], -c["prioridad"]))
     elegidas = cands[:a.max]
     with open(a.salida, "w", encoding="utf-8") as fh:
         json.dump({"fecha": HOY.isoformat(), "pendientes_total": len(cands), "peliculas": elegidas},

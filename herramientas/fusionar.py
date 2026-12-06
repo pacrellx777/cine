@@ -11,11 +11,14 @@ VEREDICTO:
   resumen       2-3 líneas para Pablo: si le conviene y por qué
   sensacine     {"linea": "…", "contexto": "…", "tono": "…", "video": "id"} o null
   consenso      {"filmaffinity": 7.1 | null, "fa_votos": 1234 | null, "letterboxd": 3.9 | null,
+                 "fa_titulo": "título exacto de la ficha", "fa_anio": 2025, "fa_url": "URL de la ficha",
                  "critica": "una línea", "fuentes": ["url", …]}
   encaje        {"texto": "una o dos líneas", "a_favor": ["…"], "en_contra": ["…"]}
   (solo x:)     titulo, titulo_es, anio, directores, fecha_cines_es (AAAA-MM-DD o null)
 """
 import datetime as dt, json, os, sys
+
+from filmaffinity import distinta, oficial, problema_ficha
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(RAIZ, "datos", "veredictos.json")
@@ -47,8 +50,30 @@ def main():
         todo = {"peliculas": {}}
     hoy = dt.date.today().isoformat()
     bien, mal = 0, []
+    def peliculas(nombre):
+        with open(os.path.join(RAIZ, "datos", nombre + ".json"), encoding="utf-8") as fh:
+            return json.load(fh)["peliculas"]
+    seg, fas = peliculas("seguimiento"), peliculas("filmaffinity")
+    manual = "--manual" in sys.argv[2:]
     for k, v in nuevos.items():
         p = problemas(k, v)
+        catalogo = seg.get(k) or (v if k.startswith("x:") else {})
+        fa = fas.get(k)
+        c = v.get("consenso") or {}
+        if not p:
+            problema = problema_ficha(catalogo, c, fa, exigir=manual or not oficial(catalogo, fa))
+            if problema:
+                p.append(problema)
+            if oficial(catalogo, fa):
+                if c.get("filmaffinity") is None:
+                    p.append(f"falta aplicar la nota oficial {fa['nota']} con {fa['votos']} votos")
+                elif distinta(c.get("filmaffinity"), fa["nota"]):
+                    p.append(f"nota enviada {c['filmaffinity']}, oficial {fa['nota']}; revisar el veredicto")
+                elif not p:
+                    c.update(filmaffinity=fa["nota"], fa_votos=fa["votos"], fa_titulo=fa["titulo_fa"],
+                             fa_titulo_original=fa.get("titulo_original_fa"), fa_anio=fa["anio_fa"], fa_url=fa["url"])
+            if not p:
+                c.pop("fa_revision", None)
         if p:
             mal.append(f"{k}: {'; '.join(p)}"); continue
         antes = todo["peliculas"].get(k, {})
@@ -58,9 +83,13 @@ def main():
         todo["peliculas"][k] = {**v, "fecha": hoy, "historial": hist,
                                 "estado_antes": antes.get("estado") if antes.get("estado") != v["estado"] else antes.get("estado_antes")}
         bien += 1
+    if manual and mal:
+        print("Lote pendiente de corregir. No se ha publicado ninguna película.")
+        print("\n".join(mal))
+        sys.exit(2)
     todo["actualizado"] = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
     todo["cuenta"] = {e: sum(1 for x in todo["peliculas"].values() if x["estado"] == e) for e in ESTADOS}
-    with open(SALIDA + ".tmp", "w", encoding="utf-8") as fh:
+    with open(SALIDA + ".tmp", "w", encoding="utf-8", newline="\r\n") as fh:
         json.dump(todo, fh, ensure_ascii=False, indent=1)
     json.load(open(SALIDA + ".tmp", encoding="utf-8"))  # se comprueba que se lee antes de sustituir
     os.replace(SALIDA + ".tmp", SALIDA)
