@@ -15713,13 +15713,713 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:it:2017": {
+   "estado": "Probable",
+   "resumen": "Una adaptación de Stephen King que combina terror sobrenatural y los traumas de la adolescencia. Su enorme repercusión cultural y su 6,4 en FilmAffinity justifican verla, aunque sus sustos sean bastante comerciales.",
+   "sensacine": {
+    "linea": "El reparto celebra la adaptación de Stephen King y sus récords comerciales durante una entrevista promocional; no es una valoración crítica de Calvo.",
+    "tono": "entusiasta",
+    "video": "7gZyx0xq3lw"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 38663,
+    "fa_titulo": "It",
+    "fa_titulo_original": "It",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film312346.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca la construcción de sus protagonistas adolescentes, aunque considera menos eficaz su terror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film312346.html",
+     "https://www.theguardian.com/film/2017/sep/10/it-review-enthusiastic-cine-literate-stephen-king-adaptation"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Su terror comercial presenta más riesgos de encaje que el terror de autor.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:jurassic world:2015": {
+   "estado": "Pasa",
+   "resumen": "Entretenimiento comercial centrado en recuperar el espectáculo de los dinosaurios. Su 5,8 en FilmAffinity y la escasa personalidad de sus personajes reducen considerablemente su prioridad.",
+   "sensacine": {
+    "linea": "Calvo elogia la inmersión de la exposición oficial de IFEMA, no necesariamente la calidad cinematográfica de la película.",
+    "tono": "entusiasta",
+    "video": "QHCsM28xJx8"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 57396,
+    "fa_titulo": "Jurassic World",
+    "fa_titulo_original": "Jurassic World",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film843613.html",
+    "letterboxd": null,
+    "critica": "The Guardian reconoce el atractivo de los dinosaurios, pero cuestiona el guion y la caracterización.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film843613.html",
+     "https://www.theguardian.com/film/2015/jun/14/jurassic-world-review-dinosaurs-jurassic-park"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas que viste con Irrfan Khan tienen una media de 4★, pero no constituyen una conexión estilística significativa.",
+    "a_favor": [
+     "Irrfan Khan: 4★ en 2 películas."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kingsman the golden circle:2017": {
+   "estado": "Pasa",
+   "resumen": "Secuela de espionaje deliberadamente exagerada, con violencia caricaturesca y humor irreverente. Su 6 en FilmAffinity y las críticas a sus excesos narrativos no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Pedro Pascal recuerda con entusiasmo la experiencia de interpretar a Whisky en una entrevista con fans.",
+    "tono": "entusiasta",
+    "video": "lvReHrooVBo"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 21917,
+    "fa_titulo": "Kingsman: El círculo de oro",
+    "fa_titulo_original": "Kingsman: The Golden Circle",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film828541.html",
+    "letterboxd": null,
+    "critica": "The Guardian cuestiona la excesiva extravagancia y el humor de esta secuela de Matthew Vaughn.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?stext=Kingsman&stype=title",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=441905720",
+     "https://www.theguardian.com/film/2017/sep/24/kinngsman-golden-circle-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Mark Strong tiene una media de 3,75★ en tus dos películas vistas, exactamente tu media general.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:lawrence-of-arabia": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las grandes epopeyas de la historia del cine, ganadora de siete Óscar. Su monumental puesta en escena, fotografía y exploración de la ambigüedad moral del protagonista encajan con tu interés por el cine de gran ambición formal.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra de arte cuya dimensión visual merece una pantalla grande.",
+    "tono": "entusiasta",
+    "video": "1Cqmp9bPRM8"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 49607,
+    "fa_titulo": "Lawrence de Arabia",
+    "fa_titulo_original": null,
+    "fa_anio": 1962,
+    "fa_url": "https://www.filmaffinity.com/es/film953245.html",
+    "letterboxd": 4.42,
+    "critica": "Siete Óscar; Roger Ebert la incluye entre las grandes obras de la historia del cine.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film953245.html",
+     "https://www.rogerebert.com/reviews/great-movie-lawrence-of-arabia-1962"
+    ]
+   },
+   "encaje": {
+    "texto": "Su épica visual, sus paisajes desérticos y la construcción de un líder ambiguo conectan especialmente con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★.",
+     "Cine bélico: 3,93★ en 7 títulos."
+    ],
+    "en_contra": [
+     "Cine histórico: 3,69★ en 8 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-wages-of-fear": {
+   "estado": "Imprescindible",
+   "resumen": "Le Salaire de la peur convierte el transporte de una carga peligrosa en un ejercicio de suspense extremo y desesperación humana. Ganadora de los máximos premios de Cannes y Berlín en 1953, encaja directamente con tu interés por la tensión cinematográfica.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre sus películas favoritas de toda la historia del cine y celebra su victoria en Cannes.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 11205,
+    "fa_titulo": "El salario del miedo",
+    "fa_titulo_original": null,
+    "fa_anio": 1953,
+    "fa_url": "https://www.filmaffinity.com/es/film463225.html",
+    "letterboxd": 4.37,
+    "critica": "Gran Premio de Cannes y Oso de Oro de Berlín; Criterion la considera la obra maestra de Clouzot.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film463225.html",
+     "https://www.criterion.com/current/posts/943-the-wages-of-fear"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tensión sostenida y sus personajes desesperados conectan con la experiencia angustiosa de Uncut Gems (4,5★).",
+    "a_favor": [
+     "Thriller: 3,85★ en 49 títulos.",
+     "Cine francés: 3,83★ en 15 títulos.",
+     "Producciones italianas: 4,33★ en 3 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-apartment": {
+   "estado": "Probable",
+   "resumen": "Billy Wilder combina comedia, soledad y una crítica mordaz a la jerarquía empresarial estadounidense. Sus cinco Óscar y su 8,4 en FilmAffinity compensan el menor encaje habitual del romance contigo.",
+   "sensacine": {
+    "linea": "Calvo recuerda su victoria en el Óscar a mejor película y las nominaciones de sus protagonistas, sin emitir una valoración explícita.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 85420,
+    "fa_titulo": "El apartamento",
+    "fa_titulo_original": null,
+    "fa_anio": 1960,
+    "fa_url": "https://www.filmaffinity.com/es/film795770.html",
+    "letterboxd": 4.43,
+    "critica": "Cinco Óscar; The Guardian elogia su sátira social y la combinación de comedia y drama.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film795770.html",
+     "https://www.theguardian.com/film/2012/jun/17/the-apartment-review-billy-wilder",
+     "https://www.metacritic.com/movie/the-apartment/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su crítica social ofrece un atractivo adicional al componente romántico, género que puntúas por debajo de tu media.",
+    "a_favor": [
+     "Drama: 3,79★ en 98 títulos."
+    ],
+    "en_contra": [
+     "Romance: 3,5★ en 11 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-man-who-shot-liberty-valance": {
+   "estado": "Imprescindible",
+   "resumen": "John Ford desmonta la mitología del western mediante una reflexión sobre la violencia, la democracia y la fabricación de héroes. Su 8,3 en FilmAffinity y la devoción de Calvo la convierten en una cita fundamental con el cine clásico.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película que ha visto en su vida y la culminación del western clásico.",
+    "tono": "entusiasta",
+    "video": "U9zd4IZOQTI"
+   },
+   "consenso": {
+    "filmaffinity": 8.3,
+    "fa_votos": 36942,
+    "fa_titulo": "El hombre que mató a Liberty Valance",
+    "fa_titulo_original": null,
+    "fa_anio": 1962,
+    "fa_url": "https://www.filmaffinity.com/es/film914839.html",
+    "letterboxd": 4.28,
+    "critica": "Roger Ebert la incluye entre sus grandes películas y destaca su reflexión sobre la construcción política de las leyendas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film914839.html",
+     "https://www.rogerebert.com/reviews/great-movie-the-man-who-shot-liberty-valance-1962"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. El consenso histórico y el entusiasmo excepcional de Calvo justifican su máxima prioridad.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:phantom-thread": {
+   "estado": "Imprescindible",
+   "resumen": "Paul Thomas Anderson transforma un romance en una relación enfermiza marcada por la obsesión y el control. Daniel Day-Lewis, la música de Jonny Greenwood y el entusiasmo de Calvo refuerzan su atractivo para ti.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta por su evolución hacia el thriller psicológico, su puesta en escena y su música.",
+    "tono": "entusiasta",
+    "video": "MiSG6plRlq0"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 18525,
+    "fa_titulo": "El hilo invisible",
+    "fa_titulo_original": null,
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film346983.html",
+    "letterboxd": 4.17,
+    "critica": "Seis nominaciones al Óscar; The Guardian destaca su refinamiento formal y su inquietante dimensión romántica y psicológica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film346983.html",
+     "https://www.theguardian.com/film/2018/feb/04/phantom-thread-review-paul-thomas-anderson-daniel-day-lewis"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Paul Thomas Anderson, One Battle After Another (4,5★). La obsesión y las relaciones de poder también conectan con Black Swan (5★).",
+    "a_favor": [
+     "One Battle After Another: 4,5★.",
+     "Black Swan: 5★."
+    ],
+    "en_contra": [
+     "Romance: 3,5★ en 11 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:isle-of-dogs-2018": {
+   "estado": "Imprescindible",
+   "resumen": "Animación de autor en stop-motion con una elaboradísima dirección artística y una lectura política sobre la exclusión. El Oso de Plata a mejor dirección y la consideración de obra maestra por parte de Calvo justifican su prioridad.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra de enorme riqueza artística y una de las cinco mejores películas de Wes Anderson.",
+    "tono": "entusiasta",
+    "video": "GUpDgSW_ti4"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 21617,
+    "fa_titulo": "Isla de perros",
+    "fa_titulo_original": null,
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film763335.html",
+    "letterboxd": 4.09,
+    "critica": "Oso de Plata a mejor dirección en Berlín y primera del panel de críticos de Screen International con 3,3/4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film763335.html",
+     "https://www.theguardian.com/film/2018/apr/01/isle-of-dogs-review-wes-anderson",
+     "https://www.screendaily.com/news/isle-of-dogs-tops-screens-final-berlin-jury-grid/5127019.article"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Wes Anderson, The Wonderful Story of Henry Sugar (3,5★). No hay todavía evidencia de una afinidad especial con su estilo.",
+    "a_favor": [],
+    "en_contra": [
+     "The Wonderful Story of Henry Sugar: 3,5★."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:lost-in-translation": {
+   "estado": "Probable",
+   "resumen": "Sofia Coppola construye un retrato melancólico de la soledad y la conexión emocional en Tokio. Su Óscar a mejor guion original y el reconocimiento de la crítica compensan el riesgo de que su ritmo contemplativo y su romance te dejen frío.",
+   "sensacine": {
+    "linea": "Faty Martin elogia su tratamiento introspectivo de la soledad; Calvo destaca su fluidez y la química de sus protagonistas.",
+    "tono": "entusiasta",
+    "video": "dyVCzf2YgJw"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 104888,
+    "fa_titulo": "Lost in Translation",
+    "fa_titulo_original": null,
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film587836.html",
+    "letterboxd": 3.74,
+    "critica": "Óscar a mejor guion original; Roger Ebert celebra su equilibrio entre melancolía, ternura y humor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film587836.html",
+     "https://www.rogerebert.com/reviews/lost-in-translation-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la soledad urbana y la conexión afectiva recuerda a Her (3,5★), sin que exista un encaje especialmente fuerte.",
+    "a_favor": [],
+    "en_contra": [
+     "Her: 3,5★.",
+     "Romance: 3,5★ en 11 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:vertigo": {
+   "estado": "Imprescindible",
+   "resumen": "Hitchcock construye un thriller psicológico sobre la obsesión, la identidad y el deseo mediante una puesta en escena profundamente expresiva. Fue elegida mejor película de la historia por Sight and Sound en 2012 y segunda en 2022.",
+   "sensacine": {
+    "linea": "Calvo destaca su utilización expresiva de la luz verde y su influencia sobre el universo cinematográfico de David Lynch.",
+    "tono": "entusiasta",
+    "video": "1Qo2FL8-P3k"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 74709,
+    "fa_titulo": "Vértigo (De entre los muertos)",
+    "fa_titulo_original": "Vertigo",
+    "fa_anio": 1958,
+    "fa_url": "https://www.filmaffinity.com/es/film647094.html",
+    "letterboxd": 4.21,
+    "critica": "Primera en Sight and Sound 2012 y segunda en 2022; referencia histórica del thriller psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film647094.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=308",
+     "https://www.bfi.org.uk/news/revealed-results-2022-sight-sound-greatest-films-all-time-poll"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la obsesión y la identidad conecta directamente con Black Swan (5★) y la dimensión enfermiza de Obsession (5★).",
+    "a_favor": [
+     "Black Swan: 5★.",
+     "Obsession: 5★.",
+     "Thriller: 3,85★ en 49 títulos.",
+     "Misterio: 3,82★ en 25 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rear-window": {
+   "estado": "Imprescindible",
+   "resumen": "Hitchcock consigue construir un thriller extraordinariamente preciso prácticamente desde una sola habitación. Su reflexión sobre el voyeurismo y su economía narrativa la convierten en una referencia esencial del suspense.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las mejores metáforas sobre la naturaleza del cine, con suspense e interpretaciones excepcionales.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 81147,
+    "fa_titulo": "La ventana indiscreta",
+    "fa_titulo_original": null,
+    "fa_anio": 1954,
+    "fa_url": "https://www.filmaffinity.com/es/film802694.html",
+    "letterboxd": 4.36,
+    "critica": "Puesto 38 compartido en Sight and Sound 2022; Roger Ebert destaca su extraordinaria construcción del suspense.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film802694.html",
+     "https://www.rogerebert.com/reviews/great-movie-rear-window-1954",
+     "https://www.bfi.org.uk/sight-and-sound/greatest-films-all-time/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su espacio narrativo limitado y la reconstrucción de los hechos mediante pequeños indicios conectan con 12 Angry Men (5★).",
+    "a_favor": [
+     "12 Angry Men: 5★.",
+     "Thriller: 3,85★ en 49 títulos.",
+     "Misterio: 3,82★ en 25 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:black-widow-2021": {
+   "estado": "Probable",
+   "resumen": "Aunque su 5,6 en FilmAffinity y su pertenencia al universo Marvel juegan en contra, Calvo defiende explícitamente su vertiente de espionaje y la interpretación de Florence Pugh. Recomendación secundaria gracias a esa defensa crítica.",
+   "sensacine": {
+    "linea": "Calvo afirma que le encantó y destaca especialmente a Florence Pugh, la fluidez de la acción y su aproximación al espionaje.",
+    "tono": "entusiasta",
+    "video": "aVAX0eoDPfA"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 20834,
+    "fa_titulo": "Viuda negra",
+    "fa_titulo_original": null,
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film996278.html",
+    "letterboxd": 2.99,
+    "critica": "Peter Bradshaw le concede 4/5 en The Guardian y destaca el entretenimiento y la dinámica familiar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film996278.html",
+     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=996278",
+     "https://www.theguardian.com/film/2021/jun/29/black-widow-review-scarlett-johansson-the-russian-super-spy-with-an-electra-complex"
+    ]
+   },
+   "encaje": {
+    "texto": "Florence Pugh promedia 4,33★ en tres películas tuyas, aunque su presencia no garantiza un buen encaje dentro del cine de superhéroes.",
+    "a_favor": [
+     "Florence Pugh: 4,33★ en 3 películas."
+    ],
+    "en_contra": [
+     "Spider-Man: Brand New Day: 3★."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:old-2021": {
+   "estado": "Probable",
+   "resumen": "Shyamalan desarrolla una premisa inquietante sobre una playa que acelera el envejecimiento. Pese a su 5,6 en FilmAffinity, la defensa de su puesta en escena por parte de Calvo y su reivindicación crítica posterior justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo la considera imperfecta pero extraordinariamente rodada, con una puesta en escena que demuestra el dominio del suspense de Shyamalan.",
+    "tono": "entusiasta",
+    "video": "cqS-7-jSfcw"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 24407,
+    "fa_titulo": "Tiempo",
+    "fa_titulo_original": "Old",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film326817.html",
+    "letterboxd": 2.49,
+    "critica": "Crítica dividida; The Guardian publicó en 2025 una reivindicación de su ambición formal y su tratamiento del envejecimiento.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/326817.html",
+     "https://www.theguardian.com/film/2021/jul/22/old-review-m-night-shyamalan-fast-ageing-beach-horror",
+     "https://www.theguardian.com/culture/2025/nov/12/m-night-shyamalan-old-film-ambitious-abrasive-surprisingly-poignant"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Shyamalan, The Sixth Sense (5★). Su premisa fantástica y su misterio son señales favorables, aunque la recepción del guion es considerablemente peor.",
+    "a_favor": [
+     "The Sixth Sense: 5★.",
+     "Thriller: 3,85★ en 49 títulos."
+    ],
+    "en_contra": [
+     "Terror: 3,65★ en 34 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-gentlemen": {
+   "estado": "Probable",
+   "resumen": "Guy Ritchie recupera sus historias criminales de narración fragmentada, diálogos rápidos y personajes excéntricos. Su 7,2 en FilmAffinity y tu buena relación con el cine criminal justifican verla.",
+   "sensacine": {
+    "linea": "Calvo la encuentra divertida, funcional y carismática, aunque menos fresca que las primeras películas de Ritchie.",
+    "tono": "positivo",
+    "video": "CCImgdqfKO0"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 29329,
+    "fa_titulo": "The Gentlemen: Los señores de la mafia",
+    "fa_titulo_original": null,
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film558045.html",
+    "letterboxd": 3.79,
+    "critica": "The Guardian ofrece valoraciones divididas sobre el regreso de Ritchie a su particular estilo de comedia criminal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film558045.html",
+     "https://www.theguardian.com/film/2019/dec/19/the-gentlemen-film-review-guy-ritchie-matthew-mcconaughey-hugh-grant-michelle-dockery",
+     "https://www.theguardian.com/film/2020/jan/04/the-gentlemen-review-guy-ritchie-matthew-mcconaughey-hugh-grant-michelle-dockery"
+    ]
+   },
+   "encaje": {
+    "texto": "Su humor criminal y sus juegos narrativos tienen conexiones con Reservoir Dogs (4,5★) y la energía del cine de gánsteres de GoodFellas (5★).",
+    "a_favor": [
+     "Reservoir Dogs: 4,5★.",
+     "GoodFellas: 5★.",
+     "Crimen: 3,91★ en 27 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:eternal-sunshine-of-the-spotless-mind": {
+   "estado": "Imprescindible",
+   "resumen": "Michel Gondry y Charlie Kaufman convierten una ruptura sentimental en un laberinto narrativo sobre la memoria y la identidad. Su Óscar a mejor guion original, su condición de película de culto y el entusiasmo de Calvo compensan el componente romántico.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las mejores películas del siglo XXI por su exploración de la memoria y las relaciones sentimentales.",
+    "tono": "entusiasta",
+    "video": "waK7Ec_DHIE"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 109129,
+    "fa_titulo": "¡Olvídate de mí!",
+    "fa_titulo_original": null,
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film982810.html",
+    "letterboxd": 4.24,
+    "critica": "Óscar a mejor guion original; Roger Ebert reconoce la originalidad de su construcción narrativa y emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film982810.html",
+     "https://www.rogerebert.com/reviews/eternal-sunshine-of-the-spotless-mind-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "Su utilización de la ciencia ficción para explorar conflictos emocionales conecta con Everything Everywhere All at Once (5★), aunque su núcleo sea romántico.",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★."
+    ],
+    "en_contra": [
+     "Romance: 3,5★ en 11 títulos.",
+     "Ciencia ficción: 3,52★ en 29 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:la-la-land": {
+   "estado": "Probable",
+   "resumen": "Damien Chazelle convierte la tensión entre ambición artística y vida sentimental en un musical de enorme reconocimiento crítico. Sus seis Óscar y tu 4,5★ a Whiplash justifican verla, aunque Calvo no quedó convencido.",
+   "sensacine": {
+    "linea": "Calvo reconoce su éxito, pero admite que no le convenció; otros críticos del canal valoran su encanto formal pese a cuestionar el guion.",
+    "tono": "mixto",
+    "video": "Dc7hSQuQ6w4"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 63548,
+    "fa_titulo": "La ciudad de las estrellas (La La Land)",
+    "fa_titulo_original": null,
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film689956.html",
+    "letterboxd": 4.13,
+    "critica": "Seis Óscar y Metacritic 94/100; Peter Bradshaw la considera una obra sobresaliente del musical contemporáneo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film689956.html",
+     "https://www.theguardian.com/film/2016/aug/31/la-la-land-review-ryan-gosling-emma-stone",
+     "https://www.metacritic.com/movie/la-la-land/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Chazelle, Whiplash (4,5★), con la que comparte su reflexión sobre la ambición artística y el sacrificio personal.",
+    "a_favor": [
+     "Whiplash: 4,5★.",
+     "Emma Stone: 4★ en 3 películas."
+    ],
+    "en_contra": [
+     "Romance: 3,5★ en 11 títulos."
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:alien": {
+   "estado": "Imprescindible",
+   "resumen": "Ridley Scott combina terror claustrofóbico, ciencia ficción adulta y el perturbador diseño biomecánico de H. R. Giger. Una obra fundacional del terror espacial, con 8,1 en FilmAffinity y un encaje especialmente alto con tus preferencias.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta que conserva intacta su eficacia gracias al diseño y la puesta en escena.",
+    "tono": "entusiasta",
+    "video": "jzstvbdaDM0"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 128572,
+    "fa_titulo": "Alien, el octavo pasajero",
+    "fa_titulo_original": null,
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film708792.html",
+    "letterboxd": 4.24,
+    "critica": "Óscar a mejores efectos visuales; Roger Ebert la reivindica como una obra original y fundamental de la ciencia ficción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film708792.html",
+     "https://www.rogerebert.com/reviews/great-movie-alien-1979"
+    ]
+   },
+   "encaje": {
+    "texto": "Su atmósfera opresiva conecta con The Lighthouse (5★), su tratamiento del espacio con 2001: A Space Odyssey (5★) y su construcción de la amenaza con Jaws (4,5★).",
+    "a_favor": [
+     "The Lighthouse: 5★.",
+     "2001: A Space Odyssey: 5★.",
+     "Jaws: 4,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:suspiria-2018": {
+   "estado": "Probable",
+   "resumen": "Luca Guadagnino transforma el clásico de Argento en una experiencia de terror corporal, rituales, danza y culpa histórica. Su radicalidad formal encaja mucho contigo, aunque su 6,1 en FilmAffinity y su recepción dividida impiden garantizar una recomendación máxima.",
+   "sensacine": {
+    "linea": "Calvo celebra su riesgo artístico y sus secuencias de terror, aunque señala altibajos derivados de su duración.",
+    "tono": "positivo",
+    "video": "bgW5iB8EECk"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 9193,
+    "fa_titulo": "Suspiria",
+    "fa_titulo_original": null,
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film576961.html",
+    "letterboxd": 3.73,
+    "critica": "Presentada en competición en Venecia; Mark Kermode celebra su libertad creativa, mientras Peter Bradshaw cuestiona su eficacia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film576961.html",
+     "https://www.theguardian.com/film/2018/nov/18/suspiria-review-mark-kermode-film-of-the-week",
+     "https://www.theguardian.com/film/2018/sep/01/suspiria-review-luca-guadagninos-horror-remake-has-sex-and-style-but-fails-to-bewitch"
+    ]
+   },
+   "encaje": {
+    "texto": "Conexión muy clara con Midsommar (5★) por su terror ritual y con Black Swan (5★) por la danza, la transformación corporal y la identidad.",
+    "a_favor": [
+     "Midsommar: 5★.",
+     "Black Swan: 5★.",
+     "The Lighthouse: 5★.",
+     "Producciones italianas: 4,33★ en 3 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:die-hard": {
+   "estado": "Imprescindible",
+   "resumen": "John McTiernan establece un modelo decisivo para el cine de acción moderno mediante un espacio cerrado, un protagonista vulnerable y una construcción narrativa precisa. Su importancia histórica y el entusiasmo de Calvo trascienden su naturaleza comercial.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra modélica del cine de acción por su economía narrativa, modernidad y equilibrio tonal.",
+    "tono": "entusiasta",
+    "video": "k0xjXNpLRD8"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 122175,
+    "fa_titulo": "Jungla de cristal",
+    "fa_titulo_original": null,
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film385351.html",
+    "letterboxd": 4.06,
+    "critica": "El BFI la considera una referencia definitoria del cine de acción; Roger Ebert cuestionó algunos elementos del guion en su estreno.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film385351.html",
+     "https://www.bfi.org.uk/lists/10-great-action-movies",
+     "https://www.rogerebert.com/reviews/die-hard-1988"
+    ]
+   },
+   "encaje": {
+    "texto": "Bruce Willis tiene una media de 4,5★ en tus dos películas vistas. Su suspense y su aprovechamiento de un escenario limitado son señales favorables.",
+    "a_favor": [
+     "Bruce Willis: 4,5★ en 2 películas.",
+     "Thriller: 3,85★ en 49 títulos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:21",
+ "actualizado": "2026-12-06 23:26",
  "cuenta": {
-  "Imprescindible": 104,
-  "Probable": 159,
+  "Imprescindible": 114,
+  "Probable": 167,
   "En observación": 176,
-  "Pasa": 75
+  "Pasa": 77
  }
 }
