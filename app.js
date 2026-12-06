@@ -70,17 +70,26 @@ function construir(seg, ver, lb, sc, fa, tit) {
     p.fa = d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
       : c.filmaffinity ? { nota: c.filmaffinity, votos: c.fa_votos } : null;
   }
-  // Título que se enseña (5-dic-2026, Pablo): el de la Wikipedia en inglés (el de consenso: «No Other Choice»,
-  // «La Haine»), salvo las españolas, que van con su título español. datos/titulos.json, por código de IMDb.
+  // Excepciones verificadas por IMDb. Los títulos de España proceden del ICAA
+  // y de la cartelera española. Se conservan aunque se renueven los JSON.
+  const titulosVerificados = {
+    tt32888226: ["Yellow Letters", "Cartas de Estado"],
+    tt32612507: ["Lee Cronin's The Mummy", "La momia de Lee Cronin"],
+    tt2735996: ["Nobody Wants the Night", "Nadie quiere la noche"],
+    tt11891850: ["Hard Truths", "Mi única familia (Hard Truths)"],
+  };
   const T = tit || {};
   for (const p of out.concat(YA_VISTAS)) {
     const t = T[p.imdb];
-    if (!t) continue;
-    const nuevo = t.es_pais ? p.titulo_es : t.en;
+    const verificado = titulosVerificados[p.imdb];
+    if (!t && !verificado) continue;
+    if (verificado) p.titulo_es = verificado[1];
+    if (p.imdb === "tt11891850" && !p.directores?.length) p.directores = ["Mike Leigh"];
+    const nuevo = verificado ? verificado[0] : (t.es_pais ? p.titulo_es : t.en);
     if (nuevo && nuevo !== p.titulo) { p.titulo_orig = p.titulo; p.titulo = nuevo; }
   }
   for (const p of out.concat(YA_VISTAS)) {
-    p.busca = norm([p.titulo, p.titulo_orig, p.titulo_es, ...(p.directores || [])].filter(Boolean).join(" "));
+    p.busca = norm([p.titulo, p.titulo_orig, p.titulo_es, ...(titulosVerificados[p.imdb] ? [p.jw_titulo, T[p.imdb]?.en] : []), ...(p.directores || [])].filter(Boolean).join(" "));
   }
   return out;
 }
