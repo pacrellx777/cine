@@ -17132,13 +17132,647 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:the-godfather": {
+   "estado": "Imprescindible",
+   "resumen": "La gran tragedia familiar del cine de gánsters, con una construcción de personajes extraordinaria. Prioridad máxima por tu 5★ a GoodFellas y su excepcional consenso.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra inapelable por su equilibrio entre melodrama y cine criminal.",
+    "tono": "entusiasta",
+    "video": "pSKWXLAWL_c"
+   },
+   "consenso": {
+    "filmaffinity": 9.0,
+    "fa_votos": 179192,
+    "fa_titulo": "El padrino",
+    "fa_titulo_original": "The Godfather",
+    "fa_anio": 1972,
+    "fa_url": "https://www.filmaffinity.com/es/film809297.html",
+    "letterboxd": 4.51,
+    "critica": "Tres Óscar, incluido mejor película; Roger Ebert le otorgó 4/4 y destacó su perspectiva interna de la mafia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film809297.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972"
+    ]
+   },
+   "encaje": {
+    "texto": "GoodFellas (5★) comparte su universo criminal. Viste una película de Coppola, The Conversation (4★).",
+    "a_favor": [
+     "Cine criminal: 3.91★ en 27 películas",
+     "GoodFellas: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:zack-snyders-justice-league": {
+   "estado": "Probable",
+   "resumen": "Una versión de cuatro horas que transforma el espectáculo de superhéroes en una ópera mitológica. Su ambición autoral y la defensa de Calvo justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo celebra su desmesura autoral y épica trágica; la incluyó entre las mejores películas de 2021.",
+    "tono": "entusiasta",
+    "video": "ZQQB4fE1hfQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 18799,
+    "fa_titulo": "La Liga de la Justicia de Zack Snyder",
+    "fa_titulo_original": "Zack Snyder's Justice League",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film727076.html",
+    "letterboxd": 3.4,
+    "critica": "Peter Bradshaw, de The Guardian, destacó su monumentalidad y dimensión mitológica; enorme conversación cultural alrededor del montaje de Snyder.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film727076.html",
+     "https://www.theguardian.com/film/2021/mar/15/zack-snyder-cut-justice-league-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Dune: Part Two (5★) demuestra afinidad con el espectáculo épico, aunque tu media en fantasía es inferior a la general.",
+    "a_favor": [
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": [
+     "Fantasía: 3.57★ en 15 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:creed-ii": {
+   "estado": "Probable",
+   "resumen": "Drama deportivo centrado en la herencia familiar y la rivalidad entre los hijos de dos boxeadores. Tiene interpretaciones sólidas, aunque depende bastante de las fórmulas tradicionales de Rocky.",
+   "sensacine": {
+    "linea": "Michael B. Jordan y Dolph Lundgren destacan el legado de Rocky y el trabajo colectivo en una entrevista promocional.",
+    "tono": "positivo",
+    "video": "HGTf9bOd51k"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 13041,
+    "fa_titulo": "Creed II: La leyenda de Rocky",
+    "fa_titulo_original": "Creed II",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film121870.html",
+    "letterboxd": 3.59,
+    "critica": "The Guardian elogia las interpretaciones y el equilibrio entre boxeo y drama; otras reseñas cuestionan su escasa innovación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/17/121870.html",
+     "https://www.sensacine.com/peliculas/pelicula-244084/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [
+     "Drama: 3.79★ en 98 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:12-years-a-slave": {
+   "estado": "Probable",
+   "resumen": "Steve McQueen aborda la esclavitud mediante una puesta en escena rigurosa y una violencia emocional difícil de esquivar. Su reconocimiento crítico y sus tres Óscar justifican verla.",
+   "sensacine": {
+    "linea": "Calvo destaca su adecuación al canon cinematográfico clásico al recordar su victoria en los Óscar.",
+    "tono": "positivo",
+    "video": "R9W4Ys0SZJg"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 66325,
+    "fa_titulo": "12 años de esclavitud",
+    "fa_titulo_original": "12 Years a Slave (Twelve Years a Slave)",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film554692.html",
+    "letterboxd": 4.18,
+    "critica": "Óscar a mejor película, guion adaptado y actriz secundaria; 28 de 34 críticas profesionales positivas en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film554692.html"
+    ]
+   },
+   "encaje": {
+    "texto": "El drama histórico ofrece un encaje moderado: 1917, Green Book y The Trial of the Chicago 7 recibieron 4★.",
+    "a_favor": [
+     "Tres dramas históricos valorados con 4★"
+    ],
+    "en_contra": [
+     "Cine histórico: 3.69★ en 8 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:pain-and-glory": {
+   "estado": "Imprescindible",
+   "resumen": "La vertiente más autobiográfica y crepuscular de Almodóvar, con un Antonio Banderas premiado en Cannes. Su excepcional recepción crítica compensa tus valoraciones moderadas al director.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las grandes obras de Almodóvar por su sinceridad, intimidad y potencia emocional; sexta en su top.",
+    "tono": "entusiasta",
+    "video": "njtVXkm-qes"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 33208,
+    "fa_titulo": "Dolor y gloria",
+    "fa_titulo_original": "Dolor y gloria",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film970971.html",
+    "letterboxd": 4.06,
+    "critica": "Mejor actor en Cannes y siete Goya; The Guardian elogia su elaboración narrativa y autobiográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film970971.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=916",
+     "https://www.theguardian.com/film/2019/may/17/pain-and-glory-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus dos películas de Almodóvar obtuvieron 3.5★ y 3★. El entusiasmo crítico es aquí el principal argumento.",
+    "a_favor": [
+     "La Bola Negra: 5★",
+     "20,000 Species of Bees: 4.5★"
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3.25★ en 2 películas",
+     "Cine español: 3.56★ en 16 películas"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-traitor-2019": {
+   "estado": "Imprescindible",
+   "resumen": "Bellocchio reconstruye la caída de la Cosa Nostra desde el testimonio de Tommaso Buscetta. Cine criminal adulto, político y judicial con un encaje especialmente favorable por GoodFellas.",
+   "sensacine": {
+    "linea": "Calvo la considera magistral, destaca a Pierfrancesco Favino y la sitúa entre las mejores películas de 2019 tras verla en Cannes.",
+    "tono": "entusiasta",
+    "video": "8AsU2sLnodc"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 4146,
+    "fa_titulo": "El traidor",
+    "fa_titulo_original": "Il traditore",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film165249.html",
+    "letterboxd": 3.65,
+    "critica": "Competición oficial de Cannes y seis premios David di Donatello; la crítica destaca su retrato de la corrupción mafiosa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/gt/film165249.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=165249"
+    ]
+   },
+   "encaje": {
+    "texto": "GoodFellas (5★) es una referencia directa por su retrato del crimen organizado y la descomposición de sus estructuras internas.",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Cine italiano: 4.33★ en 3 películas",
+     "Cine criminal: 3.91★ en 27 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-truman-show": {
+   "estado": "Imprescindible",
+   "resumen": "Una sátira sobre la vigilancia, el espectáculo y el libre albedrío construida alrededor de una premisa extraordinaria. Su vigencia cultural y su dimensión filosófica son argumentos decisivos.",
+   "sensacine": {
+    "linea": "Calvo expresa su devoción por la película al analizar Free Guy; Lume reivindica su lectura como terror psicológico.",
+    "tono": "entusiasta",
+    "video": "6bqPEe2ffYU"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 130044,
+    "fa_titulo": "El show de Truman",
+    "fa_titulo_original": "The Truman Show",
+    "fa_anio": 1998,
+    "fa_url": "https://www.filmaffinity.com/es/film504889.html",
+    "letterboxd": 4.22,
+    "critica": "Tres Globos de Oro y tres nominaciones al Óscar; Roger Ebert destaca las implicaciones de su premisa más allá de la comedia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509Miles",
+     "https://www.rogerebert.com/reviews/the-truman-show-1998"
+    ]
+   },
+   "encaje": {
+    "texto": "La sátira conceptual conecta con Bugonia y Everything Everywhere All at Once (5★ ambas). Viste una película de Peter Weir, Dead Poets Society (3.5★).",
+    "a_favor": [
+     "Bugonia: 5★",
+     "Everything Everywhere All at Once: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:blade runner 2099:2026": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción distópica con especial atención al diseño visual y la construcción atmosférica. Calvo aprecia su respeto por el universo original, aunque cuestiona su solemnidad excesiva.",
+   "sensacine": {
+    "linea": "Tras ver los episodios anticipados, Calvo elogia la ambientación, la música y las actrices, pero critica la falta de dinamismo.",
+    "tono": "mixto",
+    "video": "atWFQ7hrd48"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 704,
+    "fa_titulo": "Blade Runner 2099",
+    "fa_titulo_original": "Blade Runner 2099",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film775031.html",
+    "letterboxd": null,
+    "critica": "Recepción inicial moderadamente favorable en FilmAffinity; Letterboxd todavía no muestra una media pública.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film775031.html",
+     "https://www.filmaffinity.com/es/mostrated.php",
+     "https://embed.letterboxd.com/film/blade-runner-2099/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the machinist:2004": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller psicológico de culto sobre el insomnio, la culpa y la pérdida de contacto con la realidad. Christian Bale sostiene una experiencia opresiva que encaja con tu interés por el terror psicológico.",
+   "sensacine": {
+    "linea": "SensaCine destaca la extrema transformación física de Christian Bale y su función en la representación del deterioro del protagonista.",
+    "tono": "entusiasta",
+    "video": "wuEK3iSyO7k"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 57558,
+    "fa_titulo": "El maquinista",
+    "fa_titulo_original": "The Machinist",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film361537.html",
+    "letterboxd": null,
+    "critica": "Mejor actor y fotografía en Sitges; la crítica destaca a Bale y su construcción del suspense psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film361537.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Black Swan (5★) y The Lighthouse (5★) comparten el deterioro psicológico, la percepción distorsionada y la atmósfera opresiva.",
+    "a_favor": [
+     "Black Swan: 5★",
+     "The Lighthouse: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:carrie:2026": {
+   "estado": "Probable",
+   "resumen": "Mike Flanagan reinterpreta el terror adolescente de Stephen King en ocho episodios. Las buenas críticas y tu 5★ a The Haunting of Hill House compensan las reservas de Calvo sobre su duración.",
+   "sensacine": {
+    "linea": "Vista en Sitges: Calvo reconoce el talento de Flanagan y sus actrices, pero considera reiterativa e innecesaria la adaptación.",
+    "tono": "mixto",
+    "video": "p0wddmiN0vs"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 3441,
+    "fa_titulo": "Carrie",
+    "fa_titulo_original": "Carrie",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film878857.html",
+    "letterboxd": null,
+    "critica": "19 de 25 críticas profesionales positivas en FilmAffinity; Slant y SlashFilm elogian la actualización y la protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/film878857.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=878857",
+     "https://letterboxd.com/film/carrie-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una serie de Mike Flanagan, The Haunting of Hill House (5★), con un tratamiento igualmente psicológico del terror.",
+    "a_favor": [
+     "The Haunting of Hill House: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kabul jan:2025": {
+   "estado": "En observación",
+   "resumen": "No Good Men retrata la situación de las mujeres afganas mediante una historia romántica situada en 2021. Inauguró la Berlinale de 2026 y todavía cuenta con muy pocos votos.",
+   "sensacine": {
+    "linea": "Calvo destaca el retrato femenino y sus momentos cómicos, aunque cuestiona su dimensión como película inaugural de Berlín.",
+    "tono": "mixto",
+    "video": "lwfVHcAEo6s"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 22,
+    "fa_titulo": "No Good Men",
+    "fa_titulo_original": "No Good Men",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film684829.html",
+    "letterboxd": null,
+    "critica": "Inauguración de la Berlinale 2026; The Guardian valora su inteligencia y urgencia política. Kabul Jan corresponde al título previo del proyecto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ca/film684829.html",
+     "https://www.theguardian.com/film/2026/feb/13/no-good-men-review-berlin-film-festival",
+     "https://letterboxd.com/film/no-good-men-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:partir un jour:2025": {
+   "estado": "En observación",
+   "resumen": "Musical francés sobre una cocinera que regresa a su pueblo y recupera recuerdos de juventud. La recepción moderada y sus escasos votos aconsejan mantenerla en seguimiento.",
+   "sensacine": {
+    "linea": "Calvo considera simpática pero poco estimulante la película inaugural de Cannes 2025.",
+    "tono": "mixto",
+    "video": "q0fXHbQbJqM"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 110,
+    "fa_titulo": "Elegir mi vida",
+    "fa_titulo_original": "Partir un jour",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film913052.html",
+    "letterboxd": 3.2,
+    "critica": "Inauguró Cannes 2025; Variety y The Hollywood Reporter reconocen su sensibilidad, pero cuestionan su dirección narrativa y trascendencia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/co/pro-reviews.php?movie-id=913052",
+     "https://letterboxd.com/film/leave-one-day/",
+     "https://www.kinoart.cz/en/movies/leave-one-day-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:des teufels bad:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Folk horror austríaco sobre la opresión religiosa y el deterioro psicológico de una mujer del siglo XVIII. Ganadora de Sitges y especialmente alineada con tu interés por Midsommar y The Lighthouse.",
+   "sensacine": {
+    "linea": "Calvo quedó fascinado en Sitges por su atmósfera asfixiante, puesta en escena e interpretación de Anja Plaschg.",
+    "tono": "entusiasta",
+    "video": "ifD3uVdL8AY"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 4665,
+    "fa_titulo": "El baño del diablo",
+    "fa_titulo_original": "Des Teufels Bad",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film394035.html",
+    "letterboxd": null,
+    "critica": "Mejor película en Sitges y Oso de Plata a la contribución artística en Berlín; 27 de 31 críticas profesionales positivas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film394035.html",
+     "https://letterboxd.com/film/the-devils-bath/"
+    ]
+   },
+   "encaje": {
+    "texto": "Midsommar (5★), The Lighthouse (5★) y The Witch (4★) comparten su terror ritual, histórico y atmosférico.",
+    "a_favor": [
+     "Midsommar: 5★",
+     "The Lighthouse: 5★",
+     "The Witch: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:si es martes es asesinato:2026": {
+   "estado": "Pasa",
+   "resumen": "Comedia española de misterio sobre unos turistas que investigan un asesinato en Lisboa. Su recepción apunta a un entretenimiento convencional sin especial ambición cinematográfica.",
+   "sensacine": {
+    "linea": "Tomás Andrés destaca en Málaga la eficacia del misterio y el talento cómico de Inma Cuesta.",
+    "tono": "positivo",
+    "video": "9ZoIedG3qfs"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 812,
+    "fa_titulo": "Si es martes, es asesinato",
+    "fa_titulo_original": "Si es martes, es asesinato",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film666809.html",
+    "letterboxd": null,
+    "critica": "Hobby Consolas y EscribiendoCine la consideran funcional y entretenida, pero escasamente innovadora.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film666809.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=666809"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the order:2024": {
+   "estado": "Probable",
+   "resumen": "Justin Kurzel recupera el policíaco setentero para abordar el extremismo político estadounidense. Su violencia seca, tensión narrativa y dimensión social justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Calvo la defiende con entusiasmo desde Venecia por su contundencia, retrato político y las interpretaciones de Jude Law y Nicholas Hoult.",
+    "tono": "entusiasta",
+    "video": "LQ_3H38NVog"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 8143,
+    "fa_titulo": "The Order (La hermandad silenciosa)",
+    "fa_titulo_original": "The Order",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film843426.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Venecia; The Guardian reivindica a Kurzel como autor y elogia la intensidad del thriller.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film843426.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=145189755",
+     "https://www.theguardian.com/film/article/2024/aug/31/the-order-review-jude-law-leads-neo-nazi-hunting-thriller-with-confident-authority",
+     "https://letterboxd.com/film/the-order-2024/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión criminal y política tiene afinidad temática con One Battle After Another (4.5★), aunque su tratamiento es más sobrio.",
+    "a_favor": [
+     "One Battle After Another: 4.5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:zimna wojna:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Pawlikowski condensa una relación amorosa atravesada por la Guerra Fría mediante elipsis, música y fotografía en blanco y negro. Su precisión formal y reconocimiento en Cannes justifican verla pese a su componente romántico.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las grandes obras maestras del siglo XXI y elogia su fotografía y construcción emocional desde Cannes.",
+    "tono": "entusiasta",
+    "video": "kGCWbPYEh-g"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 17709,
+    "fa_titulo": "Cold War",
+    "fa_titulo_original": "Zimna wojna",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film172115.html",
+    "letterboxd": null,
+    "critica": "Mejor dirección en Cannes y tres nominaciones al Óscar; amplio reconocimiento crítico por su fotografía, música y concisión narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movietopic.php?chv=list&orderby=ratcount&topic=206902",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=172115"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:argentina 1985:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Drama judicial sobre el proceso contra los responsables de la dictadura argentina. La tensión argumentativa, los dilemas morales y el trabajo de Ricardo Darín conectan con tu valoración de 12 Angry Men.",
+   "sensacine": {
+    "linea": "Calvo celebra desde Venecia su claridad narrativa, dimensión política, memoria histórica y la interpretación de Ricardo Darín.",
+    "tono": "entusiasta",
+    "video": "vD8Xu883VkE"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 21975,
+    "fa_titulo": "Argentina, 1985",
+    "fa_titulo_original": "Argentina, 1985",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film117089.html",
+    "letterboxd": null,
+    "critica": "Globo de Oro a mejor película en lengua no inglesa, nominación al Óscar y 35 de 39 críticas profesionales positivas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film117089.html"
+    ]
+   },
+   "encaje": {
+    "texto": "12 Angry Men (5★) y The Trial of the Chicago 7 (4★) comparten el interés por la argumentación judicial y los conflictos éticos.",
+    "a_favor": [
+     "12 Angry Men: 5★",
+     "The Trial of the Chicago 7: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cape fear:2026": {
+   "estado": "Probable",
+   "resumen": "Thriller psicológico con Javier Bardem como Max Cady. Su interpretación constituye el principal atractivo, aunque Calvo cuestiona la duración y la sobreexplicación de la historia.",
+   "sensacine": {
+    "linea": "Calvo elogia a Bardem, pero considera que la serie pierde tensión por su exceso de metraje y flashbacks.",
+    "tono": "negativo",
+    "video": "8PvpkbGOcOQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 2303,
+    "fa_titulo": "Cape Fear",
+    "fa_titulo_original": "Cape Fear",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film645777.html",
+    "letterboxd": null,
+    "critica": "Recepción favorable moderada en FilmAffinity; parte de la crítica destaca su atmósfera inquietante y capacidad para diferenciarse de las versiones anteriores.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film645777.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a knight of the seven kingdoms:2025": {
+   "estado": "Probable",
+   "resumen": "Fantasía medieval que reduce la escala épica de Game of Thrones para centrarse en la relación entre un caballero y su escudero. Su notable recepción y la recuperación del interés por la franquicia justifican verla.",
+   "sensacine": {
+    "linea": "Calvo considera acertado su carácter modesto, simpático y alejado de la grandilocuencia habitual de la franquicia.",
+    "tono": "positivo",
+    "video": "DFUXqqoL3oM"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 10966,
+    "fa_titulo": "El caballero de los Siete Reinos",
+    "fa_titulo_original": "A Knight of the Seven Kingdoms",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film555260.html",
+    "letterboxd": null,
+    "critica": "The Guardian reivindica su escala íntima y considera que revitaliza el universo de Game of Thrones. La ficha corresponde al estreno de 2026.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film555260.html",
+     "https://www.theguardian.com/tv-and-radio/2026/jan/19/knight-of-the-seven-kingdoms-review-game-of-thrones-we-need-now",
+     "https://www.theguardian.com/tv-and-radio/2026/feb/23/knight-seven-kingdoms-game-thrones"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:30",
+ "actualizado": "2026-12-06 23:37",
  "cuenta": {
-  "Imprescindible": 126,
-  "Probable": 174,
-  "En observación": 176,
-  "Pasa": 78
+  "Imprescindible": 134,
+  "Probable": 182,
+  "En observación": 178,
+  "Pasa": 79
  }
 }
