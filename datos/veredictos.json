@@ -19076,13 +19076,717 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:bird:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Andrea Arnold combina realismo social y fantasía en una historia de adolescencia, precariedad y esperanza. Su paso por Cannes y el entusiasmo de Calvo justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Una de las películas que más emocionaron a Calvo en Cannes 2024; destaca su belleza y dimensión fantástica.",
+    "tono": "entusiasta",
+    "video": "eAQ1tTnk2Ec"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 3926,
+    "fa_titulo": "Bird",
+    "fa_titulo_original": "Bird",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film118223.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Cannes y nominación al BAFTA a mejor película británica; The Observer le otorgó 4/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film118223.html",
+     "https://www.filmaffinity.com/es/usercatratings.php?cat_id=new_filmin&chv=list&user_id=707443",
+     "https://www.theguardian.com/film/article/2024/may/16/bird-review-andrea-arnold-barry-keoghan-cannes-film-festival",
+     "https://british-film-database.org.uk/films/bird-2024/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su mirada social sobre la infancia conecta parcialmente con 20,000 Species of Bees (4,5★), aunque introduce elementos fantásticos.",
+    "a_favor": [
+     "Realismo social de autor",
+     "Fantasía integrada en el drama"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:furiosa a mad max saga:2024": {
+   "estado": "Probable",
+   "resumen": "George Miller construye una epopeya de venganza con una identidad visual extraordinaria. Un blockbuster de autor respaldado por la crítica, aunque Calvo considera superior Fury Road.",
+   "sensacine": {
+    "linea": "En Cannes elogió su acción y relato de venganza, aunque señaló el exceso de efectos digitales.",
+    "tono": "mixto",
+    "video": "rDkeM-NIreg"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 23966,
+    "fa_titulo": "Furiosa: De la saga Mad Max",
+    "fa_titulo_original": "Furiosa: A Mad Max Saga",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film501691.html",
+    "letterboxd": null,
+    "critica": "The Guardian le otorgó 4/5; la crítica destaca la construcción del universo y la capacidad de Miller para reinventar la acción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film501691.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.imdb.com/title/tt12037194/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Dune: Part Two (5★) la ambición del espectáculo de autor. Anya Taylor-Joy tiene una media tuya de 3,75★ en dos películas.",
+    "a_favor": [
+     "Blockbuster con personalidad autoral",
+     "Anya Taylor-Joy: The Witch (4★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:priscilla:2023": {
+   "estado": "Pasa",
+   "resumen": "Sofia Coppola retrata el aislamiento y las relaciones de poder dentro del matrimonio de Elvis. Pese al reconocimiento de Cailee Spaeny en Venecia, el 5,8 de FilmAffinity y la decepción de Calvo reducen su prioridad.",
+   "sensacine": {
+    "linea": "Decepcionado tras verla en Venecia 2023; considera plana su puesta en escena y poco convincente a Jacob Elordi.",
+    "tono": "negativo",
+    "video": "rfxcTjzIYeo"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 4947,
+    "fa_titulo": "Priscilla",
+    "fa_titulo_original": "Priscilla",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film134690.html",
+    "letterboxd": null,
+    "critica": "Copa Volpi a Cailee Spaeny en Venecia y Metacritic 78; The Guardian valoró su retrato claustrofóbico del matrimonio, aunque publicó también opiniones discrepantes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film134690.html",
+     "https://www.theguardian.com/film/2023/sep/04/priscilla-review-sofia-coppola-paints-an-absorbing-intimate-portrait-of-elviss-wife",
+     "https://www.theguardian.com/film/2023/nov/14/priscilla-movie-elvis-sofia-coppola",
+     "https://es.wikipedia.org/wiki/Priscilla_(pel%C3%ADcula_de_2023)"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la bete:2023": {
+   "estado": "Probable",
+   "resumen": "Bertrand Bonello mezcla inteligencia artificial, terror psicológico y ciencia ficción romántica en tres épocas diferentes. Su 5,7 en FilmAffinity queda compensado por una defensa crítica especialmente sólida y su radicalidad formal.",
+   "sensacine": {
+    "linea": "Destaca en Venecia la inteligencia de Bonello y posteriormente reivindica su complejidad y radicalidad autoral.",
+    "tono": "positivo",
+    "video": "Xi8hkW_gL5k"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 3068,
+    "fa_titulo": "The Beast (La bestia)",
+    "fa_titulo_original": "La Bête (The Beast)",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film287517.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Venecia; The Guardian le otorgó 5/5 y destacó su tratamiento del miedo y la experimentación narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film287517.html",
+     "https://www.theguardian.com/film/2023/sep/03/the-beast-review-lea-seydouxs-audacious-drama-throbs-with-fear",
+     "https://www.metacritic.com/movie/the-beast-2023/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ciencia ficción existencial y experimental conecta con 2001: A Space Odyssey (5★), aunque el componente romántico ocupa un lugar central.",
+    "a_favor": [
+     "Experimentación formal",
+     "Ciencia ficción filosófica",
+     "Terror psicológico"
+    ],
+    "en_contra": [
+     "Romance como núcleo narrativo"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the zone of interest:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Jonathan Glazer representa el Holocausto mediante el sonido, el fuera de campo y una puesta en escena radicalmente fría. Una de las propuestas cinematográficas más influyentes de 2023, ganadora de dos Oscar.",
+   "sensacine": {
+    "linea": "La considera soberbia en Cannes 2023 por su representación indirecta del horror y la banalidad del mal.",
+    "tono": "entusiasta",
+    "video": "w48J5gvHB3A"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 21924,
+    "fa_titulo": "La zona de interés",
+    "fa_titulo_original": "The Zone of Interest",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film655530.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes y Oscar a mejor película internacional y sonido; The Guardian destacó su perturbadora aproximación al Holocausto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=655530",
+     "https://www.theguardian.com/film/2023/may/19/the-zone-of-interest-review-jonathan-glazer-adapts-martin-amiss-chilling-holocaust-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "La distancia moral y el rigor formal recuerdan a Dogville (4,5★) y a la frialdad de A Clockwork Orange (5★).",
+    "a_favor": [
+     "Radicalidad formal",
+     "Horror construido mediante el sonido",
+     "Reflexión moral"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pearl:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Ti West transforma el terror en una tragedia psicológica rodada con la estética del Hollywood clásico. La interpretación de Mia Goth y la progresiva descomposición mental de su protagonista encajan especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Tomás la celebró en Sitges 2022 por encima de X; Calvo también destacó la extraordinaria interpretación de Mia Goth.",
+    "tono": "entusiasta",
+    "video": "A8fbUEimeSc"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 11516,
+    "fa_titulo": "Pearl",
+    "fa_titulo_original": "Pearl",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film104117.html",
+    "letterboxd": null,
+    "critica": "Presentada en Venecia; The Guardian elogió la colaboración entre Mia Goth y Ti West y su singular propuesta de terror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film104117.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2022/sep/03/pearl-review-mia-goth-and-ti-west-scare-up-a-storm-in-extraordinary-pandemic-horror"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión artística y la transformación psicológica de su protagonista conectan directamente con Black Swan (5★).",
+    "a_favor": [
+     "Terror de autor",
+     "Protagonista psicológicamente perturbada",
+     "Violencia estilizada"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:lazzaro felice:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Alice Rohrwacher convierte una historia de explotación campesina en una fábula sobre la bondad y la desigualdad. Su 7,2 en FilmAffinity, el premio de Cannes y la defensa de Calvo avalan su prioridad.",
+   "sensacine": {
+    "linea": "Entusiasmado en Cannes 2018 por su sensibilidad, inteligencia y combinación de lirismo y neorrealismo.",
+    "tono": "entusiasta",
+    "video": "0i9ikjGXSgQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 8295,
+    "fa_titulo": "Lazzaro feliz",
+    "fa_titulo_original": "Lazzaro felice",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film820491.html",
+    "letterboxd": null,
+    "critica": "Premio a mejor guion en Cannes 2018; The Guardian destacó su dimensión de fábula social y su tratamiento de la modernidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=820491",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.theguardian.com/film/2018/may/14/happy-as-lazzaro-review-cannes-alice-rohrwacher-wonders-tobacco-sharecroppers"
+    ]
+   },
+   "encaje": {
+    "texto": "Su representación alegórica de la explotación y la crueldad colectiva conecta con Dogville (4,5★).",
+    "a_favor": [
+     "Cine de autor europeo",
+     "Realismo mágico",
+     "Crítica social"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:blackkklansman:2018": {
+   "estado": "Probable",
+   "resumen": "Spike Lee utiliza la comedia negra y el thriller policial para examinar el racismo estadounidense. Ganadora del Gran Premio de Cannes y del Oscar a mejor guion adaptado, combina entretenimiento y discurso político.",
+   "sensacine": {
+    "linea": "Calvo reivindicó sus múltiples capas políticas y cinematográficas durante el repaso de los Oscar 2019.",
+    "tono": "entusiasta",
+    "video": "s3-tYrp_tUc"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 24930,
+    "fa_titulo": "Infiltrado en el KKKlan",
+    "fa_titulo_original": "BlacKkKlansman",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film697936.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes y Oscar a mejor guion adaptado; The Observer celebró su combinación de sátira y denuncia contemporánea.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=2010",
+     "https://www.filmaffinity.com/co/film697936.html",
+     "https://www.theguardian.com/film/2018/aug/26/blackkklansman-review-spike-lee-blistering-return-to-form"
+    ]
+   },
+   "encaje": {
+    "texto": "Su sátira racial conecta temáticamente con Get Out (4,5★). Paul Walter Hauser tiene una media tuya de 3,25★ en dos películas.",
+    "a_favor": [
+     "Sátira política",
+     "Comedia negra"
+    ],
+    "en_contra": [
+     "Paul Walter Hauser: media inferior a tu promedio general"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tar:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Todd Field construye un thriller psicológico sobre el poder, la obsesión artística y la caída de una directora de orquesta. Cate Blanchett sostiene una película que generó un amplio debate sobre la cancelación y el abuso de poder.",
+   "sensacine": {
+    "linea": "Entusiasmado desde Venecia 2022 por su radicalidad, inteligencia y la interpretación de Cate Blanchett.",
+    "tono": "entusiasta",
+    "video": "3JFjspvGgBY"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 9696,
+    "fa_titulo": "TÁR",
+    "fa_titulo_original": "TÁR",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film206354.html",
+    "letterboxd": null,
+    "critica": "Seis nominaciones al Oscar y Copa Volpi a Cate Blanchett; The Guardian destacó la sofisticación de su retrato psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film206354.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2023/jan/14/tar-review-todd-field-cate-blanchett-dazzles-as-monstrous-maestro",
+     "https://www.theguardian.com/film/2023/jan/11/tar-review-cate-blanchett-is-perfect-lead-in-delirious-sensual-drama"
+    ]
+   },
+   "encaje": {
+    "texto": "La relación entre excelencia artística, obsesión y poder conecta con Whiplash (4,5★) y Black Swan (5★). Mark Strong tiene una media tuya de 3,75★.",
+    "a_favor": [
+     "Thriller psicológico",
+     "Obsesión artística",
+     "Ambigüedad moral"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:manticora:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Carlos Vermut explora la monstruosidad interior mediante un drama psicológico incómodo que evita el sensacionalismo. Su 6,9 en FilmAffinity y la defensa de Calvo justifican la excepción dentro del cine español.",
+   "sensacine": {
+    "linea": "La considera una pequeña joya virtuosa y desoladora tras verla en Sitges 2022.",
+    "tono": "entusiasta",
+    "video": "3qA-zYmBsCQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 11523,
+    "fa_titulo": "Mantícora",
+    "fa_titulo_original": "Mantícora",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film766426.html",
+    "letterboxd": null,
+    "critica": "Cuatro nominaciones a los Goya; El País destacó su valentía, contención y la interpretación de Nacho Sánchez.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cr/film766426.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://elpais.com/cultura/2022-12-09/manticora-turbio-retrato-de-un-hombre-acorralado-por-sus-demonios-sexuales.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de una psicología perturbada y la incomodidad moral conectan con Joker (4,5★), aunque desde un registro mucho más contenido.",
+    "a_favor": [
+     "Cine español de autor",
+     "Oscuridad psicológica",
+     "Incomodidad moral"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the banshees of inisherin:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Martin McDonagh convierte la ruptura de una amistad en una comedia negra sobre la soledad, el orgullo y la autodestrucción. Nueve nominaciones al Oscar y un guion premiado en Venecia respaldan su prestigio.",
+   "sensacine": {
+    "linea": "Calvo la considera preciosa, divertida y dolorosa; destaca el guion y las interpretaciones de Farrell y Gleeson desde Venecia 2022.",
+    "tono": "entusiasta",
+    "video": "4eCPf20GabM"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 22524,
+    "fa_titulo": "Almas en pena de Inisherin",
+    "fa_titulo_original": "The Banshees of Inisherin",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film941659.html",
+    "letterboxd": null,
+    "critica": "Nueve nominaciones al Oscar y premios a mejor guion y actor en Venecia; The Guardian destacó su humor macabro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film941659.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2022/sep/05/the-banshees-of-inisherin-review-martin-mcdonagh"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rocketman:2019": {
+   "estado": "Probable",
+   "resumen": "Dexter Fletcher convierte la biografía de Elton John en un musical fantástico con números que expresan su evolución emocional. Calvo y la crítica destacan su libertad formal y la interpretación de Taron Egerton.",
+   "sensacine": {
+    "linea": "Gratamente sorprendido en Cannes 2019 por su concepción clásica del musical y sus audaces decisiones de puesta en escena.",
+    "tono": "entusiasta",
+    "video": "8MfMk-0Dx-E"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 20009,
+    "fa_titulo": "Rocketman",
+    "fa_titulo_original": "Rocketman",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film148461.html",
+    "letterboxd": null,
+    "critica": "Oscar a mejor canción original y Globo de Oro a Taron Egerton; Mark Kermode celebró su estructura de ópera rock.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film148461.html",
+     "https://www.theguardian.com/film/2019/may/26/rocketman-review-right-spectacle-elton-john"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:overlord:2018": {
+   "estado": "Pasa",
+   "resumen": "Julius Avery mezcla cine bélico, zombis y gore con una factura técnica notable. Su 6,0 en FilmAffinity y su orientación hacia el entretenimiento de género, más que hacia el terror de autor, limitan su prioridad.",
+   "sensacine": {
+    "linea": "Tomás Andrés disfrutó especialmente de su dinamismo, su arranque y su desenfreno sangriento en Sitges 2018.",
+    "tono": "entusiasta",
+    "video": "AZGo1jvikBs"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 12224,
+    "fa_titulo": "Overlord",
+    "fa_titulo_original": "Overlord",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film183164.html",
+    "letterboxd": null,
+    "critica": "Fotogramas le otorgó 4/5 y El Mundo 2/5; recepción favorable hacia la acción y más dividida respecto a su profundidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film183164.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1326&user_id=9482738"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crimes of the future:2022": {
+   "estado": "Probable",
+   "resumen": "David Cronenberg regresa al horror corporal para reflexionar sobre la evolución humana, el arte y la tecnología. Aunque su 5,6 en FilmAffinity indica una recepción popular discreta, la defensa crítica y el entusiasmo de Calvo justifican recomendarla.",
+   "sensacine": {
+    "linea": "Considera su regreso al horror corporal un avance extraordinario en la filmografía de Cronenberg, pese a la dureza de algunas imágenes.",
+    "tono": "entusiasta",
+    "video": "AwYeXluersM"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 6676,
+    "fa_titulo": "Crímenes del futuro",
+    "fa_titulo_original": "Crimes of the Future",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film640793.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Cannes 2022; The Guardian celebró su regreso al horror corporal y su continuidad con las inquietudes de Crash.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film640793.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=640793",
+     "https://www.theguardian.com/film/2022/may/23/crimes-of-the-future-review-cronenbergs-post-pain-post-sex-body-horror-sensation"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de terror autoral, sexualidad perturbadora y simbolismo conecta parcialmente con Titulares estéticos como The Lighthouse (5★) y Midsommar (5★).",
+    "a_favor": [
+     "Horror corporal",
+     "Cine extremo de autor",
+     "Ciencia ficción filosófica"
+    ],
+    "en_contra": [
+     "Recepción popular discreta"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:elvis:2022": {
+   "estado": "Probable",
+   "resumen": "Baz Luhrmann construye una biografía musical mediante un montaje frenético y una estética deliberadamente excesiva. El protagonismo de Austin Butler, las ocho nominaciones al Oscar y el entusiasmo de Calvo elevan su interés.",
+   "sensacine": {
+    "linea": "En Cannes 2022 la situó entre los mejores biopics musicales que había visto y elogió especialmente a Austin Butler.",
+    "tono": "entusiasta",
+    "video": "BI6Gew01tXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 24257,
+    "fa_titulo": "Elvis",
+    "fa_titulo_original": "Elvis",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film589077.html",
+    "letterboxd": null,
+    "critica": "Ocho nominaciones al Oscar y BAFTA a Austin Butler; Peter Bradshaw fue crítico con su montaje excesivo y su tratamiento del músico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film589077.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1001&page=8&swv=1&user_id=173436",
+     "https://www.theguardian.com/film/2022/may/25/elvis-review-baz-luhrmann-cannes-presley"
+    ]
+   },
+   "encaje": {
+    "texto": "Austin Butler tiene una media tuya de 4,5★ en dos películas: Dune: Part Two (5★) y Once Upon a Time... in Hollywood (4★).",
+    "a_favor": [
+     "Austin Butler: media de 4,5★",
+     "Puesta en escena de fuerte personalidad"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:xuan ya zhi shang:2021": {
+   "estado": "Probable",
+   "resumen": "Zhang Yimou dirige un thriller de espionaje ambientado en la Manchuria ocupada, con una fotografía especialmente cuidada. Su 5,7 en FilmAffinity aconseja moderar las expectativas, pero Calvo defiende con entusiasmo su clasicismo cinematográfico.",
+   "sensacine": {
+    "linea": "La recomendó en Sitges 2021 como una lección de clasicismo, elegancia y violencia cinematográfica.",
+    "tono": "entusiasta",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 1060,
+    "fa_titulo": "Cliff Walkers",
+    "fa_titulo_original": "Cliff Walkers",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film214315.html",
+    "letterboxd": null,
+    "critica": "Sección oficial de Sitges y candidata china al Oscar internacional; Variety valoró su estética, pero cuestionó la construcción narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film214315.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=757105141",
+     "https://wiki.prod.apps.ctlt.ubc.ca/Course%3AASIA355/2023/Cliff_Walkers"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dogman:2018": {
+   "estado": "Probable",
+   "resumen": "Matteo Garrone retrata la humillación, la violencia y la degradación moral de un hombre sometido a un delincuente local. Marcello Fonte ganó el premio a mejor actor en Cannes por una interpretación que sostiene todo el relato.",
+   "sensacine": {
+    "linea": "Calvo valoró en Cannes 2018 el retrato de los personajes y su comunidad, destacando posteriormente a Marcello Fonte.",
+    "tono": "positivo",
+    "video": "QwiPBznKhyc"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 10897,
+    "fa_titulo": "Dogman",
+    "fa_titulo_original": "Dogman",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film412398.html",
+    "letterboxd": null,
+    "critica": "Premio a mejor actor en Cannes 2018; The Guardian elogió su representación de las miserias emocionales del mundo criminal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film412398.html",
+     "https://www.theguardian.com/film/2018/may/17/dogman-review-matteo-garrone"
+    ]
+   },
+   "encaje": {
+    "texto": "La humillación acumulada y la transformación de su protagonista conectan con Joker (4,5★) y Taxi Driver (4,5★).",
+    "a_favor": [
+     "Crimen realista",
+     "Degradación psicológica",
+     "Violencia moralmente incómoda"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dragged across concrete:2018": {
+   "estado": "Imprescindible",
+   "resumen": "S. Craig Zahler firma un neo-noir de casi tres horas sobre corrupción policial, atracos y degradación moral. Calvo lo considera uno de los grandes referentes del cine negro contemporáneo por sus diálogos, violencia y construcción de personajes.",
+   "sensacine": {
+    "linea": "Entusiasmado desde Sitges; posteriormente la situó entre las grandes obras del neo-noir contemporáneo.",
+    "tono": "entusiasta",
+    "video": "URA0Rs8mEkQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 6724,
+    "fa_titulo": "Al otro lado de la ley",
+    "fa_titulo_original": "Dragged Across Concrete",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film438253.html",
+    "letterboxd": null,
+    "critica": "Presentada en Venecia 2018; The Guardian destacó su capacidad para sostener la tensión y la brillantez de varios pasajes criminales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film438253.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=438253",
+     "https://www.theguardian.com/film/2019/apr/17/dragged-across-concrete-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Sus criminales moralmente ambiguos, diálogos prolongados y violencia abrupta conectan con Reservoir Dogs (4,5★) y GoodFellas (5★).",
+    "a_favor": [
+     "Neo-noir de autor",
+     "Violencia seca",
+     "Diálogos y personajes criminales"
+    ],
+    "en_contra": [
+     "Ritmo deliberadamente pausado"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:last night in soho:2021": {
+   "estado": "Probable",
+   "resumen": "Edgar Wright mezcla musical, thriller psicológico y giallo mediante una recreación estilizada del Londres de los sesenta. Calvo defiende su imaginación visual, aunque parte de la crítica señala irregularidades narrativas.",
+   "sensacine": {
+    "linea": "Muy satisfecho tras verla en Venecia 2021; destacó su transición del musical al terror psicológico y sus interpretaciones.",
+    "tono": "entusiasta",
+    "video": "_9OQsPCX_2A"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 18837,
+    "fa_titulo": "Última noche en el Soho",
+    "fa_titulo_original": "Last Night in Soho",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film822303.html",
+    "letterboxd": null,
+    "critica": "Presentada en Venecia; The Guardian elogió su banda sonora y ambientación, aunque consideró irregular el resultado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film822303.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1001&page=8&swv=1&user_id=173436",
+     "https://www.theguardian.com/film/2021/oct/28/last-night-in-soho-review-toxic-glitz-in-edgar-wrights-unswinging-60s"
+    ]
+   },
+   "encaje": {
+    "texto": "La percepción alterada de su protagonista y el terror psicológico conectan con Black Swan (5★). Anya Taylor-Joy tiene una media tuya de 3,75★ en dos películas.",
+    "a_favor": [
+     "Terror psicológico estilizado",
+     "Influencia del giallo",
+     "Anya Taylor-Joy: The Witch (4★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dyri:2021": {
+   "estado": "Probable",
+   "resumen": "Valdimar Jóhannsson construye una extraña fábula islandesa sobre el duelo y la maternidad mediante el terror atmosférico. Ganó el premio a mejor película en Sitges y el de originalidad en Cannes, aunque su 6,0 en FilmAffinity refleja una recepción más moderada.",
+   "sensacine": {
+    "linea": "Calvo la considera una gran película de terror atmosférico por su combinación de pérdida, maternidad y fantasía.",
+    "tono": "entusiasta",
+    "video": "aUr2G9AdRUQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 8194,
+    "fa_titulo": "Lamb",
+    "fa_titulo_original": "Lamb",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film653884.html",
+    "letterboxd": null,
+    "critica": "Mejor película en Sitges y premio a la originalidad en Un Certain Regard de Cannes; The Observer destacó su audacia y atmósfera inquietante.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film653884.html",
+     "https://www.theguardian.com/film/2021/dec/12/lamb-review-sheep-thrills-in-iceland-noomi-rapace-valdimar-johannsson"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aislamiento rural, mitología y tratamiento del duelo conectan con Midsommar (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Folk horror",
+     "Terror atmosférico de autor",
+     "Premisa fantástica singular"
+    ],
+    "en_contra": [
+     "Narración minimalista y contemplativa"
+    ]
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:47",
+ "actualizado": "2026-12-06 23:51",
  "cuenta": {
-  "Imprescindible": 147,
-  "Probable": 199,
+  "Imprescindible": 155,
+  "Probable": 209,
   "En observación": 182,
-  "Pasa": 84
+  "Pasa": 86
  }
 }
