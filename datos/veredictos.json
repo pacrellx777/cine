@@ -3928,8 +3928,8 @@
   },
   "fu:sheep in the box:2026": {
    "titulo": "Sheep in the Box",
-   "estado": "Pasa",
-   "resumen": "La premisa de unos padres que sustituyen a su hijo fallecido por un humanoide resulta atractiva, pero FilmAffinity le concede un 5,8 y la crítica cuestiona su profundidad emocional. Una recepción especialmente discreta para Kore-eda.",
+   "estado": "En observación",
+   "resumen": "La premisa de unos padres que sustituyen a su hijo fallecido por un humanoide resulta atractiva, pero de momento tiene un 5,8 en FilmAffinity con pocos votos y la crítica cuestiona su profundidad emocional. Una recepción especialmente discreta para Kore-eda.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 5.8,
@@ -3954,7 +3954,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Pasa"
   },
   "fu:gentle monster:2026": {
    "titulo": "Gentle Monster",
@@ -4047,7 +4047,7 @@
   },
   "fu:if i had legs i d kick you:2025": {
    "titulo": "If I Had Legs I'd Kick You",
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Drama psicológico asfixiante producido por A24, con Rose Byrne premiada en Berlín y situado entre las 50 mejores películas de 2025 de Sight and Sound. Su acumulación de ansiedad, humor negro y caos cotidiano encaja especialmente bien contigo.",
    "sensacine": null,
    "consenso": {
@@ -10732,9 +10732,9 @@
  },
  "actualizado": "2026-12-06 21:46",
  "cuenta": {
-  "Imprescindible": 43,
-  "Probable": 102,
-  "En observación": 174,
-  "Pasa": 55
+  "Imprescindible": 42,
+  "Probable": 103,
+  "En observación": 175,
+  "Pasa": 54
  }
 }
