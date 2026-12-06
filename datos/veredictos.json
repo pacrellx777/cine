@@ -36,11 +36,10 @@
    "estado_antes": null
   },
   "sc:avengers doomsday:2026": {
-   "estado": "Pasa",
-   "resumen": "Blockbuster de Marvel sin interés de autor y SensaCine solo discute su aspecto artificial. Se revisa si la crítica sorprende. Cines el 18 dic.",
+   "estado": "En observación",
+   "resumen": "Avengers: Doomsday cruza tres universos de Marvel y devuelve a Robert Downey Jr. como Doctor Doom.\nArio cuestiona el acabado visual del material promocional. Todavía faltan reseñas de la película completa.",
    "sensacine": {
-    "linea": "Aspecto plano y artificial pese a 400 M$",
-    "contexto": "Comparada con Dune 3; sin verla",
+    "linea": "Ario critica la imagen plana y artificiosa al comparar los efectos con Dune: Part Three. En CinemaCon, Calvo se entusiasma con el duelo de taquilla.",
     "tono": "mixto",
     "video": "NruelxBQCEg"
    },
@@ -48,370 +47,412 @@
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Sin nota aún; blockbuster de franquicia.",
+    "critica": "Rotten Tomatoes todavía no reúne reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+     "https://www.filmaffinity.com/es/film302450.html",
+     "https://www.rottentomatoes.com/m/avengers_doomsday",
+     "https://letterboxd.com/film/avengers-doomsday/"
     ]
    },
    "encaje": {
-    "texto": "Solo hay a Florence Pugh (3 pelis, 4,33★), poco para una macroproducción de franquicia.",
+    "texto": "Florence Pugh promedia 4,33★ en tres títulos, con 5★ para Midsommar y 3★ para Spider-Man: Brand New Day.",
     "a_favor": [
-     "Florence Pugh: 4,33 en 3"
+     "Florence Pugh: 4,33★ de media en 3 títulos."
     ],
-    "en_contra": [
-     "Cine de franquicia, sin firma de autor"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:ink:2026": {
    "estado": "En observación",
-   "resumen": "Danny Boyle, película inaugural de Venecia y a SensaCine le gustó mucho. Pocos votos aún. Cines el 6 ene 2027.",
+   "resumen": "Ink convierte el nacimiento del tabloide de Rupert Murdoch en un thriller de redacción con el ritmo que Calvo celebró en Venecia.\nTus 4★ a las dos películas de Boyle dan motivos para seguirla, aunque las reseñas discrepan sobre si el estilo ayuda a la sátira.",
    "sensacine": {
-    "linea": "Superdinámica, con un flow tremendo",
-    "contexto": "Vista en Venecia como película inaugural",
+    "linea": "Calvo salió entusiasmado de la inauguración de Venecia por el ritmo y la puesta en escena de Boyle.",
     "tono": "entusiasta",
     "video": "lbs41o15WCk"
    },
    "consenso": {
-    "filmaffinity": 6.7,
-    "fa_votos": 103,
-    "letterboxd": null,
-    "critica": "FilmAffinity 6,7 (103 votos, dato poco fiable); IMDb 7,0.",
+    "filmaffinity": 6.6,
+    "fa_votos": 96,
+    "letterboxd": 3.43,
+    "critica": "Rotten Tomatoes 72% en 68 reseñas, con elogios para Jack O’Connell y reservas sobre la irregularidad de la sátira.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+     "https://www.filmaffinity.com/es/film527623.html",
+     "https://www.rottentomatoes.com/m/ink_2026",
+     "https://www.filmdraft.co/movies/ink"
     ]
    },
    "encaje": {
-    "texto": "Boyle: 4,0 en 2 pelis (28 años después 4★); Jack O'Connell 3,75 en 2.",
+    "texto": "Las dos películas que has puntuado de Danny Boyle tienen 4★: 28 Years Later y Slumdog Millionaire.",
     "a_favor": [
-     "Boyle: 4,0 en 2 películas"
+     "Danny Boyle: 4★ de media en 2 películas."
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:wild horse nine:2026": {
    "estado": "Imprescindible",
-   "resumen": "McDonagh con Malkovich (Copa Volpi en Venecia) y Rockwell: comedia negra de espías en el Chile de 1973. Buen consenso y a SensaCine le encantó. Ya en cines desde el 13 nov (Yelmo, Cinesa, Kinépolis); mira si hay sesión VOSE o doblada.",
+   "resumen": "Wild Horse Nine lleva el humor negro de Martin McDonagh a una operación de la CIA en vísperas del golpe de Pinochet.\nCalvo celebra cómo conecta la sátira política con el presente y Malkovich ganó la Copa Volpi en Venecia.",
    "sensacine": {
-    "linea": "Muy interesante y divertida, humor negro con Pinochet",
-    "contexto": "Vista en Venecia 2026",
+    "linea": "En Venecia, Calvo celebró el humor negro, la lectura política y el tándem Malkovich–Rockwell.",
     "tono": "entusiasta",
     "video": "xygRDhXP5cg"
    },
    "consenso": {
     "filmaffinity": 7.6,
-    "fa_votos": 3518,
-    "letterboxd": null,
-    "critica": "Metacritic ~79, Rotten Tomatoes 93 %; Malkovich ganó la Copa Volpi en Venecia (aunque TheWrap la ve 'aburrida').",
+    "fa_votos": 3890,
+    "letterboxd": 4.1,
+    "critica": "Rotten Tomatoes 93% y Metacritic 77, con Copa Volpi a John Malkovich en Venecia.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films",
-     "https://www.scmp.com/lifestyle/entertainment/article/3366219/venice-2026-wild-horse-nine-movie-review-martin-mcdonagh-returns-jet-black-comedy"
+     "https://www.filmaffinity.com/ec/mostrated.php",
+     "https://filmdraft.co/movies/wild-horse-nine/reviews",
+     "https://www.labiennale.org/en/news/official-awards-83rd-venice-international-film-festival",
+     "https://cinemateca.co/movie/wild-horse-nine"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:the further mis adventures of cliff booth:2026": {
    "estado": "En observación",
-   "resumen": "Fincher con Brad Pitt, secuela de Érase una vez en Hollywood, en Netflix. SensaCine entusiasta pero Fincher te puntúa por debajo. Pocos votos aún. Digital desde el 23 dic.",
+   "resumen": "The Further Mis-Adventures of Cliff Booth recupera al personaje de Brad Pitt con guion de Tarantino, un gancho si Once Upon a Time... in Hollywood te dio 4★.\nCalvo celebra la mezcla de romance y tensión, aunque tus cinco notas a Fincher promedian 3,2★.",
    "sensacine": {
-    "linea": "Mezcla tarantiniana con atmósfera tensa de Fincher",
-    "contexto": "Crítica de la secuela de Brad Pitt",
+    "linea": "En el comentario presentado como crítica hipotética, Calvo celebra cómo se mezclan el guion de Tarantino, la atmósfera de Fincher y el romance.",
     "tono": "entusiasta",
     "video": "o_N6sXw3DNs"
    },
    "consenso": {
     "filmaffinity": 7.3,
-    "fa_votos": 212,
-    "letterboxd": null,
-    "critica": "FilmAffinity 7,3 con pocos votos; IMDb 7,8.",
+    "fa_votos": 387,
+    "letterboxd": 3.65,
+    "critica": "Metacritic 69. Time Out destaca el carisma de Pitt y considera ligera la aventura.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film630924.html"
+     "https://www.filmaffinity.com/ve/film630924.html",
+     "https://www.nacionale.com/en/articles/is-cliff-booth-movie-good-reviews-rotten-tomatoes-brad-pitt",
+     "https://www.timeout.com/movies/the-further-mis-adventures-of-cliff-booth-review-2026",
+     "https://moviebara.com/en/movie/284768"
     ]
    },
    "encaje": {
-    "texto": "A Fincher le das 3,2 de media en 5 pelis, 0,8 por debajo de Letterboxd; Pitt 3,5 en 4.",
+    "texto": "Once Upon a Time... in Hollywood tiene 4★, pero cinco películas de Fincher promedian 3,2★, con 2,5★ para The Killer.",
     "a_favor": [
-     "Pitt: 3,5 en 4",
-     "Once Upon a Time in Hollywood 4★"
+     "Once Upon a Time... in Hollywood: 4★."
     ],
     "en_contra": [
-     "Fincher: 3,2 en 5, bastante por debajo de la media"
+     "David Fincher: 3,2★ de media en 5 películas."
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:club kid:2026": {
    "estado": "En observación",
-   "resumen": "Drama queer neoyorquino de Cannes (Un Certain Regard), comprado por A24; SensaCine dice que es de las grandes del año. Tiene pocos votos aún: apúntala. Ya en cines (4 dic).",
+   "resumen": "Club Kid convierte la vida nocturna queer de Nueva York en una comedia de paternidad cuando un fiestero descubre que tiene un hijo.\nCalvo la cuenta entre las mejores del año y el 98% de 171 reseñas en Rotten Tomatoes respalda el entusiasmo.",
    "sensacine": {
-    "linea": "Una de las grandes películas del año",
-    "contexto": "Un Certain Regard de Cannes; la compró A24",
+    "linea": "Tras su paso por Un Certain Regard en Cannes, Calvo la sitúa entre las grandes del año por cómo mezcla la fiesta y la paternidad sin sentimentalismo.",
     "tono": "entusiasta",
     "video": "uvkDYA1BvVA"
    },
    "consenso": {
     "filmaffinity": 7.6,
-    "fa_votos": 331,
-    "letterboxd": null,
-    "critica": "IMDb 8,1 (5.358 votos); buena recepción tras Cannes.",
+    "fa_votos": 200,
+    "letterboxd": 4.31,
+    "critica": "Rotten Tomatoes 98% en 171 reseñas. Sight and Sound destaca el humor de la ópera prima de Jordan Firstman.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
+     "https://www.filmaffinity.com/es/film525057.html",
+     "https://www.rottentomatoes.com/m/club_kid",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/club-kid-outrageously-funny-crowdpleaser",
+     "https://letterboxd.com/kevinwriter/list/letterboxd-top-10-per-year/detail/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:wildwood:2026": {
    "estado": "Imprescindible",
-   "resumen": "Laika, fantasía oscura en stop-motion hecha a mano. Es animación, pero con consenso excepcional y SensaCine la llama magistral. Ya en cines (Yelmo, Cinesa).",
+   "resumen": "Wildwood justifica la excepción con la animación familiar. LAIKA sostiene 132 minutos de fantasía artesanal y Calvo destaca una batalla de escala poco habitual en stop motion.\nMetacritic 87 y Premio del Público en Sitges.",
    "sensacine": {
-    "linea": "Una maravilla magistral, de factura artesanal asombrosa",
-    "contexto": "Vista en Sitges",
+    "linea": "En Sitges, Calvo la consideró magistral por su animación artesanal, su aire a Studio Ghibli y la secuencia de batalla.",
     "tono": "entusiasta",
     "video": "lZm3pARD2Ko"
    },
    "consenso": {
     "filmaffinity": 8.0,
-    "fa_votos": 3683,
-    "letterboxd": null,
-    "critica": "Metacritic 85, Rotten Tomatoes 98 % (177 críticas); IndieWire B−.",
+    "fa_votos": 3697,
+    "letterboxd": 4.44,
+    "critica": "Metacritic 87, Rotten Tomatoes 98% y Premio del Público en Sitges.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films",
-     "https://www.rottentomatoes.com/m/wildwood"
+     "https://www.filmaffinity.com/bo/film119235.html",
+     "https://allkeepers.com/film-and-tv/wildwood",
+     "https://www.rottentomatoes.com/m/wildwood",
+     "https://letterboxd.com/kevinwriter/list/letterboxd-top-10-per-year/detail/"
     ]
    },
    "encaje": {
-    "texto": "Casi sin datos tuyos (Carey Mulligan, 3,25 en 2): decido por el consenso.",
+    "texto": "La única coincidencia en tus notas es Carey Mulligan, que pone voz a un personaje y promedia 3,25★ en dos títulos.",
     "a_favor": [],
     "en_contra": [
-     "Mulligan: 3,25 en 2, por debajo"
+     "Carey Mulligan: 4★ en BEEF y 2,5★ en Mudbound, por debajo de tu media general de 3,76★."
     ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:tender loving care:2026": {
    "estado": "En observación",
-   "resumen": "Mike Leigh, la favorita de SensaCine en San Sebastián, pero FilmAffinity (7,2, pocos votos) y Variety son más fríos. Cines el 26 feb 2027.",
+   "resumen": "Tender Loving Care ganó la Concha de Oro y el premio al guion por un retrato de los cuidados en la Inglaterra posterior al Brexit.\nFue la favorita de Calvo en San Sebastián y Kate O’Flynn compartió la Concha de Plata a la mejor interpretación protagonista.",
    "sensacine": {
-    "linea": "Bellísima y sencilla; debería ganar el festival",
-    "contexto": "Sección oficial de San Sebastián",
+    "linea": "Fue la favorita de Calvo en la Sección Oficial de San Sebastián por la sencillez con que Mike Leigh trata el amor y la resiliencia.",
     "tono": "entusiasta",
     "video": "T4qYCj1bYHA"
    },
    "consenso": {
-    "filmaffinity": 7.2,
-    "fa_votos": 185,
-    "letterboxd": null,
-    "critica": "IMDb 7,6; Variety la ve más esquemática que poderosa.",
+    "filmaffinity": 7.1,
+    "fa_votos": 99,
+    "letterboxd": 3.85,
+    "critica": "Rotten Tomatoes 100% en 58 reseñas y tres premios en San Sebastián, incluida la Concha de Oro.",
     "fuentes": [
-     "https://www.filmaffinity.com/en/film782578.html"
+     "https://www.filmaffinity.com/es/award-edition-movie.php?edition-id=ss_2026&movie-id=782578",
+     "https://www.rottentomatoes.com/m/tender_loving_care_2026",
+     "https://sansebastianfestival.com/2026/news/1/23683/in",
+     "https://mooveedb.com/movie/2026/tender-loving-care-tt35638092"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:godzilla minus zero:2026": {
    "estado": "Probable",
-   "resumen": "Kaiju con melodrama clásico; SensaCine la pone a la altura de la anterior. Notable en FilmAffinity. En cines desde el 6 nov.",
+   "resumen": "Godzilla Minus Zero combina la reconstrucción del Japón de posguerra con combates kaiju y melodrama de catástrofes clásico.\nCalvo la pone al nivel de Godzilla Minus One y el 91% de 225 reseñas avala la mezcla de escala y personajes.",
    "sensacine": {
-    "linea": "Al nivel de la anterior, espectáculo kaiju",
-    "contexto": "Pase de prensa",
+    "linea": "En pase de prensa, Calvo la puso al nivel de Godzilla Minus One por su melodrama setentero y sus combates kaiju.",
     "tono": "positivo",
     "video": "Ff-x6YGTorc"
    },
    "consenso": {
-    "filmaffinity": 7.1,
-    "fa_votos": 990,
-    "letterboxd": null,
-    "critica": "IMDb 7,8 (35.034 votos).",
+    "filmaffinity": 7.0,
+    "fa_votos": 1043,
+    "letterboxd": 4.0,
+    "critica": "Rotten Tomatoes 91% en 225 reseñas, con elogios por mantener el drama humano al ampliar la escala de la acción.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film624236.html"
+     "https://www.filmaffinity.com/ar/film624236.html",
+     "https://www.rottentomatoes.com/m/godzilla_minus_zero",
+     "https://goodwatch.app/movie/1381071-godzilla-minus-zero"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "sc:whalefall:2026": {
-   "estado": "Pasa",
-   "resumen": "Supervivencia marina floja, con flashbacks de telefilme. Pasa; se revisa si cambia el consenso.",
+   "estado": "En observación",
+   "resumen": "Whalefall encierra a un buceador dentro de un cachalote con una hora de oxígeno.\nRotten Tomatoes destaca las escenas de supervivencia, pero Calvo cree que los flashbacks sobre el padre rompen la tensión.",
    "sensacine": {
-    "linea": "Singular pero flojita",
-    "contexto": "Festival de Sitges",
+    "linea": "En Sitges, Calvo valoró la premisa claustrofóbica y criticó el exceso de flashbacks y melodrama familiar.",
     "tono": "mixto",
     "video": "MvwIY5binZE"
    },
    "consenso": {
-    "filmaffinity": 5.7,
-    "fa_votos": 1122,
-    "letterboxd": null,
-    "critica": "FilmAffinity 5,7; críticas muy dispares.",
+    "filmaffinity": 5.6,
+    "fa_votos": 1346,
+    "letterboxd": 3.2,
+    "critica": "Rotten Tomatoes 75% en 200 reseñas. El consenso elogia la fisicidad de la supervivencia y señala que los flashbacks lastran el ritmo.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film249049.html"
+     "https://www.filmaffinity.com/es/film249049.html",
+     "https://www.rottentomatoes.com/m/whalefall",
+     "https://bingebase.com/movies/whalefall-2026"
     ]
    },
    "encaje": {
-    "texto": "Solo Josh Brolin (3 pelis, 4,0★); no basta.",
-    "a_favor": [],
-    "en_contra": [
-     "Consenso flojo"
-    ]
+    "texto": "Josh Brolin promedia 4★ en tres películas, con 5★ para Dune: Part Two y 3,5★ para cada una de las otras dos.",
+    "a_favor": [
+     "Josh Brolin: 4★ de media en 3 películas."
+    ],
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:heart of the beast:2026": {
-   "estado": "Pasa",
-   "resumen": "Supervivencia ruidosa y patriótica de David Ayer; SensaCine la ve fallida. Pasa.",
+   "estado": "En observación",
+   "resumen": "Heart of the Beast deja a Brad Pitt y a su perro de combate varados en Alaska tras un accidente aéreo.\nLa crítica celebra las escenas de supervivencia, mientras Calvo señala flashbacks que cortan el ritmo y un patriotismo que le sobra.",
    "sensacine": {
-    "linea": "Entretenida pero fallida, estridente",
-    "contexto": "San Sebastián 2026",
+    "linea": "En San Sebastián, Calvo y Melguizo vieron una aventura entretenida que pierde fuerza por la estridencia, los flashbacks y el patriotismo.",
     "tono": "mixto",
     "video": "vNu2-Rh3Rr0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 7,1; sin más consenso localizado.",
+    "filmaffinity": 6.2,
+    "fa_votos": 6207,
+    "letterboxd": 3.3,
+    "critica": "Rotten Tomatoes 84%, con elogios al guion austero y a las secuencias de supervivencia en Alaska.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+     "https://www.filmaffinity.com/bo/film846261.html",
+     "https://editorial.rottentomatoes.com/guide/all-brad-pitt-movies-ranked-by-tomatometer/",
+     "https://evenitto.com/es/en/movies/heart-of-the-beast"
     ]
    },
    "encaje": {
-    "texto": "Brad Pitt (3,5 en 4) no pesa en un film comercial.",
+    "texto": "Brad Pitt promedia 3,5★ en cuatro películas, con 4★ para Once Upon a Time... in Hollywood.",
     "a_favor": [],
     "en_contra": [
-     "Comercial"
+     "Brad Pitt: 3,5★ en 4 películas, frente a tu media general de 3,76★."
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:clayface:2026": {
-   "estado": "Pasa",
-   "resumen": "Terror corporal de DC con buenas ideas pero ritmo flojo. Lo más atractivo es la serie B violenta. Pasa salvo curiosidad.",
+   "estado": "Probable",
+   "resumen": "Clayface convierte la transformación de un actor de Hollywood en terror corporal de serie B.\nCalvo destaca a Tom Rhys Harries y la escena de la discoteca, con reservas sobre el ritmo. Rotten Tomatoes le da un 77% en 235 reseñas.",
    "sensacine": {
-    "linea": "No es gran película, pero mejor que casi todo DC",
-    "contexto": "En cines, Fiesta del Cine",
+    "linea": "Tras verla durante la Fiesta del Cine, Calvo elogió el terror corporal, a Tom Rhys Harries y la escena de discoteca, con reparos sobre el ritmo.",
     "tono": "positivo",
     "video": "4PRhMSmPmrs"
    },
    "consenso": {
-    "filmaffinity": 6.7,
-    "fa_votos": 2473,
-    "letterboxd": null,
-    "critica": "FilmAffinity 6,7; IMDb 7,4.",
+    "filmaffinity": 6.8,
+    "fa_votos": 2132,
+    "letterboxd": 3.7,
+    "critica": "Rotten Tomatoes 77% en 235 reseñas. Las primeras críticas destacan a Harries incluso cuando la narración se vuelve irregular.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/reviews/1/514364.html"
+     "https://www.filmaffinity.com/ec/film514364.html",
+     "https://www.rottentomatoes.com/m/clayface",
+     "https://editorial.rottentomatoes.com/article/clayface-first-reviews/",
+     "https://www.comicbasics.com/clayface-makes-its-letterboxd-debut-and-the-score-says-a-lot/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan: decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:bunker:2026": {
-   "estado": "Pasa",
-   "resumen": "Zeller en Venecia: buen reparto, guion obvio hacia el final. Pocas votos aún; Pasa por ahora. Cines 12 feb 2027.",
+   "estado": "En observación",
+   "resumen": "Bunker pone a Javier Bardem y Penélope Cruz en una crisis de pareja cuando un magnate encarga un refugio de supervivencia.\nEl reparto y tus 4★ a The Father justifican seguirla, con un 48% de 44 reseñas y un desenlace que a Calvo le pareció demasiado obvio.",
    "sensacine": {
-    "linea": "Un aceptable para Zeller sería un peliculón",
-    "contexto": "Venecia 2026",
+    "linea": "En Venecia, Calvo destacó la primera media hora, el reparto y el último plano, aunque el guion le pareció cada vez más obvio.",
     "tono": "mixto",
     "video": "YGKubT0hQN0"
    },
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 6,3 (460 votos); recepción mixta.",
+    "letterboxd": 3.12,
+    "critica": "Rotten Tomatoes 48% en 44 reseñas. Time Out elogia a Cruz y Bardem, mientras The Guardian critica la falta de profundidad. FilmAffinity tiene ficha, todavía sin nota a la vista.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+     "https://www.filmaffinity.com/es/film870640.html",
+     "https://www.rottentomatoes.com/m/bunker_2026",
+     "https://www.timeout.com/movies/bunker-review-2026",
+     "https://www.theguardian.com/film/2026/sep/08/the-bunker-review-penelope-cruz-javier-bardem-florian-zeller-venice-film-festival",
+     "https://www.filmdraft.co/movies/bunker"
     ]
    },
    "encaje": {
-    "texto": "Viste una de Zeller (The Father, 4★); Stephen Graham 4,5 en 2.",
+    "texto": "Viste una de Florian Zeller (The Father, 4★). Stephen Graham promedia 4,5★ en dos títulos.",
     "a_favor": [
-     "Graham: 4,5 en 2"
-    ],
-    "en_contra": [
-     "Zeller: solo una película"
-    ]
-   },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
-  },
-  "os:i play rocky": {
-   "estado": "En observación",
-   "resumen": "Peter Farrelly, biopic sobre Stallone/Rocky. IMDb alto (8,2) pero sin crítica localizada y es cine cómodo. Cines 22 ene 2027.",
-   "sensacine": null,
-   "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "IMDb 8,2 (16.977 votos); sin consenso crítico claro.",
-    "fuentes": [
-     "https://www.filmaffinity.com/us/topcat.php?id=2026films"
-    ]
-   },
-   "encaje": {
-    "texto": "Viste una de Farrelly (Green Book, 4★): un dato, no un gusto.",
-    "a_favor": [
-     "Green Book 4★ (una sola)"
+     "The Father: 4★.",
+     "Stephen Graham: 5★ en Adolescence y 4★ en Boiling Point."
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
+  },
+  "os:i play rocky": {
+   "estado": "En observación",
+   "resumen": "I Play Rocky cuenta cómo Stallone insistió en protagonizar el guion de Rocky, con Anthony Ippolito como principal reclamo según las primeras críticas.\nTus 4★ a Green Book dan una referencia de Farrelly y Metacritic marca 68 con 46 reseñas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 77,
+    "letterboxd": 3.84,
+    "critica": "Metacritic 68 en 46 reseñas. Las primeras críticas de Rotten Tomatoes destacan la interpretación de Anthony Ippolito como Stallone.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film416737.html",
+     "https://www.imdb.com/title/tt11995650/criticreviews/",
+     "https://editorial.rottentomatoes.com/article/i-play-rocky-first-reviews/",
+     "https://filmdraft.co/movies/i-play-rocky/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Peter Farrelly (Green Book, 4★). P. J. Byrne promedia 3,5★ en dos títulos.",
+    "a_favor": [
+     "Green Book: 4★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:fatherland-2026": {
    "estado": "Probable",
-   "resumen": "Fatherland (Paweł Pawlikowski): drama en blanco y negro sobre Thomas Mann y su hija, de Cannes. Letterboxd 3,66 y FilmAffinity 7,0 (674 votos); fría pero muy elogiada. En cines desde el 4-dic.",
+   "resumen": "Fatherland sigue a Thomas Mann y su hija en un viaje por la Alemania dividida de 1949. Pawlikowski ganó el premio a la mejor dirección en Cannes.\nEl 93% de 149 reseñas respalda el drama contenido que Calvo destacó por la fotografía de Łukasz Żal y el trabajo de Sandra Hüller.",
    "sensacine": {
-    "linea": "Más fría y contenida que sus anteriores, pero deslumbrante en lo visual y con Sandra Hüller",
-    "contexto": "Sección Oficial de Cannes",
+    "linea": "En Cannes, Calvo la vio más fría que otras de Pawlikowski y destacó los encuadres de Łukasz Żal y el trabajo de Sandra Hüller.",
     "tono": "positivo",
     "video": "kGCWbPYEh-g"
    },
@@ -419,21 +460,24 @@
     "filmaffinity": 7.0,
     "fa_votos": 674,
     "letterboxd": 3.66,
-    "critica": "Cannes: Irish Times 5 estrellas, JoBlo 8/10, Awards Watch A-; The Film Stage dice que no llega a sus dos anteriores.",
+    "critica": "Rotten Tomatoes 93% en 149 reseñas y premio a la mejor dirección en Cannes. RogerEbert.com destaca la sobriedad del drama histórico.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film812894.html",
-     "https://www.irishtimes.com/culture/film/review/2026/05/15/cannes-first-look-review-fatherland-five-stars-for-pawlikowskis-icy-draught-of-a-film/",
-     "https://www.screendaily.com/reviews/fatherland-review-sandra-huller-and-hanns-zischler-command-pawel-pawlikowskis-finely-honed-literary-drama/5216564.article"
+     "https://www.rottentomatoes.com/m/fatherland_2026",
+     "https://www.rogerebert.com/reviews/fatherland-film-review-2026",
+     "https://elpais.com/cultura/cine/2026-12-04/fatherland-pawlikowski-es-el-mejor-director-perdon-el-que-mas-me-gusta.html"
     ]
    },
    "encaje": {
-    "texto": "Tu drama medio es 3,8 (97 películas), algo por debajo de Letterboxd; no hay notas tuyas a Pawlikowski.",
+    "texto": "Tus 97 dramas promedian 3,8★, cerca de tu media general de 3,76★. Los ocho títulos históricos promedian 3,69★.",
     "a_favor": [
-     "Drama: 97 películas, tu media 3,8"
+     "Drama: 3,8★ de media en 97 títulos."
     ],
-    "en_contra": []
+    "en_contra": [
+     "Los 8 títulos con Alemania entre sus países de producción promedian 3,5★."
+    ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
@@ -9490,11 +9534,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 02:46",
+ "actualizado": "2026-12-06 02:55",
  "cuenta": {
-  "Imprescindible": 24,
-  "Probable": 85,
-  "En observación": 203,
-  "Pasa": 41
+  "Imprescindible": 22,
+  "Probable": 87,
+  "En observación": 207,
+  "Pasa": 36
  }
 }
