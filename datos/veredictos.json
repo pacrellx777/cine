@@ -2984,251 +2984,283 @@
    "estado_antes": "Probable"
   },
   "lb:drive-my-car": {
-   "estado": "Probable",
-   "resumen": "Hamaguchi: Calvo la llama obra maestra incontestable. FilmAffinity 6,8. Tres horas en japonés, VOSE. En Filmin.",
+   "estado": "Imprescindible",
+   "resumen": "Drive My Car convierte los ensayos de Tío Vania y los trayectos de un actor viudo en una historia de duelo de casi tres horas. Ganó el premio al guion en Cannes y fue la favorita de Calvo en el festival.",
    "sensacine": {
-    "linea": "La considera una de sus películas favoritas y una obra maestra incontestable del cineasta.",
-    "contexto": "repaso a la filmografía de Hamaguchi",
+    "linea": "Calvo la eligió como su favorita de Cannes 2021 y, al repasar las nominadas al Óscar, la situó entre las mejores películas de ese año.",
     "tono": "entusiasta",
-    "video": "e0-ye6gyGnI"
+    "video": "mv1or1bSLr4"
    },
    "consenso": {
     "filmaffinity": 6.8,
     "fa_votos": 12539,
-    "letterboxd": null,
-    "critica": "Considerada de las mejores de 2021; premiada en Cannes (guion) y el Oscar internacional.",
+    "letterboxd": 4.21,
+    "critica": "Premio al guion en Cannes 2021 y Óscar internacional. Peter Bradshaw destaca la ambición y la fuerza emocional de la adaptación de Murakami.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film281888.html",
-     "https://www.filmaffinity.com/es/film281888.html"
+     "https://www.theguardian.com/film/2021/jul/14/drive-my-car-review-hamaguchi-murakami",
+     "https://www.awarddb.com/works/film/drive-my-car"
     ]
    },
    "encaje": {
-    "texto": "Drama: 97 películas, media 3,8; de Hamaguchi no hay notas tuyas.",
+    "texto": "El drama está cerca de tu media general, con 3,80★ en 97 títulos frente a 3,76★.",
     "a_favor": [
-     "Drama con buena media"
+     "Drama: 3,80★ en 97 títulos."
     ],
-    "en_contra": [
-     "Tres horas, solo VOSE"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:past-lives": {
-   "estado": "Probable",
-   "resumen": "Debut de Celine Song: Metascore 94 y FilmAffinity 7,2. Es romance, que te baja (3,5), pero el cine coreano te sube (media 4,58 en 6 películas). En Filmin y HBO Max.",
+   "estado": "Imprescindible",
+   "resumen": "Past Lives sigue a dos amigos de infancia que se reencuentran en Nueva York y se preguntan qué vida habrían tenido juntos. El romance suele puntuar más bajo en tus notas, pero el debut de Celine Song ganó la encuesta de críticos de The Guardian y Calvo lo destacó en su lista de 2023.",
    "sensacine": {
-    "linea": "Mencionada junto a otros clásicos modernos por su estructura narrativa sobre relaciones pasadas.",
-    "contexto": "Estructura narrativa sobre rupturas sentimentales.",
-    "tono": "positivo",
-    "video": "P4xf9lA-BIk"
+    "linea": "En su top de 2023, Calvo celebró la madurez del debut y cómo retrata un amor imposible marcado por las decisiones de sus protagonistas.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
    },
    "consenso": {
     "filmaffinity": 7.2,
     "fa_votos": 22993,
-    "letterboxd": null,
-    "critica": "Metascore 94 en Metacritic; de lo mejor de 2023.",
+    "letterboxd": 4.16,
+    "critica": "Ganó la encuesta de críticos de The Guardian y fue nominada al Óscar a mejor película y guion original. Bradshaw elogió la delicadeza con la que aborda la identidad y el reencuentro.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film450022.html",
-     "https://www.GameSpot.com/gallery/the-best-movies-of-2023-according-to-metacritic/2900-4994/"
+     "https://www.theguardian.com/film/2023/sep/06/past-lives-review-a-must-see-story-of-lost-loves-childhood-crushes-and-changing-identities",
+     "https://www.theguardian.com/film/2024/feb/25/oscars-best-picture-guide"
     ]
    },
    "encaje": {
-    "texto": "Corea del Sur: 6 películas, media 4,58; romance: 11, media 3,5.",
+    "texto": "Tu muestra asociada a Corea del Sur promedia 4,58★ en seis títulos, con 5★ para Parasite y Memories of Murder. El romance baja a 3,50★ en 11 títulos.",
     "a_favor": [
-     "Vínculo coreano"
+     "Corea del Sur: 4,58★ en seis títulos.",
+     "Drama: 3,80★ en 97 títulos."
     ],
     "en_contra": [
-     "Romance: tu media baja"
+     "Romance: 3,50★ en 11 títulos, frente a tu media general de 3,76★."
     ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:vortex-2021": {
-   "estado": "Probable",
-   "resumen": "Gaspar Noé en modo sereno: pantalla partida sobre vejez y muerte. Calvo: «grandísima película». FilmAffinity 6,9. Dura emocionalmente, ritmo lento. En Filmin.",
+   "estado": "Imprescindible",
+   "resumen": "Vortex usa la pantalla partida para seguir a Dario Argento y Françoise Lebrun mientras la demencia deshace su vida en común. Calvo la considera la mejor película de Gaspar Noé y ganó el premio Zabaltegi-Tabakalera en San Sebastián.",
    "sensacine": {
-    "linea": "Una grandísima película sobre la vejez, la enfermedad y la muerte; rodada en pantalla partida, resulta igual de desesperada que 'Amour' de Haneke pero mucho más empática, compasiva y bella.",
-    "contexto": "visto de vacaciones antes del estreno",
+    "linea": "Tras verla antes del estreno, Calvo elogió la compasión con que Noé retrata la vejez en pantalla partida. En otra intervención la señaló como su mejor película.",
     "tono": "entusiasta",
     "video": "qvuptUWQ_34"
    },
    "consenso": {
     "filmaffinity": 6.9,
     "fa_votos": 2612,
-    "letterboxd": null,
-    "critica": "Cannes 2021: The Wrap la ve «reflexiva y desgarradora»; Cineuropa: drama de tres personajes sobre la muerte.",
+    "letterboxd": 3.97,
+    "critica": "Premio Zabaltegi-Tabakalera en San Sebastián 2021. The Guardian destacó la eficacia de la pantalla partida para transmitir la desorientación de la demencia.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film196904.html",
-     "https://www.thewrap.com/vortex-cannes-review-cannes-gaspar-noe",
-     "https://www.hollywoodreporter.com/movies/movie-reviews/review-vortex-cannes-2021-1234981174/"
+     "https://www.theguardian.com/film/2022/may/12/vortex-review-gaspar-noes-stunning-split-screen-descent-into-dementia",
+     "https://es.unifrance.org/pelicula/52781/vortex"
     ]
    },
    "encaje": {
-    "texto": "Cine francés: 15 películas, media 3,83; drama: 97, media 3,8.",
+    "texto": "Tus 15 títulos asociados a Francia promedian 3,83★ y tus 97 dramas, 3,80★. Ambas medias quedan cerca de tu 3,76★ general.",
     "a_favor": [
-     "Cine francés con buena media"
+     "Francia: 3,83★ en 15 títulos.",
+     "Drama: 3,80★ en 97 títulos."
     ],
-    "en_contra": [
-     "Sin el exceso habitual de Noé"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:poor-things-2023": {
    "estado": "Imprescindible",
-   "resumen": "Lanthimos con Emma Stone: Metascore ~88 y FilmAffinity 7,2 con 37.844 votos; Calvo la destacó en Sitges. De Lanthimos viste 2 (Bugonia 5★, Dogtooth 3,5★; media 4,25) y Emma Stone te va bien (4,0). En Prime Video.",
+   "resumen": "Poor Things sigue a Bella Baxter, resucitada por un cirujano, mientras descubre el mundo y empieza a decidir por sí misma. Si Bugonia te dio 5★, aquí vuelven Lanthimos y Emma Stone en una fábula que ganó el León de Oro y cuatro Óscar.",
    "sensacine": {
-    "linea": "Es otra de las películas que más le ha gustado del festival.",
-    "contexto": "Festival de Sitges",
-    "tono": "positivo",
-    "video": "Hz7uOOIdS8k"
+    "linea": "En Venecia 2023, Calvo la situó entre las mejores de Lanthimos por su inventiva visual y la empatía con que mira a Bella Baxter.",
+    "tono": "entusiasta",
+    "video": "gW4XHXjBKy8"
    },
    "consenso": {
     "filmaffinity": 7.2,
     "fa_votos": 37844,
-    "letterboxd": null,
-    "critica": "Metascore 87-88; León de Oro en Venecia 2023.",
+    "letterboxd": 3.91,
+    "critica": "León de Oro en Venecia y cuatro Óscar, incluido el de Emma Stone. Peter Bradshaw elogia el virtuosismo de la comedia y el papel de Stone en su aventura sexual.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film270023.html",
-     "https://www.GameSpot.com/gallery/the-best-movies-of-2023-according-to-metacritic/2900-4994/"
+     "https://www.labiennale.org/en/news/golden-lion-film-poor-things-yorgos-lanthimos-wins-four-oscars",
+     "https://www.theguardian.com/film/2023/sep/01/poor-things-review-yorgos-lanthimos-emma-stone"
     ]
    },
    "encaje": {
-    "texto": "Lanthimos: 2 películas, media 4,25; Emma Stone: 3, media 4,0.",
+    "texto": "Lanthimos promedia 4,25★ en dos películas, con Bugonia en 5★ y Dogtooth en 3,5★. Los tres títulos con Emma Stone promedian 4,00★.",
     "a_favor": [
-     "Lanthimos y Emma Stone con buenas notas tuyas"
+     "Yorgos Lanthimos: 4,25★ en dos películas.",
+     "Emma Stone: 4,00★ en tres películas."
     ],
-    "en_contra": []
+    "en_contra": [
+     "Romance: 3,50★ en 11 títulos.",
+     "Ciencia ficción: 3,55★ en 28 títulos."
+    ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:donnie-darko": {
-   "estado": "Probable",
-   "resumen": "Culto de Richard Kelly: Metascore 88, Rotten Tomatoes 85%, FilmAffinity 7,4 con 85.010 votos; Calvo: «fenómeno de culto alucinante». Fantasía te va bien (3,64). En Filmin, HBO Max y Prime Video.",
+   "estado": "Imprescindible",
+   "resumen": "Donnie Darko arranca con un adolescente al que una figura con máscara de conejo le anuncia el fin del mundo. El misterio sostiene un rompecabezas de viajes temporales que sigue generando lecturas 25 años después y tiene 7,4 en FilmAffinity.",
    "sensacine": {
-    "linea": "Mencionada como un fenómeno de culto alucinante.",
-    "contexto": "Comparativa sobre fenómenos de culto tras un éxito inicial",
+    "linea": "Calvo la destaca como fenómeno de culto. En su análisis de la película, Lume elogia cómo Richard Kelly une la hipocresía suburbana con la idea de un destino inevitable.",
     "tono": "entusiasta",
-    "video": "9Itn3cM4UUM"
+    "video": "XuAd8fjjgdQ"
    },
    "consenso": {
     "filmaffinity": 7.4,
     "fa_votos": 85010,
-    "letterboxd": null,
-    "critica": "Metascore 88, Rotten Tomatoes 85%: «visión original y atrevida».",
+    "letterboxd": 3.97,
+    "critica": "Tras un estreno con distribución limitada, se convirtió en un título de culto. The Hollywood Reporter volvió sobre su influencia con motivo del 25.º aniversario.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film645363.html",
-     "https://editorial.rottentomatoes.com/gallery/24-certified-fresh-high-school-movies-since-2000/donnie-darko-2001/",
-     "https://imdb.de/title/tt0166924/criticreviews/"
+     "https://es.hollywoodreporter.com/critica-donnie-darko-25-anos-despues/",
+     "https://people.com/richard-kelly-says-initial-response-to-donnie-darko-was-pretty-brutal-exclusive-12136792"
     ]
    },
    "encaje": {
-    "texto": "Jake Gyllenhaal: 2 películas, media 3,5; fantasía: 14, media 3,64.",
+    "texto": "Tus 24 títulos de misterio promedian 3,83★, con 5★ para The Sixth Sense y 2001: A Space Odyssey. Tus dos películas con Jake Gyllenhaal promedian 3,50★.",
     "a_favor": [
-     "Culto y fantasía"
+     "Misterio: 3,83★ en 24 títulos."
     ],
-    "en_contra": []
+    "en_contra": [
+     "Jake Gyllenhaal: Prisoners 4★ y Nightcrawler 3★.",
+     "Fantasía: 3,64★ en 14 títulos."
+    ]
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Probable"
+    }
+   ],
+   "estado_antes": "Probable"
   },
   "lb:the-suicide-squad": {
-   "estado": "Pasa",
-   "resumen": "Superhéroes gamberros de James Gunn: Calvo la alaba como espectáculo salvaje, FilmAffinity 6,3. Cómic comercial, sin interés de autor para ti. Pasa, revisable. En HBO Max, Netflix y Prime Video.",
+   "estado": "Probable",
+   "resumen": "The Suicide Squad lleva el humor negro de James Gunn a una misión con gore y una estrella de mar gigante. Calvo celebró ese exceso y el 90% de reseñas positivas en Rotten Tomatoes respalda el 6,3 de FilmAffinity.",
    "sensacine": {
-    "linea": "La alaba como un espectáculo salvaje, divertidísimo y con gran dinamismo, muy superior a la versión previa de 2016.",
-    "contexto": "Estreno en cines",
+    "linea": "En su reseña de estreno, Calvo se entusiasmó con el ritmo y la violencia cómica. Al repasar a James Gunn la situó entre las mejores de DC por su irreverencia.",
     "tono": "entusiasta",
     "video": "79q3UZSdcSI"
    },
    "consenso": {
     "filmaffinity": 6.3,
     "fa_votos": 21475,
-    "letterboxd": null,
-    "critica": "FilmAffinity 6,3, IMDb 7,2; Calvo: muy superior a la versión de 2016.",
+    "letterboxd": 3.48,
+    "critica": "90% de 384 críticas en Rotten Tomatoes. The Guardian destaca la soltura con la que Gunn combina humor macabro y acción de gran presupuesto.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film124669.html",
-     "https://www.filmaffinity.com/es/film124669.html"
+     "https://www.rottentomatoes.com/m/the_suicide_squad",
+     "https://www.theguardian.com/film/2021/jul/31/the-suicide-squad-review-dc-james-gunn-idris-elba-margot-robbie-viola-davis"
     ]
    },
    "encaje": {
-    "texto": "Acción: 13 películas, media 3,81; comedia: 28, media 3,71.",
+    "texto": "Tus 13 títulos de acción promedian 3,81★ y tus 28 comedias, 3,71★. Everything Everywhere All at Once tiene 5★ en ambas muestras.",
     "a_favor": [
-     "Acción y comedia con buena media"
+     "Acción: 3,81★ en 13 títulos."
     ],
-    "en_contra": [
-     "Cómic comercial"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-05",
-   "historial": [],
-   "estado_antes": null
+   "fecha": "2026-12-06",
+   "historial": [
+    {
+     "fecha": "2026-12-05",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "lb:american-psycho": {
    "estado": "Probable",
-   "resumen": "Sátira de Mary Harron: Calvo la ve brillante y divertida; Metascore 64, FilmAffinity 6,6 con 66.014 votos. Cine negro te gusta (3,91). En Filmin.",
+   "resumen": "American Psycho convierte la competición entre ejecutivos de Wall Street por tener la mejor tarjeta de visita en una sátira de la masculinidad y el estatus. El Patrick Bateman de Christian Bale sigue dando pie a lecturas enfrentadas y tus notas de crimen y thriller juegan a favor.",
    "sensacine": {
-    "linea": "Una sátira brillante y muy divertida sobre la masculinidad tóxica y el yupismo de los 80, aunque a menudo haya sido malinterpretada por su público.",
-    "contexto": "análisis de adaptaciones complejas",
+    "linea": "En su análisis de adaptaciones complejas, Lumee elogia cómo Mary Harron convierte el yupismo de los ochenta en terror y humor negro, y señala que parte del público malinterpreta la sátira.",
     "tono": "entusiasta",
     "video": "rseMEMshkOg"
    },
    "consenso": {
     "filmaffinity": 6.6,
     "fa_votos": 66014,
-    "letterboxd": null,
-    "critica": "Metascore 64; culto por la sátira del yupismo de los 80.",
+    "letterboxd": 3.74,
+    "critica": "En su retrospectiva del 20.º aniversario, The Guardian reivindicó la adaptación de Mary Harron por la vigencia de su sátira y la interpretación de Christian Bale.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film449226.html",
-     "https://www.filmaffinity.com/es/film449226.html"
+     "https://www.theguardian.com/film/2020/apr/14/american-psycho-bret-easton-ellis-christian-bale"
     ]
    },
    "encaje": {
-    "texto": "Crimen: 27 películas, media 3,91; thriller: 48, media 3,86.",
+    "texto": "Crimen y thriller superan tu media general de 3,76★. A Clockwork Orange y GoodFellas tienen 5★ en tu muestra de crimen.",
     "a_favor": [
-     "Crimen y thriller con buena media"
+     "Crimen: 3,91★ en 27 títulos.",
+     "Thriller: 3,86★ en 48 títulos."
     ],
-    "en_contra": []
+    "en_contra": [
+     "Terror: 3,69★ en 32 títulos, ligeramente por debajo de tu media general."
+    ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
   "lb:the-exorcist": {
    "estado": "Imprescindible",
-   "resumen": "Clásico de Friedkin: FilmAffinity 7,7 con ~104.000 votos, top 17 del terror. Calvo la vio en pantalla grande y elogia su atmósfera. Max von Sydow te va bien (4,5 en 2). Terror te gusta (3,69). En Filmin, HBO Max y Prime Video.",
+   "resumen": "The Exorcist construye el miedo a la posesión de Regan con silencios, efectos sonoros y la angustia de su madre. Ganó dos Óscar, incluido el de sonido, y Calvo destacó en Sitges que la atmósfera de Friedkin seguía funcionando 50 años después.",
    "sensacine": {
-    "linea": "Elogia la atmósfera aterradora que consigue crear Friedkin y cómo la experiencia colectiva de volver a verla en cine con la sala en silencio absoluto genera auténtico miedo.",
-    "contexto": "Revisión en pantalla grande durante el Festival de Sitges 2023",
+    "linea": "Al revisarla en Sitges 2023, Calvo destacó cómo Friedkin consigue que el silencio de la sala intensifique el miedo. También la sitúa entre los hitos del Nuevo Hollywood.",
     "tono": "entusiasta",
     "video": "uIkVRpE3_v4"
    },
    "consenso": {
     "filmaffinity": 7.7,
-    "fa_votos": 104000,
-    "letterboxd": null,
-    "critica": "FilmAffinity 7,7, ~104.000 votos; 2 Oscars (guion y sonido).",
+    "fa_votos": 104976,
+    "letterboxd": 3.94,
+    "critica": "Óscar a guion adaptado y sonido. En la revisión del 50.º aniversario, Peter Bradshaw destacó que la película conserva su capacidad de sobresaltar.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film519065.html"
+     "https://www.filmaffinity.com/co/film519065.html?action=view",
+     "https://catalog.afi.com/Film/54970-THE-EXORCIST",
+     "https://www.theguardian.com/film/2023/sep/28/the-exorcist-review-friedkins-head-swivelling-horror-is-still-diabolically-inspired"
     ]
    },
    "encaje": {
-    "texto": "Terror: 32 películas, media 3,69; Max von Sydow: 2, media 4,5.",
+    "texto": "Max von Sydow promedia 4,50★ en dos películas. Tu muestra de terror promedia 3,69★ en 32 títulos, con 5★ para Midsommar y The Lighthouse.",
     "a_favor": [
-     "Terror y Max von Sydow con buena media"
+     "Max von Sydow: The Seventh Seal 5★ y Shutter Island 4★.",
+     "Midsommar y The Lighthouse: 5★."
     ],
-    "en_contra": []
+    "en_contra": [
+     "La media de terror, 3,69★, queda ligeramente por debajo de tu 3,76★ general."
+    ]
    },
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
   },
@@ -9841,11 +9873,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 03:38",
+ "actualizado": "2026-12-06 03:44",
  "cuenta": {
+  "Imprescindible": 31,
+  "Probable": 91,
   "En observación": 176,
-  "Imprescindible": 27,
-  "Probable": 94,
-  "Pasa": 55
+  "Pasa": 54
  }
 }
