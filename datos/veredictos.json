@@ -1540,8 +1540,8 @@
    "estado_antes": "En observación"
   },
   "sc:lee cronin s the mummy:2026": {
-   "estado": "Probable",
-   "resumen": "Lee Cronin convierte la historia de la momia en una película de posesiones, violencia extrema y horror familiar. El entusiasmo excepcional de Calvo y la personalidad de su propuesta justifican darle una oportunidad pese al 5,9 en FilmAffinity y la recepción crítica irregular.",
+   "estado": "Pasa",
+   "resumen": "Lee Cronin convierte la historia de la momia en una película de posesiones, violencia extrema y horror familiar. Calvo la defiende con entusiasmo, pero se queda en un 5,9 en FilmAffinity con más de 8.000 votos y la crítica está dividida.",
    "sensacine": {
     "linea": "Alejandro G. Calvo elogia entusiastamente su personalidad, dirección atmosférica y combinación de exorcismo, gore y humor; considera que solo Cronin podía haberla realizado.",
     "tono": "entusiasta",
@@ -1587,7 +1587,7 @@
      "estado": "Pasa"
     }
    ],
-   "estado_antes": "Pasa"
+   "estado_antes": "Probable"
   },
   "sc:crime 101:2026": {
    "titulo": "Crime 101",
@@ -7769,7 +7769,7 @@
    "estado_antes": null
   },
   "fu:girl:2025": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Debut de Shu Qi como directora, centrado en la infancia y la violencia familiar en Taiwán. Ganó el premio a mejor dirección en Busan, pero su 5,6 en FilmAffinity y las reservas de la crítica sobre sus personajes reducen su prioridad.",
    "sensacine": null,
    "consenso": {
@@ -7799,7 +7799,7 @@
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación"
+   "estado_antes": "Pasa"
   },
   "fu:orphan:2025": {
    "estado": "En observación",
@@ -7831,7 +7831,7 @@
    "estado_antes": null
   },
   "fu:ari:2025": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Retrato de un joven profesor francés en plena crisis personal, construido mediante encuentros cotidianos y conversaciones. Su 5,6 en FilmAffinity y la recepción desigual en Berlín 2025 no respaldan suficientemente este pequeño drama existencial.",
    "sensacine": null,
    "consenso": {
@@ -7861,7 +7861,7 @@
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación"
+   "estado_antes": "Pasa"
   },
   "fu:girls on wire:2025": {
    "estado": "Pasa",
@@ -7889,7 +7889,7 @@
    "estado_antes": null
   },
   "fu:hot milk:2025": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Drama psicológico y romántico ambientado en Almería, con Emma Mackey, Fiona Shaw y Vicky Krieps. Pese a competir en Berlín 2025, su 5,07 en FilmAffinity y la decepción de parte de la crítica no justifican priorizarla.",
    "sensacine": null,
    "consenso": {
@@ -7915,7 +7915,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Pasa"
   },
   "fu:mother s baby:2025": {
    "estado": "En observación",
@@ -8172,7 +8172,7 @@
    "estado_antes": null
   },
   "fu:two pianos:2025": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Melodrama de Arnaud Desplechin sobre un pianista enfrentado a su pasado sentimental. Pese al respaldo de varios críticos especializados y su competición en San Sebastián, el 5,2 de FilmAffinity y su orientación romántica reducen considerablemente su prioridad.",
    "sensacine": null,
    "consenso": {
@@ -8203,7 +8203,7 @@
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación"
+   "estado_antes": "Pasa"
   },
   "fu:ungrateful beings eu:2025": {
    "estado": "En observación",
@@ -9100,7 +9100,7 @@
    "estado_antes": null
   },
   "fu:saints:2026": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Mikel Gurrea combina un drama familiar con un thriller sobre una banda de ladrones de arte religioso. Su 4,7 en FilmAffinity y las críticas que cuestionan la integración de ambas historias pesan más que su participación en San Sebastián.",
    "sensacine": null,
    "consenso": {
@@ -9125,7 +9125,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Pasa"
   },
   "fu:what remains:2026": {
    "titulo": "Artakalan",
@@ -10927,8 +10927,8 @@
  "actualizado": "2026-12-06 21:57",
  "cuenta": {
   "Imprescindible": 42,
-  "Probable": 107,
-  "En observación": 169,
-  "Pasa": 56
+  "Probable": 106,
+  "En observación": 174,
+  "Pasa": 52
  }
 }
