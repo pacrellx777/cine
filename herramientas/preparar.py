@@ -175,6 +175,9 @@ def main():
     por_titulo = opiniones_sc(sc)
     cands = []
     for k, p in seg.get("peliculas", {}).items():
+        # 7-dic-2026: las series no van a los lotes (SensaCine trae muchas; ChatGPT les ponía veredicto)
+        if str(p.get("tmdb_poster_id", "")).startswith("tv/") or re.search(
+                r"\b(season|temporada)\b|\(creador", f'{k} {p.get("titulo", "")} {p.get("directores", "")}', re.I): continue
         if k.startswith("lb:") and k[3:] in vistas: continue
         if any(vista(norm(t), p.get("anio")) for t in (p.get("titulo"), p.get("jw_titulo"),
                                                        titulos_en.get(p.get("imdb"), {}).get("en"))): continue

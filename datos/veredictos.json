@@ -14371,7 +14371,7 @@
   "sc:the devil wears prada 2:2026": {
    "titulo": "The Devil Wears Prada 2",
    "estado": "Pasa",
-   "resumen": "Calvo destaca su retrato de la crisis del periodismo y considera que mejora a la original. Sin embargo, el 5,4 de FilmAffinity y su carácter de secuela comercial no justifican priorizarla.",
+   "resumen": "Calvo destaca su retrato de la crisis del periodismo y considera que mejora a la original. Se queda en un 5,4 en FilmAffinity y pesa su carácter de secuela comercial.",
    "sensacine": {
     "linea": "Calvo la considera superior a la primera y destaca su tratamiento del periodismo contemporáneo.",
     "tono": "positivo",
@@ -14406,7 +14406,7 @@
   "sc:moulin rouge:2001": {
    "titulo": "Moulin Rouge!",
    "estado": "Probable",
-   "resumen": "Musical de culto que lleva el montaje frenético, el artificio visual y el exceso emocional hasta sus últimas consecuencias. Su audacia formal merece atención, aunque el romance constituye una parte fundamental de la película.",
+   "resumen": "Musical de culto que lleva el montaje frenético, el artificio visual y el exceso emocional hasta sus últimas consecuencias. Destaca su audacia formal, aunque el romance es el centro de la película.",
    "sensacine": {
     "linea": "Faty Martín destaca su reinvención del musical cinematográfico; Calvo la utiliza como referencia del estilo frenético de Luhrmann.",
     "tono": "entusiasta",
@@ -14443,7 +14443,7 @@
   },
   "sc:les chambres rouges:2023": {
    "titulo": "Les Chambres rouges",
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Thriller psicológico de autor sobre la fascinación por el crimen, el voyeurismo y la perversidad digital. Su frialdad, tensión y ambigüedad moral encajan con tus preferencias por el cine perturbador.",
    "sensacine": {
     "linea": "Calvo la considera el thriller criminal más potente de los últimos años, con motivo de su estreno tardío en España.",
@@ -14474,12 +14474,12 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:twilight:2008": {
    "titulo": "Twilight",
    "estado": "Pasa",
-   "resumen": "Fenómeno generacional del romance fantástico adolescente, con una estética gótica reconocible. Su importancia cultural no compensa el 4,8 de FilmAffinity ni la distancia respecto al terror psicológico que mejor valoras.",
+   "resumen": "Fenómeno generacional del romance fantástico adolescente, con una estética gótica reconocible. Tuvo gran repercusión, pero se queda en un 4,8 en FilmAffinity y está lejos del terror psicológico que mejor valoras.",
    "sensacine": {
     "linea": "SensaCine reivindica su conexión con la sensibilidad adolescente y el deseo femenino; Calvo destaca las carreras posteriores de sus protagonistas.",
     "tono": "entusiasta",
@@ -14515,7 +14515,7 @@
   "sc:mean girls:2004": {
    "titulo": "Mean Girls",
    "estado": "Probable",
-   "resumen": "Aunque FilmAffinity le concede un discreto 5,5, su condición de comedia de culto y la inteligencia satírica del guion de Tina Fey justifican la excepción. Su retrato de las jerarquías sociales adolescentes ha mantenido una influencia cultural extraordinaria.",
+   "resumen": "Se queda en un 5,5 en FilmAffinity, pero Calvo la defiende como comedia de culto por la inteligencia satírica del guion de Tina Fey. Su retrato de las jerarquías sociales adolescentes ha mantenido una influencia cultural extraordinaria.",
    "sensacine": {
     "linea": "La redacción reivindica su escritura, su análisis de las jerarquías adolescentes y su enorme impacto generacional.",
     "tono": "entusiasta",
@@ -14692,7 +14692,7 @@
   "sc:volver:2006": {
    "titulo": "Volver",
    "estado": "Imprescindible",
-   "resumen": "Comedia dramática manchega que incorpora secretos familiares, crimen y elementos fantasmales a un retrato de la supervivencia femenina. La interpretación de Penélope Cruz y su recepción en Cannes justifican priorizarla.",
+   "resumen": "Comedia dramática manchega que incorpora secretos familiares, crimen y elementos fantasmales a un retrato de la supervivencia femenina. Destacan la interpretación de Penélope Cruz y su gran acogida en Cannes.",
    "sensacine": {
     "linea": "Número 8 de su clasificación de Almodóvar; destaca a Penélope Cruz y su retrato de la resiliencia femenina.",
     "tono": "entusiasta",
@@ -14936,7 +14936,7 @@
   },
   "sc:vanskabte land:2022": {
    "titulo": "Vanskabte Land",
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Cine de autor radical sobre un sacerdote danés enfrentado a la naturaleza islandesa, el aislamiento y sus propias contradicciones. Su fotografía, austeridad narrativa y dimensión espiritual ofrecen un encaje especialmente claro con tu interés por Eggers.",
    "sensacine": {
     "linea": "Calvo destaca la crudeza y exquisitez de su puesta en escena en su selección de las mejores películas de 2023.",
@@ -14968,7 +14968,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:foxcatcher:2014": {
    "titulo": "Foxcatcher",
@@ -15142,7 +15142,7 @@
   },
   "sc:palm springs:2020": {
    "estado": "Probable",
-   "resumen": "Comedia romántica que utiliza un bucle temporal para explorar el nihilismo, la soledad y el compromiso. Su ingenio narrativo y sus preguntas existenciales justifican darle una oportunidad.",
+   "resumen": "Comedia romántica que utiliza un bucle temporal para explorar el nihilismo, la soledad y el compromiso. Destacan su ingenio narrativo y sus preguntas existenciales.",
    "sensacine": {
     "linea": "Calvo y Marta Medina celebran desde Sundance su brillante juego con los bucles temporales y la química protagonista.",
     "tono": "entusiasta",
@@ -15233,7 +15233,7 @@
   },
   "sc:mad max:1979": {
    "estado": "Probable",
-   "resumen": "Película de culto australiana que combina western, distopía y violencia con una extraordinaria economía de medios. El montaje y la energía visual de George Miller justifican su importancia histórica.",
+   "resumen": "Película de culto australiana que combina western, distopía y violencia con una extraordinaria economía de medios. El montaje y la energía visual de George Miller la convirtieron en un clásico.",
    "sensacine": {
     "linea": "Destacan su obsesión por la violencia en carretera y cómo una producción de presupuesto reducido terminó haciendo historia.",
     "tono": "entusiasta",
@@ -15293,7 +15293,7 @@
   },
   "sc:smile:2022": {
    "estado": "Probable",
-   "resumen": "Terror psicológico sobre el trauma que apuesta por los sobresaltos y la violencia explícita. Su 5,9 en FilmAffinity invita a moderar expectativas, pero el entusiasmo reiterado de Calvo y la buena recepción especializada justifican la excepción.",
+   "resumen": "Terror psicológico sobre el trauma que apuesta por los sobresaltos y la violencia explícita. Se queda en un 5,9 en FilmAffinity, pero Calvo la ha defendido varias veces con entusiasmo y la crítica la recibió bien.",
    "sensacine": {
     "linea": "Calvo la define como una magnífica película de terror, sencilla, eficaz, salvaje y superior a su secuela.",
     "tono": "entusiasta",
@@ -15422,7 +15422,7 @@
   },
   "sc:marty:1955": {
    "estado": "Imprescindible",
-   "resumen": "Retrato íntimo de la soledad y la inseguridad afectiva, alejado del romanticismo idealizado de Hollywood. Su excepcional doblete de Palma de Oro y Óscar a mejor película justifica descubrirla.",
+   "resumen": "Retrato íntimo de la soledad y la inseguridad afectiva, alejado del romanticismo idealizado de Hollywood. Es una de las pocas películas que ganaron a la vez la Palma de Oro y el Óscar a mejor película.",
    "sensacine": {
     "linea": "Calvo destaca la extraordinaria interpretación de Ernest Borgnine y recuerda su histórico doblete Cannes-Óscar.",
     "tono": "entusiasta",
@@ -15519,7 +15519,7 @@
   },
   "sc:annie hall:1977": {
    "estado": "Imprescindible",
-   "resumen": "Una de las comedias de autor más influyentes del siglo XX. Sus rupturas de la cuarta pared, la estructura fragmentada y la exploración de las neurosis sentimentales justifican verla pese a su componente romántico.",
+   "resumen": "Una de las comedias de autor más influyentes del siglo XX. Destacan sus rupturas de la cuarta pared, su estructura fragmentada y su retrato de las neurosis sentimentales, aunque el romance no sea tu terreno.",
    "sensacine": {
     "linea": "Calvo la sitúa entre las grandes obras maestras de Woody Allen del siglo XX.",
     "tono": "entusiasta",
@@ -15581,8 +15581,8 @@
    "estado_antes": null
   },
   "sc:genndy tartakovsky s primal:2019": {
-   "estado": "Imprescindible",
-   "resumen": "Animación adulta, prácticamente sin diálogos, que combina violencia extrema, fantasía y narración visual. Ganadora del Emmy a mejor producción animada y reivindicada por Calvo como una de las mejores series de su año.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo sitúa su primera temporada séptima en su selección y celebra su animación fantástica, feroz y sangrienta.",
     "tono": "entusiasta",
@@ -15614,7 +15614,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:eyes wide shut:1999": {
    "estado": "Imprescindible",
@@ -15651,8 +15651,8 @@
    "estado_antes": null
   },
   "sc:coraline:2009": {
-   "estado": "Imprescindible",
-   "resumen": "Cuento de terror gótico realizado mediante stop-motion, con una inquietante exploración de los deseos infantiles y la identidad familiar. Su personalidad estética y su oscuridad la alejan de la animación infantil convencional.",
+   "estado": "Pasa",
+   "resumen": "Cuento de terror gótico realizado mediante stop-motion, con una inquietante exploración de los deseos infantiles y la identidad familiar. Su personalidad estética y su oscuridad la alejan de la animación infantil convencional. Es animación familiar.",
    "sensacine": {
     "linea": "Calvo la considera uno de los mejores retratos cinematográficos de la infancia desde una perspectiva no infantilizada.",
     "tono": "entusiasta",
@@ -15680,11 +15680,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:the lego movie:2014": {
-   "estado": "Probable",
-   "resumen": "Una película de animación comercial que convierte su propia condición de producto en una reflexión metanarrativa sobre la creatividad y el conformismo. Calvo la considera una de sus favoritas del siglo XXI, suficiente para no descartarla por su apariencia infantil.",
+   "estado": "Pasa",
+   "resumen": "Una película de animación comercial que convierte su propia condición de producto en una reflexión metanarrativa sobre la creatividad y el conformismo. Calvo la considera una de sus favoritas del siglo XXI, pero es animación familiar de franquicia.",
    "sensacine": {
     "linea": "Calvo ha reiterado en varias ocasiones que es una de sus películas favoritas del siglo, especialmente por su ingenio metanarrativo.",
     "tono": "entusiasta",
@@ -15712,11 +15712,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:it:2017": {
    "estado": "Probable",
-   "resumen": "Una adaptación de Stephen King que combina terror sobrenatural y los traumas de la adolescencia. Su enorme repercusión cultural y su 6,4 en FilmAffinity justifican verla, aunque sus sustos sean bastante comerciales.",
+   "resumen": "Una adaptación de Stephen King que combina terror sobrenatural y los traumas de la adolescencia. Tuvo una enorme repercusión y tiene un 6,4 en FilmAffinity, aunque sus sustos son bastante comerciales.",
    "sensacine": {
     "linea": "El reparto celebra la adaptación de Stephen King y sus récords comerciales durante una entrevista promocional; no es una valoración crítica de Calvo.",
     "tono": "entusiasta",
@@ -15780,7 +15780,7 @@
   },
   "sc:kingsman the golden circle:2017": {
    "estado": "Pasa",
-   "resumen": "Secuela de espionaje deliberadamente exagerada, con violencia caricaturesca y humor irreverente. Su 6 en FilmAffinity y las críticas a sus excesos narrativos no justifican priorizarla.",
+   "resumen": "Secuela de espionaje deliberadamente exagerada, con violencia caricaturesca y humor irreverente. Se queda en un 6 en FilmAffinity y la crítica le reprocha sus excesos.",
    "sensacine": {
     "linea": "Pedro Pascal recuerda con entusiasmo la experiencia de interpretar a Whisky en una entrevista con fans.",
     "tono": "entusiasta",
@@ -15883,7 +15883,7 @@
   },
   "lb:the-apartment": {
    "estado": "Probable",
-   "resumen": "Billy Wilder combina comedia, soledad y una crítica mordaz a la jerarquía empresarial estadounidense. Sus cinco Óscar y su 8,4 en FilmAffinity compensan el menor encaje habitual del romance contigo.",
+   "resumen": "Billy Wilder combina comedia, soledad y una crítica mordaz a la jerarquía empresarial estadounidense. Ganó cinco Óscar y tiene un 8,4 en FilmAffinity, aunque el romance no suele ser tu terreno.",
    "sensacine": {
     "linea": "Calvo recuerda su victoria en el Óscar a mejor película y las nominaciones de sus protagonistas, sin emitir una valoración explícita.",
     "tono": "sin opinion",
@@ -15986,7 +15986,7 @@
   },
   "lb:isle-of-dogs-2018": {
    "estado": "Imprescindible",
-   "resumen": "Animación de autor en stop-motion con una elaboradísima dirección artística y una lectura política sobre la exclusión. El Oso de Plata a mejor dirección y la consideración de obra maestra por parte de Calvo justifican su prioridad.",
+   "resumen": "Animación de autor en stop-motion con una elaboradísima dirección artística y una lectura política sobre la exclusión. Ganó el Oso de Plata a mejor dirección y Calvo la considera una obra maestra.",
    "sensacine": {
     "linea": "Calvo la considera una obra maestra de enorme riqueza artística y una de las cinco mejores películas de Wes Anderson.",
     "tono": "entusiasta",
@@ -16020,7 +16020,7 @@
   },
   "lb:lost-in-translation": {
    "estado": "Probable",
-   "resumen": "Sofia Coppola construye un retrato melancólico de la soledad y la conexión emocional en Tokio. Su Óscar a mejor guion original y el reconocimiento de la crítica compensan el riesgo de que su ritmo contemplativo y su romance te dejen frío.",
+   "resumen": "Sofia Coppola construye un retrato melancólico de la soledad y la conexión emocional en Tokio. Ganó el Óscar al mejor guion original y la crítica la adora, aunque su ritmo contemplativo y su romance pueden dejarte frío.",
    "sensacine": {
     "linea": "Faty Martin elogia su tratamiento introspectivo de la soledad; Calvo destaca su fluidez y la química de sus protagonistas.",
     "tono": "entusiasta",
@@ -16200,7 +16200,7 @@
   },
   "lb:the-gentlemen": {
    "estado": "Probable",
-   "resumen": "Guy Ritchie recupera sus historias criminales de narración fragmentada, diálogos rápidos y personajes excéntricos. Su 7,2 en FilmAffinity y tu buena relación con el cine criminal justifican verla.",
+   "resumen": "Guy Ritchie recupera sus historias criminales de narración fragmentada, diálogos rápidos y personajes excéntricos. Tiene un 7,2 en FilmAffinity y es el tipo de cine criminal con el que sueles conectar.",
    "sensacine": {
     "linea": "Calvo la encuentra divertida, funcional y carismática, aunque menos fresca que las primeras películas de Ritchie.",
     "tono": "positivo",
@@ -16236,7 +16236,7 @@
   },
   "lb:eternal-sunshine-of-the-spotless-mind": {
    "estado": "Imprescindible",
-   "resumen": "Michel Gondry y Charlie Kaufman convierten una ruptura sentimental en un laberinto narrativo sobre la memoria y la identidad. Su Óscar a mejor guion original, su condición de película de culto y el entusiasmo de Calvo compensan el componente romántico.",
+   "resumen": "Michel Gondry y Charlie Kaufman convierten una ruptura sentimental en un laberinto narrativo sobre la memoria y la identidad. Ganó el Óscar al mejor guion original, es de culto y Calvo la adora; el romance aquí es pura ciencia ficción emocional.",
    "sensacine": {
     "linea": "Calvo la considera una de las mejores películas del siglo XXI por su exploración de la memoria y las relaciones sentimentales.",
     "tono": "entusiasta",
@@ -16272,7 +16272,7 @@
   },
   "lb:la-la-land": {
    "estado": "Probable",
-   "resumen": "Damien Chazelle convierte la tensión entre ambición artística y vida sentimental en un musical de enorme reconocimiento crítico. Sus seis Óscar y tu 4,5★ a Whiplash justifican verla, aunque Calvo no quedó convencido.",
+   "resumen": "Damien Chazelle convierte la tensión entre ambición artística y vida sentimental en un musical de enorme reconocimiento crítico. Ganó seis Óscar y diste 4,5★ a Whiplash, de Chazelle, aunque Calvo no quedó convencido.",
    "sensacine": {
     "linea": "Calvo reconoce su éxito, pero admite que no le convenció; otros críticos del canal valoran su encanto formal pese a cuestionar el guion.",
     "tono": "mixto",
@@ -16416,7 +16416,7 @@
   },
   "lb:a-quiet-place-2018": {
    "estado": "Imprescindible",
-   "resumen": "A Quiet Place convierte el silencio en un mecanismo de terror y tensión familiar. Su experimentación sonora y la defensa entusiasta de Calvo justifican verla.",
+   "resumen": "A Quiet Place convierte el silencio en un mecanismo de terror y tensión familiar. Destacan su trabajo con el sonido y la defensa entusiasta de Calvo.",
    "sensacine": {
     "linea": "Calvo la considera fabulosa por su tratamiento del sonido, su ritmo y su construcción dramática familiar.",
     "tono": "entusiasta",
@@ -16627,7 +16627,7 @@
   },
   "lb:the-dark-knight-rises": {
    "estado": "Probable",
-   "resumen": "The Dark Knight Rises cierra la trilogía de Nolan con una superproducción de ambición política, narrativa y visual. El consenso es fuerte, aunque tu valoración habitual del director aconseja moderar las expectativas.",
+   "resumen": "The Dark Knight Rises cierra la trilogía de Nolan con una superproducción de ambición política, narrativa y visual. El consenso es fuerte, aunque sueles valorar a Nolan por debajo de lo que lo valora la crítica.",
    "sensacine": {
     "linea": "Lume valora positivamente el cierre de la trilogía, aunque considera que su enorme escala perjudica el ritmo.",
     "tono": "positivo",
@@ -16703,7 +16703,7 @@
   },
   "lb:hulk": {
    "estado": "Probable",
-   "resumen": "Hulk es una adaptación heterodoxa de Ang Lee que convierte al superhéroe en una tragedia familiar sobre la identidad y el trauma. Su montaje inspirado en viñetas y su reivindicación crítica justifican una excepción a su baja nota.",
+   "resumen": "Hulk es una adaptación heterodoxa de Ang Lee que convierte al superhéroe en una tragedia familiar sobre la identidad y el trauma. Se queda en un 4,9 en FilmAffinity, pero Calvo y parte de la crítica reivindican su montaje inspirado en viñetas.",
    "sensacine": {
     "linea": "Alberto Corona reivindica su dimensión trágica, su imaginación formal y su condición de adaptación incomprendida.",
     "tono": "entusiasta",
@@ -16848,7 +16848,7 @@
    "estado_antes": null
   },
   "lb:spider-man-2": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Spider-Man 2 combina el espectáculo superheroico con un drama sobre la responsabilidad, el fracaso y la renuncia personal. Sam Raimi imprime una personalidad cinematográfica que ha convertido la película en un referente del género.",
    "sensacine": {
     "linea": "SensaCine la reivindica como la mejor adaptación cinematográfica de Spider-Man y una de las cumbres del género.",
@@ -16881,11 +16881,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "lb:the-kings-speech": {
    "estado": "Probable",
-   "resumen": "The King's Speech es un drama histórico clásico centrado en la relación entre Jorge VI y su terapeuta. Sus cuatro Oscar y el trabajo interpretativo de Colin Firth justifican verla, aunque su puesta en escena es relativamente convencional.",
+   "resumen": "The King's Speech es un drama histórico clásico centrado en la relación entre Jorge VI y su terapeuta. Ganó cuatro Óscar y destaca Colin Firth, aunque su puesta en escena es bastante convencional.",
    "sensacine": {
     "linea": "Calvo considera superiores varias de las películas con las que compitió por el Oscar.",
     "tono": "negativo",
@@ -17099,7 +17099,7 @@
   },
   "lb:saving-private-ryan": {
    "estado": "Imprescindible",
-   "resumen": "Saving Private Ryan transforma el cine bélico mediante su tratamiento físico de la violencia y una reflexión moral sobre el valor de la vida humana. Sus cinco Oscar y su influencia audiovisual justifican su condición de clásico imprescindible.",
+   "resumen": "Saving Private Ryan transforma el cine bélico mediante su tratamiento físico de la violencia y una reflexión moral sobre el valor de la vida humana. Ganó cinco Óscar y su influencia en el cine bélico es enorme.",
    "sensacine": {
     "linea": "Calvo la considera una obra maestra profundamente antibelicista que convierte la guerra en una experiencia física.",
     "tono": "entusiasta",
@@ -17170,7 +17170,7 @@
   },
   "lb:zack-snyders-justice-league": {
    "estado": "Probable",
-   "resumen": "Una versión de cuatro horas que transforma el espectáculo de superhéroes en una ópera mitológica. Su ambición autoral y la defensa de Calvo justifican darle una oportunidad.",
+   "resumen": "Una versión de cuatro horas que transforma el espectáculo de superhéroes en una ópera mitológica. Calvo defiende su ambición de autor.",
    "sensacine": {
     "linea": "Calvo celebra su desmesura autoral y épica trágica; la incluyó entre las mejores películas de 2021.",
     "tono": "entusiasta",
@@ -17238,7 +17238,7 @@
   },
   "lb:12-years-a-slave": {
    "estado": "Probable",
-   "resumen": "Steve McQueen aborda la esclavitud mediante una puesta en escena rigurosa y una violencia emocional difícil de esquivar. Su reconocimiento crítico y sus tres Óscar justifican verla.",
+   "resumen": "Steve McQueen aborda la esclavitud mediante una puesta en escena rigurosa y una violencia emocional difícil de esquivar. Ganó tres Óscar, entre ellos el de mejor película, con un gran respaldo crítico.",
    "sensacine": {
     "linea": "Calvo destaca su adecuación al canon cinematográfico clásico al recordar su victoria en los Óscar.",
     "tono": "positivo",
@@ -17272,7 +17272,7 @@
   },
   "lb:pain-and-glory": {
    "estado": "Imprescindible",
-   "resumen": "La vertiente más autobiográfica y crepuscular de Almodóvar, con un Antonio Banderas premiado en Cannes. Su excepcional recepción crítica compensa tus valoraciones moderadas al director.",
+   "resumen": "La vertiente más autobiográfica y crepuscular de Almodóvar, con un Antonio Banderas premiado en Cannes. La crítica la recibió de forma excepcional, aunque has puntuado a Almodóvar de forma moderada.",
    "sensacine": {
     "linea": "Calvo la considera una de las grandes obras de Almodóvar por su sinceridad, intimidad y potencia emocional; sexta en su top.",
     "tono": "entusiasta",
@@ -17378,8 +17378,8 @@
    "estado_antes": null
   },
   "sc:blade runner 2099:2026": {
-   "estado": "Probable",
-   "resumen": "Ciencia ficción distópica con especial atención al diseño visual y la construcción atmosférica. Calvo aprecia su respeto por el universo original, aunque cuestiona su solemnidad excesiva.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Tras ver los episodios anticipados, Calvo elogia la ambientación, la música y las actrices, pero critica la falta de dinamismo.",
     "tono": "mixto",
@@ -17407,7 +17407,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:the machinist:2004": {
    "estado": "Imprescindible",
@@ -17443,8 +17443,8 @@
    "estado_antes": null
   },
   "sc:carrie:2026": {
-   "estado": "Probable",
-   "resumen": "Mike Flanagan reinterpreta el terror adolescente de Stephen King en ocho episodios. Las buenas críticas y tu 5★ a The Haunting of Hill House compensan las reservas de Calvo sobre su duración.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Vista en Sitges: Calvo reconoce el talento de Flanagan y sus actrices, pero considera reiterativa e innecesaria la adaptación.",
     "tono": "mixto",
@@ -17474,7 +17474,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:kabul jan:2025": {
    "estado": "En observación",
@@ -17510,7 +17510,7 @@
   },
   "sc:partir un jour:2025": {
    "estado": "En observación",
-   "resumen": "Musical francés sobre una cocinera que regresa a su pueblo y recupera recuerdos de juventud. La recepción moderada y sus escasos votos aconsejan mantenerla en seguimiento.",
+   "resumen": "Musical francés sobre una cocinera que regresa a su pueblo y recupera recuerdos de juventud. Su acogida es moderada y aún tiene pocos votos.",
    "sensacine": {
     "linea": "Calvo considera simpática pero poco estimulante la película inaugural de Cannes 2025.",
     "tono": "mixto",
@@ -17541,7 +17541,7 @@
    "estado_antes": null
   },
   "sc:des teufels bad:2024": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Folk horror austríaco sobre la opresión religiosa y el deterioro psicológico de una mujer del siglo XVIII. Ganadora de Sitges y especialmente alineada con tu interés por Midsommar y The Lighthouse.",
    "sensacine": {
     "linea": "Calvo quedó fascinado en Sitges por su atmósfera asfixiante, puesta en escena e interpretación de Anja Plaschg.",
@@ -17573,11 +17573,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:si es martes es asesinato:2026": {
    "estado": "Pasa",
-   "resumen": "Comedia española de misterio sobre unos turistas que investigan un asesinato en Lisboa. Su recepción apunta a un entretenimiento convencional sin especial ambición cinematográfica.",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Tomás Andrés destaca en Málaga la eficacia del misterio y el talento cómico de Inma Cuesta.",
     "tono": "positivo",
@@ -17608,7 +17608,7 @@
   },
   "sc:the order:2024": {
    "estado": "Probable",
-   "resumen": "Justin Kurzel recupera el policíaco setentero para abordar el extremismo político estadounidense. Su violencia seca, tensión narrativa y dimensión social justifican darle prioridad.",
+   "resumen": "Justin Kurzel recupera el policíaco setentero para abordar el extremismo político estadounidense. Destacan su violencia seca, su tensión y su dimensión social.",
    "sensacine": {
     "linea": "Calvo la defiende con entusiasmo desde Venecia por su contundencia, retrato político y las interpretaciones de Jude Law y Nicholas Hoult.",
     "tono": "entusiasta",
@@ -17643,7 +17643,7 @@
   },
   "sc:zimna wojna:2018": {
    "estado": "Imprescindible",
-   "resumen": "Pawlikowski condensa una relación amorosa atravesada por la Guerra Fría mediante elipsis, música y fotografía en blanco y negro. Su precisión formal y reconocimiento en Cannes justifican verla pese a su componente romántico.",
+   "resumen": "Pawlikowski condensa una relación amorosa atravesada por la Guerra Fría mediante elipsis, música y fotografía en blanco y negro. Destacan su precisión formal y su premio a la mejor dirección en Cannes, aunque el romance no sea tu terreno.",
    "sensacine": {
     "linea": "Calvo la sitúa entre las grandes obras maestras del siglo XXI y elogia su fotografía y construcción emocional desde Cannes.",
     "tono": "entusiasta",
@@ -17706,8 +17706,8 @@
    "estado_antes": null
   },
   "sc:cape fear:2026": {
-   "estado": "Probable",
-   "resumen": "Thriller psicológico con Javier Bardem como Max Cady. Su interpretación constituye el principal atractivo, aunque Calvo cuestiona la duración y la sobreexplicación de la historia.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo elogia a Bardem, pero considera que la serie pierde tensión por su exceso de metraje y flashbacks.",
     "tono": "negativo",
@@ -17733,11 +17733,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:a knight of the seven kingdoms:2025": {
-   "estado": "Probable",
-   "resumen": "Fantasía medieval que reduce la escala épica de Game of Thrones para centrarse en la relación entre un caballero y su escudero. Su notable recepción y la recuperación del interés por la franquicia justifican verla.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo considera acertado su carácter modesto, simpático y alejado de la grandilocuencia habitual de la franquicia.",
     "tono": "positivo",
@@ -17765,7 +17765,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:peaky blinders the immortal man:2026": {
    "estado": "Pasa",
@@ -17805,8 +17805,8 @@
    "estado_antes": null
   },
   "sc:spider noir:2026": {
-   "estado": "Probable",
-   "resumen": "Nicolas Cage protagoniza una reinterpretación de Spider-Man mediante los códigos del cine negro de los años cuarenta. Su personalidad visual y su interpretación justifican el interés, aunque Calvo cuestiona seriamente el guion.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo recomienda la serie fundamentalmente por Nicolas Cage, pese a considerar floja su construcción narrativa.",
     "tono": "mixto",
@@ -17834,11 +17834,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:151:2025": {
    "estado": "En observación",
-   "resumen": "Chien 51 combina investigación policial, inteligencia artificial y segregación social en un París distópico. Calvo reivindica su violencia seca, pero las críticas al guion y sus 480 votos en FilmAffinity aconsejan mantenerla en observación.",
+   "resumen": "Chien 51 combina investigación policial, inteligencia artificial y segregación social en un París distópico. Calvo reivindica su violencia seca, pero la crítica cuestiona el guion y aún no llega a 500 votos en FilmAffinity.",
    "sensacine": {
     "linea": "Calvo destaca su traslado del thriller policial realista a una distopía tecnológica centrada en la lucha de clases.",
     "tono": "positivo",
@@ -17901,7 +17901,7 @@
    "estado_antes": null
   },
   "sc:prey:2022": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Dan Trachtenberg reinventa Predator mediante una aventura de supervivencia comanche ambientada en 1719, con narración física, naturaleza hostil y violencia contundente. Calvo la defiende con entusiasmo y cuenta con un respaldo crítico especialmente sólido.",
    "sensacine": {
     "linea": "Calvo elogia su naturalismo, sus silencios, la tensión y la recuperación del espíritu arriesgado de la serie B.",
@@ -17930,7 +17930,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:historias lamentables:2020": {
    "estado": "Probable",
@@ -17965,8 +17965,8 @@
    "estado_antes": null
   },
   "sc:marvel zombies:2025": {
-   "estado": "Probable",
-   "resumen": "Experimento de animación adulta de cuatro episodios que introduce gore y terror zombi en el universo Marvel. Su 6,3 en FilmAffinity y las buenas críticas respaldan una propuesta entretenida, aunque sin una ambición autoral especialmente marcada.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo disfruta de su dinamismo y libertad para experimentar dentro de Marvel, pese a considerar limitada la animación.",
     "tono": "positivo",
@@ -17993,11 +17993,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:alien earth:2025": {
-   "estado": "Probable",
-   "resumen": "Noah Hawley transforma Alien en una reflexión sobre la conciencia, la identidad y el poder corporativo, sin renunciar al terror corporal. Aunque FilmAffinity se queda en 5,8, su recepción especializada y la conversación sobre sus ideas justifican mantenerla entre las recomendaciones.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Tras seis episodios, Calvo destaca su densidad metafísica, su gore y su alejamiento de las convenciones de la saga.",
     "tono": "positivo",
@@ -18025,7 +18025,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:the gorge:2024": {
    "estado": "Pasa",
@@ -18062,7 +18062,7 @@
    "estado_antes": null
   },
   "sc:the green knight:2021": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Fantasía medieval de A24 que convierte una leyenda artúrica en una experiencia simbólica, oscura y visualmente hipnótica. Su tratamiento de la muerte, el paisaje y lo sobrenatural encaja especialmente con tu interés por el cine de Robert Eggers.",
    "sensacine": {
     "linea": "Calvo la considera una de las grandes películas de 2021 y destaca su extraordinaria puesta en escena, incluyéndola entre sus treinta favoritas del año.",
@@ -18089,11 +18089,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:house of the dragon season 2:2024": {
-   "estado": "En observación",
-   "resumen": "La segunda temporada profundiza en las conspiraciones y divisiones internas de la guerra dinástica de los Targaryen. The Guardian reivindica su progresión dramática, aunque Calvo encontró poco estimulantes sus primeros episodios.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo considera normales los dos primeros episodios, demasiado centrados en conversaciones y conspiraciones.",
     "tono": "mixto",
@@ -18120,11 +18120,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "En observación"
   },
   "sc:the electric state:2025": {
    "estado": "Pasa",
-   "resumen": "Superproducción retrofuturista de los hermanos Russo que desaprovecha las posibilidades filosóficas de las ilustraciones de Simon Stålenhag. Su 5,1 en FilmAffinity, la recepción especializada y el rechazo frontal de Calvo justifican dejarla pasar.",
+   "resumen": "Superproducción retrofuturista de los hermanos Russo que desaprovecha las posibilidades filosóficas de las ilustraciones de Simon Stålenhag. Se queda en un 5,1 en FilmAffinity, la crítica la recibió mal y Calvo la rechaza de plano.",
    "sensacine": {
     "linea": "Calvo considera que es una producción impersonal, aburrida y previsible, pese a rescatar parte del atractivo visual del libro.",
     "tono": "negativo",
@@ -18155,7 +18155,7 @@
   },
   "sc:pieles:2017": {
    "estado": "Probable",
-   "resumen": "Eduardo Casanova debuta con una película radical de cuerpos grotescos, colores pastel y melodrama sobre la exclusión. Su 4,9 en FilmAffinity refleja una recepción popular desfavorable, pero la defensa de Calvo, Jordi Costa y su paso por Berlín justifican la excepción.",
+   "resumen": "Eduardo Casanova debuta con una película radical de cuerpos grotescos, colores pastel y melodrama sobre la exclusión. Se queda en un 4,9 en FilmAffinity, pero la defienden Calvo y Jordi Costa, y pasó por Berlín.",
    "sensacine": {
     "linea": "Calvo celebra su combinación radical de horror, delirio y romanticismo; Tomás también se declara admirador de la película.",
     "tono": "entusiasta",
@@ -18186,8 +18186,8 @@
    "estado_antes": null
   },
   "sc:you were never really here:2017": {
-   "estado": "Imprescindible",
-   "resumen": "Lynne Ramsay construye un thriller de venganza brutal y psicológico mediante elipsis, violencia fuera de campo y una interpretación extraordinaria de Joaquin Phoenix. Pese al 5,8 de FilmAffinity, sus dos premios en Cannes, la defensa de Calvo y su cercanía a Taxi Driver hacen que sea especialmente recomendable para ti.",
+   "estado": "Probable",
+   "resumen": "Lynne Ramsay construye un thriller de venganza brutal y psicológico mediante elipsis, violencia fuera de campo y una interpretación extraordinaria de Joaquin Phoenix. Se queda en un 5,8 en FilmAffinity, pero ganó dos premios en Cannes, Calvo la defiende y recuerda a Taxi Driver.",
    "sensacine": {
     "linea": "Calvo la considera una de las mejores películas de su año y elogia su violencia contracorriente, su montaje y el trabajo físico de Phoenix.",
     "tono": "entusiasta",
@@ -18216,7 +18216,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:estado de fuga:2026": {
    "estado": "En observación",
@@ -18250,8 +18250,8 @@
    "estado_antes": null
   },
   "sc:daredevil born again season 2:2025": {
-   "estado": "En observación",
-   "resumen": "La segunda temporada de Daredevil: Born Again continúa el enfrentamiento entre Matt Murdock y Wilson Fisk. Calvo cuestiona duramente su ritmo y solo rescata algunas secuencias de acción, mientras la crítica especializada presenta valoraciones contradictorias.",
+   "estado": "Pasa",
+   "resumen": "Es una serie, no una película.",
    "sensacine": {
     "linea": "Calvo considera aburrida la segunda temporada y destaca únicamente determinados enfrentamientos con Bullseye.",
     "tono": "negativo",
@@ -18278,7 +18278,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "En observación"
   },
   "sc:braindead:1992": {
    "estado": "Imprescindible",
@@ -18312,7 +18312,7 @@
    "estado_antes": null
   },
   "sc:the return of the living dead:1985": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Dan O'Bannon convierte el cine zombi en una comedia de terror punk que combina nihilismo, humor negro y monstruos prácticamente indestructibles. Es una película de culto fundamental para entender la evolución del género, especialmente reivindicada por Calvo.",
    "sensacine": {
     "linea": "Calvo celebra su humor macabro y su original reinterpretación de los zombis, incluyéndola en su top 10 del género.",
@@ -18340,7 +18340,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:the quiet man:1952": {
    "estado": "Imprescindible",
@@ -18408,7 +18408,7 @@
   },
   "sc:roma citta aperta:1945": {
    "estado": "Imprescindible",
-   "resumen": "Piedra angular del neorrealismo italiano, rodada inmediatamente después de la ocupación alemana de Roma. Su importancia histórica, su contundencia dramática y el entusiasmo de Calvo justifican verla.",
+   "resumen": "Piedra angular del neorrealismo italiano, rodada inmediatamente después de la ocupación alemana de Roma. Destacan su importancia histórica, su contundencia dramática y el entusiasmo de Calvo.",
    "sensacine": {
     "linea": "La considera magistral al repasar el Gran Premio compartido de Cannes 1946.",
     "tono": "entusiasta",
@@ -18440,7 +18440,7 @@
   },
   "sc:bliss:2019": {
    "estado": "Probable",
-   "resumen": "Terror independiente que convierte el bloqueo creativo de una pintora en una pesadilla vampírica, psicodélica y extremadamente violenta. Su 5,5 en FilmAffinity aconseja cautela, pero Calvo y varios críticos españoles defienden apasionadamente su personalidad.",
+   "resumen": "Terror independiente que convierte el bloqueo creativo de una pintora en una pesadilla vampírica, psicodélica y extremadamente violenta. Se queda en un 5,5 en FilmAffinity, pero Calvo y varios críticos españoles defienden con pasión su personalidad.",
    "sensacine": {
     "linea": "La considera una película de culto instantánea y la sitúa en el puesto 15 de sus favoritas del año.",
     "tono": "entusiasta",
@@ -18662,7 +18662,7 @@
   },
   "lb:mank": {
    "estado": "Probable",
-   "resumen": "Fincher reconstruye el Hollywood clásico a través del guionista de Citizen Kane, con una minuciosa recreación visual y una lectura política de la industria. Fue la favorita del año de Calvo, pero tu historial con Fincher aconseja moderar las expectativas.",
+   "resumen": "Fincher reconstruye el Hollywood clásico a través del guionista de Citizen Kane, con una minuciosa recreación visual y una lectura política de la industria. Fue la favorita del año de Calvo, aunque Fincher no siempre te ha convencido.",
    "sensacine": {
     "linea": "Su película número uno de 2020, una lección de cine clásico con una interpretación magistral de Gary Oldman.",
     "tono": "entusiasta",
@@ -18742,8 +18742,8 @@
    "estado_antes": null
   },
   "sc:babe pig in the city:1998": {
-   "estado": "Probable",
-   "resumen": "George Miller transforma una secuela infantil en una fábula urbana oscura, grotesca y visualmente ambiciosa. Su 4,7 en FilmAffinity es una advertencia importante, pero la defensa de Roger Ebert y SensaCine justifica la excepción.",
+   "estado": "Pasa",
+   "resumen": "George Miller transforma una secuela infantil en una fábula urbana oscura, grotesca y visualmente ambiciosa. Se queda en un 4,7 en FilmAffinity; Roger Ebert y SensaCine la defienden, pero es cine familiar.",
    "sensacine": {
     "linea": "Alberto Corona reivindica una obra maestra de la aventura infantil gótica con el cuidado visual característico de George Miller.",
     "tono": "entusiasta",
@@ -18771,11 +18771,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:southpaw:2015": {
    "estado": "Pasa",
-   "resumen": "Drama de boxeo construido alrededor de la transformación física de Jake Gyllenhaal y una historia convencional de superación. Su correcto 6,5 en FilmAffinity no compensa la escasa singularidad narrativa ni la ausencia de una recomendación especialmente entusiasta.",
+   "resumen": "Drama de boxeo construido alrededor de la transformación física de Jake Gyllenhaal y una historia convencional de superación. Tiene un correcto 6,5 en FilmAffinity, pero su historia es poco singular y nadie la recomienda con entusiasmo.",
    "sensacine": {
     "linea": "Destaca la transformación física de Gyllenhaal respecto a su interpretación en Nightcrawler, sin valorar especialmente la película.",
     "tono": "positivo",
@@ -18812,7 +18812,7 @@
    "estado_antes": null
   },
   "sc:good will hunting:1997": {
-   "estado": "Probable",
+   "estado": "Imprescindible",
    "resumen": "Drama sobre un joven de talento matemático extraordinario que debe enfrentarse a sus heridas emocionales. Su 7,5 en FilmAffinity y la interpretación de Robin Williams respaldan una película de gran reconocimiento, aunque de narrativa relativamente clásica.",
    "sensacine": {
     "linea": "Lume elogia su autenticidad emocional y las conversaciones entre el protagonista y su terapeuta; Calvo también la considera maravillosa.",
@@ -18844,7 +18844,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:gojira 1 0:2023": {
    "estado": "Probable",
@@ -18881,8 +18881,8 @@
    "estado_antes": null
   },
   "sc:the iron giant:1999": {
-   "estado": "Imprescindible",
-   "resumen": "Brad Bird utiliza la amistad entre un niño y un robot para desarrollar un alegato antibelicista ambientado en la Guerra Fría. Su condición de clásico moderno de la animación, el 7,2 de FilmAffinity y el entusiasmo de Calvo justifican verla.",
+   "estado": "Pasa",
+   "resumen": "Brad Bird utiliza la amistad entre un niño y un robot para desarrollar un alegato antibelicista ambientado en la Guerra Fría. Es un clásico moderno de la animación con un 7,2 en FilmAffinity y el entusiasmo de Calvo, pero es animación familiar.",
    "sensacine": {
     "linea": "Obra maestra antibelicista cuyo origen emocional relaciona con la pérdida violenta de la hermana de Brad Bird.",
     "tono": "entusiasta",
@@ -18909,7 +18909,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:the hobbit an unexpected journey:2012": {
    "estado": "Probable",
@@ -18976,8 +18976,8 @@
    "estado_antes": null
   },
   "sc:the nightmare before christmas:1993": {
-   "estado": "Imprescindible",
-   "resumen": "Henry Selick y Tim Burton construyen un musical gótico de animación artesanal con una identidad visual inconfundible. Su influencia cultural, el 7,7 en FilmAffinity y su singular combinación de humor macabro y fantasía justifican plenamente la recomendación.",
+   "estado": "Pasa",
+   "resumen": "Henry Selick y Tim Burton construyen un musical gótico de animación artesanal con una identidad visual inconfundible. Tiene un 7,7 en FilmAffinity y una influencia enorme, pero es animación familiar.",
    "sensacine": {
     "linea": "Calvo la considera un antimúsical navideño perfecto y Ario destaca su carácter revolucionario dentro del stop motion.",
     "tono": "entusiasta",
@@ -19003,7 +19003,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:a different man:2024": {
    "estado": "Probable",
@@ -19079,7 +19079,7 @@
   },
   "sc:bird:2024": {
    "estado": "Imprescindible",
-   "resumen": "Andrea Arnold combina realismo social y fantasía en una historia de adolescencia, precariedad y esperanza. Su paso por Cannes y el entusiasmo de Calvo justifican darle prioridad.",
+   "resumen": "Andrea Arnold combina realismo social y fantasía en una historia de adolescencia, precariedad y esperanza. Pasó por Cannes y Calvo la recibió con entusiasmo.",
    "sensacine": {
     "linea": "Una de las películas que más emocionaron a Calvo en Cannes 2024; destaca su belleza y dimensión fantástica.",
     "tono": "entusiasta",
@@ -19183,7 +19183,7 @@
   },
   "sc:la bete:2023": {
    "estado": "Probable",
-   "resumen": "Bertrand Bonello mezcla inteligencia artificial, terror psicológico y ciencia ficción romántica en tres épocas diferentes. Su 5,7 en FilmAffinity queda compensado por una defensa crítica especialmente sólida y su radicalidad formal.",
+   "resumen": "Bertrand Bonello mezcla inteligencia artificial, terror psicológico y ciencia ficción romántica en tres épocas diferentes. Se queda en un 5,7 en FilmAffinity, pero la crítica la defiende con mucha solidez por su radicalidad formal.",
    "sensacine": {
     "linea": "Destaca en Venecia la inteligencia de Bonello y posteriormente reivindica su complejidad y radicalidad autoral.",
     "tono": "positivo",
@@ -19216,8 +19216,7 @@
     ]
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": []
   },
   "sc:the zone of interest:2023": {
    "estado": "Imprescindible",
@@ -19402,7 +19401,7 @@
   },
   "sc:manticora:2022": {
    "estado": "Imprescindible",
-   "resumen": "Carlos Vermut explora la monstruosidad interior mediante un drama psicológico incómodo que evita el sensacionalismo. Su 6,9 en FilmAffinity y la defensa de Calvo justifican la excepción dentro del cine español.",
+   "resumen": "Carlos Vermut explora la monstruosidad interior mediante un drama psicológico incómodo que evita el sensacionalismo. Tiene un 6,9 en FilmAffinity y Calvo la defiende.",
    "sensacine": {
     "linea": "La considera una pequeña joya virtuosa y desoladora tras verla en Sitges 2022.",
     "tono": "entusiasta",
@@ -19532,7 +19531,7 @@
   },
   "sc:crimes of the future:2022": {
    "estado": "Probable",
-   "resumen": "David Cronenberg regresa al horror corporal para reflexionar sobre la evolución humana, el arte y la tecnología. Aunque su 5,6 en FilmAffinity indica una recepción popular discreta, la defensa crítica y el entusiasmo de Calvo justifican recomendarla.",
+   "resumen": "David Cronenberg regresa al horror corporal para reflexionar sobre la evolución humana, el arte y la tecnología. Se queda en un 5,6 en FilmAffinity, pero la crítica la defiende y Calvo la recibió con entusiasmo.",
    "sensacine": {
     "linea": "Considera su regreso al horror corporal un avance extraordinario en la filmografía de Cronenberg, pese a la dureza de algunas imágenes.",
     "tono": "entusiasta",
@@ -19605,7 +19604,7 @@
   },
   "sc:xuan ya zhi shang:2021": {
    "estado": "Probable",
-   "resumen": "Zhang Yimou dirige un thriller de espionaje ambientado en la Manchuria ocupada, con una fotografía especialmente cuidada. Su 5,7 en FilmAffinity aconseja moderar las expectativas, pero Calvo defiende con entusiasmo su clasicismo cinematográfico.",
+   "resumen": "Zhang Yimou dirige un thriller de espionaje ambientado en la Manchuria ocupada, con una fotografía especialmente cuidada. Se queda en un 5,7 en FilmAffinity, pero Calvo defiende con entusiasmo su clasicismo.",
    "sensacine": {
     "linea": "La recomendó en Sitges 2021 como una lección de clasicismo, elegancia y violencia cinematográfica.",
     "tono": "entusiasta",
@@ -19853,8 +19852,8 @@
    "estado_antes": null
   },
   "sc:donbass:2018": {
-   "estado": "Probable",
-   "resumen": "Loznitsa retrata la guerra del este de Ucrania mediante episodios de violencia, propaganda y absurdo. Su premio a mejor dirección en Un Certain Regard justifica darle una oportunidad pese al 5,5 de FilmAffinity.",
+   "estado": "Pasa",
+   "resumen": "Loznitsa retrata la guerra del este de Ucrania mediante episodios de violencia, propaganda y absurdo. Ganó el premio a la mejor dirección en Un Certain Regard, pero se queda en un 5,5 en FilmAffinity y Calvo no la defiende con entusiasmo.",
    "sensacine": {
     "linea": "Convence a Calvo por su combinación de violencia brutal y humor negro en la apertura de Un Certain Regard 2018.",
     "tono": "positivo",
@@ -19881,7 +19880,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:benedetta:2021": {
    "estado": "Probable",
@@ -20056,8 +20055,8 @@
    "estado_antes": null
   },
   "sc:la abuela:2021": {
-   "estado": "Probable",
-   "resumen": "Paco Plaza y Carlos Vermut exploran el miedo a la vejez y la decadencia física mediante un terror doméstico claustrofóbico. Su 5,6 en FilmAffinity queda compensado parcialmente por la defensa formal de Calvo.",
+   "estado": "Pasa",
+   "resumen": "Paco Plaza y Carlos Vermut exploran el miedo a la vejez y la decadencia física mediante un terror doméstico claustrofóbico. Se queda en un 5,6 en FilmAffinity y Calvo solo defiende su forma.",
    "sensacine": {
     "linea": "Elogia reiteradamente su puesta en escena, claustrofobia e influencias de Polanski desde Sitges 2021.",
     "tono": "positivo",
@@ -20089,7 +20088,7 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:arctic:2018": {
    "estado": "Probable",
@@ -20162,7 +20161,7 @@
   },
   "sc:men:2022": {
    "estado": "Probable",
-   "resumen": "Alex Garland lleva el folk horror hacia el surrealismo corporal y la violencia masculina. Su divisivo desenlace y el 5,6 en FilmAffinity aconsejan cautela, pero Calvo defiende con entusiasmo su radicalidad.",
+   "resumen": "Alex Garland lleva el folk horror hacia el surrealismo corporal y la violencia masculina. Su desenlace divide y se queda en un 5,6 en FilmAffinity, pero Calvo defiende con entusiasmo su radicalidad.",
    "sensacine": {
     "linea": "Experiencia brutal y visceral según Calvo en Cannes, posteriormente reivindicada como una cumbre del terror fantástico reciente.",
     "tono": "entusiasta",
@@ -20304,8 +20303,8 @@
    "estado_antes": null
   },
   "sc:trap:2024": {
-   "estado": "Probable",
-   "resumen": "Shyamalan construye un thriller desde la perspectiva de un asesino atrapado en un concierto. Su 5,2 en FilmAffinity refleja los problemas de verosimilitud, pero la defensa de Calvo y Fotogramas justifica conservarla.",
+   "estado": "Pasa",
+   "resumen": "Shyamalan construye un thriller desde la perspectiva de un asesino atrapado en un concierto. Se queda en un 5,2 en FilmAffinity por sus problemas de verosimilitud, y Calvo y Fotogramas la valoran sin entusiasmo.",
    "sensacine": {
     "linea": "Reconoce las trampas del guion, pero defiende su puesta en escena y el juego hitchcockiano de identificación con el asesino.",
     "tono": "positivo",
@@ -20336,11 +20335,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:spider man across the spider verse:2023": {
-   "estado": "Imprescindible",
-   "resumen": "Una revolución formal de la animación comercial que utiliza múltiples estilos visuales para construir su multiverso. Lidera el ranking de 2023 de FilmAffinity y Calvo la considera extraordinaria.",
+   "estado": "Pasa",
+   "resumen": "Una revolución formal de la animación comercial que utiliza múltiples estilos visuales para construir su multiverso. Lidera el ranking de 2023 de FilmAffinity y Calvo la considera extraordinaria. Es animación comercial de franquicia.",
    "sensacine": {
     "linea": "Entusiasmado con su innovación visual, profundidad dramática y capacidad para desafiar las fórmulas comerciales.",
     "tono": "entusiasta",
@@ -20373,11 +20372,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:smile 2:2024": {
-   "estado": "Probable",
-   "resumen": "Parker Finn traslada su terror psicológico al mundo de una estrella del pop, con imágenes corporales extremas y una interpretación central muy celebrada. Su puesta en escena destaca pese a repetir mecanismos comerciales.",
+   "estado": "Pasa",
+   "resumen": "Parker Finn traslada su terror psicológico al mundo de una estrella del pop, con imágenes corporales extremas y una interpretación central muy celebrada. Su puesta en escena destaca pese a repetir mecanismos comerciales. Se queda en un 5,9 en FilmAffinity y Calvo la valora sin entusiasmo.",
    "sensacine": {
     "linea": "Elogia el arranque y la puesta en escena estilizada, aunque cuestiona la repetición de la fórmula y el abuso de sobresaltos.",
     "tono": "positivo",
@@ -20411,11 +20410,11 @@
    },
    "fecha": "2026-12-06",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:all of us strangers:2023": {
    "estado": "Imprescindible",
-   "resumen": "Andrew Haigh utiliza lo sobrenatural para explorar el duelo, la soledad y las heridas familiares. Su reconocimiento crítico y sus interpretaciones justifican priorizarla pese a su componente romántico.",
+   "resumen": "Andrew Haigh utiliza lo sobrenatural para explorar el duelo, la soledad y las heridas familiares. Destacan su gran acogida crítica y sus interpretaciones, aunque el romance no sea tu terreno.",
    "sensacine": {
     "linea": "Calvo la considera brillante y profundamente emocionante por utilizar el fantástico para explorar traumas personales.",
     "tono": "entusiasta",
@@ -20523,7 +20522,7 @@
   },
   "sc:doctor strange in the multiverse of madness:2022": {
    "estado": "Probable",
-   "resumen": "Sam Raimi introduce terror, humor negro y personalidad visual dentro de Marvel. El entusiasmo de Calvo y el 6,4 de FilmAffinity justifican darle una oportunidad.",
+   "resumen": "Sam Raimi introduce terror, humor negro y personalidad visual dentro de Marvel. Tiene un 6,4 en FilmAffinity y Calvo la recibió con entusiasmo.",
    "sensacine": {
     "linea": "Disfrutó enormemente del sello de terror y comedia negra de Raimi; vista en pase de prensa.",
     "tono": "entusiasta",
@@ -20667,7 +20666,7 @@
    "estado_antes": null
   },
   "sc:heretic:2024": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Terror psicológico construido mediante discusiones religiosas, manipulación y tensión claustrofóbica. Hugh Grant fue especialmente celebrado por la crítica y Calvo la considera una de las grandes películas de terror de su año.",
    "sensacine": {
     "linea": "Entusiasmado por su terror teológico, sus diálogos y la interpretación de Hugh Grant; crítica acompañada de entrevista al actor.",
@@ -20699,7 +20698,7 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:uncharted:2022": {
    "estado": "Pasa",
@@ -20736,7 +20735,7 @@
    "estado_antes": null
   },
   "sc:x:2022": {
-   "estado": "Imprescindible",
+   "estado": "Probable",
    "resumen": "Slasher de A24 que recupera el cine de explotación de los setenta para explorar el deseo, la juventud y el envejecimiento. Calvo la considera extraordinaria y tiene un encaje claro con tu interés por el terror de autor.",
    "sensacine": {
     "linea": "Entusiasmado con su atmósfera, violencia analógica, interpretaciones y homenaje al slasher clásico.",
@@ -20768,7 +20767,7 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:beastie boys story:2020": {
    "estado": "Probable",
@@ -20837,7 +20836,7 @@
   },
   "sc:the last duel:2021": {
    "estado": "Probable",
-   "resumen": "Ridley Scott utiliza tres versiones de una misma historia para cuestionar el poder, la violencia sexual y la justicia medieval. Su 7,0 en FilmAffinity y la defensa de Calvo justifican verla.",
+   "resumen": "Ridley Scott utiliza tres versiones de una misma historia para cuestionar el poder, la violencia sexual y la justicia medieval. Tiene un 7,0 en FilmAffinity y Calvo la defiende.",
    "sensacine": {
     "linea": "Destaca su denuncia moral, la estructura en tres perspectivas y el combate final; incluida en su top de 2021.",
     "tono": "positivo",
@@ -20977,7 +20976,7 @@
   },
   "sc:evil dead rise:2023": {
    "estado": "Probable",
-   "resumen": "Terror extremo, violencia grotesca y humor negro concentrados en un apartamento. Aunque FilmAffinity se queda en 5,8, el entusiasmo de Calvo y su defensa crítica justifican la excepción.",
+   "resumen": "Terror extremo, violencia grotesca y humor negro concentrados en un apartamento. Se queda en un 5,8 en FilmAffinity, pero Calvo y la crítica la defienden con entusiasmo.",
    "sensacine": {
     "linea": "Entusiasmado con su brutalidad, gore, capacidad para aterrorizar y humor negro; vista antes del estreno.",
     "tono": "entusiasta",
@@ -21120,7 +21119,7 @@
   },
   "sc:knock at the cabin:2023": {
    "estado": "Probable",
-   "resumen": "Shyamalan construye un dilema moral apocalíptico mediante suspense claustrofóbico y una premisa muy definida. Su 5,8 en FilmAffinity queda compensado por la defensa de Calvo y su inclusión entre las mejores películas de 2023.",
+   "resumen": "Shyamalan construye un dilema moral apocalíptico mediante suspense claustrofóbico y una premisa muy definida. Se queda en un 5,8 en FilmAffinity, pero Calvo la defiende y la incluyó entre las mejores de 2023.",
    "sensacine": {
     "linea": "Elogia la planificación milimétrica del suspense y la conexión entre el drama familiar y la catástrofe global.",
     "tono": "entusiasta",
@@ -21224,7 +21223,7 @@
   },
   "sc:fantastic beasts the secrets of dumbledore:2022": {
    "estado": "Pasa",
-   "resumen": "Fantasía comercial que depende del atractivo de Jude Law y Mads Mikkelsen para sostener una narrativa dispersa. El 5,3 de FilmAffinity y las reservas de Calvo justifican dejarla pasar.",
+   "resumen": "Fantasía comercial que depende del atractivo de Jude Law y Mads Mikkelsen para sostener una narrativa dispersa. Se queda en un 5,3 en FilmAffinity y Calvo pone reparos.",
    "sensacine": {
     "linea": "Calvo agradece el protagonismo de Dumbledore, pero critica la falta de cohesión y el exceso de personajes.",
     "tono": "mixto",
@@ -21327,7 +21326,7 @@
   },
   "sc:malignant:2021": {
    "estado": "Probable",
-   "resumen": "Terror excesivo y deliberadamente grotesco que mezcla giallo, horror corporal y cine de serie B. Su 5,5 en FilmAffinity aconseja cautela, pero la defensa excepcional de Calvo y su personalidad justifican rescatarla.",
+   "resumen": "Terror excesivo y deliberadamente grotesco que mezcla giallo, horror corporal y cine de serie B. Se queda en un 5,5 en FilmAffinity, pero Calvo la defiende con mucho entusiasmo por su personalidad.",
    "sensacine": {
     "linea": "Calvo la sitúa entre sus películas favoritas del siglo por su originalidad, visceralidad y referencias al terror ochentero.",
     "tono": "entusiasta",
@@ -21396,8 +21395,8 @@
    "estado_antes": null
   },
   "sc:teenage mutant ninja turtles mutant mayhem:2023": {
-   "estado": "Probable",
-   "resumen": "Animación comercial con una identidad visual singular, basada en dibujos deliberadamente imperfectos y una estética urbana cercana al cómic. Su favorable recepción crítica justifica considerarla pese a su orientación juvenil.",
+   "estado": "Pasa",
+   "resumen": "Animación comercial con una identidad visual singular, basada en dibujos deliberadamente imperfectos y una estética urbana cercana al cómic. La crítica la recibió bien, pero es animación juvenil de franquicia.",
    "sensacine": {
     "linea": "Calvo salió entusiasmado de la premiere por su animación híbrida, humor gamberro y retrato adolescente.",
     "tono": "entusiasta",
@@ -21424,7 +21423,7 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:lightyear:2022": {
    "estado": "Pasa",
@@ -21496,7 +21495,7 @@
   },
   "sc:dungeons dragons honor among thieves:2023": {
    "estado": "Probable",
-   "resumen": "Aventura fantástica que recupera el humor y el dinamismo del cine comercial clásico. El 6,5 de FilmAffinity y el entusiasmo de Calvo justifican considerarla como entretenimiento, sin convertirla en una prioridad cinéfila.",
+   "resumen": "Aventura fantástica que recupera el humor y el dinamismo del cine comercial clásico. Tiene un 6,5 en FilmAffinity y Calvo la disfrutó como entretenimiento, sin más pretensiones.",
    "sensacine": {
     "linea": "Calvo la incluye entre las grandes sorpresas comerciales de 2023 por su humor, reparto y espíritu aventurero.",
     "tono": "entusiasta",
@@ -21669,7 +21668,7 @@
   },
   "sc:ambulance:2022": {
    "estado": "Probable",
-   "resumen": "Michael Bay llevado al extremo mediante persecuciones frenéticas, movimientos de cámara imposibles y montaje acelerado. Su 5,2 en FilmAffinity es una advertencia, pero la defensa de Calvo y su singularidad formal justifican darle una oportunidad.",
+   "resumen": "Michael Bay llevado al extremo mediante persecuciones frenéticas, movimientos de cámara imposibles y montaje acelerado. Se queda en un 5,2 en FilmAffinity, pero Calvo la defiende por su singularidad formal.",
    "sensacine": {
     "linea": "Calvo reivindica su exceso audiovisual como un divertimento adrenalínico que funciona precisamente por su desmesura.",
     "tono": "entusiasta",
@@ -21741,7 +21740,7 @@
   },
   "sc:angustia:1987": {
    "estado": "Probable",
-   "resumen": "Rareza de culto de Bigas Luna que convierte el propio acto de mirar una película de terror en parte de su mecanismo narrativo. Su estructura metacinematográfica y su combinación de horror gráfico y experimentación formal justifican recuperarla.",
+   "resumen": "Rareza de culto de Bigas Luna que convierte el propio acto de mirar una película de terror en parte de su mecanismo narrativo. Destacan su estructura metacinematográfica y su mezcla de horror gráfico y experimentación formal.",
    "sensacine": {
     "linea": "Calvo y sus colaboradores la reivindican como una obra pionera que fusiona terror de serie B, cine de autor y reflexión sobre la mirada.",
     "tono": "entusiasta",
@@ -21777,7 +21776,7 @@
   },
   "sc:longlegs:2024": {
    "estado": "Probable",
-   "resumen": "Thriller criminal y satánico de Osgood Perkins que apuesta por una atmósfera opresiva y una interpretación grotesca de Nicolas Cage. Su 6 en FilmAffinity refleja cierta división, compensada por su repercusión dentro del terror contemporáneo.",
+   "resumen": "Thriller criminal y satánico de Osgood Perkins que apuesta por una atmósfera opresiva y una interpretación grotesca de Nicolas Cage. Su 6 en FilmAffinity refleja división, pero ha tenido mucha repercusión dentro del terror actual.",
    "sensacine": {
     "linea": "Calvo la considera una de las cumbres del terror del siglo por su construcción atmosférica y la interpretación de Cage.",
     "tono": "entusiasta",
@@ -21910,7 +21909,7 @@
   },
   "sc:three billboards outside ebbing missouri:2017": {
    "estado": "Imprescindible",
-   "resumen": "Humor negro, violencia, personajes moralmente ambiguos y un conflicto social que evita las respuestas fáciles. Sus dos Óscar, el 7,6 en FilmAffinity y el entusiasmo de Calvo justifican una prioridad máxima.",
+   "resumen": "Humor negro, violencia, personajes moralmente ambiguos y un conflicto social que evita las respuestas fáciles. Ganó dos Óscar, tiene un 7,6 en FilmAffinity y Calvo la recibió con entusiasmo.",
    "sensacine": {
     "linea": "Calvo considera brillante su combinación de drama, humor negro y retrato de la América profunda.",
     "tono": "entusiasta",
@@ -21978,7 +21977,7 @@
   },
   "sc:the lego movie 2 the second part:2019": {
    "estado": "Pasa",
-   "resumen": "Secuela animada con humor autorreferencial y una reflexión sobre los estereotipos de género. Su 5,8 en FilmAffinity y la pérdida de originalidad señalada por Calvo desaconsejan priorizarla.",
+   "resumen": "Secuela animada con humor autorreferencial y una reflexión sobre los estereotipos de género. Se queda en un 5,8 en FilmAffinity y Calvo señala que pierde originalidad.",
    "sensacine": {
     "linea": "Calvo la encuentra divertida, pero claramente inferior a la primera entrega en ingenio y capacidad de sorpresa.",
     "tono": "positivo",
@@ -22080,7 +22079,7 @@
   },
   "sc:glass:2019": {
    "estado": "Probable",
-   "resumen": "Shyamalan plantea una deconstrucción cerebral del género superheroico mediante el thriller psicológico. Su planteamiento formal y el entusiasmo retrospectivo de Calvo compensan una recepción crítica dividida.",
+   "resumen": "Shyamalan plantea una deconstrucción cerebral del género superheroico mediante el thriller psicológico. La crítica se dividió, pero Calvo la ha reivindicado con entusiasmo por su planteamiento formal.",
    "sensacine": {
     "linea": "Aunque inicialmente cuestionó su ritmo, Calvo terminó reivindicándola como una película brillante y fundamental para su análisis de la puesta en escena.",
     "tono": "entusiasta",
@@ -22148,7 +22147,7 @@
   },
   "sc:avengers infinity war:2018": {
    "estado": "Probable",
-   "resumen": "Un acontecimiento cinematográfico que culminó diez años de construcción narrativa de Marvel. Su 7,5 en FilmAffinity y el impacto cultural de su desenlace justifican verla pese al predominio del espectáculo comercial.",
+   "resumen": "Un acontecimiento cinematográfico que culminó diez años de construcción narrativa de Marvel. Tiene un 7,5 en FilmAffinity y su desenlace tuvo un gran impacto, aunque domina el espectáculo comercial.",
    "sensacine": {
     "linea": "Calvo la destaca como una de las grandes propuestas del fantástico épico de 2018 y elogia el desarrollo dramático de Thor.",
     "tono": "positivo",
@@ -22251,7 +22250,7 @@
   },
   "sc:star wars the last jedi:2017": {
    "estado": "Probable",
-   "resumen": "Rian Johnson cuestiona la mitología de Star Wars y el papel de sus héroes mediante decisiones narrativas que dividieron profundamente al público. Su dimensión autoral, el entusiasmo de Calvo y el debate que generó justifican recuperarla.",
+   "resumen": "Rian Johnson cuestiona la mitología de Star Wars y el papel de sus héroes mediante decisiones narrativas que dividieron profundamente al público. Calvo defiende su mirada de autor y generó un gran debate.",
    "sensacine": {
     "linea": "Calvo la considera magnífica por su dirección arriesgada y por hacer evolucionar dramáticamente a los personajes pese al rechazo de numerosos aficionados.",
     "tono": "entusiasta",
@@ -22316,8 +22315,8 @@
    "estado_antes": null
   },
   "sc:a ghost story:2017": {
-   "estado": "Imprescindible",
-   "resumen": "David Lowery convierte una premisa sobrenatural minimalista en una reflexión radical sobre el tiempo, el duelo y la existencia. Su paso por Sundance y Sitges, su personalidad formal y la consideración de obra maestra de Calvo justifican priorizarla.",
+   "estado": "Probable",
+   "resumen": "David Lowery convierte una premisa sobrenatural minimalista en una reflexión radical sobre el tiempo, el duelo y la existencia. Pasó por Sundance y Sitges, tiene una gran personalidad formal y Calvo la considera una obra maestra.",
    "sensacine": {
     "linea": "Calvo la considera una obra maestra por su puesta en escena radical y su reflexión sobre la pérdida, tras verla en Sitges.",
     "tono": "entusiasta",
@@ -22350,7 +22349,7 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:fantastic beasts the crimes of grindelwald:2018": {
    "estado": "Pasa",
@@ -22420,8 +22419,8 @@
    "estado_antes": null
   },
   "sc:onward:2020": {
-   "estado": "Probable",
-   "resumen": "Pixar utiliza una aventura fantástica inspirada en los juegos de rol para explorar el duelo y las relaciones fraternales. Su 6,8 en FilmAffinity, la nominación al Óscar y el entusiasmo de Calvo justifican considerarla pese a su orientación familiar.",
+   "estado": "Pasa",
+   "resumen": "Pixar utiliza una aventura fantástica inspirada en los juegos de rol para explorar el duelo y las relaciones fraternales. Tiene un 6,8 en FilmAffinity, estuvo nominada al Óscar y Calvo la celebra, pero es animación familiar de Pixar.",
    "sensacine": {
     "linea": "Calvo destaca su originalidad, su fondo dramático y la inteligencia emocional de su desenlace.",
     "tono": "entusiasta",
@@ -22451,11 +22450,11 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   },
   "sc:coco:2017": {
-   "estado": "Imprescindible",
-   "resumen": "Una exploración de la muerte, la memoria familiar y la identidad cultural mexicana mediante una animación visualmente ambiciosa. Su 8,0 en FilmAffinity, sus dos Óscar y la defensa de Calvo constituyen un consenso excepcional.",
+   "estado": "Pasa",
+   "resumen": "Una exploración de la muerte, la memoria familiar y la identidad cultural mexicana mediante una animación visualmente ambiciosa. Su 8,0 en FilmAffinity, sus dos Óscar y la defensa de Calvo constituyen un consenso excepcional. Es animación familiar de Pixar.",
    "sensacine": {
     "linea": "Calvo la considera una película extraordinaria para cualquier edad por su ambientación mexicana, su potencia visual y su desenlace emocional.",
     "tono": "entusiasta",
@@ -22485,7 +22484,7 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Imprescindible"
   },
   "sc:the mule:2018": {
    "estado": "Probable",
@@ -22519,8 +22518,8 @@
    "estado_antes": null
   },
   "sc:toy story 4:2019": {
-   "estado": "Probable",
-   "resumen": "Una secuela que utiliza la animación familiar para explorar la identidad, la libertad individual y el sentido de la existencia. Su Óscar, el 7,0 en FilmAffinity y el amplio respaldo crítico compensan las importantes reservas de Calvo.",
+   "estado": "Pasa",
+   "resumen": "Una secuela que utiliza la animación familiar para explorar la identidad, la libertad individual y el sentido de la existencia. Ganó el Óscar y tiene un 7,0 en FilmAffinity, pero es animación familiar de franquicia y Calvo tiene reservas importantes.",
    "sensacine": {
     "linea": "Calvo disfrutó inicialmente de sus nuevos personajes, pero criticó la repetición de debates existenciales y posteriormente expresó un rechazo mucho más rotundo.",
     "tono": "negativo",
@@ -22549,14 +22548,14 @@
    },
    "fecha": "2026-12-07",
    "historial": [],
-   "estado_antes": null
+   "estado_antes": "Probable"
   }
  },
  "actualizado": "2026-12-07 00:10",
  "cuenta": {
-  "Imprescindible": 182,
-  "Probable": 241,
-  "En observación": 182,
-  "Pasa": 107
+  "Imprescindible": 166,
+  "Probable": 235,
+  "En observación": 180,
+  "Pasa": 131
  }
 }
