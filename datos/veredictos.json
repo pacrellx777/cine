@@ -20487,13 +20487,711 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:ghostbusters frozen empire:2024": {
+   "estado": "Pasa",
+   "resumen": "Secuela demasiado dependiente de la nostalgia, con un 5,1 en FilmAffinity. Calvo únicamente rescata su tramo final, más cercano al terror.",
+   "sensacine": {
+    "linea": "Innecesaria y saturada de personajes; mejora durante la última media hora. Vista en la premiere de Nueva York.",
+    "tono": "mixto",
+    "video": "B4fXsWC8JFk"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 6995,
+    "fa_titulo": "Cazafantasmas: Imperio helado",
+    "fa_titulo_original": "Ghostbusters: Frozen Empire",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film879236.html",
+    "letterboxd": null,
+    "critica": "The Guardian cuestiona la necesidad de continuar la franquicia; FilmAffinity recoge únicamente 5 críticas profesionales positivas de 42.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film879236.html",
+     "https://www.theguardian.com/film/2024/mar/20/ghostbusters-frozen-empire-review-time-to-consign-franchise-to-the-spirit-realm"
+    ]
+   },
+   "encaje": {
+    "texto": "Ghostbusters: Afterlife recibió 3★; esta continuación no presenta un cambio autoral que mejore su atractivo.",
+    "a_favor": [],
+    "en_contra": [
+     "Ghostbusters: Afterlife (3★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:doctor strange in the multiverse of madness:2022": {
+   "estado": "Probable",
+   "resumen": "Sam Raimi introduce terror, humor negro y personalidad visual dentro de Marvel. El entusiasmo de Calvo y el 6,4 de FilmAffinity justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Disfrutó enormemente del sello de terror y comedia negra de Raimi; vista en pase de prensa.",
+    "tono": "entusiasta",
+    "video": "Bt6nzLkkM-0"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 23966,
+    "fa_titulo": "Doctor Strange en el multiverso de la locura",
+    "fa_titulo_original": "Doctor Strange in the Multiverse of Madness",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film563654.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 73%; Financial Times reconoce la personalidad de Raimi dentro de las restricciones de Marvel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film563654.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.rottentomatoes.com/m/doctor_strange_in_the_multiverse_of_madness"
+    ]
+   },
+   "encaje": {
+    "texto": "Su vertiente de terror autoral suma, aunque Spider-Man: No Way Home recibió 3★ y Cumberbatch promedia 3,5★ en tres películas.",
+    "a_favor": [
+     "Terror con personalidad autoral"
+    ],
+    "en_contra": [
+     "Benedict Cumberbatch: 3,5★ en 3 películas",
+     "Spider-Man: No Way Home (3★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:top gun maverick:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Uno de los grandes acontecimientos del cine comercial de 2022, con acción aérea de enorme precisión y un Oscar al mejor sonido. Calvo considera que supera ampliamente a la original.",
+   "sensacine": {
+    "linea": "Muy superior a la original por la espectacularidad y autenticidad de sus secuencias aéreas; vista antes de Cannes.",
+    "tono": "entusiasta",
+    "video": "Co3fD94q8-o"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 31090,
+    "fa_titulo": "Top Gun: Maverick",
+    "fa_titulo_original": "Top Gun: Maverick",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film395388.html",
+    "letterboxd": null,
+    "critica": "Mark Kermode celebra su espectáculo aéreo; seis nominaciones al Oscar y presentación especial en Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.filmaffinity.com/es/film395388.html",
+     "https://www.theguardian.com/film/2022/may/29/top-gun-maverick-review-tom-cruise-joseph-kosinski"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Joseph Kosinski, F1 (3,5★). Su principal atractivo es el consenso cinematográfico y la defensa de Calvo.",
+    "a_favor": [
+     "F1 (3,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:oppenheimer:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Siete Oscar, incluido mejor película, y un 7,4 en FilmAffinity. Su construcción audiovisual y su dimensión moral la convierten en una referencia del cine contemporáneo, pese a tu menor afinidad con Nolan.",
+   "sensacine": {
+    "linea": "Destaca el cuidado de la imagen, el celuloide y el formato IMAX como ejemplos de la personalidad cinematográfica de Nolan.",
+    "tono": "entusiasta",
+    "video": "IvdhsubW7uk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 49996,
+    "fa_titulo": "Oppenheimer",
+    "fa_titulo_original": "Oppenheimer",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film294474.html",
+    "letterboxd": null,
+    "critica": "Siete Oscar; Peter Bradshaw destaca la extraordinaria dimensión de su retrato psicológico e histórico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film294474.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2023/jul/19/oppenheimer-review-nolans-atom-bomb-epic-is-flawed-but-extraordinary"
+    ]
+   },
+   "encaje": {
+    "texto": "Nolan promedia 3,62★ en cuatro películas, aunque Dunkirk e Interstellar recibieron 4★. Florence Pugh presenta una media de 4,33★ en tres películas.",
+    "a_favor": [
+     "Dunkirk (4★)",
+     "Interstellar (4★)",
+     "Florence Pugh: 4,33★ en 3 películas"
+    ],
+    "en_contra": [
+     "Christopher Nolan: 0,58 puntos por debajo de Letterboxd",
+     "Inception (3★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the matrix resurrections:2021": {
+   "estado": "Pasa",
+   "resumen": "Su reflexión sobre las secuelas y la explotación de las franquicias tiene interés autoral, pero el 4,9 en FilmAffinity y las reservas de Calvo sobre su acción y sus diálogos pesan demasiado.",
+   "sensacine": {
+    "linea": "Valora la historia de Neo y Trinity, pero critica la exposición verbal y la irregularidad de la acción; vista tras su estreno.",
+    "tono": "mixto",
+    "video": "FQq0oOwQcYE"
+   },
+   "consenso": {
+    "filmaffinity": 4.9,
+    "fa_votos": 18915,
+    "fa_titulo": "Matrix Resurrections",
+    "fa_titulo_original": "The Matrix Resurrections",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film517462.html",
+    "letterboxd": null,
+    "critica": "Recepción polarizada; Richard Brody analiza su dimensión metacinematográfica sin considerar que revitalice satisfactoriamente la saga.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film517462.html",
+     "https://www.newyorker.com/culture/the-front-row/the-matrix-resurrections-reviewed-the-reboot-picks-up-where-the-trilogy-left-off-alas"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Lana Wachowski, The Matrix (4★), pero esta secuela concede mayor protagonismo al romance.",
+    "a_favor": [
+     "The Matrix (4★)"
+    ],
+    "en_contra": [
+     "Mayor peso de la historia romántica"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:heretic:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Terror psicológico construido mediante discusiones religiosas, manipulación y tensión claustrofóbica. Hugh Grant fue especialmente celebrado por la crítica y Calvo la considera una de las grandes películas de terror de su año.",
+   "sensacine": {
+    "linea": "Entusiasmado por su terror teológico, sus diálogos y la interpretación de Hugh Grant; crítica acompañada de entrevista al actor.",
+    "tono": "entusiasta",
+    "video": "Ge5njY4xGBI"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 17262,
+    "fa_titulo": "Heretic (Hereje)",
+    "fa_titulo_original": "Heretic",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film744837.html",
+    "letterboxd": null,
+    "critica": "41 críticas profesionales positivas de 53 en FilmAffinity; The Guardian elogia la transformación de Hugh Grant en antagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film744837.html",
+     "https://www.theguardian.com/film/2024/nov/03/heretic-review-hugh-grants-move-to-the-dark-side-is-a-triumph"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Midsommar (5★) la utilización de las creencias religiosas como fuente de inquietud, y con 12 Angry Men (5★) el protagonismo del diálogo en espacios cerrados.",
+    "a_favor": [
+     "Midsommar (5★)",
+     "12 Angry Men (5★)",
+     "Terror psicológico"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:uncharted:2022": {
+   "estado": "Pasa",
+   "resumen": "Adaptación de videojuegos con aventuras convencionales y escasa personalidad cinematográfica. Su 5,5 en FilmAffinity coincide con la valoración negativa de Calvo.",
+   "sensacine": {
+    "linea": "Adaptación muy floja y plana, inferior a Indiana Jones; únicamente rescata momentos puntuales de acción física.",
+    "tono": "negativo",
+    "video": "HqZrIolZaQo"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 18550,
+    "fa_titulo": "Uncharted",
+    "fa_titulo_original": "Uncharted",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film748908.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 41%; Jake Wilson critica su ejecución rutinaria y la falta de personalidad de Fleischer.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film748908.html",
+     "https://www.rottentomatoes.com/m/uncharted_2022"
+    ]
+   },
+   "encaje": {
+    "texto": "Tom Holland promedia 3,17★ en tres películas, 0,9 puntos por debajo de Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Tom Holland: 3,17★ en 3 películas",
+     "Aventura comercial convencional"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:x:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Slasher de A24 que recupera el cine de explotación de los setenta para explorar el deseo, la juventud y el envejecimiento. Calvo la considera extraordinaria y tiene un encaje claro con tu interés por el terror de autor.",
+   "sensacine": {
+    "linea": "Entusiasmado con su atmósfera, violencia analógica, interpretaciones y homenaje al slasher clásico.",
+    "tono": "entusiasta",
+    "video": "IfAU-Uj2uJs"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 15002,
+    "fa_titulo": "X",
+    "fa_titulo_original": "X",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film843514.html",
+    "letterboxd": null,
+    "critica": "26 críticas profesionales positivas de 30 en FilmAffinity; The Guardian destaca la eficacia de su homenaje al terror de los setenta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film843514.html",
+     "https://www.theguardian.com/film/2022/mar/16/x-review-back-to-basics-slasher-pits-porn-stars-against-elderly-killers"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con The Lighthouse (5★) y Midsommar (5★) la apuesta de A24 por un terror con identidad estética, aunque su estructura es más cercana al slasher tradicional.",
+    "a_favor": [
+     "The Lighthouse (5★)",
+     "Midsommar (5★)",
+     "Terror de autor"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:beastie boys story:2020": {
+   "estado": "Probable",
+   "resumen": "Documental de Spike Jonze que convierte la historia musical de Beastie Boys en una celebración de la amistad y un homenaje a Adam Yauch. Su 7,2 en FilmAffinity y el entusiasmo de Calvo respaldan la recomendación.",
+   "sensacine": {
+    "linea": "Magnífico tributo a la banda y emotiva celebración de la amistad entre sus integrantes.",
+    "tono": "entusiasta",
+    "video": "177jcf0dNlw"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 965,
+    "fa_titulo": "La historia de los Beastie Boys",
+    "fa_titulo_original": "Beastie Boys Story",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film671786.html",
+    "letterboxd": null,
+    "critica": "The Guardian le otorga 80/100 según Metacritic; la crítica destaca su dimensión afectiva y el homenaje a Adam Yauch.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/671786.html",
+     "https://www.filmaffinity.com/es/search.php?stext=Spike+Jonze&stype=cast",
+     "https://www.metacritic.com/movie/beastie-boys-story/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Spike Jonze, Her (3,5★). No hay notas tuyas comparables sobre documentales musicales.",
+    "a_favor": [
+     "Her (3,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wonder woman 1984:2020": {
+   "estado": "Pasa",
+   "resumen": "Secuela de superhéroes con un 4,6 en FilmAffinity. Incluso Calvo, que aprecia su optimismo y a Kristen Wiig, considera que sus incoherencias y excesos perjudican el resultado.",
+   "sensacine": {
+    "linea": "Inferior a la original por sus incoherencias y excesos finales, aunque aprecia a Kristen Wiig.",
+    "tono": "mixto",
+    "video": "8BcnMEEO8-I"
+   },
+   "consenso": {
+    "filmaffinity": 4.6,
+    "fa_votos": 15424,
+    "fa_titulo": "Wonder Woman 1984",
+    "fa_titulo_original": "Wonder Woman 1984",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film420801.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida; las reseñas recopiladas por Rotten Tomatoes señalan la sobrecarga narrativa de la secuela.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=420801",
+     "https://www.rottentomatoes.com/m/wonder_woman_1984"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the last duel:2021": {
+   "estado": "Probable",
+   "resumen": "Ridley Scott utiliza tres versiones de una misma historia para cuestionar el poder, la violencia sexual y la justicia medieval. Su 7,0 en FilmAffinity y la defensa de Calvo justifican verla.",
+   "sensacine": {
+    "linea": "Destaca su denuncia moral, la estructura en tres perspectivas y el combate final; incluida en su top de 2021.",
+    "tono": "positivo",
+    "video": "EoBmt6dzQjw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 27054,
+    "fa_titulo": "El último duelo",
+    "fa_titulo_original": "The Last Duel",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film299644.html",
+    "letterboxd": null,
+    "critica": "Presentada en Venecia e incluida entre las mejores películas del año por el National Board of Review; The Guardian cuestiona su sutileza.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film299644.html",
+     "https://www.metacritic.com/movie/the-last-duel/critic-reviews/",
+     "https://www.theguardian.com/film/2021/oct/17/the-last-duel-review-ridley-scott-jodie-comer-matt-damon-adam-driver"
+    ]
+   },
+   "encaje": {
+    "texto": "Su cuestionamiento de la justicia y la verdad conecta temáticamente con 12 Angry Men (5★). Jodie Comer promedia 3,75★ en dos películas.",
+    "a_favor": [
+     "12 Angry Men (5★)",
+     "Jodie Comer: 3,75★ en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the fly:1986": {
+   "estado": "Imprescindible",
+   "resumen": "Obra fundamental del terror corporal de David Cronenberg, donde la transformación física se convierte en una tragedia sobre la enfermedad y la identidad. Ganó el Oscar al mejor maquillaje y Calvo la considera una obra maestra.",
+   "sensacine": {
+    "linea": "Obra maestra incontestable que trasciende el terror corporal mediante una historia de amor y degradación física; retrospectiva de Cronenberg.",
+    "tono": "entusiasta",
+    "video": "JpD2O1BzZgI"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 32447,
+    "fa_titulo": "La mosca",
+    "fa_titulo_original": "The Fly",
+    "fa_anio": 1986,
+    "fa_url": "https://www.filmaffinity.com/es/film353875.html",
+    "letterboxd": null,
+    "critica": "Oscar al mejor maquillaje; Time destaca la combinación de expresión autoral y éxito comercial. Incluida en la selección de grandes películas de terror de Variety.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/353875.html",
+     "https://www.metacritic.com/movie/the-fly/",
+     "https://www.rottentomatoes.com/m/1007602-fly"
+    ]
+   },
+   "encaje": {
+    "texto": "La degradación corporal y psicológica conecta con Black Swan (5★), mientras que su aproximación autoral al horror encaja con The Lighthouse (5★).",
+    "a_favor": [
+     "Black Swan (5★)",
+     "The Lighthouse (5★)",
+     "Terror corporal de autor"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mission impossible dead reckoning part one:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Una referencia contemporánea del cine de acción por su planificación, sus acrobacias físicas y el control del ritmo. Calvo la incluyó entre sus mejores películas de 2023 y FilmAffinity le concede un 6,9.",
+   "sensacine": {
+    "linea": "Entusiasmado con la planificación de la acción real, el humor y el reparto; incluida en su top de 2023.",
+    "tono": "entusiasta",
+    "video": "K0LNJi4Cqyc"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 17238,
+    "fa_titulo": "Misión imposible: Sentencia mortal - Parte 1",
+    "fa_titulo_original": "Mission: Impossible - Dead Reckoning - Part One",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film945258.html",
+    "letterboxd": null,
+    "critica": "The Guardian le concede 100/100 según Metacritic; dos nominaciones al Oscar por sonido y efectos visuales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/945258.html",
+     "https://www.metacritic.com/movie/mission-impossible-dead-reckoning/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Rebecca Ferguson promedia 4,25★ en dos películas, aunque ambas pertenecen a la saga Dune. La recomendación depende principalmente de su consenso cinematográfico.",
+    "a_favor": [
+     "Rebecca Ferguson: 4,25★ en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:licorice pizza:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Paul Thomas Anderson retrata la juventud y el Hollywood de los setenta mediante una puesta en escena libre y personajes imprevisibles. Calvo la considera una obra maestra y recibió tres nominaciones al Oscar.",
+   "sensacine": {
+    "linea": "Obra maestra absoluta por su frescura, vitalidad y belleza cinematográfica; vista en pase de prensa.",
+    "tono": "entusiasta",
+    "video": "LZ9XjJGmFiE"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 21013,
+    "fa_titulo": "Licorice Pizza",
+    "fa_titulo_original": "Licorice Pizza",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film571166.html",
+    "letterboxd": null,
+    "critica": "Metacritic 90/100; The Guardian celebra la dirección de Anderson y las interpretaciones de Alana Haim y Cooper Hoffman.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/fullcredits.php?movie_id=571166",
+     "https://es.wikipedia.org/wiki/Licorice_Pizza",
+     "https://www.theguardian.com/film/2021/nov/15/licorice-pizza-review-paul-thomas-anderson"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Paul Thomas Anderson, One Battle After Another (4,5★). Su personalidad autoral suma, aunque el componente romántico supone una reserva.",
+    "a_favor": [
+     "One Battle After Another (4,5★)"
+    ],
+    "en_contra": [
+     "Protagonismo del romance"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:evil dead rise:2023": {
+   "estado": "Probable",
+   "resumen": "Terror extremo, violencia grotesca y humor negro concentrados en un apartamento. Aunque FilmAffinity se queda en 5,8, el entusiasmo de Calvo y su defensa crítica justifican la excepción.",
+   "sensacine": {
+    "linea": "Entusiasmado con su brutalidad, gore, capacidad para aterrorizar y humor negro; vista antes del estreno.",
+    "tono": "entusiasta",
+    "video": "Lw6fC3el_2c"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 11932,
+    "fa_titulo": "Posesión infernal: El despertar",
+    "fa_titulo_original": "Evil Dead Rise",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film184059.html",
+    "letterboxd": null,
+    "critica": "The Guardian valora su eficacia como película de terror sangriento, aunque cuestiona la necesidad de prolongar la franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film184059.html",
+     "https://www.theguardian.com/film/2023/apr/20/evil-dead-rise-review-solid-horror-reboot-brings-the-gore"
+    ]
+   },
+   "encaje": {
+    "texto": "Su violencia extrema conecta parcialmente con Midsommar (5★), aunque su apuesta es más física y menos psicológica.",
+    "a_favor": [
+     "Midsommar (5★)",
+     "Terror extremo"
+    ],
+    "en_contra": [
+     "Menor profundidad psicológica"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:babylon:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Tres horas de exceso, ambición, decadencia y obsesión cinematográfica que dividieron a la crítica. Su energía y la dirección de Damien Chazelle presentan un encaje especialmente prometedor contigo.",
+   "sensacine": {
+    "linea": "Considera magistral la primera hora y media, aunque encuentra fatigosa su deriva trágica; incluida en su top de 2023.",
+    "tono": "positivo",
+    "video": "MRpx5eaW3w0"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 25227,
+    "fa_titulo": "Babylon",
+    "fa_titulo_original": "Babylon",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film771693.html",
+    "letterboxd": null,
+    "critica": "Tres nominaciones al Oscar y recepción crítica polarizada por su duración, ambición formal y representación del Hollywood primitivo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film771693.html",
+     "https://www.filmaffinity.com/us/film771693.html",
+     "https://www.metacritic.com/movie/babylon-2022/",
+     "https://www.sensacine.com/peliculas/pelicula-275675/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Damien Chazelle, Whiplash (4,5★). Su energía desbordada y sus personajes autodestructivos también conectan con Uncut Gems (4,5★).",
+    "a_favor": [
+     "Whiplash (4,5★)",
+     "Uncut Gems (4,5★)",
+     "Once Upon a Time... in Hollywood (4★)"
+    ],
+    "en_contra": [
+     "Brad Pitt: 3,5★ en 4 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:aquaman and the lost kingdom:2023": {
+   "estado": "Pasa",
+   "resumen": "Un 4,8 en FilmAffinity y una recepción crítica desfavorable para una secuela dominada por efectos digitales y un guion convencional. James Wan no desarrolla aquí la personalidad que caracteriza su cine de terror.",
+   "sensacine": {
+    "linea": "Divertimento simpático, pero perjudicado por los efectos digitales y el guion plano; crítica exprés de fin de año.",
+    "tono": "mixto",
+    "video": "N011HO8Fq08"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 7854,
+    "fa_titulo": "Aquaman y el reino perdido",
+    "fa_titulo_original": "Aquaman and The Lost Kingdom",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film415770.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica la ejecución visual y el agotamiento creativo de la secuela.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=415770&state=ES-PM",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1022&user_id=704935",
+     "https://www.theguardian.com/film/2023/dec/24/aquaman-and-the-lost-kingdom-review-jason-momoa-sequel"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de James Wan, The Conjuring 2 (4★), pero su trabajo aquí pertenece a un registro cinematográfico muy diferente.",
+    "a_favor": [
+     "The Conjuring 2 (4★)",
+     "Nicole Kidman: 4★ en 2 películas"
+    ],
+    "en_contra": [
+     "Patrick Wilson: 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:madame web:2024": {
+   "estado": "Pasa",
+   "resumen": "Un 3,7 en FilmAffinity y críticas contundentes contra su dirección, guion y efectos visuales. Calvo tampoco encuentra virtudes relevantes más allá de algunos momentos de Dakota Johnson.",
+   "sensacine": {
+    "linea": "Película pésima por su dirección, escritura y efectos; únicamente rescata el carisma inicial de Dakota Johnson.",
+    "tono": "negativo",
+    "video": "OPZkrxYRudg"
+   },
+   "consenso": {
+    "filmaffinity": 3.7,
+    "fa_votos": 5778,
+    "fa_titulo": "Madame Web",
+    "fa_titulo_original": "Madame Web",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film822735.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica su construcción narrativa, sus interpretaciones y su condición de extensión comercial del universo Spider-Man.",
+    "fuentes": [
+     "https://www.filmaffinity.com/gt/film822735.html",
+     "https://www.theguardian.com/film/2024/feb/13/madame-web-marvel-movie-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:knock at the cabin:2023": {
+   "estado": "Probable",
+   "resumen": "Shyamalan construye un dilema moral apocalíptico mediante suspense claustrofóbico y una premisa muy definida. Su 5,8 en FilmAffinity queda compensado por la defensa de Calvo y su inclusión entre las mejores películas de 2023.",
+   "sensacine": {
+    "linea": "Elogia la planificación milimétrica del suspense y la conexión entre el drama familiar y la catástrofe global.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 16715,
+    "fa_titulo": "Llaman a la puerta",
+    "fa_titulo_original": "Knock at the Cabin",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film401086.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida: elogios a la puesta en escena de Shyamalan, frente a las críticas de Peter Bradshaw sobre la resolución de su premisa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film401086.html",
+     "https://www.theguardian.com/film/2023/feb/01/knock-at-the-cabin-review-anti-climactic-unscary-and-unimpressive-m-night-shyamalan"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de M. Night Shyamalan, The Sixth Sense (5★). Su premisa fantástica y su suspense psicológico representan un argumento favorable.",
+    "a_favor": [
+     "The Sixth Sense (5★)",
+     "Suspense psicológico de autor"
+    ],
+    "en_contra": [
+     "Recepción dividida de su resolución"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:f9:2021": {
+   "estado": "Pasa",
+   "resumen": "Espectáculo de acción hiperbólica con un 4,7 en FilmAffinity y escaso interés fuera de la propia franquicia. Calvo reconoce su capacidad de entretenimiento, pero la considera una entrega inferior.",
+   "sensacine": {
+    "linea": "Entretenimiento veraniego eficaz en la acción, debilitado por la ausencia de Dwayne Johnson y Jason Statham.",
+    "tono": "mixto",
+    "video": "JC5VTGvJuMg"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 7367,
+    "fa_titulo": "Fast & Furious 9",
+    "fa_titulo_original": "F9",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film305766.html",
+    "letterboxd": null,
+    "critica": "Screen Daily reconoce la habilidad de Justin Lin para la acción, pero señala el agotamiento provocado por la escalada de excesos de la saga.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=305766",
+     "https://www.screendaily.com/reviews/f9-review/5159709.article",
+     "https://www.rottentomatoes.com/m/f9"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 23:56",
+ "actualizado": "2026-12-07 00:00",
  "cuenta": {
-  "Imprescindible": 163,
-  "Probable": 218,
+  "Imprescindible": 171,
+  "Probable": 223,
   "En observación": 182,
-  "Pasa": 89
+  "Pasa": 96
  }
 }
