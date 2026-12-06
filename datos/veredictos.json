@@ -8213,7 +8213,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8238,7 +8238,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8247,7 +8247,7 @@
    "estado_antes": null
   },
   "fu:a new dawn:2026": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "A New Dawn convierte una fábrica de fuegos artificiales amenazada en el centro de un anime ecologista de 76 minutos. La animación 2D sale bien parada en Screen Daily, que encuentra endeble la historia de resistencia.",
    "sensacine": null,
    "consenso": {
@@ -8262,7 +8262,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8287,7 +8287,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8311,7 +8311,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8337,7 +8337,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8361,7 +8361,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8387,7 +8387,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8411,7 +8411,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8436,7 +8436,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8461,7 +8461,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8486,7 +8486,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8496,13 +8496,13 @@
   },
   "fu:my sad dead es:2026": {
    "estado": "En observación",
-   "resumen": "Mis muertos tristes adapta a Mariana Enriquez con Mercedes Morán como una mujer perseguida por el fantasma de su madre. Variety elogia el gótico urbano y la ficha de FilmAffinity puntúa la miniserie, que San Sebastián presentó también en versión de largometraje.",
+   "resumen": "Mis muertos tristes adapta a Mariana Enriquez con Mercedes Morán como una mujer perseguida por el fantasma de su madre. Variety elogia su gótico urbano; San Sebastián la presentó en versión de largometraje de la miniserie.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.9,
-    "fa_votos": 169,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "Variety celebra el gótico urbano y La Tercera recoge una recepción crítica más tibia en San Sebastián. El 5,9 corresponde a la ficha española de la miniserie.",
+    "critica": "Variety celebra el gótico urbano y La Tercera recoge una recepción crítica más tibia en San Sebastián. En FilmAffinity solo puntúa la miniserie (5,9).",
     "fuentes": [
      "https://www.filmaffinity.com/es/film990946.html",
      "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=990946",
@@ -8512,7 +8512,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8521,14 +8521,14 @@
    "estado_antes": null
   },
   "fu:on behalf of my son:2026": {
-   "estado": "Pasa",
+   "estado": "En observación",
    "resumen": "Vicentina pede desculpas sigue durante 148 minutos a una madre que pide perdón a las familias de las víctimas de un accidente de autobús. Compitió en San Sebastián y una de las críticas recogidas por FilmAffinity cuestiona cuánto aporta la repetición de esas visitas.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 5.4,
     "fa_votos": 59,
     "letterboxd": null,
-    "critica": "Compitió por la Concha de Oro y recibió objeciones por su estructura repetitiva. La ficha argentina de FilmAffinity marca 5,4 con 59 votos.",
+    "critica": "Compitió por la Concha de Oro y recibió objeciones por su estructura repetitiva. FilmAffinity marca 5,4 con 59 votos.",
     "fuentes": [
      "https://www.filmaffinity.com/ar/film722331.html",
      "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=722331",
@@ -8537,7 +8537,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
@@ -8547,7 +8547,7 @@
   },
   "fu:saints:2026": {
    "estado": "Pasa",
-   "resumen": "Sants es un thriller de atracos de Mikel Gurrea con Victoria Luengo. Screen Daily elogia la energía de Luengo y encuentra irregular la película, que registra un 4,7 con 90 votos en la ficha boliviana de FilmAffinity.",
+   "resumen": "Sants es un thriller de atracos de Mikel Gurrea con Victoria Luengo. Screen Daily elogia la energía de Luengo y encuentra irregular la película, que registra un 4,7 con 90 votos en FilmAffinity.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 4.7,
@@ -8561,7 +8561,7 @@
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
