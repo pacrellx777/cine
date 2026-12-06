@@ -1540,35 +1540,50 @@
    "estado_antes": "En observación"
   },
   "sc:lee cronin s the mummy:2026": {
-   "titulo": "Lee Cronin's The Mummy",
-   "estado": "Pasa",
-   "resumen": "Lee Cronin cruza exorcismo, gore y humor negro, y Calvo la rescata por ese exceso. Las críticas a sus 133 minutos y a la acumulación de sustos la dejan para muy cafeteros del terror.",
+   "estado": "Probable",
+   "resumen": "Lee Cronin convierte la historia de la momia en una película de posesiones, violencia extrema y horror familiar. El entusiasmo excepcional de Calvo y la personalidad de su propuesta justifican darle una oportunidad pese al 5,9 en FilmAffinity y la recepción crítica irregular.",
    "sensacine": {
-    "linea": "Tras verla en Madrid, Calvo celebró la personalidad de Cronin, la atmósfera y el riesgo de mezclar exorcismo, gore y humor.",
+    "linea": "Alejandro G. Calvo elogia entusiastamente su personalidad, dirección atmosférica y combinación de exorcismo, gore y humor; considera que solo Cronin podía haberla realizado.",
     "tono": "entusiasta",
     "video": "UP6eyxgWqz0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "The Guardian le da 2/5 y cuestiona la duración y los sustos. Variety reconoce el atractivo de su gore y critica la acumulación de sobresaltos.",
+    "filmaffinity": 5.9,
+    "fa_votos": 8488,
+    "fa_titulo": "La momia de Lee Cronin",
+    "fa_anio": 2026,
+    "fa_titulo_original": "Lee Cronin’s The Mummy",
+    "fa_url": "https://www.filmaffinity.com/es/film126148.html",
+    "letterboxd": 2.63,
+    "critica": "The Guardian le concede 2/5 y cuestiona su duración; Variety reconoce la contundencia del gore, mientras Calvo defiende firmemente su personalidad cinematográfica.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film126148.html",
      "https://www.theguardian.com/film/2026/apr/16/the-mummy-review-lee-cronin",
      "https://au.variety.com/2026/film/news/lee-cronins-the-mummy-review-35508/",
+     "https://boxoffice.jmcglock.com/film/1304313",
+     "https://letterboxd.com/film/lee-cronins-the-mummy/",
      "https://www.youtube.com/watch?v=UP6eyxgWqz0"
-    ],
-    "fa_revision": true
+    ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "Su combinación de horror familiar y elementos sobrenaturales conecta con The Haunting of Hill House (5★), aunque el exceso de sustos convencionales podría acercarla a The Conjuring: Last Rites (2,5★).",
+    "a_favor": [
+     "The Haunting of Hill House: 5★",
+     "Terror extremo y violencia explícita"
+    ],
+    "en_contra": [
+     "The Conjuring: Last Rites: 2,5★",
+     "Convenciones del cine de posesiones"
+    ]
    },
    "fecha": "2026-12-06",
    "historial": [
     {
      "fecha": "2026-12-05",
+     "estado": "Pasa"
+    },
+    {
+     "fecha": "2026-12-06",
      "estado": "Pasa"
     }
    ],
@@ -2557,22 +2572,28 @@
   },
   "sc:a minecraft movie:2025": {
    "estado": "Pasa",
-   "resumen": "A Minecraft Movie apuesta por los guiños al videojuego y la energía de Jack Black. Las críticas al humor y a la historia le quitan prioridad.",
+   "resumen": "Adaptación familiar del videojuego que apuesta por el espectáculo visual y la comedia de Jack Black. Su 4,4 en FilmAffinity, las críticas sobre la falta de imaginación narrativa y el rechazo de Calvo ofrecen pocos motivos cinematográficos para verla.",
    "sensacine": {
-    "linea": "Vista en la premiere con sus hijos, Calvo encontró chistes flojos y una historia insulsa, aunque entendió el atractivo visual para los fans.",
+    "linea": "Alejandro G. Calvo considera que los chistes y la historia son muy flojos, aunque reconoce su atractivo visual para los niños y aficionados al videojuego; vista en la premiere con sus hijos.",
     "tono": "negativo",
     "video": "nzQoB4Y7nyc"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "The Guardian la ve como una adaptación prefabricada y Sight and Sound rescata algunos momentos de humor familiar.",
+    "filmaffinity": 4.4,
+    "fa_votos": 6802,
+    "fa_titulo": "Una película de Minecraft",
+    "fa_anio": 2025,
+    "fa_titulo_original": "A Minecraft Movie",
+    "fa_url": "https://www.filmaffinity.com/es/film979252.html",
+    "letterboxd": 2.42,
+    "critica": "Metacritic 45; Rotten Tomatoes 47%. IndieWire critica su falta de imaginación y Sight and Sound rescata algunos momentos de humor intergeneracional.",
     "fuentes": [
-     "https://www.theguardian.com/film/2025/apr/05/a-minecraft-movie-review-jared-hess-jack-black-jason-momoa-live-action-video-game-spin-off",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/minecraft-movie-videogame-block-buster-has-moments-cross-generational-joy"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/es/film979252.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/minecraft-movie-videogame-block-buster-has-moments-cross-generational-joy",
+     "https://www.filmdraft.co/movies/a-minecraft-movie-2025",
+     "https://letterboxd.com/film/a-minecraft-movie/",
+     "https://www.youtube.com/watch?v=nzQoB4Y7nyc"
+    ]
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -8967,23 +8988,31 @@
   },
   "fu:krux:2026": {
    "estado": "En observación",
-   "resumen": "Krux sigue a una aldea alemana cuyos dirigentes empujan a sus habitantes al suicidio colectivo al final de la Segunda Guerra Mundial. Cineuropa destaca el terror que Tony Vahl extrae de la presión vecinal en su debut.",
+   "resumen": "Ópera prima alemana sobre el fanatismo colectivo durante los últimos días de la Segunda Guerra Mundial, presentada en Toronto y San Sebastián. Su terror psicológico y la construcción de una atmósfera opresiva justifican seguirla, aunque el 6,2 inicial es moderado.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 88,
+    "fa_titulo": "Krux",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film320883.html",
     "letterboxd": null,
-    "critica": "Pasó por Discovery en Toronto y compitió en San Sebastián, donde Cineuropa destacó su atmósfera de terror contenido. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Cineuropa destaca el terror silencioso con el que Tony Vahl retrata la sumisión colectiva al nazismo. Competición oficial de San Sebastián y sección Discovery de Toronto.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=320883",
-     "https://cineuropa.org/en/newsdetail/495664/en/interview/intsale/film/490717/",
-     "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/7/743126/es",
+     "https://www.filmaffinity.com/es/film320883.html",
+     "https://cineuropa.org/en/newsdetail/495664/en/interview/intsale/film/495402/",
+     "https://otroscines.com/post/festival-de-san-sebastian-2026-critica-de-krux-pelicula-de-tony-vahl-competencia-oficial",
      "https://letterboxd.com/film/krux/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "Su exploración del fanatismo colectivo mediante una atmósfera opresiva comparte elementos temáticos con Midsommar (5★) y Dogville (4,5★).",
+    "a_favor": [
+     "Midsommar: 5★",
+     "Dogville: 4,5★",
+     "Terror psicológico y violencia colectiva"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -8992,17 +9021,21 @@
   },
   "fu:milo:2026": {
    "estado": "En observación",
-   "resumen": "En 7:40 ce matin-là, Marion Cotillard interpreta a una mujer que se instala en un pueblo para acercarse al hijo al que apenas conoce. Cineuropa destaca cómo el guion va revelando lo ocurrido 19 años antes.",
+   "resumen": "Drama de secretos familiares protagonizado por Marion Cotillard, cuya interpretación ha recibido elogios de Cineuropa. Ganó el premio SGAE a la mejor música original en San Sebastián, pero su 6,0 en FilmAffinity todavía no señala una película especialmente destacada.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.0,
+    "fa_votos": 74,
+    "fa_titulo": "Milo",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film867578.html",
     "letterboxd": null,
-    "critica": "Cineuropa elogia a Cotillard y el guion, y la película ganó el premio a la música original en San Sebastián. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Cineuropa elogia la interpretación de Cotillard y el tratamiento de los secretos del pasado. Premio SGAE a la música original de Amine Bouhafa en San Sebastián.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film867578.html",
-     "https://www.filmaffinity.com/ca/film867578.html",
      "https://cineuropa.org/en/newsdetail/495809/en/directors/",
+     "https://fundacionsgae.org/actualidad/amine-bouhafah-gana-el-premio-sgae-a-la-mejor-musica-original-en-el-74o-festival-de-san-sebastian-2026/",
      "https://letterboxd.com/film/milo-2026/"
     ]
    },
@@ -9068,18 +9101,22 @@
   },
   "fu:saints:2026": {
    "estado": "Pasa",
-   "resumen": "Sants es un thriller de atracos de Mikel Gurrea con Victoria Luengo. Screen Daily elogia la energía de Luengo y encuentra irregular la película.",
+   "resumen": "Mikel Gurrea combina un drama familiar con un thriller sobre una banda de ladrones de arte religioso. Su 4,7 en FilmAffinity y las críticas que cuestionan la integración de ambas historias pesan más que su participación en San Sebastián.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 4.7,
+    "fa_votos": 84,
+    "fa_titulo": "Sants",
+    "fa_anio": 2026,
+    "fa_titulo_original": "Sants",
+    "fa_url": "https://www.filmaffinity.com/es/film673578.html",
     "letterboxd": null,
-    "critica": "Screen Daily destaca a Victoria Luengo dentro de un thriller de atracos irregular presentado en San Sebastián.",
+    "critica": "El Mundo y Micropsia consideran irregular la combinación de drama y thriller; OtrosCines destaca las interpretaciones de Victoria Luengo, Ariadna Gil y Eulàlia Ramon.",
     "fuentes": [
-     "https://d1nslcd7m2225b.cloudfront.net/reviews/saints-review-rising-star-victoria-luengo-brings-spiky-energy-to-uneven-spanish-heist-thriller/5220787.article",
-     "https://letterboxd.com/film/sants/"
-    ],
-    "fa_revision": true
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=673578",
+     "https://cineuropa.org/en/newsdetail/495850/en/dossiers/en/newsdetail/prodcompany/312221/en/interview/495867/",
+     "https://www.cultura.gob.es/cultura/areas/cine/mc/spanish-kaleidoscope/films/fall-26/sants.html"
+    ]
    },
    "encaje": {
     "texto": "No hay notas tuyas comparables.",
@@ -9220,26 +9257,34 @@
    "estado_antes": null
   },
   "fu:chronovisor:2026": {
-   "titulo": "Chronovisor",
    "estado": "En observación",
-   "resumen": "Una investigadora sigue el rastro de un monje que decía haber construido un aparato capaz de ver la crucifixión de Cristo. El 97% de Rotten Tomatoes respalda el thriller, cuya intriga se construye siguiendo pistas y documentos.",
+   "resumen": "Thriller experimental sobre una investigadora obsesionada con un supuesto dispositivo capaz de mostrar imágenes del pasado. Su 7,1 inicial, el 97% de críticas positivas y su presencia entre las mejores películas de 2026 de Vulture hacen que merezca un seguimiento prioritario.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.1,
+    "fa_votos": 34,
+    "fa_titulo": "Chronovisor",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film401454.html",
     "letterboxd": 3.8,
-    "critica": "Rotten Tomatoes 97%. RogerEbert.com destaca el peso de la investigación en el thriller. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Rotten Tomatoes 97% con 31 críticas; The New Yorker destaca su exploración de la incertidumbre histórica y Vulture la incluye entre las mejores películas del año.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film401454.html",
-     "https://www.rottentomatoes.com/m/chronovisor",
      "https://www.rogerebert.com/reviews/chronovisor-movie-review-2026",
-     "https://www.flicks.co.uk/movie/chronovisor/",
-     "https://letterboxd.com/film/chronovisor/"
+     "https://www.rottentomatoes.com/m/chronovisor",
+     "https://www.newyorker.com/culture/critics-notebook/chronovisor-captures-the-terror-of-thinking",
+     "https://www.vulture.com/article/best-movies-2026-new-films.html",
+     "https://www.flicks.co.uk/movie/chronovisor/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "Su ciencia ficción conceptual y sus preguntas sobre la percepción de la realidad conectan con 2001: A Space Odyssey (5★), aunque su estilo académico y experimental supone un riesgo.",
+    "a_favor": [
+     "2001: A Space Odyssey: 5★",
+     "Ciencia ficción conceptual",
+     "Experimentación narrativa"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -9519,22 +9564,30 @@
   },
   "os:behemoth": {
    "estado": "En observación",
-   "resumen": "Behemoth! sigue al violonchelista de Pedro Pascal cuando regresa a Los Ángeles tras veinte años. La música es el atractivo principal del drama de Tony Gilroy y The A.V. Club la encuentra más viva que el relato.",
+   "resumen": "Tony Gilroy dirige a Pedro Pascal como un violonchelista que afronta la precariedad y las renuncias de la vida artística. Su aproximación a la música es singular, pero las reservas de la crítica sobre la intensidad dramática y los escasos votos en FilmAffinity aconsejan esperar.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.51,
-    "critica": "Rotten Tomatoes 79 % con 159 reseñas, con elogios a la música y reservas sobre el pulso del drama. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.3,
+    "fa_votos": 21,
+    "fa_titulo": "¡Behemoth!",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film845337.html",
+    "letterboxd": 3.5,
+    "critica": "IndieWire defiende su sensibilidad artística; Los Angeles Times elogia su aproximación a la música, pero considera modesta su fuerza dramática. Presentada en el Festival de Nueva York. El director es Tony Gilroy, no Bassam Tariq.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film845337.html",
-     "https://www.rottentomatoes.com/m/behemoth_2026",
-     "https://www.filmdraft.co/movies/behemoth"
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=845337",
+     "https://www.latimes.com/entertainment-arts/movies/story/2026-12-02/behemoth-review-pedro-pascal-will-arnett-olivia-wilde-tony-gilroy",
+     "https://filmdraft.co/movies/behemoth/reviews",
+     "https://letterboxd.com/film/behemoth-2026/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "La relación entre la identidad personal, la música y las dificultades profesionales recuerda temáticamente a Sound of Metal (4,5★), aunque su tratamiento dramático es diferente.",
+    "a_favor": [
+     "Sound of Metal: 4,5★",
+     "Drama sobre la identidad artística"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -9567,22 +9620,31 @@
   },
   "os:tangles": {
    "estado": "En observación",
-   "resumen": "Tangles adapta la novela gráfica autobiográfica de Sarah Leavitt sobre el alzhéimer de su madre. Variety destaca cómo la animación traduce el deterioro de la memoria en imágenes y Letterboxd marca 4,19★.",
+   "resumen": "Animación adulta de Leah Nelson sobre el alzhéimer, la pérdida de identidad y el cuidado familiar. Su 7,9 en FilmAffinity, el 4,19 en Letterboxd y la acogida en Cannes apuntan a una película con posibilidades de convertirse en imprescindible.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.9,
+    "fa_votos": 138,
+    "fa_titulo": "Tangles",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film904968.html",
     "letterboxd": 4.19,
-    "critica": "Rotten Tomatoes 94 % con 36 reseñas; Deadline destaca el reparto vocal y Variety la expresividad visual. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Variety destaca la expresividad de la animación dibujada a mano y Deadline el reparto vocal. Recibió una prolongada ovación en Cannes y pasó posteriormente por Toronto.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film904968.html",
+     "https://filmdraft.co/movies/tangles/reviews",
      "https://www.rottentomatoes.com/m/tangles",
-     "https://filmdraft.co/movies/tangles/reviews"
+     "https://nz.news.yahoo.com/tangles-hand-drawn-cannes-standout-153000782.html",
+     "https://letterboxd.com/film/tangles/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "El tratamiento de la enfermedad y los vínculos familiares conecta directamente con How to Make Millions Before Grandma Dies (5★). Es animación adulta, no entretenimiento infantil.",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies: 5★",
+     "Drama familiar sobre la enfermedad y los cuidados"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -10183,57 +10245,73 @@
    "estado_antes": null
   },
   "sc:laponia:2026": {
-   "estado": "Pasa",
-   "resumen": "Lapönia, comedia española de David Serrano adaptada del teatro: efectiva y simpática, pero sencilla y con aire teatral. SensaCine media 3,3/5. Cine español, solo si es muy bueno, y esta no lo parece.",
+   "estado": "Probable",
+   "resumen": "Comedia de cámara que utiliza una discusión sobre Papá Noel para desmontar las contradicciones morales de dos familias. Tiene un 6,1 en FilmAffinity y buenas críticas por su guion e interpretaciones, aunque su puesta en escena conserva un marcado carácter teatral.",
    "sensacine": {
-    "linea": "Sencilla pero efectiva; traslada bien su origen teatral, con Julián López como motor cómico",
-    "contexto": "Crítica principal tras el Festival de Málaga",
+    "linea": "Tomás Andrés considera que es una comedia dramática sencilla pero muy efectiva, con Julián López como principal motor cómico; crítica tras el Festival de Málaga.",
     "tono": "positivo",
     "video": "RqGB6Hg0-R0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 2750,
+    "fa_titulo": "Lapönia",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film305953.html",
     "letterboxd": null,
-    "critica": "SensaCine 3,3/5 (4 críticas); Espinof y El Español: comedia efectiva pero con origen teatral muy visible.",
+    "critica": "Cinemanía elogia su humor inteligente, el guion y el reparto; otras críticas consideran que la adaptación no termina de superar su origen teatral.",
     "fuentes": [
-     "https://www.espinof.com/estrenos/festival-malaga-laponia-efectiva-comedia-familiar-julian-lopez-natalia-verbeke-que-sales-sonrisa-te-mantiene-pegado-a-butaca",
-     "https://www.elespanol.com/el-cultural/cine/20260401/laponia-comedia-apuesta-humor-inteligente-no-puede-ocultar-origen-teatral/1003744186857_0.html",
-     "https://www.sensacine.com/peliculas/pelicula-1000024385/"
+     "https://www.filmaffinity.com/es/film305953.html",
+     "https://www.20minutos.es/cinemania/criticas/critica-lapoenia-es-un-gustazo-reirse-con-una-comedia-tan-inteligente-sobre-las-mentiras-los-padres_6952404_3.html",
+     "https://letterboxd.com/film/laponia/",
+     "https://www.youtube.com/watch?v=RqGB6Hg0-R0"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas comparables.",
     "a_favor": [],
     "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "Pasa"
+    }
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:dead man s wire:": {
    "estado": "Probable",
-   "resumen": "Dead Man's Wire, de Gus Van Sant (Venecia): thriller de secuestro basado en hechos reales de 1977 con Bill Skarsgård. Rotten Tomatoes la dio en torno al 98-100% al estrenarse, aunque Paste (C+) y Little White Lies la ven correcta pero estrecha. Calvo la valora dentro de la filmografía del director.",
+   "resumen": "Gus Van Sant reconstruye una crisis de rehenes de 1977 mediante un thriller de tensión creciente y crítica al sistema. Aunque su 5,9 en FilmAffinity es discreto, el respaldo de Calvo, The Playlist y Variety justifica mantenerla como candidata.",
    "sensacine": {
-    "linea": "Propuesta interesante con bordes, valorada positivamente dentro de la obra del director",
-    "contexto": "Festival de Venecia",
+    "linea": "Alejandro G. Calvo valora positivamente sus distintas aristas y la considera una propuesta interesante dentro de la filmografía de Van Sant; vista en Venecia.",
     "tono": "positivo",
     "video": "uAWnIZhlG0c"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes ~98-100% al debutar; The Playlist: lo mejor de Van Sant en años; Paste C+; LWLies: «watchable» pero sin justificarse.",
+    "filmaffinity": 5.9,
+    "fa_votos": 1613,
+    "fa_titulo": "Prime Crime: A True Story",
+    "fa_anio": 2025,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film706078.html",
+    "letterboxd": 3.39,
+    "critica": "Rotten Tomatoes 92%; Metacritic 67. The Playlist la considera la mejor película de Van Sant en años y Variety destaca su reconstrucción del incidente.",
     "fuentes": [
-     "https://rottentomatoes.com/m/dead_mans_wire",
+     "https://www.filmaffinity.com/es/film706078.html",
      "https://theplaylist.net/dead-mans-wire-review-gus-van-sant-delivers-sturdy-simple-thrills-with-his-best-movie-in-years-venice-20250902/",
-     "https://lwlies.com/reviews/dead-mans-wire"
+     "https://www.filmdraft.co/movies/dead-man-s-wire",
+     "https://www.youtube.com/watch?v=uAWnIZhlG0c"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
-    "a_favor": [],
+    "texto": "La tensión derivada de un protagonista desesperado y atrapado por sus propias decisiones tiene puntos de contacto con Uncut Gems (4,5★), aunque Van Sant opta por un ritmo menos frenético.",
+    "a_favor": [
+     "Uncut Gems: 4,5★",
+     "Thriller de presión psicológica y desesperación"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -10242,27 +10320,34 @@
   },
   "sc:the death of robin hood:2025": {
    "estado": "Pasa",
-   "resumen": "The Death of Robin Hood, de Michael Sarnoski: Robin Hood crepuscular con Hugh Jackman. Metacritic 62-63 y RT ~65%: la crítica salva a Jackman pero no la dirección. Calvo: planteamiento interesante que se hace tedioso en el último tercio.",
+   "resumen": "Reinterpretación violenta y existencialista de Robin Hood, protagonizada por Hugh Jackman. Su planteamiento crepuscular tiene personalidad, pero el 5,4 en FilmAffinity y las reservas de Calvo sobre su último tercio desaconsejan priorizarla.",
    "sensacine": {
-    "linea": "Propuesta crepuscular y existencialista interesante que naufraga y se hace tediosa en el tercio final",
-    "contexto": "",
+    "linea": "Alejandro G. Calvo encuentra muy interesante su planteamiento existencialista, pero considera tedioso y fallido el ambicioso tercio final.",
     "tono": "mixto",
     "video": "BZmvZuRHhJs"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic 62-63 (18 positivas, 15 mixtas, 2 negativas); RT ~65%; Time Out 4/5, The Playlist y CTV en contra.",
+    "filmaffinity": 5.4,
+    "fa_votos": 2127,
+    "fa_titulo": "La muerte de Robin Hood",
+    "fa_anio": 2026,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film206518.html",
+    "letterboxd": 2.99,
+    "critica": "Time Out le concede 4/5 y destaca a Hugh Jackman; Metacritic 61 y Rotten Tomatoes 69% reflejan una acogida especializada dividida.",
     "fuentes": [
-     "https://legacy.prod.metacritic.com/movie/the-death-of-robin-hood/critic-reviews",
-     "https://theplaylist.net/the-death-of-robin-hood-review-hugh-jackman-20260611/",
-     "https://www.timeout.com/movies/the-death-of-robin-hood-review-2026"
+     "https://www.filmaffinity.com/es/film206518.html",
+     "https://www.timeout.com/movies/the-death-of-robin-hood-review-2026",
+     "https://www.metacritic.com/movie/the-death-of-robin-hood/critic-reviews/",
+     "https://www.filmdraft.co/movies/the-death-of-robin-hood",
+     "https://www.youtube.com/watch?v=BZmvZuRHhJs"
     ]
    },
    "encaje": {
-    "texto": "Solo Jodie Comer (2 películas, 3,75 de media) y no es suficiente para compensar el consenso flojo.",
-    "a_favor": [],
+    "texto": "Jodie Comer tiene una media de 3,75★ en tus dos películas vistas, idéntica a tu media general. No supone un incentivo especial.",
+    "a_favor": [
+     "28 Years Later: 4★"
+    ],
     "en_contra": []
    },
    "fecha": "2026-12-06",
@@ -10270,71 +10355,93 @@
    "estado_antes": null
   },
   "sc:keeper:2025": {
-   "estado": "En observación",
-   "resumen": "Keeper, de Osgood Perkins: horror íntimo y claustrofóbico sobre violencia de género. Calvo la valora, pero la crítica está partida: Metacritic 59, RT en torno al 50% y IndieWire la llama «lo peor» de Perkins. Terror de autor, pero con señales mezcladas.",
+   "estado": "Pasa",
+   "resumen": "Osgood Perkins utiliza el terror sobrenatural y el aislamiento para construir una alegoría sobre las relaciones abusivas. Aunque su estilo encaja con tu interés por el terror de autor, el 5,0 en FilmAffinity y las críticas sobre su escaso desarrollo narrativo pesan considerablemente.",
    "sensacine": {
-    "linea": "Horror íntimo y hermético, claustrofóbico y denso, que aborda la violencia de género con alegoría fantástica",
-    "contexto": "Estreno estrella en cines",
+    "linea": "Alejandro G. Calvo valora su regreso al horror íntimo, hermético y claustrofóbico, utilizando la fantasía para abordar la violencia de género.",
     "tono": "positivo",
     "video": "EmoobuHDkrk"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.0,
+    "fa_votos": 2288,
+    "fa_titulo": "Keeper",
+    "fa_anio": 2025,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film526210.html",
     "letterboxd": null,
-    "critica": "Metacritic 59 (11 reseñas); RT ~50%; IndieWire «worst movie yet»; otros elogian la atmósfera.",
+    "critica": "The Guardian le concede 4/5 y destaca su inventiva visual; Screen Daily critica la falta de sustancia narrativa. Rotten Tomatoes 51% con 114 críticas.",
     "fuentes": [
-     "https://legacy.prod.metacritic.com/movie/keeper/critic-reviews",
-     "https://rottentomatoes.com/m/keeper_2025",
-     "https://comicbookmovie.com/horror/keeper-reviews-label-osgood-perkins-latest-his-worst-movie-yet-rotten-tomatoes-score-revealed-a224881"
+     "https://www.filmaffinity.com/es/film526210.html",
+     "https://www.theguardian.com/film/2025/nov/13/keeper-review-horror-movie",
+     "https://www.screendaily.com/reviews/keeper-review-osgood-perkins-cabin-in-the-woods-chiller-is-more-style-than-substance/5210911.article",
+     "https://www.rottentomatoes.com/m/keeper_2025",
+     "https://letterboxd.com/film/keeper-2025/",
+     "https://www.youtube.com/watch?v=EmoobuHDkrk"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas de Perkins. Terror: 3,65 de media en 34 películas.",
+    "texto": "El horror psicológico, la relación tóxica y la imaginería fantástica tienen puntos de contacto con Midsommar (5★), aunque las críticas cuestionan precisamente la solidez de su alegoría.",
     "a_favor": [
-     "Terror de autor, tu terreno"
+     "Midsommar: 5★",
+     "Terror psicológico de autor"
     ],
-    "en_contra": [
-     "Consenso partido"
-    ]
+    "en_contra": []
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "sc:caught stealing:2025": {
-   "estado": "En observación",
-   "resumen": "Caught Stealing, de Darren Aronofsky: thriller de enredos en el Nueva York de los 90 con Austin Butler. Calvo: la menos Aronofsky de su carrera, divertida al principio y paródica al final. Metacritic tiene 32 reseñas positivas, 14 mixtas y 1 negativa, así que señales mezcladas.",
+   "estado": "Probable",
+   "resumen": "Darren Aronofsky dirige un thriller criminal violento y acelerado ambientado en el Nueva York de los noventa. El protagonista, Austin Butler, y su espiral de problemas encajan con tus preferencias, aunque Calvo considera que la película pierde fuerza y personalidad en su segunda mitad.",
    "sensacine": {
-    "linea": "La menos Aronofsky de su carrera, como un filme menor de Guy Ritchie; divertida media hora, decepcionante al final",
-    "contexto": "",
+    "linea": "Alejandro G. Calvo la considera la película menos personal de Aronofsky, cercana al cine menor de Guy Ritchie, con un comienzo divertido y un desenlace decepcionante.",
     "tono": "mixto",
     "video": "qFbo4HA78PY"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": null,
-    "critica": "Metacritic: 32 positivas, 14 mixtas, 1 negativa; NPR «divertida y sangrienta»; Time Out 3/5 «olvidable»; The Independent «vacía».",
+    "filmaffinity": 6.1,
+    "fa_votos": 7436,
+    "fa_titulo": "Bala perdida",
+    "fa_anio": 2025,
+    "fa_titulo_original": null,
+    "fa_url": "https://www.filmaffinity.com/es/film258335.html",
+    "letterboxd": 3.41,
+    "critica": "Rotten Tomatoes 85%; Metacritic 65. Justin Chang destaca la energía y ambientación neoyorquina, mientras Time Out le concede 3/5 y cuestiona su originalidad.",
     "fuentes": [
-     "https://legacy.prod.metacritic.com/movie/caught-stealing/critic-reviews",
-     "https://www.npr.org/2025/09/05/nx-s1-5528749/caught-stealing-review-darren-aronofsky",
-     "https://www.timeout.com/movies/caught-stealing-2025"
+     "https://www.filmaffinity.com/es/film258335.html",
+     "https://www.kpbs.org/news/2025/09/05/watching-a-neighbors-cat-turns-lethal-in-caught-stealing",
+     "https://www.timeout.com/movies/caught-stealing-2025",
+     "https://filmdraft.co/movies/caught-stealing-2025/reviews",
+     "https://letterboxd.com/film/caught-stealing/",
+     "https://www.youtube.com/watch?v=qFbo4HA78PY"
     ]
    },
    "encaje": {
-    "texto": "Viste una de Aronofsky (Black Swan, 5★, una sola) y Austin Butler te sale a 4,5 en 2 películas.",
+    "texto": "Viste una película de Aronofsky, Black Swan (5★), y Austin Butler promedia 4,5★ en dos películas. Su caos criminal neoyorquino también recuerda a Uncut Gems (4,5★).",
     "a_favor": [
-     "Black Swan 5★ (una sola de Aronofsky)",
-     "Austin Butler: 4,5 en 2 películas"
+     "Black Swan: 5★",
+     "Austin Butler: media de 4,5★ en 2 películas",
+     "Uncut Gems: 4,5★"
     ],
     "en_contra": [
-     "Calvo la ve menor y paródica"
+     "Se aleja del estilo psicológico de Black Swan"
     ]
    },
    "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "estado_antes": "En observación"
   },
   "lb:akira": {
    "estado": "Imprescindible",
@@ -10817,11 +10924,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 21:52",
+ "actualizado": "2026-12-06 21:57",
  "cuenta": {
   "Imprescindible": 42,
-  "Probable": 104,
-  "En observación": 171,
-  "Pasa": 57
+  "Probable": 107,
+  "En observación": 169,
+  "Pasa": 56
  }
 }
