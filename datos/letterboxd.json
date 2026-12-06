@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -135,6 +135,12 @@
    "like": false
   },
   {
+   "slug": "frankenstein-2025",
+   "nombre": "Frankenstein (2025)",
+   "nota": 2.5,
+   "like": false
+  },
+  {
    "slug": "hamnet",
    "nombre": "Hamnet (2025)",
    "nota": 3.5,
@@ -144,6 +150,12 @@
    "slug": "bugonia",
    "nombre": "Bugonia (2025)",
    "nota": 5.0,
+   "like": false
+  },
+  {
+   "slug": "weapons-2025",
+   "nombre": "Weapons (2025)",
+   "nota": 3.5,
    "like": false
   },
   {
@@ -306,6 +318,12 @@
    "slug": "all-quiet-on-the-western-front-2022",
    "nombre": "All Quiet on the Western Front (2022)",
    "nota": 3.5,
+   "like": false
+  },
+  {
+   "slug": "sisu-2022",
+   "nombre": "Sisu (2022)",
+   "nota": 3.0,
    "like": false
   },
   {
@@ -3432,6 +3450,37 @@
    "v": 2
   },
   {
+   "slug": "frankenstein-2025",
+   "titulo": "Frankenstein",
+   "anio": 2025,
+   "directores": [
+    "Guillermo del Toro"
+   ],
+   "reparto": [
+    "Oscar Isaac",
+    "Jacob Elordi",
+    "Christoph Waltz",
+    "Mia Goth",
+    "Felix Kammerer",
+    "Charles Dance",
+    "David Bradley",
+    "Lars Mikkelsen"
+   ],
+   "generos": [
+    "Fantasy",
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Canada"
+   ],
+   "media_lb": 3.83,
+   "votos_lb": 2869762,
+   "v": 2
+  },
+  {
    "slug": "hamnet",
    "titulo": "Hamnet",
    "anio": 2025,
@@ -3490,6 +3539,34 @@
    ],
    "media_lb": 3.83,
    "votos_lb": 2205378,
+   "v": 2
+  },
+  {
+   "slug": "weapons-2025",
+   "titulo": "Weapons",
+   "anio": 2025,
+   "directores": [
+    "Zach Cregger"
+   ],
+   "reparto": [
+    "Julia Garner",
+    "Josh Brolin",
+    "Alden Ehrenreich",
+    "Austin Abrams",
+    "Benedict Wong",
+    "Amy Madigan",
+    "Cary Christopher",
+    "Toby Huss"
+   ],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.57,
+   "votos_lb": 3530095,
    "v": 2
   },
   {
@@ -4245,6 +4322,37 @@
    ],
    "media_lb": 4.11,
    "votos_lb": 1323741,
+   "v": 2
+  },
+  {
+   "slug": "sisu-2022",
+   "titulo": "Sisu",
+   "anio": 2022,
+   "directores": [
+    "Jalmari Helander"
+   ],
+   "reparto": [
+    "Jorma Tommila",
+    "Aksel Hennie",
+    "Jack Doolan",
+    "Mimosa Willamo",
+    "Onni Tommila",
+    "Tatu Sinisalo",
+    "Wilhelm Enckell",
+    "Vincent Willestrand"
+   ],
+   "generos": [
+    "Thriller",
+    "War",
+    "Action"
+   ],
+   "paises": [
+    "Finland",
+    "UK",
+    "USA"
+   ],
+   "media_lb": 3.24,
+   "votos_lb": 236458,
    "v": 2
   },
   {
