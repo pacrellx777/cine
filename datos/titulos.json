@@ -585,7 +585,7 @@
 "en": "All That Jazz"
 },
 "tt0078788": {
-"en": "Apocalypse Now Redux"
+"en": "Apocalypse Now"
 },
 "tt0078797": {
 "en": "Arrebato",
@@ -1024,6 +1024,9 @@
 "tt0124718": {
 "en": "He Got Game"
 },
+"tt0126916": {
+"en": "For Love of the Game"
+},
 "tt0129167": {
 "en": "The Iron Giant"
 },
@@ -1396,7 +1399,8 @@
 "en": "Saw III"
 },
 "tt0490215": {
-"en": "Silence"
+"en": "Silence",
+"es_pais": true
 },
 "tt0499549": {
 "en": "Avatar"
@@ -1676,7 +1680,8 @@
 "en": "Don't Look Up"
 },
 "tt11310884": {
-"en": "History of the Occult"
+"en": "History of the Occult",
+"es_pais": true
 },
 "tt11315808": {
 "en": "Joker: Folie à Deux"
@@ -1704,7 +1709,8 @@
 "en": "Michael"
 },
 "tt11394298": {
-"en": "The Mole Agent"
+"en": "The Mole Agent",
+"es_pais": true
 },
 "tt11448076": {
 "en": "Cliff Walkers"
@@ -1845,7 +1851,8 @@
 "es_pais": true
 },
 "tt12536294": {
-"en": "Spencer"
+"en": "Spencer",
+"es_pais": true
 },
 "tt12593682": {
 "en": "Bullet Train"
@@ -1906,7 +1913,8 @@
 "en": "The Happytime Murders"
 },
 "tt1312221": {
-"en": "Frankenstein"
+"en": "Frankenstein",
+"es_pais": true
 },
 "tt13143964": {
 "en": "Borat Subsequent Moviefilm"
@@ -1942,6 +1950,9 @@
 },
 "tt1343097": {
 "en": "The Girl Who Kicked the Hornets' Nest"
+},
+"tt13433802": {
+"en": "A Quiet Place: Day One"
 },
 "tt1345836": {
 "en": "The Dark Knight Rises"
@@ -2004,7 +2015,8 @@
 "en": "The Invite"
 },
 "tt14176542": {
-"en": "Bardo, False Chronicle of a Handful of Truths"
+"en": "Bardo, False Chronicle of a Handful of Truths",
+"es_pais": true
 },
 "tt14208870": {
 "en": "The Fabelmans"
@@ -2089,7 +2101,8 @@
 "en": "Atlas"
 },
 "tt1488589": {
-"en": "Guillermo del Toro's Pinocchio"
+"en": "Guillermo del Toro's Pinocchio",
+"es_pais": true
 },
 "tt1488606": {
 "en": "Triple Frontier"
@@ -2116,7 +2129,8 @@
 "en": "Argylle"
 },
 "tt1502397": {
-"en": "Bad Boys for Life"
+"en": "Bad Boys for Life",
+"es_pais": true
 },
 "tt1502407": {
 "en": "Halloween"
@@ -2158,7 +2172,8 @@
 "en": "No Other Choice"
 },
 "tt15301048": {
-"en": "Argentina, 1985"
+"en": "Argentina, 1985",
+"es_pais": true
 },
 "tt15376894": {
 "en": "Saint Omer"
@@ -2166,6 +2181,7 @@
 "tt15398776": {
 "en": "Oppenheimer"
 },
+"tt15403860": {},
 "tt15474916": {
 "en": "Smile"
 },
@@ -2189,7 +2205,8 @@
 "en": "The History of Sound"
 },
 "tt15799564": {
-"en": "Wild Horse Nine"
+"en": "Wild Horse Nine",
+"es_pais": true
 },
 "tt15799866": {
 "en": "Silent Night"
@@ -2208,6 +2225,7 @@
 "tt1618442": {
 "en": "The Last Witch Hunter"
 },
+"tt16228112": {},
 "tt16277242": {
 "en": "Society of the Snow",
 "es_pais": true
@@ -2216,7 +2234,8 @@
 "en": "Avatar: The Way of Water"
 },
 "tt16300962": {
-"en": "When Evil Lurks"
+"en": "When Evil Lurks",
+"es_pais": true
 },
 "tt16311594": {
 "en": "F1"
@@ -2287,6 +2306,9 @@
 "tt1727824": {
 "en": "Bohemian Rhapsody"
 },
+"tt17279496": {
+"en": "Civil War"
+},
 "tt1731697": {
 "en": "The Lords of Salem"
 },
@@ -2341,7 +2363,8 @@
 "en": "Django Unchained"
 },
 "tt18558306": {
-"en": "The Delinquents"
+"en": "The Delinquents",
+"es_pais": true
 },
 "tt1856101": {
 "en": "Blade Runner 2049"
@@ -2441,7 +2464,8 @@
 "en": "A Different Man"
 },
 "tt21113540": {
-"en": "El Conde"
+"en": "El Conde",
+"es_pais": true
 },
 "tt21154428": {
 "en": "My Name Is Alfred Hitchcock"
@@ -2466,7 +2490,8 @@
 "en": "All the Beauty and the Bloodshed"
 },
 "tt21378968": {
-"en": "Trenque Lauquen"
+"en": "Trenque Lauquen",
+"es_pais": true
 },
 "tt21823606": {
 "en": "A Real Pain"
@@ -2488,7 +2513,7 @@
 "en": "Priscilla"
 },
 "tt22084616": {
-"en": "Spider-Man: Brand New Day"
+"en": "Spider-Man: (Brand New) Brand New Day"
 },
 "tt22207786": {
 "en": "Red Rooms"
@@ -2513,7 +2538,8 @@
 "es_pais": true
 },
 "tt22893404": {
-"en": "Maria"
+"en": "Maria",
+"es_pais": true
 },
 "tt23055660": {
 "en": "Nickel Boys"
@@ -2541,7 +2567,8 @@
 "en": "Memoir of a Snail"
 },
 "tt2380307": {
-"en": "Coco"
+"en": "Coco",
+"es_pais": true
 },
 "tt2381249": {
 "en": "Mission: Impossible – Rogue Nation"
@@ -2570,6 +2597,7 @@
 "tt2527338": {
 "en": "Star Wars: The Rise of Skywalker"
 },
+"tt2531252": {},
 "tt25399154": {
 "en": "Rose"
 },
@@ -2671,6 +2699,7 @@
 "tt27180099": {
 "en": "Grand Tour"
 },
+"tt27197375": {},
 "tt2735996": {
 "en": "Endless Night",
 "es_pais": true
@@ -2916,6 +2945,7 @@
 "tt3086442": {
 "en": "Goodnight Mommy"
 },
+"tt30971422": {},
 "tt30988739": {
 "en": "Black Bag"
 },
@@ -2971,7 +3001,8 @@
 "en": "Warfare"
 },
 "tt31450459": {
-"en": "Digger"
+"en": "Digger",
+"es_pais": true
 },
 "tt31450976": {
 "en": "Los Tigres",
@@ -2987,7 +3018,8 @@
 "en": "Universal Language"
 },
 "tt31710990": {
-"en": "Dreams"
+"en": "Dreams",
+"es_pais": true
 },
 "tt31728330": {
 "en": "They Will Kill You"
@@ -3292,7 +3324,8 @@
 "en": "Teenage Sex and Death at Camp Miasma"
 },
 "tt35340614": {
-"en": "The Blue Trail"
+"en": "The Blue Trail",
+"es_pais": true
 },
 "tt35410859": {
 "en": "Fjord"
@@ -3364,7 +3397,8 @@
 "en": "Urchin"
 },
 "tt35746682": {
-"en": "The Currents"
+"en": "The Currents",
+"es_pais": true
 },
 "tt3581652": {
 "en": "West Side Story"
@@ -3418,7 +3452,8 @@
 "en": "It Was Just an Accident"
 },
 "tt36544524": {
-"en": "A Poet"
+"en": "A Poet",
+"es_pais": true
 },
 "tt36580119": {
 "en": "The President's Cake"
@@ -3493,7 +3528,8 @@
 "en": "Elsinore"
 },
 "tt3741700": {
-"en": "Godzilla: King of the Monsters"
+"en": "Godzilla: King of the Monsters",
+"es_pais": true
 },
 "tt37510326": {
 "en": "The Social Reckoning"
@@ -3502,7 +3538,8 @@
 "en": "The Man I Love"
 },
 "tt37531036": {
-"en": "Belén"
+"en": "Belén",
+"es_pais": true
 },
 "tt37538491": {
 "en": "Two Seasons, Two Strangers"
@@ -3546,7 +3583,8 @@
 "en": "Son of Saul"
 },
 "tt38095263": {
-"en": "27 Nights"
+"en": "27 Nights",
+"es_pais": true
 },
 "tt3811906": {
 "en": "Malignant"
@@ -3614,7 +3652,7 @@
 "en": "Avengers: Infinity War"
 },
 "tt4154796": {
-"en": "Avengers: Endgame"
+"en": "Avengers Endgame: Encore"
 },
 "tt41593304": {
 "en": "A Man of His Time"
@@ -3727,7 +3765,8 @@
 "en": "Nosferatu"
 },
 "tt5052474": {
-"en": "Sicario: Day of the Soldado"
+"en": "Sicario: Day of the Soldado",
+"es_pais": true
 },
 "tt5073642": {
 "en": "Color Out of Space"
@@ -3788,7 +3827,8 @@
 "en": "To the Bone"
 },
 "tt5580390": {
-"en": "The Shape of Water"
+"en": "The Shape of Water",
+"es_pais": true
 },
 "tt5606664": {
 "en": "Doctor Sleep"
@@ -3872,7 +3912,8 @@
 "en": "John Wick: Chapter 3 – Parabellum"
 },
 "tt6155172": {
-"en": "Roma"
+"en": "Roma",
+"es_pais": true
 },
 "tt6160448": {
 "en": "White Noise"
@@ -3887,7 +3928,8 @@
 "en": "Capone"
 },
 "tt6217926": {
-"en": "Annette"
+"en": "Annette",
+"es_pais": true
 },
 "tt6263850": {
 "en": "Deadpool & Wolverine"
@@ -3914,7 +3956,8 @@
 "en": "Creed II"
 },
 "tt6386748": {
-"en": "Birds of Passage"
+"en": "Birds of Passage",
+"es_pais": true
 },
 "tt6450804": {
 "en": "Terminator: Dark Fate"
@@ -4108,7 +4151,8 @@
 "en": "Thunder Road"
 },
 "tt7740496": {
-"en": "Nightmare Alley"
+"en": "Nightmare Alley",
+"es_pais": true
 },
 "tt7766378": {
 "en": "The Electric State"
@@ -4196,6 +4240,7 @@
 "en": "Advantages of Travelling by Train",
 "es_pais": true
 },
+"tt8565252": {},
 "tt8579674": {
 "en": "1917"
 },
@@ -4281,7 +4326,8 @@
 "en": "Die My Love"
 },
 "tt9362930": {
-"en": "Blue Beetle"
+"en": "Blue Beetle",
+"es_pais": true
 },
 "tt9376612": {
 "en": "Shang-Chi and the Legend of the Ten Rings"
@@ -4311,7 +4357,8 @@
 "en": "Last Night in Soho"
 },
 "tt9647980": {
-"en": "Patria"
+"en": "Patria",
+"es_pais": true
 },
 "tt9663764": {
 "en": "Aquaman and the Lost Kingdom"
@@ -4333,6 +4380,7 @@
 "en": "Lamb"
 },
 "tt9859510": {
-"en": "Our Land"
+"en": "Our Land",
+"es_pais": true
 }
 }

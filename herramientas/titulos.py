@@ -1,4 +1,4 @@
-"""Títulos para la app (5-dic-2026, Pablo): en inglés, salvo las españolas (título español).
+"""Títulos para la app: en español para países hispanohablantes, en inglés para el resto.
 
 El inglés es el del artículo de la Wikipedia en inglés: es el nombre de consenso (si todo el mundo dice
 «La Haine», Wikipedia dice «La Haine»; si es «No Other Choice», dice eso). Se busca por el código de IMDb
@@ -11,12 +11,18 @@ AQUI = os.path.dirname(os.path.abspath(__file__))  # en el repo, herramientas/; 
 RAIZ = AQUI if os.path.isdir(os.path.join(AQUI, "datos")) else os.path.dirname(AQUI)
 D = lambda n: os.path.join(RAIZ, "datos", n)
 UA = "cine-app/1.0 (uso personal; titulos.py)"
-Q = """SELECT ?imdb ?en ?label ?es WHERE {
+PAISES_HISPANOHABLANTES = {
+    "Q414", "Q750", "Q298", "Q739", "Q800",  # Argentina, Bolivia, Chile, Colombia, Costa Rica
+    "Q241", "Q736", "Q792", "Q29", "Q774",  # Cuba, Ecuador, El Salvador, España, Guatemala
+    "Q983", "Q783", "Q96", "Q811", "Q804",  # Guinea Ecuatorial, Honduras, México, Nicaragua, Panamá
+    "Q733", "Q419", "Q1183", "Q786", "Q77", "Q717",  # Paraguay, Perú, Puerto Rico, R. Dominicana, Uruguay, Venezuela
+}
+Q = """SELECT ?imdb ?en ?label ?pais WHERE {
   VALUES ?imdb { %s }
   ?f wdt:P345 ?imdb .
   OPTIONAL { ?w schema:about ?f ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?en . }
   OPTIONAL { ?f rdfs:label ?label FILTER(lang(?label) = "en") }
-  OPTIONAL { ?f wdt:P495 ?pais FILTER(?pais = wd:Q29) BIND(true AS ?es) }
+  OPTIONAL { ?f wdt:P495 ?pais . }
 }"""
 
 
@@ -47,17 +53,25 @@ def main():
     for n in range(0, len(falta), 150):
         trozo = falta[n:n + 150]
         r = consulta(trozo)
-        if r is None: continue
+        if r is None:
+            raise SystemExit("Consulta incompleta; se conserva el archivo de títulos anterior.")
         for i in trozo: hechos.setdefault(i, {})
+        # Una coproducción basta con que tenga un país hispanohablante.
+        for i in {b["imdb"]["value"] for b in r}:
+            hechos[i].pop("es_pais", None)
         for b in r:
             i = b["imdb"]["value"]; x = hechos[i]
             en = limpio(b["en"]["value"]) if "en" in b else b.get("label", {}).get("value")
             if en: x["en"] = en
-            if "es" in b: x["es_pais"] = True
-        print(f"  {min(n + 150, len(falta))}/{len(falta)}", flush=True); time.sleep(65)
-    json.dump(hechos, open(D("titulos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+            pais = b.get("pais", {}).get("value", "").rsplit("/", 1)[-1]
+            if pais in PAISES_HISPANOHABLANTES: x["es_pais"] = True
+        print(f"  {min(n + 150, len(falta))}/{len(falta)}", flush=True)
+        if n + 150 < len(falta): time.sleep(65)
+    with open(D("titulos.json.tmp"), "w", encoding="utf-8") as fh:
+        json.dump(hechos, fh, ensure_ascii=False, indent=0, sort_keys=True)
+    os.replace(D("titulos.json.tmp"), D("titulos.json"))
     print(f"Hecho: {sum(1 for x in hechos.values() if x.get('en'))} con título en inglés, "
-          f"{sum(1 for x in hechos.values() if x.get('es_pais'))} españolas.")
+          f"{sum(1 for x in hechos.values() if x.get('es_pais'))} de países hispanohablantes.")
 
 
 if __name__ == "__main__":
