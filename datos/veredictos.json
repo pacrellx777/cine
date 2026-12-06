@@ -8568,13 +8568,411 @@
    "fecha": "2026-12-06",
    "historial": [],
    "estado_antes": null
+  },
+  "fu:what remains:2026": {
+   "titulo": "Artakalan",
+   "estado": "En observación",
+   "resumen": "Una poeta deja su vida familiar y sale a la carretera en la película que Yeşim Ustaoğlu llevó a competición en San Sebastián. Cineuropa elogia su belleza visual, pero el 5,4 de 42 votos en FilmAffinity aconseja esperar.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 42,
+    "letterboxd": 3.2,
+    "critica": "Cineuropa elogió la puesta en escena de Artakalan tras su estreno en la competición oficial de San Sebastián.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film809388.html",
+     "https://cineuropa.org/es/newsdetail/495709/",
+     "https://www.sansebastianfestival.com/2026/sections_and_films/official_selection/7/742042/in",
+     "https://mdblist.com/movie/45coa-what-remains"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:videoheaven:2025": {
+   "titulo": "Videoheaven",
+   "estado": "En observación",
+   "resumen": "Alex Ross Perry reconstruye la cultura del videoclub estadounidense con fragmentos de películas, anuncios y series narrados por Maya Hawke. El ensayo dura tres horas y tiene un 71 en Metacritic, donde varias reseñas señalan que le habría venido bien un montaje más corto.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.5,
+    "critica": "Metacritic 71 con 4 críticas y Rotten Tomatoes 83% con 35. El montaje de archivo convence más que la duración.",
+    "fuentes": [
+     "https://www.metacritic.com/movie/videoheaven/critic-reviews/",
+     "https://www.rottentomatoes.com/m/videoheaven",
+     "https://pulseofcinema.com/en/film/videoheaven/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:pavements:2024": {
+   "titulo": "Pavements",
+   "estado": "En observación",
+   "resumen": "Alex Ross Perry mezcla la gira real de reunión de Pavement con un musical y un falso biopic protagonizado por Joe Keery. El 95% de 61 críticas en Rotten Tomatoes respalda el experimento, aunque FilmAffinity reúne 153 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 153,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 95% con 61 críticas. Sight & Sound destaca el cruce entre retrato musical, biopic y parodia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film498375.html",
+     "https://www.rottentomatoes.com/m/pavements",
+     "https://letterboxd.com/film/pavements/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the encampments:2025": {
+   "titulo": "The Encampments",
+   "estado": "En observación",
+   "resumen": "Sigue desde dentro a los organizadores del campamento propalestino de Columbia en 2024, incluida la presión para que la universidad desinvirtiera. IndieWire destacó el acceso a los manifestantes y The Guardian situó el documental en el contexto de la posterior detención de Mahmoud Khalil.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.9,
+    "critica": "IndieWire y The Guardian valoraron su acceso a la protesta de Columbia. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=109544",
+     "https://www.metacritic.com/movie/the-encampments/",
+     "https://mdblist.com/movies/?q_provider=2377",
+     "https://letterboxd.com/film/the-encampments/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:sister midnight:2024": {
+   "titulo": "Sister Midnight",
+   "estado": "En observación",
+   "resumen": "Un matrimonio concertado en Bombay deriva en comedia negra y fantasía macabra cuando la esposa, interpretada por Radhika Apte, empieza a transformarse. El 98% de Rotten Tomatoes contrasta con un 5,5 de 77 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 77,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 98% y Metacritic 75. Time Out destaca la ferocidad de la fábula feminista de Karan Kandhari.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=552740584",
+     "https://www.rottentomatoes.com/m/sister_midnight",
+     "https://www.metacritic.com/movie/sister-midnight/critic-reviews/",
+     "https://www.timeout.com/movies/sister-midnight-review-2024",
+     "https://letterboxd.com/film/sister-midnight/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:chronovisor:2026": {
+   "titulo": "Chronovisor",
+   "estado": "En observación",
+   "resumen": "Una investigadora sigue el rastro de un monje que decía haber construido un aparato capaz de ver la crucifixión de Cristo. El 97% de Rotten Tomatoes respalda el thriller, cuya intriga se construye siguiendo pistas y documentos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.8,
+    "critica": "Rotten Tomatoes 97%. RogerEbert.com destaca el peso de la investigación en el thriller. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film401454.html",
+     "https://www.rottentomatoes.com/m/chronovisor",
+     "https://www.rogerebert.com/reviews/chronovisor-movie-review-2026",
+     "https://www.flicks.co.uk/movie/chronovisor/",
+     "https://letterboxd.com/film/chronovisor/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:night nurse:2026": {
+   "titulo": "Night Nurse",
+   "estado": "En observación",
+   "resumen": "Una enfermera se enreda con un paciente mientras una serie de llamadas fraudulentas sacude una comunidad de jubilados. Variety destacó la atmósfera de la ópera prima de Georgia Bernstein e IndieWire cuestionó su último acto. Rotten Tomatoes se queda en el 66%.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.7,
+    "critica": "Metacritic 66 con 9 críticas y Rotten Tomatoes 66% con 65. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film962736.html",
+     "https://www.metacritic.com/movie/night-nurse/critic-reviews/",
+     "https://www.rottentomatoes.com/m/night_nurse_2026",
+     "https://www.flicks.co.uk/movie/night-nurse/",
+     "https://letterboxd.com/film/night-nurse-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:blue film:2025": {
+   "titulo": "Blue Film",
+   "estado": "Probable",
+   "resumen": "Reed Birney y Kieron Moore sostienen un duelo a puerta cerrada que acaba sacando a la luz una historia de abuso. El 91% en Rotten Tomatoes respalda el riesgo de Elliot Tuttle, con un 6,3 de 685 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 685,
+    "letterboxd": 3.5,
+    "critica": "Rotten Tomatoes 91%. Las reseñas recopiladas por FilmAffinity destacan el trabajo de Birney y Moore al abordar la represión y la vergüenza.",
+    "fuentes": [
+     "https://www.filmaffinity.com/hn/film267311.html",
+     "https://www.rottentomatoes.com/m/blue_film",
+     "https://pulseofcinema.com/en/film/blue-film/",
+     "https://letterboxd.com/film/blue-film-2025/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:your mother your mother your mother:2026": {
+   "titulo": "Your Mother Your Mother Your Mother",
+   "estado": "En observación",
+   "resumen": "Bassam Tariq convierte una película de acción con Mahershala Ali en un relato de duelo, fe musulmana y paternidad. Salió de Toronto con críticas fuertes y tiene un 82 en Metacritic, pero su 5,8 en FilmAffinity se apoya en 189 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 189,
+    "letterboxd": 3.83,
+    "critica": "Metacritic 82 con 36 críticas. Vulture y Screen Daily destacaron cómo integra la violencia y la fe en el retrato familiar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film134458.html",
+     "https://www.imdb.com/title/tt35856037/criticreviews/",
+     "https://editorial.rottentomatoes.com/article/your-mother-your-mother-your-mother-first-reviews/",
+     "https://www.filmdraft.co/movies/your-mother-your-mother-your-mother/reviews",
+     "https://letterboxd.com/film/your-mother-your-mother-your-mother/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:union town:2026": {
+   "titulo": "Union Town",
+   "estado": "En observación",
+   "resumen": "Barbara Kopple sigue a repartidores de aplicaciones y trabajadores de Amazon y UPS mientras se organizan en Nueva York. Debutó fuera de competición en Venecia y suma un 100% en Rotten Tomatoes con 17 reseñas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.57,
+    "critica": "Rotten Tomatoes 100% con 17 críticas. The Guardian destacó la fuerza del retrato laboral. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/moviegenre.php?chv=list&genre=DO&nodoc=&orderby=year&p=10",
+     "https://www.rottentomatoes.com/m/union_town",
+     "https://www.labiennale.org/en/cinema/2026/venice-open-out-competition/union-town",
+     "https://www.theguardian.com/film/2026/sep/09/union-town-review-barbara-kopple-amazon-ups",
+     "https://www.filmdraft.co/movies/union-town/reviews",
+     "https://letterboxd.com/film/union-town/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:the last one for the road:2025": {
+   "titulo": "Le città di pianura",
+   "estado": "Probable",
+   "resumen": "Dos cincuentones arrastran a un estudiante de arquitectura de bar en bar por el Véneto. La crítica de Cannes celebró la comedia errante de Francesco Sossai y Letterboxd marca 3,8 sobre 5, con una acogida más templada en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 516,
+    "letterboxd": 3.8,
+    "critica": "Presentada en Un Certain Regard en Cannes. La Repubblica elogió el retrato del Véneto y el pulso de la comedia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/film863573.html",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=863573",
+     "https://www.repubblica.it/spettacoli/dossier/festival-di-cannes/2025/05/21/news/le_citta_di_pianura_francesco_sossai_cannes_recensione_alberto_crespi-424556436/amp/",
+     "https://evenitto.com/es/es/movies/the-last-one-for-the-road"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:drunken noodles:2025": {
+   "titulo": "Drunken Noodles",
+   "estado": "En observación",
+   "resumen": "Lucio Castro sigue a un joven artista queer por Nueva York con encuentros que saltan entre el presente, el recuerdo y la fantasía. Pasó por la Semana de la Crítica de Cannes y Letterboxd marca 3,2 sobre 5.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.2,
+    "critica": "Rotten Tomatoes 100% y TheWrap subraya la escala íntima del drama. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film685215.html",
+     "https://www.rottentomatoes.com/m/drunken_noodles",
+     "https://www.thewrap.com/drunken-noodles-review-lucio-castro-cannes/",
+     "https://www.filmlinc.org/nyff2025/films/drunken-noodles/",
+     "https://evenitto.com/nl/nl/movies/drunken-noodles",
+     "https://letterboxd.com/film/drunken-noodles/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:double freedom:2026": {
+   "titulo": "La libertad doble",
+   "estado": "En observación",
+   "resumen": "Lisandro Alonso vuelve a filmar al hachero Misael Saavedra veinticinco años después de La libertad. Pasó por la Quincena de Cineastas y recibió cinco estrellas de La Vanguardia, frente a un 4,3 de 47 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 4.3,
+    "fa_votos": 47,
+    "letterboxd": 3.4,
+    "critica": "La Vanguardia le dio 5/5 y Otros Cines recogió su buena acogida crítica en la Quincena de Cineastas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film455408.html",
+     "https://www.lavanguardia.com/cultura/20261127/11693975/libertad-doble-retorno-esencias-otros-estrenos-semana.html",
+     "https://www.otroscines.com/post/festival-de-cannes-2026-la-libertad-doble-de-lisandro-alonso-fue-la-favorita-de-la-critica-y-hasta-de-medios-como-indiewire-y-variety",
+     "https://iff.day/film/double-freedom-2026",
+     "https://embed.letterboxd.com/film/double-freedom/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:memorias de un caracol:2024": {
+   "titulo": "Memoir of a Snail",
+   "estado": "Probable",
+   "resumen": "Adam Elliot usa la plastilina y el humor negro para contar la vida de Grace, separada de su hermano gemelo y empeñada en coleccionar caracoles. Ganó el Cristal al mejor largo en Annecy y tiene un 4,18 sobre 5 en Letterboxd.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 6157,
+    "letterboxd": 4.18,
+    "critica": "Metacritic 81 y Cristal al mejor largometraje en Annecy 2024. Time Out destacó el tono agridulce de la animación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film734032.html",
+     "https://www.imdb.com/es/title/tt23770030/criticreviews/",
+     "https://www.annecyfestival.com/about/archives/2024/award-winners/film-index%3Afilm-20243293",
+     "https://www.timeout.com/movies/memoir-of-a-snail-review-2025",
+     "https://www.filmdraft.co/movies/memoir-of-a-snail-2024"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:el 47:2024": {
+   "titulo": "El 47",
+   "estado": "Probable",
+   "resumen": "Eduard Fernández interpreta a Manolo Vital, el conductor que en 1978 llevó el autobús de la línea 47 hasta Torre Baró para demostrar que podía subir. La película ganó cinco Goyas, incluido el de mejor película compartido, y suma más de 25.000 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 25294,
+    "letterboxd": null,
+    "critica": "Cinco Goyas, incluido mejor película ex aequo con La infiltrada. Las reseñas de prensa destacan a Eduard Fernández y la reconstrucción de la lucha vecinal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film651337.html",
+     "https://www.premiosgoya.com/pelicula/el-47",
+     "https://www.sensacine.com/peliculas/pelicula-317665/criticas-prensa/",
+     "https://letterboxd.com/film/the-47/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-06",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-06 02:19",
+ "actualizado": "2026-12-06 02:24",
  "cuenta": {
   "Imprescindible": 24,
-  "Probable": 79,
-  "En observación": 167,
-  "Pasa": 46
+  "Probable": 83,
+  "En observación": 180,
+  "Pasa": 44
  }
 }
