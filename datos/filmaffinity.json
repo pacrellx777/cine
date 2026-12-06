@@ -290,7 +290,7 @@
   },
   "lb:i-only-rest-in-the-storm": {
    "nota": 7.3,
-   "votos": 323,
+   "votos": 324,
    "url": "https://www.filmaffinity.com/es/film299216.html",
    "titulo_fa": "La risa y la navaja",
    "anio_fa": 2025,
@@ -322,7 +322,7 @@
   },
   "lb:all-of-a-sudden-2026": {
    "nota": 7.6,
-   "votos": 202,
+   "votos": 204,
    "url": "https://www.filmaffinity.com/es/film982123.html",
    "titulo_fa": "De repente",
    "anio_fa": 2026,
@@ -975,7 +975,567 @@
    "titulo_fa": "[•REC]",
    "anio_fa": 2007,
    "fecha": "2026-12-05"
+  },
+  "lb:the-conjuring-the-devil-made-me-do-it": {
+   "nota": 5.6,
+   "votos": 11896,
+   "url": "https://www.filmaffinity.com/es/film179254.html",
+   "titulo_fa": "Expediente Warren: Obligado por el demonio",
+   "anio_fa": 2021,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-thing": {
+   "nota": 7.3,
+   "votos": 53523,
+   "url": "https://www.filmaffinity.com/es/film313264.html",
+   "titulo_fa": "La cosa (El enigma de otro mundo)",
+   "anio_fa": 1982,
+   "fecha": "2026-12-05"
+  },
+  "lb:green-room": {
+   "nota": 6.1,
+   "votos": 13731,
+   "url": "https://www.filmaffinity.com/es/film738639.html",
+   "titulo_fa": "Green Room",
+   "anio_fa": 2015,
+   "fecha": "2026-12-05"
+  },
+  "lb:seven-samurai": {
+   "nota": 8.4,
+   "votos": 44911,
+   "url": "https://www.filmaffinity.com/es/film168398.html",
+   "titulo_fa": "Los siete samuráis",
+   "anio_fa": 1954,
+   "fecha": "2026-12-05"
+  },
+  "lb:harakiri": {
+   "nota": 8.5,
+   "votos": 15982,
+   "url": "https://www.filmaffinity.com/es/film209631.html",
+   "titulo_fa": "Harakiri",
+   "anio_fa": 1962,
+   "fecha": "2026-12-05"
+  },
+  "lb:suspiria": {
+   "nota": 6.6,
+   "votos": 12356,
+   "url": "https://www.filmaffinity.com/es/film414789.html",
+   "titulo_fa": "Suspiria",
+   "anio_fa": 1977,
+   "fecha": "2026-12-05"
+  },
+  "lb:scream": {
+   "nota": 5.8,
+   "votos": 73841,
+   "url": "https://www.filmaffinity.com/es/film677939.html",
+   "titulo_fa": "Scream. Vigila quién llama",
+   "anio_fa": 1996,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-lodge-2019": {
+   "nota": 5.8,
+   "votos": 4127,
+   "url": "https://www.filmaffinity.com/es/film540071.html",
+   "titulo_fa": "La cabaña siniestra",
+   "anio_fa": 2019,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-ritual-2017": {
+   "nota": 5.5,
+   "votos": 12236,
+   "url": "https://www.filmaffinity.com/es/film759721.html",
+   "titulo_fa": "El ritual",
+   "anio_fa": 2017,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-ring-2002": {
+   "nota": 6.4,
+   "votos": 77634,
+   "url": "https://www.filmaffinity.com/es/film463599.html",
+   "titulo_fa": "The Ring (La señal)",
+   "anio_fa": 2002,
+   "fecha": "2026-12-05"
+  },
+  "lb:goodnight-mommy": {
+   "nota": 6.2,
+   "votos": 8761,
+   "url": "https://www.filmaffinity.com/es/film329094.html",
+   "titulo_fa": "Buenas noches, mamá",
+   "anio_fa": 2014,
+   "fecha": "2026-12-05"
+  },
+  "lb:it-comes-at-night": {
+   "nota": 5.5,
+   "votos": 7822,
+   "url": "https://www.filmaffinity.com/es/film846046.html",
+   "titulo_fa": "Llega de noche",
+   "anio_fa": 2017,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-conjuring": {
+   "nota": 6.8,
+   "votos": 53834,
+   "url": "https://www.filmaffinity.com/es/film233180.html",
+   "titulo_fa": "Expediente Warren: The Conjuring",
+   "anio_fa": 2013,
+   "fecha": "2026-12-05"
+  },
+  "lb:climax-2018": {
+   "nota": 6.6,
+   "votos": 11040,
+   "url": "https://www.filmaffinity.com/es/film509136.html",
+   "titulo_fa": "Climax",
+   "anio_fa": 2018,
+   "fecha": "2026-12-05"
+  },
+  "lb:alien": {
+   "nota": 8.1,
+   "votos": 128572,
+   "url": "https://www.filmaffinity.com/es/film708792.html",
+   "titulo_fa": "Alien, el octavo pasajero",
+   "anio_fa": 1979,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-exorcist": {
+   "nota": 7.7,
+   "votos": 105201,
+   "url": "https://www.filmaffinity.com/es/film519065.html",
+   "titulo_fa": "El exorcista",
+   "anio_fa": 1973,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-invisible-man-2020": {
+   "nota": 6.1,
+   "votos": 19122,
+   "url": "https://www.filmaffinity.com/es/film934181.html",
+   "titulo_fa": "El hombre invisible",
+   "anio_fa": 2020,
+   "fecha": "2026-12-05"
+  },
+  "lb:mandy-2018": {
+   "nota": 5.7,
+   "votos": 9396,
+   "url": "https://www.filmaffinity.com/es/film661443.html",
+   "titulo_fa": "Mandy",
+   "anio_fa": 2018,
+   "fecha": "2026-12-05"
+  },
+  "lb:under-the-skin-2013": {
+   "nota": 5.8,
+   "votos": 15402,
+   "url": "https://www.filmaffinity.com/es/film189028.html",
+   "titulo_fa": "Under the Skin",
+   "anio_fa": 2013,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-neon-demon": {
+   "nota": 5.6,
+   "votos": 11340,
+   "url": "https://www.filmaffinity.com/es/film522774.html",
+   "titulo_fa": "The Neon Demon",
+   "anio_fa": 2016,
+   "fecha": "2026-12-05"
+  },
+  "lb:creepy": {
+   "nota": 6.0,
+   "votos": 708,
+   "url": "https://www.filmaffinity.com/es/film529300.html",
+   "titulo_fa": "Creepy",
+   "anio_fa": 2016,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-lords-of-salem": {
+   "nota": 4.8,
+   "votos": 5264,
+   "url": "https://www.filmaffinity.com/es/film287309.html",
+   "titulo_fa": "The Lords of Salem",
+   "anio_fa": 2012,
+   "fecha": "2026-12-05"
+  },
+  "lb:rosemarys-baby": {
+   "nota": 7.7,
+   "votos": 64827,
+   "url": "https://www.filmaffinity.com/es/film721028.html",
+   "titulo_fa": "La semilla del diablo",
+   "anio_fa": 1968,
+   "fecha": "2026-12-05"
+  },
+  "lb:mother-2017": {
+   "nota": 6.3,
+   "votos": 30756,
+   "url": "https://www.filmaffinity.com/es/film594704.html",
+   "titulo_fa": "Madre!",
+   "anio_fa": 2017,
+   "fecha": "2026-12-05"
+  },
+  "lb:suspiria-2018": {
+   "nota": 6.1,
+   "votos": 9193,
+   "url": "https://www.filmaffinity.com/es/film576961.html",
+   "titulo_fa": "Suspiria",
+   "anio_fa": 2018,
+   "fecha": "2026-12-05"
+  },
+  "lb:it-follows": {
+   "nota": 6.3,
+   "votos": 28980,
+   "url": "https://www.filmaffinity.com/es/film811561.html",
+   "titulo_fa": "It Follows",
+   "anio_fa": 2014,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-invitation-2015": {
+   "nota": 6.3,
+   "votos": 20788,
+   "url": "https://www.filmaffinity.com/es/film779556.html",
+   "titulo_fa": "La invitación",
+   "anio_fa": 2015,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-cabin-in-the-woods": {
+   "nota": 6.1,
+   "votos": 36465,
+   "url": "https://www.filmaffinity.com/es/film637438.html",
+   "titulo_fa": "La cabaña en el bosque",
+   "anio_fa": 2011,
+   "fecha": "2026-12-05"
+  },
+  "lb:possessor": {
+   "nota": 6.0,
+   "votos": 5351,
+   "url": "https://www.filmaffinity.com/es/film879212.html",
+   "titulo_fa": "Possessor",
+   "anio_fa": 2020,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-fifth-element": {
+   "nota": 6.6,
+   "votos": 97929,
+   "url": "https://www.filmaffinity.com/es/film217833.html",
+   "titulo_fa": "El quinto elemento",
+   "anio_fa": 1997,
+   "fecha": "2026-12-05"
+  },
+  "lb:die-hard": {
+   "nota": 7.2,
+   "votos": 122175,
+   "url": "https://www.filmaffinity.com/es/film385351.html",
+   "titulo_fa": "Jungla de cristal",
+   "anio_fa": 1988,
+   "fecha": "2026-12-05"
+  },
+  "lb:twelve-monkeys": {
+   "nota": 7.4,
+   "votos": 122441,
+   "url": "https://www.filmaffinity.com/es/film486826.html",
+   "titulo_fa": "12 monos",
+   "anio_fa": 1995,
+   "fecha": "2026-12-05"
+  },
+  "lb:a-quiet-place-part-ii": {
+   "nota": 6.4,
+   "votos": 22145,
+   "url": "https://www.filmaffinity.com/es/film990795.html",
+   "titulo_fa": "Un lugar tranquilo 2",
+   "anio_fa": 2020,
+   "fecha": "2026-12-05"
+  },
+  "lb:a-quiet-place-2018": {
+   "nota": 6.6,
+   "votos": 39788,
+   "url": "https://www.filmaffinity.com/es/film594338.html",
+   "titulo_fa": "Un lugar tranquilo",
+   "anio_fa": 2018,
+   "fecha": "2026-12-05"
+  },
+  "lb:ran": {
+   "nota": 8.0,
+   "votos": 29927,
+   "url": "https://www.filmaffinity.com/es/film782065.html",
+   "titulo_fa": "Ran",
+   "anio_fa": 1985,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-mitchells-vs-the-machines": {
+   "nota": 7.1,
+   "votos": 13962,
+   "url": "https://www.filmaffinity.com/es/film209397.html",
+   "titulo_fa": "Los Mitchell contra las máquinas",
+   "anio_fa": 2021,
+   "fecha": "2026-12-05"
+  },
+  "lb:edge-of-tomorrow": {
+   "nota": 6.8,
+   "votos": 46541,
+   "url": "https://www.filmaffinity.com/es/film461628.html",
+   "titulo_fa": "Al filo del mañana",
+   "anio_fa": 2014,
+   "fecha": "2026-12-05"
+  },
+  "lb:american-beauty": {
+   "nota": 7.9,
+   "votos": 174297,
+   "url": "https://www.filmaffinity.com/es/film505307.html",
+   "titulo_fa": "American Beauty",
+   "anio_fa": 1999,
+   "fecha": "2026-12-05"
+  },
+  "lb:wrath-of-man": {
+   "nota": 6.3,
+   "votos": 13948,
+   "url": "https://www.filmaffinity.com/es/film731110.html",
+   "titulo_fa": "Despierta la furia",
+   "anio_fa": 2021,
+   "fecha": "2026-12-05"
+  },
+  "lb:come-and-see": {
+   "nota": 7.8,
+   "votos": 9799,
+   "url": "https://www.filmaffinity.com/es/film843365.html",
+   "titulo_fa": "Masacre. Ven y mira",
+   "anio_fa": 1985,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-mauritanian": {
+   "nota": 6.7,
+   "votos": 5256,
+   "url": "https://www.filmaffinity.com/es/film660089.html",
+   "titulo_fa": "The Mauritanian",
+   "anio_fa": 2021,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-texas-chain-saw-massacre": {
+   "nota": 6.7,
+   "votos": 48729,
+   "url": "https://www.filmaffinity.com/es/film106098.html",
+   "titulo_fa": "La matanza de Texas",
+   "anio_fa": 1974,
+   "fecha": "2026-12-05"
+  },
+  "lb:locke": {
+   "nota": 6.3,
+   "votos": 19526,
+   "url": "https://www.filmaffinity.com/es/film450101.html",
+   "titulo_fa": "Locke",
+   "anio_fa": 2013,
+   "fecha": "2026-12-05"
+  },
+  "lb:shiva-baby-2020": {
+   "nota": 6.3,
+   "votos": 4440,
+   "url": "https://www.filmaffinity.com/es/film119467.html",
+   "titulo_fa": "Shiva Baby",
+   "anio_fa": 2020,
+   "fecha": "2026-12-05"
+  },
+  "lb:first-reformed": {
+   "nota": 6.4,
+   "votos": 7183,
+   "url": "https://www.filmaffinity.com/es/film479690.html",
+   "titulo_fa": "El reverendo",
+   "anio_fa": 2017,
+   "fecha": "2026-12-05"
+  },
+  "lb:looper": {
+   "nota": 6.6,
+   "votos": 64403,
+   "url": "https://www.filmaffinity.com/es/film301754.html",
+   "titulo_fa": "Looper",
+   "anio_fa": 2012,
+   "fecha": "2026-12-05"
+  },
+  "lb:unbreakable": {
+   "nota": 6.7,
+   "votos": 61816,
+   "url": "https://www.filmaffinity.com/es/film136438.html",
+   "titulo_fa": "El protegido",
+   "anio_fa": 2000,
+   "fecha": "2026-12-05"
+  },
+  "lb:shaun-of-the-dead": {
+   "nota": 6.8,
+   "votos": 46656,
+   "url": "https://www.filmaffinity.com/es/film860586.html",
+   "titulo_fa": "Zombies Party",
+   "anio_fa": 2004,
+   "fecha": "2026-12-05"
+  },
+  "lb:speed": {
+   "nota": 5.9,
+   "votos": 91308,
+   "url": "https://www.filmaffinity.com/es/film324271.html",
+   "titulo_fa": "Speed: Máxima potencia",
+   "anio_fa": 1994,
+   "fecha": "2026-12-05"
+  },
+  "lb:friday": {
+   "nota": 5.7,
+   "votos": 1265,
+   "url": "https://www.filmaffinity.com/es/film896459.html",
+   "titulo_fa": "Todo en un viernes (Friday)",
+   "anio_fa": 1995,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-host": {
+   "nota": 6.0,
+   "votos": 34261,
+   "url": "https://www.filmaffinity.com/es/film991024.html",
+   "titulo_fa": "The Host",
+   "anio_fa": 2006,
+   "fecha": "2026-12-05"
+  },
+  "lb:mad-max-fury-road": {
+   "nota": 7.2,
+   "votos": 73377,
+   "url": "https://www.filmaffinity.com/es/film620090.html",
+   "titulo_fa": "Mad Max: Furia en la carretera",
+   "anio_fa": 2015,
+   "fecha": "2026-12-05"
+  },
+  "lb:citizen-kane": {
+   "nota": 8.2,
+   "votos": 82244,
+   "url": "https://www.filmaffinity.com/es/film615891.html",
+   "titulo_fa": "Ciudadano Kane",
+   "anio_fa": 1941,
+   "fecha": "2026-12-05"
+  },
+  "lb:psycho": {
+   "nota": 8.4,
+   "votos": 112885,
+   "url": "https://www.filmaffinity.com/es/film363992.html",
+   "titulo_fa": "Psicosis",
+   "anio_fa": 1960,
+   "fecha": "2026-12-05"
+  },
+  "lb:dawn-of-the-dead-2004": {
+   "nota": 6.5,
+   "votos": 49201,
+   "url": "https://www.filmaffinity.com/es/film473237.html",
+   "titulo_fa": "Amanecer de los muertos",
+   "anio_fa": 2004,
+   "fecha": "2026-12-05"
+  },
+  "lb:300": {
+   "nota": 7.2,
+   "votos": 148736,
+   "url": "https://www.filmaffinity.com/es/film186830.html",
+   "titulo_fa": "300",
+   "anio_fa": 2006,
+   "fecha": "2026-12-05"
+  },
+  "lb:watchmen": {
+   "nota": 6.8,
+   "votos": 79685,
+   "url": "https://www.filmaffinity.com/es/film267002.html",
+   "titulo_fa": "Watchmen",
+   "anio_fa": 2009,
+   "fecha": "2026-12-05"
+  },
+  "lb:zodiac": {
+   "nota": 6.8,
+   "votos": 74261,
+   "url": "https://www.filmaffinity.com/es/film300908.html",
+   "titulo_fa": "Zodiac",
+   "anio_fa": 2007,
+   "fecha": "2026-12-05"
+  },
+  "lb:the-curious-case-of-benjamin-button": {
+   "nota": 7.2,
+   "votos": 126981,
+   "url": "https://www.filmaffinity.com/es/film360471.html",
+   "titulo_fa": "El curioso caso de Benjamin Button",
+   "anio_fa": 2008,
+   "fecha": "2026-12-05"
+  },
+  "lb:once-upon-a-time-in-the-west": {
+   "nota": 8.2,
+   "votos": 28309,
+   "url": "https://www.filmaffinity.com/es/film100958.html",
+   "titulo_fa": "Hasta que llegó su hora",
+   "anio_fa": 1968,
+   "fecha": "2026-12-05"
+  },
+  "lb:dog-day-afternoon": {
+   "nota": 7.4,
+   "votos": 23693,
+   "url": "https://www.filmaffinity.com/es/film663851.html",
+   "titulo_fa": "Tarde de perros",
+   "anio_fa": 1975,
+   "fecha": "2026-12-05"
+  },
+  "lb:apocalypse-now": {
+   "nota": 8.2,
+   "votos": 111719,
+   "url": "https://www.filmaffinity.com/es/film701892.html",
+   "titulo_fa": "Apocalypse Now",
+   "anio_fa": 1979,
+   "fecha": "2026-12-05"
+  },
+  "lb:catch-me-if-you-can-2002": {
+   "nota": 7.3,
+   "votos": 93159,
+   "url": "https://www.filmaffinity.com/es/film264309.html",
+   "titulo_fa": "Atrápame si puedes",
+   "anio_fa": 2002,
+   "fecha": "2026-12-05"
+  },
+  "lb:jurassic-park": {
+   "nota": 7.1,
+   "votos": 151532,
+   "url": "https://www.filmaffinity.com/es/film152490.html",
+   "titulo_fa": "Parque Jurásico (Jurassic Park)",
+   "anio_fa": 1993,
+   "fecha": "2026-12-05"
+  },
+  "lb:raiders-of-the-lost-ark": {
+   "nota": 7.8,
+   "votos": 138247,
+   "url": "https://www.filmaffinity.com/es/film727297.html",
+   "titulo_fa": "En busca del arca perdida",
+   "anio_fa": 1981,
+   "fecha": "2026-12-05"
+  },
+  "lb:sleepy-hollow": {
+   "nota": 6.9,
+   "votos": 88294,
+   "url": "https://www.filmaffinity.com/es/film575519.html",
+   "titulo_fa": "Sleepy Hollow",
+   "anio_fa": 1999,
+   "fecha": "2026-12-05"
+  },
+  "lb:big-fish": {
+   "nota": 7.9,
+   "votos": 134627,
+   "url": "https://www.filmaffinity.com/es/film974553.html",
+   "titulo_fa": "Big Fish",
+   "anio_fa": 2003,
+   "fecha": "2026-12-05"
+  },
+  "lb:death-proof": {
+   "nota": 6.6,
+   "votos": 61353,
+   "url": "https://www.filmaffinity.com/es/film745914.html",
+   "titulo_fa": "Death Proof",
+   "anio_fa": 2007,
+   "fecha": "2026-12-05"
+  },
+  "lb:jackie-brown": {
+   "nota": 7.2,
+   "votos": 59598,
+   "url": "https://www.filmaffinity.com/es/film895044.html",
+   "titulo_fa": "Jackie Brown",
+   "anio_fa": 1997,
+   "fecha": "2026-12-05"
+  },
+  "lb:sin-city": {
+   "nota": 7.4,
+   "votos": 123231,
+   "url": "https://www.filmaffinity.com/es/film495832.html",
+   "titulo_fa": "Sin City (Ciudad del pecado)",
+   "anio_fa": 2005,
+   "fecha": "2026-12-05"
   }
  },
- "actualizado": "2026-12-05 15:04"
+ "actualizado": "2026-12-06 03:47"
 }

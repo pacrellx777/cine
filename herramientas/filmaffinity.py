@@ -13,8 +13,12 @@ Uso: python herramientas/filmaffinity.py [--todas] [--max N] [--subir]
      python herramientas/filmaffinity.py --top [--subir]   (las mejores de los últimos años -> datos/fa_top.json)
   sin --todas: solo las que no tienen nota o la tienen con < 500 votos o de hace más de 7 días.
   --subir: al terminar, commit y push de datos/filmaffinity.json.
-Solo biblioteca estándar. Una búsqueda cada ~9 s (a ~3 s FilmAffinity corta tras ~100): 400 películas, ~1 h.
-Si corta (429), guarda, espera 15 min y sigue (hasta 4 veces).
+Solo biblioteca estándar. Una búsqueda cada ~22 s: a ~9 s FilmAffinity cortó (429) tras ~75 y, al reintentar,
+dejó la IP bloqueada ~6 h (5-dic-2026). Por eso, si corta, guarda y PARA (sale con código 2): sigue al día siguiente.
+Orden (6-dic-2026): primero las que tienen veredicto y no tienen nota, luego las demás sin nota, luego repasos.
+Repaso: sin nota o < 500 votos, cada 3 días; de los 2 últimos años, cada 14; el resto, cada 90.
+Las que FilmAffinity aún no puntúa se apuntan en ~/cine-fa-sin.json para no buscarlas cada día.
+--top solo se rehace si fa_top.json tiene 6 días o más (o con --forzar).
 """
 import argparse, datetime as dt, html, json, os, random, re, subprocess, sys, time, unicodedata
 import urllib.parse, urllib.request
@@ -129,6 +133,9 @@ def top_pagina(genero, desde, hasta):
 
 
 def top(a):
+    viejo = leer("fa_top.json", {}).get("fecha", "2000-01-01")
+    if not a.forzar and dt.date.fromisoformat(viejo) > dt.date.today() - dt.timedelta(days=6):
+        print(f"Hecho: 0 en fa_top.json (ya es del {viejo}; se rehace cada semana)"); return
     hasta = dt.date.today().year; desde = hasta - 2
     pelis = {}
     for g, nombre in TOP_GENEROS.items():
@@ -160,50 +167,62 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--top", action="store_true")
     ap.add_argument("--todas", action="store_true")
-    ap.add_argument("--max", type=int, default=1000)
+    ap.add_argument("--max", type=int, default=150)
     ap.add_argument("--subir", action="store_true")
+    ap.add_argument("--forzar", action="store_true")
     a = ap.parse_args()
     if a.top: return top(a)
     fa = leer("filmaffinity.json", {"peliculas": {}})
     hechas = fa["peliculas"]
-    lista = []
-    for k, p in peliculas().items():
+    ver = leer("veredictos.json", {"peliculas": {}}).get("peliculas", {})
+    sin_f = os.path.join(os.path.expanduser("~"), "cine-fa-sin.json")
+    try: sin_nota = json.load(open(sin_f, encoding="utf-8"))
+    except (OSError, ValueError): sin_nota = {}
+    hoy = dt.date.today(); este = hoy.year
+    dias = lambda f: (hoy - dt.date.fromisoformat(f or "2000-01-01")).days
+    todas = peliculas(); lista = []
+    for k, p in todas.items():
         h = hechas.get(k)
-        viejo = not h or not h.get("nota") or (h.get("votos") or 0) < 500 or \
-            (dt.date.fromisoformat(h.get("fecha", "2000-01-01")) < dt.date.today() - dt.timedelta(days=7))
-        if a.todas or viejo: lista.append((k, p))
-    print(f"{len(lista)} películas que mirar (de {len(peliculas())}).", flush=True)
-    bien = sin = fallos = 0
-    for i, (k, p) in enumerate(lista[:a.max], 1):
-        r, cortes = None, 0
-        while True:
-            try:
-                for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
-                    r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
-                    time.sleep(7 + 4 * random.random())  # despacio: a ~3 s FilmAffinity corta (429) tras ~100
-                    if r: break
-                break
-            except Exception as e:
-                if ("429" in str(e) or "403" in str(e)) and cortes < 4:
-                    cortes += 1; guardar(fa)
-                    print(f"  FilmAffinity corta ({e}): espera 15 min y sigue ({cortes}/4)", flush=True)
-                    time.sleep(900); continue
-                r = "error"; break
-        if r == "error":  # una que falla no para las demás
-            fallos += 1; print(f"  {i:>3} ERROR {k}", flush=True)
-            if cortes >= 4: print("  FilmAffinity sigue cortando: se para y se guarda lo hecho."); break
-            continue
+        if a.todas: prio = 3
+        elif not h or not h.get("nota"):
+            if dias(sin_nota.get(k)) < 3: continue
+            prio = 0 if k in ver else 1
+        else:
+            cada = 3 if (h.get("votos") or 0) < 500 else 14 if (p["anio"] or 0) >= este - 1 else 90
+            if dias(h.get("fecha")) < cada: continue
+            prio = 2
+        lista.append((prio, -(p["anio"] or 0), k, p))
+    lista.sort(key=lambda x: x[:2])
+    print(f"{len(lista)} películas que mirar (de {len(todas)}); hoy, hasta {a.max}.", flush=True)
+    bien = sin = fallos = 0; cortado = False
+    for i, (_, _, k, p) in enumerate(lista[:a.max], 1):
+        r = None
+        try:
+            for t in dict.fromkeys(x for x in (p["titulo"], p["titulo_es"]) if x):
+                r = elegir(buscar(t, p["anio"]), p["anio"], p["directores"])
+                time.sleep(18 + 8 * random.random())
+                if r: break
+        except Exception as e:
+            if "429" in str(e) or "403" in str(e):
+                print(f"  FilmAffinity corta ({e}): se para y se guarda lo hecho; sigue otro día.", flush=True)
+                cortado = True; break
+            fallos += 1; print(f"  {i:>3} ERROR {k} ({e})", flush=True); continue
         if r and r["nota"] is not None:
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
                          "anio_fa": r["anio"], "fecha": HOY}
+            sin_nota.pop(k, None)
             bien += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> FA {r['nota']} ({r['votos']} votos) {r['titulo']}", flush=True)
         else:
             if k in hechas: hechas[k]["fecha"] = HOY
+            else: sin_nota[k] = HOY
             sin += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> sin nota todavía", flush=True)
         if i % 20 == 0: guardar(fa)
     guardar(fa)
-    print(f"Hecho: {bien} con nota, {sin} sin nota, {fallos} errores. Total en el archivo: {len(hechas)}.")
+    json.dump(sin_nota, open(sin_f, "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"Hecho: {bien} con nota, {sin} sin nota, {fallos} errores. Total en el archivo: {len(hechas)}. "
+          f"Quedan {max(len(lista) - a.max, 0) if not cortado else 'más'} para otro día.")
     if a.subir: subir(bien)
+    if cortado: sys.exit(2)
 
 
 def guardar(fa):
