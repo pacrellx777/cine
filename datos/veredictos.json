@@ -27810,13 +27810,535 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:el conde:2023": {
+   "estado": "Probable",
+   "resumen": "Una sátira política que transforma a Pinochet en vampiro mediante una fotografía expresionista en blanco y negro. Su crueldad, humor negro y personalidad visual justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo celebra su mordacidad y puesta en escena, y la incluye entre sus 50 mejores películas de 2023.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 2516,
+    "fa_titulo": "El Conde",
+    "fa_titulo_original": "El Conde",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film670314.html",
+    "letterboxd": null,
+    "critica": "Premio al mejor guion en Venecia; The Guardian destaca su farsa política macabra y su aproximación al legado de la dictadura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film670314.html",
+     "https://www.theguardian.com/film/2023/aug/31/el-conde-review-pablo-larrain-chile-pinochet"
+    ]
+   },
+   "encaje": {
+    "texto": "El blanco y negro expresionista recuerda a The Lighthouse (5★), mientras que su sátira absurda del poder conecta con Bugonia (5★).",
+    "a_favor": [
+     "The Lighthouse (5★)",
+     "Bugonia (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:maria:2024": {
+   "estado": "Pasa",
+   "resumen": "Un biopic operístico centrado en los últimos días de Maria Callas, con una fotografía nominada al Óscar. Su solemnidad y la contundente decepción de Calvo reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo considera que es la peor película de Larraín y cuestiona tanto su estética como la interpretación protagonista.",
+    "tono": "negativo",
+    "video": "ls57I5IABMs"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 3161,
+    "fa_titulo": "María Callas",
+    "fa_titulo_original": "Maria",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/gt/film213768.html",
+    "letterboxd": null,
+    "critica": "Nominaciones al Óscar de fotografía y al Globo de Oro de actriz; The Guardian defiende su retrato de Callas, aunque la recepción española resulta desigual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/gt/film213768.html",
+     "https://www.theguardian.com/film/article/2024/aug/29/maria-review-callas-angelina-jolie-pablo-larrain-paris"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dogman:2023": {
+   "estado": "Probable",
+   "resumen": "Un thriller extravagante sobre un marginado que encuentra refugio entre perros. Caleb Landry Jones sostiene una historia de trauma, violencia y transformación personal con una interpretación singular.",
+   "sensacine": {
+    "linea": "Calvo muestra interés por su premisa violenta y Caleb Landry Jones durante la presentación de Venecia 2023.",
+    "tono": "positivo",
+    "video": "8wpS4lTBeGA"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 4203,
+    "fa_titulo": "Dogman",
+    "fa_titulo_original": "Dogman",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film976364.html",
+    "letterboxd": null,
+    "critica": "Competición oficial de Venecia; The Guardian reconoce el atractivo de su protagonista dentro de una propuesta macabra y excéntrica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film976364.html",
+     "https://www.theguardian.com/film/2024/mar/05/dogman-review-luc-bessons-bizarre-and-macabre-tale-of-canines-and-drag"
+    ]
+   },
+   "encaje": {
+    "texto": "El retrato de un marginado traumatizado que deriva hacia la violencia tiene similitudes con Joker (4,5★).",
+    "a_favor": [
+     "Joker (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:strange way of life:2023": {
+   "estado": "Probable",
+   "resumen": "Un western romántico de 31 minutos con Ethan Hawke y Pedro Pascal. Su reinterpretación del género recibió una notable defensa crítica, aunque tus antecedentes con Almodóvar son moderados.",
+   "sensacine": {
+    "linea": "Calvo celebra su radicalidad y composición visual en Cannes, pese a algunas resoluciones de acción torpes.",
+    "tono": "positivo",
+    "video": "KTq3bRKPOXQ"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 4991,
+    "fa_titulo": "Extraña forma de vida",
+    "fa_titulo_original": "Extraña forma de vida",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film776514.html",
+    "letterboxd": null,
+    "critica": "37 críticas profesionales positivas frente a 3 negativas en FilmAffinity; El Mundo y El País defienden su reinterpretación del western, mientras Caimán discrepa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film776514.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Almodóvar promedia 3,25★ en dos películas y Ethan Hawke 3,2★ en cinco. No son antecedentes especialmente favorables.",
+    "a_favor": [
+     "Before Sunrise (4★)",
+     "Querer (4,5★), con Pedro Casablanc"
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ en 2 películas",
+     "Ethan Hawke: 3,2★ en 5 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mona lisa and the blood moon:2021": {
+   "estado": "Pasa",
+   "resumen": "Una fantasía sobrenatural nocturna ambientada en Nueva Orleans, con estética de serie B y una protagonista con poderes mentales. Su personalidad visual supera la profundidad de su historia.",
+   "sensacine": {
+    "linea": "Calvo la recomienda como una propuesta fantástica especialmente adecuada para Sitges 2021.",
+    "tono": "positivo",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 1660,
+    "fa_titulo": "Mona Lisa y la luna de sangre",
+    "fa_titulo_original": "Mona Lisa and the Blood Moon",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film225462.html",
+    "letterboxd": null,
+    "critica": "Metacritic 69/100; Variety y Time Out celebran su energía, pero The Guardian y Screen Daily cuestionan su sustancia narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=225462",
+     "https://www.theguardian.com/film/2021/sep/05/mona-lisa-and-the-blood-moon-review-b-movie-thrills-in-new-orleans-superhero-gumbo",
+     "https://www.imdb.com/title/tt8760670/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:in the earth:2021": {
+   "estado": "Pasa",
+   "resumen": "Ben Wheatley combina terror psicodélico, naturaleza hostil y experimentación sonora. Su parentesco con el folk horror resulta atractivo, pero el 4,5 de FilmAffinity refleja una recepción popular muy desfavorable.",
+   "sensacine": {
+    "linea": "Calvo valora el regreso de Wheatley al horror perturbador y al humor negro en Sitges 2021.",
+    "tono": "positivo",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 4.5,
+    "fa_votos": 1459,
+    "fa_titulo": "In The Earth",
+    "fa_titulo_original": "In The Earth",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/ie/film657381.html",
+    "letterboxd": null,
+    "critica": "The Guardian 4/5 y cuatro nominaciones a los BIFA; Variety cuestiona su desenlace y la recepción del público es especialmente baja.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ie/film657381.html"
+    ]
+   },
+   "encaje": {
+    "texto": "El terror ritual y psicodélico recuerda a Midsommar (5★), aunque su experimentación resulta más abstracta.",
+    "a_favor": [
+     "Midsommar (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:censor:2021": {
+   "estado": "Probable",
+   "resumen": "Terror psicológico sobre una censora cinematográfica cuya percepción de la realidad comienza a desintegrarse. Su discurso sobre las imágenes violentas y la obsesión personal merece atención pese a su discreta nota popular.",
+   "sensacine": {
+    "linea": "Calvo la considera brillante y destaca la interpretación de Niamh Algar y su descenso hacia la locura.",
+    "tono": "entusiasta",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 1568,
+    "fa_titulo": "Censor",
+    "fa_titulo_original": "Censor",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film245467.html",
+    "letterboxd": null,
+    "critica": "Ganadora del Méliès de Oro, nueve nominaciones a los BIFA y 4/5 en The Guardian; IndieWire defiende su reflexión sobre la censura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film245467.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=245467"
+    ]
+   },
+   "encaje": {
+    "texto": "La protagonista obsesiva, la pérdida de identidad y la confusión entre realidad y fantasía conectan con Black Swan (5★).",
+    "a_favor": [
+     "Black Swan (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cryptozoo:2021": {
+   "estado": "Probable",
+   "resumen": "Animación adulta artesanal y alucinógena que utiliza criaturas mitológicas para cuestionar la explotación comercial. Su personalidad estética y la defensa de Calvo la alejan de la animación convencional.",
+   "sensacine": {
+    "linea": "Calvo celebra su extraordinaria imaginación visual y la recomienda con entusiasmo en Sitges.",
+    "tono": "entusiasta",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 574,
+    "fa_titulo": "Cryptozoo",
+    "fa_titulo_original": "Cryptozoo",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/en/film358136.html",
+    "letterboxd": null,
+    "critica": "The Guardian 4/5 por su singularidad artesanal; RogerEbert.com 2/4 por sus limitaciones narrativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film358136.html",
+     "https://www.rottentomatoes.com/m/cryptozoo"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kazn:2021": {
+   "estado": "Probable",
+   "resumen": "Un thriller criminal ruso de estructura fragmentada que explora una investigación obsesiva durante los últimos años de la Unión Soviética. La comparación de Calvo con Memories of Murder resulta especialmente relevante para ti.",
+   "sensacine": {
+    "linea": "Calvo la considera una joya oculta de Sitges y la relaciona con Mindhunter y Memories of Murder.",
+    "tono": "entusiasta",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 1366,
+    "fa_titulo": "La ejecución",
+    "fa_titulo_original": "Kazn",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film146782.html",
+    "letterboxd": null,
+    "critica": "Mención especial a la ópera prima en Sitges; Quim Casas, de El Periódico, le concede 3/5 y destaca su retrato social de la perestroika.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film146782.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal obsesiva y su atención al contexto social presentan un parentesco directo con Memories of Murder (5★).",
+    "a_favor": [
+     "Memories of Murder (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:titane:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las obras más radicales del terror corporal contemporáneo, capaz de transformar la violencia extrema en una historia de identidad y afecto. Su Palma de Oro, impacto cultural y defensa crítica compensan ampliamente la división del público.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor obra de Ducournau por su imprevisibilidad, brutalidad y dimensión emocional.",
+    "tono": "entusiasta",
+    "video": "-BcCndsWfhM"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 12998,
+    "fa_titulo": "Titane",
+    "fa_titulo_original": "Titane",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/cl/film391754.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro en Cannes, premio del público Midnight Madness en Toronto y 39 críticas profesionales positivas frente a 3 negativas en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film391754.html",
+     "https://www.theguardian.com/film/2021/dec/26/titane-review-julia-ducournau-palme-dor-cronenberg-agathe-rousselle"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Ducournau, Raw (3,5★). Su transformación corporal, intensidad psicológica y radicalidad conectan con Black Swan (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Black Swan (5★)",
+     "The Lighthouse (5★)"
+    ],
+    "en_contra": [
+     "Raw (3,5★), único antecedente con Ducournau"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:venus:2022": {
+   "estado": "Pasa",
+   "resumen": "Balagueró mezcla narcothriller, terror lovecraftiano y violencia desatada. Calvo disfruta especialmente sus excesos, pero la recepción popular y la irregularidad narrativa reducen su atractivo.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Balagueró desde Mientras duermes, aunque reconoce altibajos.",
+    "tono": "positivo",
+    "video": "fvjW_XL9fJw"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 6150,
+    "fa_titulo": "Venus",
+    "fa_titulo_original": "Venus",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film744153.html",
+    "letterboxd": null,
+    "critica": "Seleccionada en Midnight Madness de Toronto; cinco críticas profesionales positivas y cinco mixtas en FilmAffinity, con reservas sobre su mezcla de géneros.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film744153.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror sobrenatural español presenta cierta proximidad con Veronica (2,5★), aunque Venus apuesta por una violencia más extrema.",
+    "a_favor": [],
+    "en_contra": [
+     "Veronica (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:blonde:2022": {
+   "estado": "Probable",
+   "resumen": "Andrew Dominik convierte la vida de Marilyn Monroe en una pesadilla psicológica y formalmente agresiva. Fue una de las películas más discutidas de 2022 y su radicalidad justifica verla pese a su mala recepción popular.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Venecia 2022 y destaca la extraordinaria interpretación de Ana de Armas, aunque reconoce sus excesos.",
+    "tono": "entusiasta",
+    "video": "lqhdc7C0TZ4"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 10889,
+    "fa_titulo": "Blonde",
+    "fa_titulo_original": "Blonde",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film257670.html",
+    "letterboxd": null,
+    "critica": "Nominación al Óscar de Ana de Armas; 23 críticas profesionales positivas, 18 mixtas y 8 negativas en FilmAffinity. Generó un intenso debate sobre explotación y representación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film257670.html?nocache=4509"
+    ]
+   },
+   "encaje": {
+    "texto": "La destrucción psicológica de una artista sometida a exigencias externas y la narración subjetiva recuerdan a Black Swan (5★).",
+    "a_favor": [
+     "Black Swan (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:e stata la mano di dio:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Sorrentino reconstruye su adolescencia napolitana mediante el fútbol, la familia, el duelo y el descubrimiento del cine. Su extraordinario consenso y el entusiasmo de Calvo justifican una prioridad alta.",
+   "sensacine": {
+    "linea": "Calvo celebra su dimensión autobiográfica, humor y melancolía, y la incluye entre lo mejor de 2021.",
+    "tono": "entusiasta",
+    "video": "peSxihmWAsQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 16768,
+    "fa_titulo": "Fue la mano de Dios",
+    "fa_titulo_original": "È stata la mano di Dio",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film751998.html",
+    "letterboxd": null,
+    "critica": "Gran Premio del Jurado en Venecia, nominación al Óscar internacional y cuatro David di Donatello; 36 críticas profesionales positivas y ninguna negativa en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film751998.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La formación sentimental de un joven italiano y su descubrimiento del cine conectan directamente con Cinema Paradiso (4,5★).",
+    "a_favor": [
+     "Cinema Paradiso (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:veneciafrenia:2021": {
+   "estado": "Pasa",
+   "resumen": "Un slasher veneciano que combina sátira turística y homenaje al giallo italiano. Su ambientación resulta atractiva, pero el desarrollo argumental y el desenlace debilitan considerablemente la propuesta.",
+   "sensacine": {
+    "linea": "Calvo aprecia su atmósfera y homenaje al terror italiano, pero cuestiona su último tramo y final.",
+    "tono": "mixto",
+    "video": "zUw2gB8zEKM"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 10019,
+    "fa_titulo": "Veneciafrenia",
+    "fa_titulo_original": "Veneciafrenia",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film291745.html",
+    "letterboxd": null,
+    "critica": "Fotogramas 4/5, pero ABC 2/5 y El País cuestiona su eficacia como slasher; recepción popular claramente desfavorable.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film291745.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dependencia de las convenciones del slasher presenta afinidades con Ma (2,5★), aunque incorpora una dimensión satírica.",
+    "a_favor": [],
+    "en_contra": [
+     "Ma (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the vast of night:2019": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción independiente construida alrededor de una misteriosa señal radiofónica. Su utilización del sonido, los planos secuencia y la tensión sostenida convierte una premisa sencilla en un ejercicio formal muy personal.",
+   "sensacine": {
+    "linea": "Calvo celebra su inventiva audiovisual y la sitúa en el puesto 20 de sus mejores películas de 2020, compartido con Historia de lo oculto.",
+    "tono": "entusiasta",
+    "video": "FHKpsEnb0ks"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 6694,
+    "fa_titulo": "The Vast of Night",
+    "fa_titulo_original": "The Vast of Night",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film826435.html",
+    "letterboxd": null,
+    "critica": "Premio Gotham al mejor director novel; RogerEbert.com 4/4 y Variety celebra su capacidad para construir suspense sin depender de efectos especiales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film826435.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La importancia narrativa del sonido recuerda a Sound of Metal (4,5★), aunque sus historias pertenecen a géneros distintos.",
+    "a_favor": [
+     "Sound of Metal (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the beatles get back:2021": {
+   "estado": "En observación",
+   "resumen": "The Beatles: Get Back - The Rooftop Concert recupera en 64 minutos la última actuación pública del grupo. Su valor documental y musical es notable, aunque su atractivo depende parcialmente del interés por los Beatles.",
+   "sensacine": {
+    "linea": "Calvo elogia la observación del proceso creativo en la miniserie The Beatles: Get Back de 2021, no específicamente el montaje del concierto de 2022.",
+    "tono": "entusiasta",
+    "video": "MvpPsAm4sIw"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 422,
+    "fa_titulo": "The Beatles: Get Back - El último concierto",
+    "fa_titulo_original": "The Beatles: Get Back - The Rooftop Concert",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/ve/film751722.html",
+    "letterboxd": null,
+    "critica": "The Guardian 5/5 y Rolling Stone Colombia 5/5. El candidato corresponde al concierto de 2022; la miniserie de 2021 tiene una ficha independiente con 8,2 y 3049 votos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/film751722.html",
+     "https://www.filmaffinity.com/gt/similar-movies.php?movie-id=637278",
+     "https://www.filmaffinity.com/mx/film305734.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:52",
+ "actualizado": "2026-12-07 02:57",
  "cuenta": {
-  "Imprescindible": 231,
-  "Probable": 300,
-  "En observación": 183,
-  "Pasa": 155
+  "Imprescindible": 233,
+  "Probable": 308,
+  "En observación": 184,
+  "Pasa": 160
  }
 }
