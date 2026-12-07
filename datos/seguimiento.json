@@ -15721,7 +15721,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
    "tmdb_poster_id": "tv/171802",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/171802"
   },
   "sc:the further mis adventures of cliff booth:2026": {
    "titulo": "The Further Mis-Adventures of Cliff Booth",
@@ -16971,7 +16972,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
    "tmdb_poster_id": "tv/288673",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/288673"
   },
   "sc:the incomer:2026": {
    "titulo": "The Incomer",
@@ -21823,8 +21825,11 @@
    "imdb_votos": 12217,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2024-10-10"
-   }
+    "preestreno": "2024-10-10",
+    "cines": "2025-09-12"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/the-rule-of-jenny-pen-27944.html",
+   "titulo_es_verificado": "La ley de Jenny Pen"
   },
   "sc:the shrouds:2024": {
    "titulo": "The Shrouds",
@@ -28462,7 +28467,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/pKWuCnx1DAjLFamTdYVRfK0cck6.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
    "tmdb_poster_id": "tv/224372",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/224372"
   },
   "sc:keeper:2025": {
    "titulo": "Keeper",
@@ -29160,7 +29166,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
    "tmdb_poster_id": "tv/220102",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/220102"
   },
   "sc:crime 101:2026": {
    "titulo": "Crime 101",
@@ -30791,7 +30798,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/9Krv5NvKa5a3Q3b1l2B3rP9Bj8E.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/yMjGzK7L4gwzpQNNtFKDeG79upo.jpg",
    "tmdb_poster_id": "tv/226362",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/226362"
   },
   "sc:guillermo del toro s cabinet of curiosities:2022": {
    "titulo": "Guillermo del Toro's Cabinet of Curiosities",
@@ -32925,7 +32933,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/cZdsqlIqhRbYNo8ttxb2ThC09Wa.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/llZodlkVKRkTdUsiRxvn8h80hhx.jpg",
    "tmdb_poster_id": "tv/249042",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/249042"
   },
   "sc:3 body problem:2024": {
    "titulo": "3 Body Problem",
@@ -37196,7 +37205,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/5UbrwzZUR5lcoDds2phuahFHHhi.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
    "tmdb_poster_id": "tv/138505",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/138505"
   },
   "sc:elemental:2023": {
    "titulo": "Elemental",
@@ -37469,7 +37479,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/8IIPZe4V2xNYFWY7lBY6GpN2L8O.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg",
    "tmdb_poster_id": "tv/157239",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "serie_verificada_es": "https://www.themoviedb.org/tv/157239"
   },
   "sc:west side story:2021": {
    "titulo": "West Side Story",
@@ -68338,7 +68349,11 @@
    "imdb_nota": 7.1,
    "imdb_votos": 529,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2027-02-12"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/artificial-29361.html",
+   "titulo_es_verificado": "Artificial"
   },
   "os:werwulf": {
    "titulo": "Werwulf",
@@ -68602,7 +68617,11 @@
    "imdb_nota": 7.2,
    "imdb_votos": 2189,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2027-01-06"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/behemoth-29284.html",
+   "titulo_es_verificado": "¡Behemoth!"
   },
   "os:once upon a time in harlem": {
    "titulo": "Once Upon a Time in Harlem",
@@ -68920,8 +68939,11 @@
    "imdb_votos": 680,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2026-12-18"
-   }
+    "digital": "2026-12-18",
+    "cines": "2026-12-04"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/ray-gunn-28986.html",
+   "titulo_es_verificado": "Ray Gunn"
   },
   "os:iron boy": {
    "titulo": "Iron Boy",
@@ -70447,7 +70469,11 @@
    "imdb_nota": 7,
    "imdb_votos": 4767,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2025-12-12"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/el-sendero-azul-28601.html",
+   "titulo_es_verificado": "El sendero azul"
   },
   "fu:dreams:2025": {
    "titulo": "Dreams",
@@ -70785,7 +70811,11 @@
    "imdb_nota": 6.6,
    "imdb_votos": 43795,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2026-01-16"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/si-pudiera-te-daria-una-patada-28413.html",
+   "titulo_es_verificado": "Si pudiera te daría una patada"
   },
   "fu:kontinental 25:2025": {
    "titulo": "Kontinental '25",
@@ -71484,8 +71514,11 @@
    "imdb_votos": 2727,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2025-09-21"
-   }
+    "preestreno": "2025-09-21",
+    "cines": "2026-05-08"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/coutures-2757.html",
+   "titulo_es_verificado": "Couture (Alta costura)"
   },
   "fu:the currents:2025": {
    "titulo": "The Currents",
@@ -74960,8 +74993,11 @@
    "imdb_votos": 1540,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2024-09-27"
-   }
+    "preestreno": "2024-09-27",
+    "cines": "2025-09-05"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/april-28406.html",
+   "titulo_es_verificado": "April"
   },
   "fu:the love that remains:2025": {
    "titulo": "The Love That Remains",
@@ -75620,7 +75656,11 @@
    "imdb_nota": 6.6,
    "imdb_votos": 3146,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2026-04-10"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/miroirs-no--3-28620.html",
+   "titulo_es_verificado": "Espejos n.º 3"
   },
   "fu:with hasan in gaza:2025": {
    "titulo": "With Hasan in Gaza",
@@ -78137,7 +78177,11 @@
    "imdb_nota": 6.6,
    "imdb_votos": 8078,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2026-01-16"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/el-sendero-de-la-sal-28687.html",
+   "titulo_es_verificado": "El sendero de la sal"
   },
   "fu:making marie antoinette:2026": {
    "titulo": "Making Marie Antoinette",
@@ -78769,8 +78813,11 @@
    "imdb_votos": 5628,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2025-09-19"
-   }
+    "preestreno": "2025-09-19",
+    "cines": "2026-02-06"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/la-tarta-del-presidente-28710.html",
+   "titulo_es_verificado": "La tarta del presidente"
   },
   "fu:attack on titan the last attack:2024": {
    "titulo": "Attack on Titan: The Last Attack",
@@ -79852,6 +79899,24 @@
    "campo": "fecha_cines_es",
    "nuevo": [
     "2027-02-19"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "os:artificial",
+   "titulo": "Artificial",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-02-12"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "os:behemoth",
+   "titulo": "Behemoth!",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-01-06"
    ],
    "fecha": "2026-12-07"
   }
