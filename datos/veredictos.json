@@ -35213,13 +35213,678 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:a man for all seasons:1966": {
+   "estado": "Probable",
+   "resumen": "Drama histórico construido alrededor de un conflicto moral entre la conciencia individual y el poder político. Sus seis Óscar y la interpretación de Paul Scofield justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Paul Scofield y su triunfo como mejor película.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 8671,
+    "fa_titulo": "Un hombre para la eternidad",
+    "fa_titulo_original": "A Man for All Seasons",
+    "fa_anio": 1966,
+    "fa_url": "https://www.filmaffinity.com/es/film566004.html",
+    "letterboxd": null,
+    "critica": "Seis Óscar; el Círculo de Críticos de Nueva York premió película, dirección, guion y actor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film566004.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=566004"
+    ]
+   },
+   "encaje": {
+    "texto": "Su confrontación dialéctica y moral recuerda parcialmente a 12 Angry Men (5★).",
+    "a_favor": [
+     "Conflicto moral y enfrentamiento dialéctico"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:save the tiger:1973": {
+   "estado": "Probable",
+   "resumen": "Retrato desencantado del capitalismo estadounidense a través de un empresario al borde de la ruina. El principal atractivo es Jack Lemmon, aunque Calvo cuestiona que esta fuera su interpretación más merecedora del Óscar.",
+   "sensacine": {
+    "linea": "Calvo elogia a Lemmon, pero considera su Óscar parcialmente un reconocimiento a toda su trayectoria.",
+    "tono": "mixto",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 844,
+    "fa_titulo": "Salvad al tigre",
+    "fa_titulo_original": "Save the Tiger",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/es/film189253.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert analiza favorablemente su retrato de la crisis moral estadounidense; Óscar para Jack Lemmon.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?stext=tiger%2C+tiger&stype=title",
+     "https://es.wikipedia.org/wiki/Salvad_al_tigre",
+     "https://www.rogerebert.com/reviews/save-the-tiger-1973"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:network:1976": {
+   "estado": "Imprescindible",
+   "resumen": "Sátira feroz sobre la mercantilización de la televisión, la manipulación de masas y la explotación del espectáculo. Sidney Lumet combina la contundencia de sus diálogos con una crítica social que sigue siendo relevante.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las mejores películas sobre periodismo y recuerda los Óscar de Peter Finch y Faye Dunaway.",
+    "tono": "positivo",
+    "video": "lbs41o15WCk"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 15541,
+    "fa_titulo": "Network, un mundo implacable",
+    "fa_titulo_original": "Network",
+    "fa_anio": 1976,
+    "fa_url": "https://www.filmaffinity.com/es/film480193.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar; Roger Ebert la incorporó a Great Movies, destacando la capacidad de Lumet y Chayefsky para construir su sátira televisiva.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film480193.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1970",
+     "https://www.rogerebert.com/reviews/great-movie-network-1976"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Sidney Lumet, 12 Angry Men (5★). Su crítica institucional y su fuerza dialéctica ofrecen una conexión directa.",
+    "a_favor": [
+     "Sidney Lumet: 5★ en una película"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:gandhi:1982": {
+   "estado": "Probable",
+   "resumen": "Gran epopeya política sobre la independencia india y la resistencia no violenta. Sus ocho Óscar avalan su importancia, aunque formalmente pertenece al biopic histórico clásico.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Ben Kingsley y el triunfo de Gandhi frente a E.T. the Extra-Terrestrial.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 41074,
+    "fa_titulo": "Gandhi",
+    "fa_titulo_original": "Gandhi",
+    "fa_anio": 1982,
+    "fa_url": "https://www.filmaffinity.com/es/film271708.html",
+    "letterboxd": null,
+    "critica": "Ocho Óscar y cinco BAFTA; Roger Ebert destaca su dimensión humana y la complejidad política del relato.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film271708.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1980",
+     "https://www.rogerebert.com/reviews/gandhi-1982"
+    ]
+   },
+   "encaje": {
+    "texto": "Ben Kingsley promedia 3,75★ en tus dos películas, exactamente tu media general.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wall street:1987": {
+   "estado": "Probable",
+   "resumen": "Oliver Stone convierte la especulación financiera y la ambición empresarial en un retrato de la corrupción moral de los ochenta. Gordon Gekko es una de las figuras cinematográficas emblemáticas del capitalismo financiero.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Michael Douglas por interpretar a Gordon Gekko.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 29580,
+    "fa_titulo": "Wall Street",
+    "fa_titulo_original": "Wall Street",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/es/film552975.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert: 3,5/4; Empire: 4/5. Óscar para Michael Douglas y notable influencia cultural.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film552975.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La ambición económica y la degradación moral de sus personajes tienen puntos de contacto con Uncut Gems (4,5★), aunque su puesta en escena es más convencional.",
+    "a_favor": [
+     "Ambición económica y conflictos morales"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rain man:1988": {
+   "estado": "Probable",
+   "resumen": "Road movie centrada en la transformación emocional de un hombre egoísta obligado a convivir con su hermano autista. Cuatro Óscar y una interpretación de Dustin Hoffman que marcó su carrera.",
+   "sensacine": {
+    "linea": "Calvo recuerda el segundo Óscar de Dustin Hoffman y su victoria como mejor película.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 91123,
+    "fa_titulo": "Rain Man",
+    "fa_titulo_original": "Rain Man",
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film579520.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar y Oso de Oro de Berlín; Roger Ebert destaca la interpretación de Hoffman y la evolución del personaje de Cruise.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film579520.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1980",
+     "https://www.rogerebert.com/reviews/rain-man-1988"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:scent of a woman:1992": {
+   "estado": "Probable",
+   "resumen": "Drama de aprendizaje sostenido por el carisma de Al Pacino y un enfrentamiento final sobre la integridad moral. Su estructura es convencional, pero la interpretación y el respaldo del público son sólidos.",
+   "sensacine": {
+    "linea": "Calvo celebra el Óscar de Pacino y recuerda el tango, aunque considera superiores otras interpretaciones del actor.",
+    "tono": "mixto",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 31303,
+    "fa_titulo": "Esencia de mujer",
+    "fa_titulo_original": "Scent of a Woman",
+    "fa_anio": 1992,
+    "fa_url": "https://www.filmaffinity.com/es/film835426.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert: 3/4; Óscar para Pacino y cuatro nominaciones totales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=787743428",
+     "https://www.rogerebert.com/reviews/scent-of-a-woman-1992"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:philadelphia:1993": {
+   "estado": "Probable",
+   "resumen": "Jonathan Demme utiliza el drama judicial para abordar la discriminación asociada al sida. Su importancia cultural y el duelo interpretativo entre Tom Hanks y Denzel Washington compensan su estructura clásica.",
+   "sensacine": {
+    "linea": "Calvo recuerda que supuso el primero de los dos Óscar consecutivos de Tom Hanks.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 88105,
+    "fa_titulo": "Philadelphia",
+    "fa_titulo_original": "Philadelphia",
+    "fa_anio": 1993,
+    "fa_url": "https://www.filmaffinity.com/es/film528481.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar; Roger Ebert reconoce su importancia social, aunque señala el carácter convencional de su estructura judicial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film528481.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509Miles",
+     "https://www.rogerebert.com/reviews/philadelphia-1994"
+    ]
+   },
+   "encaje": {
+    "texto": "El conflicto judicial y la denuncia de los prejuicios conectan parcialmente con 12 Angry Men (5★).",
+    "a_favor": [
+     "Drama judicial y crítica social"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ray:2004": {
+   "estado": "Probable",
+   "resumen": "Biopic musical centrado en el talento, las adicciones y las contradicciones personales de Ray Charles. La transformación de Jamie Foxx y su dimensión musical son sus mayores argumentos.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Jamie Foxx por interpretar a Ray Charles.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 26063,
+    "fa_titulo": "Ray",
+    "fa_titulo_original": "Ray",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film638110.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar; Roger Ebert elogia la interpretación de Foxx y la profundidad con la que aborda al músico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film638110.html",
+     "https://www.rogerebert.com/reviews/ray-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "Jamie Foxx promedia 3,25★ en dos películas, medio punto por debajo de tu media general.",
+    "a_favor": [],
+    "en_contra": [
+     "Jamie Foxx: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:capote:2005": {
+   "estado": "Probable",
+   "resumen": "Bennett Miller aborda la relación entre el crimen, la creación artística y la explotación del sufrimiento ajeno mediante un biopic psicológico sobrio. Philip Seymour Hoffman ganó el Óscar por su interpretación.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Philip Seymour Hoffman por encarnar a Truman Capote.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 27451,
+    "fa_titulo": "Truman Capote",
+    "fa_titulo_original": "Capote",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film620342.html",
+    "letterboxd": null,
+    "critica": "Mejor película para la Sociedad Nacional de Críticos estadounidense; Roger Ebert destaca el conflicto ético de Capote.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film620342.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=112",
+     "https://www.rogerebert.com/reviews/capote-2005"
+    ]
+   },
+   "encaje": {
+    "texto": "Catherine Keener promedia 4★ en dos películas. Su exploración psicológica del crimen conecta parcialmente con Memories of Murder (5★).",
+    "a_favor": [
+     "Catherine Keener: 4★ en dos películas",
+     "Ambigüedad moral y exploración del crimen"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:milk:2008": {
+   "estado": "Probable",
+   "resumen": "Gus Van Sant combina ficción y material documental para reconstruir el activismo político de Harvey Milk. Su interés reside en la movilización colectiva y la interpretación de Sean Penn, aunque adopta una estructura biográfica tradicional.",
+   "sensacine": {
+    "linea": "A Calvo le sorprendió el segundo Óscar de Sean Penn porque esperaba que ganase Mickey Rourke.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 33076,
+    "fa_titulo": "Mi nombre es Harvey Milk",
+    "fa_titulo_original": "Milk",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film772213.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar; mejor película para los críticos de Nueva York. Jordi Costa destaca su capacidad para explicar la política estadounidense.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film772213.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=772213"
+    ]
+   },
+   "encaje": {
+    "texto": "Josh Brolin promedia 3,88★ en cuatro películas, ligeramente por encima de tu media general.",
+    "a_favor": [
+     "Josh Brolin: 3,88★ en cuatro películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crazy heart:2009": {
+   "estado": "Pasa",
+   "resumen": "Drama musical de redención sobre un cantante de country alcohólico. Jeff Bridges sostiene una historia bastante convencional, y Calvo la sitúa entre sus trabajos cinematográficos menos destacados.",
+   "sensacine": {
+    "linea": "Calvo considera que Bridges tenía numerosas películas mejores por las que habría merecido el Óscar.",
+    "tono": "negativo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 14050,
+    "fa_titulo": "Corazón rebelde",
+    "fa_titulo_original": "Crazy Heart",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film677232.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar y buenas reseñas interpretativas, aunque la crítica reconoce el carácter familiar de su historia de redención.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film677232.html",
+     "https://www.metacritic.com/movie/crazy-heart/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Sound of Metal (4,5★) la crisis personal de un músico, pero su enfoque narrativo es más convencional.",
+    "a_favor": [
+     "Drama sobre un músico en crisis"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the artist:2011": {
+   "estado": "Probable",
+   "resumen": "Una película prácticamente muda y en blanco y negro sobre la transición al cine sonoro. Su apuesta formal y sus cinco Óscar justifican verla, aunque su núcleo narrativo es romántico y nostálgico.",
+   "sensacine": {
+    "linea": "Estrada y Martínez destacan el riesgo formal de recuperar el cine mudo; Calvo recuerda su enorme éxito en los Óscar.",
+    "tono": "positivo",
+    "video": "Mq8bX2Ddv_E"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 60937,
+    "fa_titulo": "The Artist",
+    "fa_titulo_original": "The Artist",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film207902.html",
+    "letterboxd": null,
+    "critica": "Cinco Óscar y premio al mejor actor en Cannes; Peter Bradshaw destaca la eficacia de su historia pese a su artificio formal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film207902.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=2010",
+     "https://www.filmaffinity.com/ec/film207902.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su homenaje a la historia del cine tiene una conexión temática con Cinema Paradiso (4,5★).",
+    "a_favor": [
+     "Experimentación formal y amor por el cine"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:manchester by the sea:2016": {
+   "estado": "Imprescindible",
+   "resumen": "Kenneth Lonergan construye un drama devastador sobre la culpa y la imposibilidad de superar determinadas pérdidas, evitando soluciones emocionales fáciles. Dos Óscar y una interpretación extraordinariamente contenida de Casey Affleck.",
+   "sensacine": {
+    "linea": "Estrada y Martínez elogian la profundidad emocional con la que Lonergan escribe los conflictos cotidianos.",
+    "tono": "positivo",
+    "video": "Mq8bX2Ddv_E"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 32827,
+    "fa_titulo": "Manchester frente al mar",
+    "fa_titulo_original": "Manchester by the Sea",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film531382.html",
+    "letterboxd": null,
+    "critica": "Óscar al actor y guion original; Matt Zoller Seitz destaca su extraordinaria complejidad emocional y su tratamiento del duelo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film531382.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=2010",
+     "https://www.rogerebert.com/reviews/manchester-by-the-sea-2016"
+    ]
+   },
+   "encaje": {
+    "texto": "Su naturalismo emocional, su contención y su rechazo del sentimentalismo fácil conectan con Sound of Metal (4,5★) y Querer (4,5★).",
+    "a_favor": [
+     "Drama psicológico naturalista",
+     "Conflictos emocionales sin soluciones fáciles"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:darkest hour:2017": {
+   "estado": "Probable",
+   "resumen": "Joe Wright dramatiza las decisiones políticas de Churchill durante un momento crítico de la Segunda Guerra Mundial. Su mayor atractivo es la transformación interpretativa de Gary Oldman, premiada con el Óscar.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Gary Oldman por interpretar a Winston Churchill.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 17440,
+    "fa_titulo": "El instante más oscuro",
+    "fa_titulo_original": "Darkest Hour",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film821742.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar, actor y maquillaje; críticas favorables a Oldman y más reservadas respecto a algunos excesos dramáticos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film821742.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=2010",
+     "https://www.theguardian.com/film/2018/jan/14/darkest-hour-review-gary-oldman-kristin-scott-thomas-churchill"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hets:1944": {
+   "estado": "Probable",
+   "resumen": "Drama psicológico sueco sobre el sadismo, la autoridad y el abuso de poder. Fue el primer guion cinematográfico producido de Ingmar Bergman y anticipa algunas de sus obsesiones como autor.",
+   "sensacine": {
+    "linea": "Calvo recuerda que compartió el Gran Premio del primer Festival de Cannes en 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 543,
+    "fa_titulo": "Tortura",
+    "fa_titulo_original": "Hets",
+    "fa_anio": 1944,
+    "fa_url": "https://www.filmaffinity.com/es/film262503.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 1946; recuperada por Criterion como pieza fundamental de los inicios cinematográficos de Bergman.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film262503.html",
+     "https://www.criterion.com/films/641-torment"
+    ]
+   },
+   "encaje": {
+    "texto": "Diste 5★ a The Seventh Seal, dirigida por Bergman, guionista de Hets. La relación destructiva entre profesor y alumno también recuerda a Whiplash (4,5★).",
+    "a_favor": [
+     "Guion de Ingmar Bergman",
+     "Violencia psicológica y abuso de autoridad"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:les maudits:1947": {
+   "estado": "En observación",
+   "resumen": "Thriller francés de posguerra que encierra a fugitivos nazis y sus rehenes en un submarino. Su atmósfera claustrofóbica y su reconocimiento en Cannes son atractivos, pero todavía cuenta con únicamente 282 votos en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo recuerda su Gran Premio en la categoría de aventuras y policíaco de Cannes 1947.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 282,
+    "fa_titulo": "Los malditos",
+    "fa_titulo_original": "Les Maudits (The Damned)",
+    "fa_anio": 1947,
+    "fa_url": "https://www.filmaffinity.com/es/film833442.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de aventuras y policíaco en Cannes 1947; Sinekatalog destaca su claustrofobia y pesimismo moral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=755277216",
+     "https://www.wikidata.org/wiki/Q3233764",
+     "https://www.festival-cannes.com/en/f/les-maudits/",
+     "https://sinekatalog.com/es/films/the-damned.html"
+    ]
+   },
+   "encaje": {
+    "texto": "El aislamiento, la paranoia y la tensión entre personajes ofrecen una conexión parcial con The Lighthouse (5★).",
+    "a_favor": [
+     "Claustrofobia y degradación psicológica"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:miracolo a milano:1951": {
+   "estado": "Imprescindible",
+   "resumen": "Vittorio De Sica fusiona el neorrealismo italiano con la fantasía surrealista para denunciar la desigualdad económica. Ganadora del Gran Premio de Cannes, es una combinación singular de experimentación cinematográfica y crítica de clase.",
+   "sensacine": {
+    "linea": "Calvo recuerda su Gran Premio compartido del Festival de Cannes de 1951.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 4970,
+    "fa_titulo": "Milagro en Milán",
+    "fa_titulo_original": "Miracolo a Milano",
+    "fa_anio": 1951,
+    "fa_url": "https://www.filmaffinity.com/es/film522026.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 1951; reivindicada por Sight and Sound y Criterion por su combinación de neorrealismo, sátira y fantasía.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film522026.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1024&user_id=213642",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/some-most-impressive-thing-de-sica-has-yet-done-miracle-milan-reviewed-1951",
+     "https://www.criterion.com/films/28176"
+    ]
+   },
+   "encaje": {
+    "texto": "Su crítica de clase mediante situaciones fantásticas y humor conecta con Parasite (5★), aunque su tono es más humanista.",
+    "a_favor": [
+     "Crítica de clase",
+     "Hibridación del realismo y la fantasía"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:friendly persuasion:1956": {
+   "estado": "Probable",
+   "resumen": "William Wyler plantea un conflicto entre las convicciones pacifistas de una familia cuáquera y las exigencias de la Guerra de Secesión. Su Palma de Oro y su dilema moral respaldan un drama de puesta en escena clásica.",
+   "sensacine": {
+    "linea": "Calvo recuerda su Palma de Oro en Cannes 1957.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 2650,
+    "fa_titulo": "La gran prueba",
+    "fa_titulo_original": "Friendly Persuasion",
+    "fa_anio": 1956,
+    "fa_url": "https://www.filmaffinity.com/es/film273257.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y seis nominaciones al Óscar; The New York Times elogió la combinación de humor familiar y tensión dramática.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film273257.html",
+     "https://www.tcm.com/articles/615495/the-critics-corner-friendly-persuasion",
+     "https://www.rottentomatoes.com/m/friendly_persuasion"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:les parapluies de cherbourg:1964": {
+   "estado": "Probable",
+   "resumen": "Jacques Demy transforma un romance cotidiano en una ópera cinematográfica completamente cantada, con una utilización radical del color. Su Palma de Oro y su influencia sobre el musical moderno justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo la utiliza como referente estilístico del musical completamente cantado y recuerda su Palma de Oro de 1964.",
+    "tono": "positivo",
+    "video": "8VFwCnqYlA4"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 7301,
+    "fa_titulo": "Los paraguas de Cherburgo",
+    "fa_titulo_original": "Les parapluies de Cherbourg",
+    "fa_anio": 1964,
+    "fa_url": "https://www.filmaffinity.com/es/film891194.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1964; Sight and Sound reivindica su singular equilibrio entre artificio musical y realidad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/listtopmovies.php?list_id=315",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=891194",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/glimpse-perfection-imperfect-world-umbrellas-cherbourg-reviewed-february-1965",
+     "https://www.criterion.com/films/27933-the-umbrellas-of-cherbourg"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:03",
+ "actualizado": "2026-12-07 04:08",
  "cuenta": {
-  "Imprescindible": 276,
-  "Probable": 395,
-  "En observación": 190,
-  "Pasa": 228
+  "Imprescindible": 279,
+  "Probable": 410,
+  "En observación": 191,
+  "Pasa": 229
  }
 }
