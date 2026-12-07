@@ -28331,13 +28331,620 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:laif a seil:2023": {
+   "estado": "En observación",
+   "resumen": "Läif a Séil es un western luxemburgués de venganza con resonancias de terror folclórico y una puesta en escena sombría. El entusiasmo de Calvo resulta atractivo, aunque su recepción todavía es limitada.",
+   "sensacine": {
+    "linea": "Una de las favoritas de Calvo en Sitges 2023 por su elegancia visual, violencia sugerida y atmósfera folclórica.",
+    "tono": "entusiasta",
+    "video": "uIkVRpE3_v4"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 351,
+    "fa_titulo": "Cenizas a las cenizas",
+    "fa_titulo_original": "Läif a Séil",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film835578.html",
+    "letterboxd": null,
+    "critica": "Seleccionada por Luxemburgo para la carrera al Óscar internacional y nominada en Noves Visions de Sitges 2023; recepción moderada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film835578.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1007&user_id=169066",
+     "https://silver.afi.com/movies/detail/0100004279/",
+     "https://www.rottentomatoes.com/m/the_last_ashes",
+     "https://letterboxd.com/film/the-last-ashes/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su violencia ritualizada y ambientación histórica oscura tienen afinidad parcial con The Lighthouse (5★).",
+    "a_favor": [
+     "The Lighthouse (5★): atmósfera opresiva y elementos folclóricos."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:beau is afraid:2023": {
+   "estado": "Probable",
+   "resumen": "Beau Is Afraid es la vertiente más surrealista, neurótica y desmesurada de Ari Aster. Su 5,9 en FilmAffinity y las críticas al exceso de metraje son advertencias, pero tu afinidad con Aster y el debate que generó justifican verla.",
+   "sensacine": {
+    "linea": "Calvo sufrió una gran decepción inicial, aunque posteriormente reconoció momentos extraordinarios y la brillantez de su primera hora.",
+    "tono": "mixto",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 6762,
+    "fa_titulo": "Beau tiene miedo",
+    "fa_titulo_original": "Beau Is Afraid",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film566951.html",
+    "letterboxd": null,
+    "critica": "Recepción profundamente dividida; FilmAffinity recoge 28 críticas positivas, 9 mixtas y 21 negativas. Sight and Sound cuestiona su desmesura.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film566951.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=160",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/beau-afraid-ari-asters-overblown-fantasia",
+     "https://www.theguardian.com/film/2023/may/21/beau-is-afraid-review-ari-aster-joaquin-phoenix-a-patience-testing-shaggy-dog-story"
+    ]
+   },
+   "encaje": {
+    "texto": "Ari Aster promedia 4,5★ en tus dos películas vistas: Midsommar (5★) y Hereditary (4★). Joaquin Phoenix promedia 3,83★.",
+    "a_favor": [
+     "Ari Aster: 4,5★ en 2 películas.",
+     "Midsommar (5★).",
+     "Hereditary (4★).",
+     "Joker (4,5★), con Joaquin Phoenix."
+    ],
+    "en_contra": [
+     "Holy Motors (2,5★): precedente desfavorable ante el surrealismo narrativo más extremo."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:moonfall:2022": {
+   "estado": "Pasa",
+   "resumen": "Moonfall ofrece espectáculo catastrófico, ciencia ficción disparatada y humor involuntario. Su 4,4 en FilmAffinity y la recepción crítica negativa no justifican priorizarla salvo como entretenimiento irónico.",
+   "sensacine": {
+    "linea": "Calvo se divierte enormemente con lo absurda y ridícula que resulta su propuesta.",
+    "tono": "mixto",
+    "video": "T7mmdPDUecY"
+   },
+   "consenso": {
+    "filmaffinity": 4.4,
+    "fa_votos": 8627,
+    "fa_titulo": "Moonfall",
+    "fa_titulo_original": "Moonfall",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film794030.html",
+    "letterboxd": null,
+    "critica": "Recepción mayoritariamente negativa; The Guardian cuestiona su absurdo argumento y su dependencia de las fórmulas del cine de catástrofes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film794030.html",
+     "https://www.theguardian.com/film/2022/feb/03/moonfall-review-halle-berry-patrick-wilson-roland-emmerich",
+     "https://www.rottentomatoes.com/m/moonfall"
+    ]
+   },
+   "encaje": {
+    "texto": "Patrick Wilson promedia 3,25★ en dos películas, por debajo de tu media general de 3,75★.",
+    "a_favor": [
+     "The Conjuring 2 (4★), con Patrick Wilson."
+    ],
+    "en_contra": [
+     "Patrick Wilson: 3,25★ en 2 películas.",
+     "The Conjuring: Last Rites (2,5★)."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pickpocket:1959": {
+   "estado": "Imprescindible",
+   "resumen": "Pickpocket condensa en 75 minutos una historia criminal, una reflexión moral y una lección de lenguaje cinematográfico. La precisión formal de Bresson y su enorme influencia sobre el cine de Paul Schrader la convierten en un clásico fundamental.",
+   "sensacine": {
+    "linea": "Calvo y el equipo de Tarde de perros la consideran una obra maestra por su austeridad, montaje y capacidad expresiva.",
+    "tono": "entusiasta",
+    "video": "WBylyy9AiVE"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 8721,
+    "fa_titulo": "Pickpocket",
+    "fa_titulo_original": "Pickpocket",
+    "fa_anio": 1959,
+    "fa_url": "https://www.filmaffinity.com/es/film620299.html",
+    "letterboxd": null,
+    "critica": "Incluida entre las grandes películas de Roger Ebert y editada por Criterion; referencia esencial para Paul Schrader.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film620299.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=912",
+     "https://www.rogerebert.com/reviews/great-movie-pickpocket-1959",
+     "https://www.criterion.com/films/229-pickpocket",
+     "https://www.theguardian.com/film/2022/may/31/pickpocket-review-existential-thrills-in-robert-bressons-study-of-a-thiefs-progress"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la alienación, el crimen y la redención conecta con Taxi Driver (4,5★), escrita por Paul Schrader.",
+    "a_favor": [
+     "Taxi Driver (4,5★): influencia directa de Bresson sobre Schrader."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:guns akimbo:2019": {
+   "estado": "Pasa",
+   "resumen": "Guns Akimbo mezcla violencia caricaturesca, videojuegos y sátira de la cultura digital. Su energía visual no compensa una recepción discreta ni la superficialidad de su pretendida transgresión.",
+   "sensacine": {
+    "linea": "Calvo encuentra ideas visuales divertidas, pero considera que es un entretenimiento superficial y poco transgresor.",
+    "tono": "mixto",
+    "video": "L2bn5a0rUvA"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 9321,
+    "fa_titulo": "Guns Akimbo",
+    "fa_titulo_original": "Guns Akimbo",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film988474.html",
+    "letterboxd": null,
+    "critica": "Crítica dividida: se reconoce su energía como entretenimiento, pero se cuestionan su ejecución y escasa profundidad satírica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/988474.html",
+     "https://www.filmaffinity.com/es/userreviews.php?orderby=3&p=230&rev-lang=es&user_id=8983399",
+     "https://www.metacritic.com/movie/guns-akimbo/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:monkey man:2024": {
+   "estado": "Probable",
+   "resumen": "Monkey Man utiliza la acción ultraviolenta para construir una historia de venganza y denuncia de las desigualdades sociales de India. El debut de Dev Patel ganó el premio del público en SXSW y tiene suficiente personalidad para destacar dentro del género.",
+   "sensacine": {
+    "linea": "Calvo celebra su brutalidad, sus peleas y su dimensión de denuncia social, aunque cuestiona los flashbacks y el tramo central.",
+    "tono": "positivo",
+    "video": "fpSCkoS1p_w"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 7948,
+    "fa_titulo": "Monkey Man",
+    "fa_titulo_original": "Monkey Man",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film631601.html",
+    "letterboxd": 3.72,
+    "critica": "Premio del público en SXSW 2024; Metacritic 70 y críticas favorables a la energía de su acción y su dimensión política.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=631601",
+     "https://www.theguardian.com/film/2024/apr/07/monkey-man-review-dev-patel-directs-and-stars-in-a-bloody-revenge-thriller",
+     "https://www.screendaily.com/news/dev-patels-monkey-man-bob-trevino-likes-it-among-sxsw-audience-award-winners/5191700.article",
+     "https://www.filmdraft.co/movies/monkey-man-2023"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de venganza, violencia física y crítica social recuerda parcialmente a Oldboy (5★). Dev Patel promedia 3,75★ como actor en dos películas.",
+    "a_favor": [
+     "Oldboy (5★): thriller de venganza y violencia estilizada.",
+     "Slumdog Millionaire (4★), con Dev Patel."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the shadow strays:2024": {
+   "estado": "Probable",
+   "resumen": "The Shadow Strays lleva el cine de acción indonesio hacia una violencia extrema y unas coreografías de combate muy elaboradas. Su 5,8 en FilmAffinity refleja ciertas limitaciones narrativas, pero el entusiasmo de Calvo y de la crítica de género justifica la excepción.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las grandes películas de acción del año por sus coreografías, gore y ultraviolencia.",
+    "tono": "entusiasta",
+    "video": "irmRp2z6tdA"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 1076,
+    "fa_titulo": "Fuera de las sombras",
+    "fa_titulo_original": "The Shadow Strays",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film240137.html",
+    "letterboxd": 3.5,
+    "critica": "Seleccionada en Midnight Madness de Toronto; Bloody Disgusting le concede 4/5 y Cinemanía 3,5/5, mientras IndieWire cuestiona su construcción narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film240137.html",
+     "https://letterboxd.com/film/the-shadow-strays/",
+     "https://www.flicks.co.uk/movie/the-shadow-strays/"
+    ]
+   },
+   "encaje": {
+    "texto": "La violencia extrema y estilizada presenta cierta afinidad con Oldboy (5★), aunque aquí predomina la acción sobre el desarrollo psicológico.",
+    "a_favor": [
+     "Oldboy (5★): violencia extrema y coreografías de combate."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:guillermo del toro s pinocchio:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Guillermo del Toro's Pinocchio transforma el cuento clásico en una fábula adulta sobre la muerte, la obediencia y el fascismo. Su animación artesanal y el Óscar a mejor película de animación respaldan el entusiasmo de Calvo.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra bellísima de stop motion, especialmente valiosa por su dramatismo y dimensión antifascista.",
+    "tono": "entusiasta",
+    "video": "msczw5q5HXc"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 13570,
+    "fa_titulo": "Pinocho de Guillermo del Toro",
+    "fa_titulo_original": "Guillermo del Toro's Pinocchio",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film563328.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor película de animación; Sight and Sound destaca su aportación artística al stop motion y The Guardian celebra su reinterpretación del cuento.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film563328.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/guillermo-del-toros-pinocchio-heartfelt-adaptation-that-raises-bar-stop-motion-animation",
+     "https://www.theguardian.com/film/2022/nov/27/guillermo-del-toros-pinocchio-review-a-superbly-strange-stop-motion-animation"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Guillermo del Toro, Frankenstein (2,5★). Es una señal desfavorable limitada a una sola experiencia.",
+    "a_favor": [],
+    "en_contra": [
+     "Frankenstein (2,5★): única película valorada del director."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:talk to me:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Talk to Me es una de las óperas primas de terror independiente más celebradas de los últimos años. Convierte el duelo y la adicción adolescente en horror sobrenatural mediante una premisa sencilla, efectos físicos y secuencias de enorme intensidad.",
+   "sensacine": {
+    "linea": "Calvo celebra su éxito como fenómeno de terror independiente y su sólida base dramática, aunque considera inferior la segunda mitad.",
+    "tono": "positivo",
+    "video": "rlGHGQ_Iltg"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 16109,
+    "fa_titulo": "Háblame",
+    "fa_titulo_original": "Talk to Me",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film394613.html",
+    "letterboxd": null,
+    "critica": "Ocho premios de la Academia Australiana, 43 críticas positivas de 49 en FilmAffinity y 5/5 de Desirée de Fez.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film394613.html",
+     "https://www.theguardian.com/film/2023/jul/25/talk-to-me-review-horror-michael-danny-philippou-creepy-hand",
+     "https://www.rottentomatoes.com/m/talk_to_me_2023"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento del duelo mediante el terror sobrenatural conecta con Hereditary (4★) y The Haunting of Hill House (5★).",
+    "a_favor": [
+     "Hereditary (4★).",
+     "The Haunting of Hill House (5★).",
+     "Terror psicológico y sobrenatural con carga dramática."
+    ],
+    "en_contra": [
+     "The Black Phone (2★): precedente desfavorable dentro del terror sobrenatural juvenil."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:apollo 10 1 2 a space age childhood:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Apollo 10 1/2: A Space Age Childhood utiliza la rotoscopia para reconstruir la infancia de Richard Linklater durante la llegada del hombre a la Luna. Su propuesta autobiográfica y formalmente singular cuenta con el respaldo entusiasta de Calvo y la crítica.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra por su fluidez narrativa, animación y extraordinaria reconstrucción de la memoria.",
+    "tono": "entusiasta",
+    "video": "wqRPPcsgGiw"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 3134,
+    "fa_titulo": "Apolo 10½: Una infancia espacial",
+    "fa_titulo_original": "Apollo 10½: A Space Age Adventure",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film355992.html",
+    "letterboxd": null,
+    "critica": "Recepción especializada muy favorable; The Guardian elogia su reconstrucción de la infancia y su original acercamiento a la carrera espacial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film355992.html",
+     "https://www.theguardian.com/film/2022/mar/30/apollo-10-half-review-netflix-richard-linklater",
+     "https://www.rottentomatoes.com/m/apollo_10_1_2_a_space_age_childhood"
+    ]
+   },
+   "encaje": {
+    "texto": "Richard Linklater promedia 3,5★ en tus dos películas vistas. Aquí abandona el romance como eje central y apuesta por la memoria autobiográfica.",
+    "a_favor": [
+     "Before Sunrise (4★)."
+    ],
+    "en_contra": [
+     "Before Sunset (3★).",
+     "Richard Linklater: 3,5★ en 2 películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:borat subsequent moviefilm:2020": {
+   "estado": "Probable",
+   "resumen": "Borat Subsequent Moviefilm emplea el falso documental y la provocación para retratar las contradicciones políticas y sociales de Estados Unidos. Sus dos Globos de Oro y la conversación pública que generó justifican superar su discreto 5,8 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo destaca su audacia como comedia documental y su capacidad para diseccionar la sociedad estadounidense.",
+    "tono": "positivo",
+    "video": "vzL0fAILckQ"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 12376,
+    "fa_titulo": "Borat, película film secuela",
+    "fa_titulo_original": "Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film930016.html",
+    "letterboxd": null,
+    "critica": "Dos Globos de Oro y dos nominaciones al Óscar; Variety destaca su relevancia política y Maria Bakalova fue premiada por los críticos de Nueva York.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film930016.html",
+     "https://www.rottentomatoes.com/m/borat_subsequent_moviefilm",
+     "https://editorial.rottentomatoes.com/article/borat-subsequent-moviefilm-first-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:roma:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Roma es una reconstrucción autobiográfica de Alfonso Cuarón que convierte la intimidad doméstica en un retrato de las desigualdades sociales mexicanas. Ganó el León de Oro y tres premios Óscar, con una fotografía y puesta en escena excepcionales.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta por su perfección visual y su extraordinario dominio cinematográfico.",
+    "tono": "entusiasta",
+    "video": "6F-Aozjlb7U"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 28603,
+    "fa_titulo": "Roma",
+    "fa_titulo_original": "Roma",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film850453.html",
+    "letterboxd": null,
+    "critica": "León de Oro en Venecia y tres Óscar, incluyendo dirección y fotografía; The Guardian celebra su potencia emocional y formal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film850453.html",
+     "https://www.theguardian.com/film/2018/aug/30/roma-review-alfonso-cuaron",
+     "https://www.sensacine.com/peliculas/pelicula-250095/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su naturalismo y observación de las relaciones familiares y sociales tienen afinidad con 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "20,000 Species of Bees (4,5★): intimidad familiar y observación social."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kingdom:2019": {
+   "estado": "Imprescindible",
+   "resumen": "Kingdom combina terror zombi, intrigas palaciegas y crítica de las estructuras de poder en la Corea histórica. Su 7,2 en FilmAffinity y el entusiasmo de Calvo respaldan una serie especialmente afín a tu interés por el terror y el cine coreano.",
+   "sensacine": {
+    "linea": "Calvo celebra su madurez cinematográfica, las intrigas políticas y la espectacularidad de sus secuencias de terror.",
+    "tono": "entusiasta",
+    "video": "VJ2T7eH6JfY"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 6215,
+    "fa_titulo": "Kingdom",
+    "fa_titulo_original": "Kingdom",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film304894.html",
+    "letterboxd": null,
+    "critica": "La serie surcoreana de Kim Seong-hoon, no la película japonesa del mismo título que aparece en parte del reparto del candidato; Bloody Disgusting elogia su aportación al género zombi.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film304894.html",
+     "https://bloody-disgusting.com/tv/3546276/review-netflixs-kingdom-makes-must-watch-contribution-zombie-genre/",
+     "https://arstechnica.com/gaming/2020/03/review-kingdom-is-better-and-more-relevant-than-ever-in-s2/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Parasite (5★) y Memories of Murder (5★) la combinación surcoreana de cine de género y crítica social.",
+    "a_favor": [
+     "Parasite (5★).",
+     "Memories of Murder (5★).",
+     "Oldboy (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:marriage story:2019": {
+   "estado": "Imprescindible",
+   "resumen": "Marriage Story construye un retrato devastador del divorcio mediante las interpretaciones de Adam Driver y Scarlett Johansson. Su prestigio crítico y su intensidad psicológica justifican verla incluso si el drama sentimental no suele ser tu prioridad.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Noah Baumbach por su humanismo, ternura y equilibrio entre melodrama y comedia.",
+    "tono": "entusiasta",
+    "video": "WOf00cAPMmI"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 34745,
+    "fa_titulo": "Historia de un matrimonio",
+    "fa_titulo_original": "Marriage Story",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film845261.html",
+    "letterboxd": null,
+    "critica": "Seis nominaciones al Óscar y premio para Laura Dern; The Guardian la sitúa entre los mayores logros de Baumbach.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film845261.html",
+     "https://www.theguardian.com/film/2019/nov/17/marriage-story-review-scarlett-johansson-adam-driver-noah-baumbach-best-film-yet",
+     "https://www.metacritic.com/movie/marriage-story/"
+    ]
+   },
+   "encaje": {
+    "texto": "La intensidad de sus conflictos familiares conecta con Querer (4,5★). Scarlett Johansson promedia 3,75★ en tus dos películas vistas.",
+    "a_favor": [
+     "Querer (4,5★): conflicto íntimo y familiar de gran intensidad dramática.",
+     "Jojo Rabbit (4★), con Scarlett Johansson."
+    ],
+    "en_contra": [
+     "Her (3,5★), con Scarlett Johansson."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el camino a breaking bad movie:2019": {
+   "estado": "Probable",
+   "resumen": "El Camino: A Breaking Bad Movie prolonga la historia de Jesse Pinkman mediante un thriller criminal centrado en las consecuencias de su pasado. Vince Gilligan conserva la tensión, los silencios y la violencia repentina de la serie, aunque su impacto depende bastante del vínculo previo con ella.",
+   "sensacine": {
+    "linea": "Calvo considera que funciona como película autónoma y conserva las virtudes narrativas y estilísticas de Breaking Bad.",
+    "tono": "positivo",
+    "video": "reWjZO_KgEg"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 20564,
+    "fa_titulo": "El Camino: Una película de Breaking Bad",
+    "fa_titulo_original": "El Camino: A Breaking Bad Movie",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film424407.html",
+    "letterboxd": null,
+    "critica": "Críticas generalmente favorables a Aaron Paul y la tensión narrativa, con reservas sobre su autonomía respecto de la serie original.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film424407.html",
+     "https://www.rottentomatoes.com/m/el_camino_a_breaking_bad_movie",
+     "https://www.imdb.com/es-es/title/tt9243946/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Jesse Plemons promedia 4★ en tus tres películas vistas, incluyendo Bugonia (5★).",
+    "a_favor": [
+     "Jesse Plemons: 4★ en 3 películas.",
+     "Bugonia (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rebecca:1940": {
+   "estado": "Imprescindible",
+   "resumen": "Rebecca es un clásico del suspense psicológico y del terror gótico construido alrededor de una presencia ausente. Ganadora del Óscar a mejor película, destaca por su atmósfera enfermiza y la precisión con la que Hitchcock convierte una mansión en una prisión emocional.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra total, de atmósfera gótica extraordinaria, y reivindica especialmente la interpretación de Joan Fontaine.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 39701,
+    "fa_titulo": "Rebeca",
+    "fa_titulo_original": "Rebecca",
+    "fa_anio": 1940,
+    "fa_url": "https://www.filmaffinity.com/es/film167667.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar y once nominaciones; The Guardian y Sight and Sound reivindican su atmósfera opresiva y su complejidad psicológica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film167667.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=167667",
+     "https://www.bfi.org.uk/sight-and-sound/features/rebecca-alfred-hitchcock-1940-du-maurier-gothic-romance-feminine-angle"
+    ]
+   },
+   "encaje": {
+    "texto": "Su arquitectura opresiva, atmósfera gótica y ambigüedad psicológica conectan con The Shining (5★) y The Haunting of Hill House (5★).",
+    "a_favor": [
+     "The Shining (5★).",
+     "The Haunting of Hill House (5★).",
+     "Terror psicológico y espacios de atmósfera opresiva."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:shadow of a doubt:1943": {
+   "estado": "Imprescindible",
+   "resumen": "Shadow of a Doubt introduce el horror criminal dentro de la aparente tranquilidad de una familia estadounidense. Hitchcock construye el suspense mediante la sospecha, las relaciones familiares y la amenaza oculta bajo la normalidad cotidiana.",
+   "sensacine": {
+    "linea": "Calvo reivindica una de las películas favoritas del propio Hitchcock por su suspense teñido de desencanto y terror.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 12641,
+    "fa_titulo": "La sombra de una duda",
+    "fa_titulo_original": "Shadow of a Doubt",
+    "fa_anio": 1943,
+    "fa_url": "https://www.filmaffinity.com/es/film397784.html",
+    "letterboxd": null,
+    "critica": "Clásico consolidado del suspense; David Denby, en The New Yorker, destaca su dimensión íntima y emocionalmente perturbadora.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/fullcredits.php?movie_id=397784",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=397784",
+     "https://www.bfi.org.uk/film/6abca3e4-ee1a-528a-968f-7f06db0f1a5a/shadow-of-a-doubt",
+     "https://player.bfi.org.uk/rentals/film/watch-shadow-of-a-doubt-1943-online"
+    ]
+   },
+   "encaje": {
+    "texto": "Su suspense psicológico y la amenaza escondida tras las apariencias tienen afinidad con Get Out (4,5★) y The Sixth Sense (5★).",
+    "a_favor": [
+     "Get Out (4,5★).",
+     "The Sixth Sense (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:57",
+ "actualizado": "2026-12-07 03:10",
  "cuenta": {
-  "Imprescindible": 225,
-  "Probable": 307,
-  "En observación": 183,
-  "Pasa": 170
+  "Imprescindible": 234,
+  "Probable": 312,
+  "En observación": 184,
+  "Pasa": 172
  }
 }
