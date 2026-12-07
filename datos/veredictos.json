@@ -23216,13 +23216,673 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the notebook:2004": {
+   "estado": "Probable",
+   "resumen": "Un clásico popular del melodrama romántico con un 7,3 en FilmAffinity y una enorme conexión generacional. Su sentimentalismo es el principal riesgo para tu perfil.",
+   "sensacine": {
+    "linea": "Lume destaca el guion, la química de los protagonistas y la emoción del reencuentro amoroso.",
+    "tono": "positivo",
+    "video": "YuKcLBNG9UU"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 87654,
+    "fa_titulo": "El diario de Noa",
+    "fa_titulo_original": "The Notebook",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film738597.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert reconoce su eficacia emocional pese a su naturaleza de fantasía sentimental.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film738597.html",
+     "https://www.rogerebert.com/reviews/the-notebook-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:beetlejuice:1988": {
+   "estado": "Probable",
+   "resumen": "Comedia macabra de culto que convierte la muerte en un espectáculo grotesco mediante la imaginación visual de Tim Burton. Su Oscar al maquillaje y su humor negro justifican recuperarla.",
+   "sensacine": {
+    "linea": "Zeky la considera un clásico inmediato de la comedia; Calvo reivindica su combinación de fantasía y calidad.",
+    "tono": "entusiasta",
+    "video": "Z48wfW9pKQo"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 56997,
+    "fa_titulo": "Bitelchús",
+    "fa_titulo_original": "Beetlejuice",
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film706877.html",
+    "letterboxd": null,
+    "critica": "9 de 11 críticas profesionales positivas en FilmAffinity; Oscar al mejor maquillaje.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film706877.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Burton, Edward Scissorhands (3,5★). Winona Ryder promedia 4,25★ en dos títulos.",
+    "a_favor": [
+     "Winona Ryder: 4,25★ en 2 títulos"
+    ],
+    "en_contra": [
+     "Edward Scissorhands: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:perfect blue:1997": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller psicológico de culto sobre la identidad, la obsesión y la pérdida de contacto con la realidad. Su parentesco temático con Black Swan y su 7,5 en FilmAffinity hacen que encaje especialmente contigo.",
+   "sensacine": {
+    "linea": "Faty Martin la reivindica como una perturbadora obra de culto pionera en explorar el lado oscuro de la fama e internet.",
+    "tono": "entusiasta",
+    "video": "cLAYObo4fgA"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 17422,
+    "fa_titulo": "Perfect Blue",
+    "fa_titulo_original": "Perfect Blue",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film392480.html",
+    "letterboxd": null,
+    "critica": "Mejor largometraje de animación en Sitges; Empire le concede 4/5 y Cinemanía destaca su dimensión siniestra.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film392480.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Black Swan (5★) comparte su exploración de la identidad fragmentada, la presión artística y la paranoia.",
+    "a_favor": [
+     "Black Swan: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:requiem for a dream:2000": {
+   "estado": "Imprescindible",
+   "resumen": "Una pesadilla psicológica sobre la adicción construida mediante montaje compulsivo y una intensidad audiovisual extrema. Comparte con Black Swan la capacidad de Aronofsky para convertir la obsesión en angustia física.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Aronofsky y un referente generacional de su narrativa agónica.",
+    "tono": "entusiasta",
+    "video": "qFbo4HA78PY"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 124668,
+    "fa_titulo": "Réquiem por un sueño",
+    "fa_titulo_original": "Requiem for a Dream",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film747961.html",
+    "letterboxd": null,
+    "critica": "Rolling Stone 4/4; Roger Ebert 3,5/4; incluida entre las 100 mejores películas del siglo XXI de la BBC.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film747961.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Darren Aronofsky, Black Swan (5★). También comparte la intensidad angustiosa de Uncut Gems (4,5★).",
+    "a_favor": [
+     "Black Swan: 5★",
+     "Uncut Gems: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rust:2024": {
+   "estado": "Probable",
+   "resumen": "Western crepuscular cuya principal singularidad reside en la fotografía de Halyna Hutchins y en su accidentada historia de producción. El entusiasmo de Calvo justifica darle una oportunidad pese al discreto 5,8 de FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo reivindica su clasicismo y su condición de homenaje al trabajo de Halyna Hutchins.",
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 868,
+    "fa_titulo": "Dos forajidos (Rust)",
+    "fa_titulo_original": "Rust",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film719745.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida: 6 críticas positivas, 11 mixtas y 10 negativas en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/719745.html",
+     "https://www.filmaffinity.com/ar/film719745.html",
+     "https://www.rogerebert.com/reviews/rust-movie-review-2025"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:all we imagine as light:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las grandes revelaciones del cine de autor de 2024, ganadora del Gran Premio de Cannes. Su retrato íntimo de la soledad y la solidaridad femenina en Mumbai combina realismo social y lirismo visual.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las grandes películas del año y celebra su humanismo, su lirismo urbano y su retrato de la sororidad.",
+    "tono": "entusiasta",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 2716,
+    "fa_titulo": "La luz que imaginamos",
+    "fa_titulo_original": "All We Imagine as Light",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film512409.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 2024; The Guardian elogia su delicadeza, humanidad y claridad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=512409",
+     "https://www.theguardian.com/film/article/2024/may/23/all-we-imagine-as-light-review-payal-kapadia"
+    ]
+   },
+   "encaje": {
+    "texto": "Su sensibilidad humanista y su observación de la intimidad femenina conectan con 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "20,000 Species of Bees: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:john wick:2014": {
+   "estado": "Probable",
+   "resumen": "Referente del cine de acción contemporáneo por sus coreografías, su claridad visual y la construcción de un universo criminal propio. Su interés cinematográfico supera la sencillez de su argumento de venganza.",
+   "sensacine": {
+    "linea": "Calvo la considera una leyenda del cine de acción, aunque señala el predominio absoluto de las secuencias de combate.",
+    "tono": "entusiasta",
+    "video": "1zNLG9uJOUI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 37597,
+    "fa_titulo": "John Wick",
+    "fa_titulo_original": "John Wick",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film351657.html",
+    "letterboxd": null,
+    "critica": "Christy Lemire reivindica sus coreografías y su sofisticada ambientación, aunque considera repetitiva parte de la violencia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=351657",
+     "https://www.rogerebert.com/reviews/john-wick-2014"
+    ]
+   },
+   "encaje": {
+    "texto": "Willem Dafoe promedia 3,83★ en tres títulos, prácticamente tu media general.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:toy story:1995": {
+   "estado": "Imprescindible",
+   "resumen": "Una excepción plenamente justificada a tu filtro contra la animación infantil. El primer largometraje animado íntegramente por ordenador revolucionó el medio y conserva un extraordinario 7,8 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo y los análisis de SensaCine destacan su transformación histórica de la animación y el nacimiento de Pixar.",
+    "tono": "entusiasta",
+    "video": "cY094hY2TMc"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 163085,
+    "fa_titulo": "Toy Story",
+    "fa_titulo_original": "Toy Story",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film459936.html",
+    "letterboxd": null,
+    "critica": "15 de 15 críticas profesionales positivas en FilmAffinity; Roger Ebert 4/4; Oscar especial y seis premios Annie.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film459936.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pepi luci bom y otras chicas del monton:1980": {
+   "estado": "Pasa",
+   "resumen": "Debut punk de Almodóvar y documento fundamental de la Movida madrileña, defendido con entusiasmo por Calvo. Su irregularidad formal, el 5,4 en FilmAffinity y tus discretas valoraciones del director reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo celebra su libertad creativa y su salvajismo punk, situándola en el noveno puesto de su selección.",
+    "tono": "entusiasta",
+    "video": "nm_60QNGQ9I"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 14572,
+    "fa_titulo": "Pepi, Luci, Bom y otras chicas del montón",
+    "fa_titulo_original": "Pepi, Luci, Bom y otras chicas del montón",
+    "fa_anio": 1980,
+    "fa_url": "https://www.filmaffinity.com/es/film841136.html",
+    "letterboxd": null,
+    "critica": "El País reivindica su irreverencia histórica; Fotogramas le concede 2/5 y señala su irregularidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film841136.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Almodóvar promedia 3,25★ en tus dos películas vistas, medio punto por debajo de tu media general.",
+    "a_favor": [],
+    "en_contra": [
+     "Women on the Verge of a Nervous Breakdown: 3,5★",
+     "Bitter Christmas: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:star wars episode iii revenge of the sith:2005": {
+   "estado": "Imprescindible",
+   "resumen": "Tragedia política y shakespeariana sobre la corrupción del poder y la caída de Anakin Skywalker. Su reivindicación crítica, su influencia cultural y el entusiasmo de Calvo justifican verla más allá del atractivo comercial de la saga.",
+   "sensacine": {
+    "linea": "Calvo y Lumee reivindican su gravedad política, su narrativa visual y la construcción trágica de Anakin.",
+    "tono": "entusiasta",
+    "video": "paiJKBb4H7E"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 105728,
+    "fa_titulo": "Star Wars. Episodio III: La venganza de los Sith",
+    "fa_titulo_original": "Star Wars: Episode III Revenge of the Sith",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film504743.html",
+    "letterboxd": null,
+    "critica": "12 de 15 críticas profesionales positivas en FilmAffinity; Javier Ocaña le concede 3,5/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film504743.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión de tragedia política dentro de la ciencia ficción conecta parcialmente con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the last waltz:1978": {
+   "estado": "Imprescindible",
+   "resumen": "Scorsese transforma la despedida de The Band en una referencia histórica del documental musical, con actuaciones de Bob Dylan, Neil Young y Joni Mitchell. Su 7,9 en FilmAffinity y tu buena relación con el director hacen que sea una apuesta sólida.",
+   "sensacine": {
+    "linea": "Calvo la considera un modelo cinematográfico de cómo debe rodarse un concierto.",
+    "tono": "entusiasta",
+    "video": "y8XlD6Rd_fw"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 4878,
+    "fa_titulo": "El último vals",
+    "fa_titulo_original": "The Last Waltz",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/es/film582756.html",
+    "letterboxd": null,
+    "critica": "10 de 10 críticas profesionales positivas en FilmAffinity; presentada en Cannes 1978 fuera de concurso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film582756.html",
+     "https://www.rogerebert.com/reviews/the-last-waltz-2002"
+    ]
+   },
+   "encaje": {
+    "texto": "Martin Scorsese promedia 4,25★ en tus cuatro películas vistas, aunque aquí trabaja en el registro documental.",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Taxi Driver: 4,5★",
+     "Scorsese: media de 4,25★ en 4 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the age of innocence:1993": {
+   "estado": "Imprescindible",
+   "resumen": "Scorsese traslada su análisis de los códigos sociales y las estructuras de poder a la aristocracia neoyorquina del siglo XIX. Un melodrama de enorme precisión formal que trasciende el romance convencional.",
+   "sensacine": {
+    "linea": "Calvo la considera fabulosa y sorprendentemente moderna pese a su naturaleza de melodrama de época.",
+    "tono": "entusiasta",
+    "video": "PAfYduQZSbo"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 17885,
+    "fa_titulo": "La edad de la inocencia",
+    "fa_titulo_original": "The Age of Innocence",
+    "fa_anio": 1993,
+    "fa_url": "https://www.filmaffinity.com/es/film503241.html",
+    "letterboxd": null,
+    "critica": "Oscar al vestuario; 10 de 11 críticas profesionales positivas; Time Out destaca su extraordinaria capacidad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film503241.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese promedia 4,25★ en cuatro películas y Winona Ryder 4,25★ en dos. GoodFellas (5★) comparte su interés por los códigos de pertenencia social.",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "Taxi Driver: 4,5★",
+     "Winona Ryder: 4,25★ en 2 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wild at heart:1990": {
+   "estado": "Imprescindible",
+   "resumen": "Una road movie febril en la que David Lynch mezcla violencia grotesca, deseo, surrealismo y cultura popular. Su polémica Palma de Oro y la defensa apasionada de Calvo la convierten en una pieza importante del cine de culto.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra y reivindica tanto la interpretación de Nicolas Cage como su controvertida Palma de Oro.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 29865,
+    "fa_titulo": "Corazón salvaje",
+    "fa_titulo_original": "Wild at Heart",
+    "fa_anio": 1990,
+    "fa_url": "https://www.filmaffinity.com/es/film520415.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1990; recepción polarizada, con Roger Ebert cuestionando su tratamiento de la violencia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=520415",
+     "https://www.rogerebert.com/reviews/wild-at-heart-1990"
+    ]
+   },
+   "encaje": {
+    "texto": "Su provocación visual y su combinación de violencia y humor negro conectan con A Clockwork Orange (5★).",
+    "a_favor": [
+     "A Clockwork Orange: 5★",
+     "The Lighthouse: 5★, con Willem Dafoe"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:re animator:1985": {
+   "estado": "Probable",
+   "resumen": "Clásico del terror corporal de serie B que combina Lovecraft, experimentación científica, humor negro y gore desatado. Ganó el premio a la mejor película en Sitges de 1985.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre sus películas imprescindibles de zombis y reivindica su mezcla de humor y violencia grotesca.",
+    "tono": "positivo",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 8242,
+    "fa_titulo": "Re-Animator",
+    "fa_titulo_original": "Re-Animator",
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film106438.html",
+    "letterboxd": null,
+    "critica": "Mejor película en Sitges 1985; Roger Ebert celebra su ritmo y su imaginativa utilización de los efectos especiales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film106438.html",
+     "https://www.rogerebert.com/reviews/re-animator-1985"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Midsommar (5★) el uso explícito del horror corporal, aunque adopta un registro mucho más cómico y deliberadamente artesanal.",
+    "a_favor": [
+     "Midsommar: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:no profanar el sueno de los muertos:1974": {
+   "estado": "Probable",
+   "resumen": "Pieza capital del fantaterror ibérico que utiliza los muertos vivientes para construir una pesadilla ecológica y antiautoritaria. Su reivindicación por Calvo y sus premios en Sitges justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra cumbre del fantaterror ibérico por su dirección clásica y su fatalismo.",
+    "tono": "entusiasta",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 2855,
+    "fa_titulo": "No profanar el sueño de los muertos",
+    "fa_titulo_original": "Non si deve profanare il sonno dei morti (Don't Open the Window)",
+    "fa_anio": 1974,
+    "fa_url": "https://www.filmaffinity.com/es/film908479.html",
+    "letterboxd": null,
+    "critica": "Tres reconocimientos en Sitges 1974; Espinof la reivindica como obra maestra del cine zombi español, mientras Fotogramas cuestiona su originalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/do/reviews/1/908479.html",
+     "https://www.filmaffinity.com/es/search.php?sn=&stext=Cristina+Galb%C3%B3&stype=cast",
+     "https://www.espinof.com/criticas/resucitamos-no-profanar-sueno-muertos-jorge-grau-firmo-obra-maestra-cine-zombi-espanol",
+     "https://www.fotogramas.es/peliculas-criticas/a2185/no-profanar-el-sueno-de-los-muertos/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión social dentro del terror conecta parcialmente con Get Out (4,5★), aunque pertenece a una tradición de terror mucho más artesanal.",
+    "a_favor": [
+     "Get Out: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:evil dead ii:1987": {
+   "estado": "Imprescindible",
+   "resumen": "Una referencia del terror de culto en la que Sam Raimi lleva el movimiento de cámara, los efectos prácticos y la comedia física hasta extremos delirantes. Su influencia formal y la defensa de Calvo justifican su prioridad.",
+   "sensacine": {
+    "linea": "Calvo la considera la cumbre de la saga y celebra su combinación de slapstick, gore y terror desaforado.",
+    "tono": "entusiasta",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 16677,
+    "fa_titulo": "Terroríficamente muertos",
+    "fa_titulo_original": "Evil Dead II",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/es/film216255.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert reivindica su transformación del gore extremo en comedia surrealista; Variety destaca su inventiva visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?stext=terror&stype=title",
+     "https://www.filmaffinity.com/en/pro-reviews.php?movie-id=216255",
+     "https://www.rogerebert.com/reviews/evil-dead-2-dead-by-dawn-1987"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:saltburn:2023": {
+   "estado": "Probable",
+   "resumen": "Thriller de deseo, obsesión y desigualdad social que generó una conversación cultural considerable por sus imágenes provocadoras. Su principal riesgo es que la transgresión estética termine imponiéndose sobre la profundidad de sus personajes.",
+   "sensacine": {
+    "linea": "Calvo admira su ambientación y su exploración del deseo, pero cuestiona la estética superficial y las provocaciones gratuitas.",
+    "tono": "mixto",
+    "video": "Og-RDjOsKgM"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 19052,
+    "fa_titulo": "Saltburn",
+    "fa_titulo_original": "Saltburn",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film986365.html",
+    "letterboxd": null,
+    "critica": "Metacritic 60/100; Peter Bradshaw destaca las interpretaciones secundarias, pero cuestiona la solidez del guion.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=986365",
+     "https://www.theguardian.com/film/2023/oct/04/saltburn-review-hot-brideshead-soup-needs-more-seasoning",
+     "https://es.wikipedia.org/wiki/Saltburn"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Parasite (5★) la fascinación por la desigualdad social y la infiltración en un entorno privilegiado. Carey Mulligan promedia 3,25★ en dos títulos.",
+    "a_favor": [
+     "Parasite: 5★"
+    ],
+    "en_contra": [
+     "Carey Mulligan: 3,25★ en 2 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the fasuto suramu danku:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Anime deportivo que convierte un partido de baloncesto en una experiencia de tensión, duelo y superación mediante una construcción narrativa no lineal. Su 7,3 en FilmAffinity y la unanimidad crítica justifican plenamente la recomendación.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las mejores películas de 2023 y celebra su diseño sonoro y su integración de épica deportiva y drama.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 1702,
+    "fa_titulo": "The First Slam Dunk",
+    "fa_titulo_original": "Eiga Slam Dunk",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film885798.html",
+    "letterboxd": null,
+    "critica": "18 de 18 críticas profesionales positivas; mejor película de animación en los Japan Academy Awards; elogiada por IndieWire.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film885798.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Whiplash (4,5★) la construcción de tensión mediante la exigencia competitiva y el ritmo audiovisual.",
+    "a_favor": [
+     "Whiplash: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:un amor:2023": {
+   "estado": "Probable",
+   "resumen": "Drama rural incómodo sobre el deseo, la vulnerabilidad y las relaciones de poder, alejado de cualquier idealización romántica. Laia Costa y Hovik Keuchkerian sostienen una de las adaptaciones literarias españolas más discutidas de 2023.",
+   "sensacine": {
+    "linea": "Calvo y el equipo de SensaCine celebran su crudeza, la adaptación de Sara Mesa y las interpretaciones protagonistas.",
+    "tono": "entusiasta",
+    "video": "TUpoGk1_20Q"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 7460,
+    "fa_titulo": "Un amor",
+    "fa_titulo_original": "Un amor",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film591367.html",
+    "letterboxd": null,
+    "critica": "Premio de interpretación de reparto y Feroz Zinemaldia en San Sebastián; Fotogramas y El País destacan el trabajo interpretativo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film591367.html",
+     "https://www.fotogramas.es/peliculas-criticas/a45300132/un-amor-critica-isabel-coixet-sara-mesa/",
+     "https://elpais.com/cultura/2023-11-10/un-amor-los-inconciliables-universos-de-isabel-coixet-y-sara-mesa-casi-se-encuentran.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de las relaciones de poder, el consentimiento y la vulnerabilidad femenina conecta temáticamente con Querer (4,5★).",
+    "a_favor": [
+     "Querer: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:stars at noon:2022": {
+   "estado": "En observación",
+   "resumen": "Claire Denis construye un thriller político y erótico de atmósfera sofocante, premiado en Cannes y defendido con entusiasmo por Calvo. Su 5,3 en FilmAffinity procede todavía de una muestra inferior a 500 votos.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Claire Denis desde 2004 y celebra su retrato dislocado del amor y la huida.",
+    "tono": "entusiasta",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 353,
+    "fa_titulo": "Las estrellas al mediodía",
+    "fa_titulo_original": "Stars at Noon",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film454046.html",
+    "letterboxd": null,
+    "critica": "Gran Premio del Jurado ex aequo en Cannes 2022; The Guardian destaca su atmósfera inquietante, aunque su recepción resulta dividida.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film454046.html",
+     "https://www.theguardian.com/film/2023/jun/18/stars-at-noon-review-edgy-expat-drama-from-claire-denis-nicaragua"
+    ]
+   },
+   "encaje": {
+    "texto": "Joe Alwyn promedia 3,25★ en tus dos películas vistas, por debajo de tu media general de 3,75★.",
+    "a_favor": [],
+    "en_contra": [
+     "Hamnet: 3,5★",
+     "The Brutalist: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:15",
+ "actualizado": "2026-12-07 02:21",
  "cuenta": {
-  "Imprescindible": 177,
-  "Probable": 238,
-  "En observación": 181,
-  "Pasa": 136
+  "Imprescindible": 187,
+  "Probable": 246,
+  "En observación": 182,
+  "Pasa": 137
  }
 }
