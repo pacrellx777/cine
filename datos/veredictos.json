@@ -39781,13 +39781,645 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:samurai:1965": {
+   "estado": "En observación",
+   "resumen": "Samurai combina conspiraciones políticas, violencia y fatalismo en un relato de samuráis protagonizado por Toshirō Mifune. Calvo la recomienda expresamente, pero sus 342 votos en FilmAffinity obligan a mantenerla en observación.",
+   "sensacine": {
+    "linea": "Destaca su aire a Sergio Leone y su carácter violento y triste; quinta recomendación de la retrospectiva.",
+    "tono": "positivo",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 342,
+    "fa_titulo": "Samurai Assassin",
+    "fa_titulo_original": "Samurai",
+    "fa_anio": 1965,
+    "fa_url": "https://www.filmaffinity.com/es/film463525.html",
+    "letterboxd": null,
+    "critica": "The New Yorker la elogió como una de las mejores películas japonesas que había visto su crítico; AFI destaca su fotografía y dimensión política.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film463525.html",
+     "https://www.newyorker.com/magazine/1965/03/27/blood-and-tears-2",
+     "https://silver.afi.com/movies/detail/0100003587/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su violencia trágica y fatalismo pueden conectar con Oldboy (5★), aunque pertenecen a tradiciones cinematográficas diferentes.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:watch on the rhine:1943": {
+   "estado": "En observación",
+   "resumen": "Watch on the Rhine es un drama antifascista de origen teatral que consiguió el Óscar para Paul Lukas. Tiene reconocimiento histórico, pero una puesta en escena discutida y únicamente 296 votos en FilmAffinity.",
+   "sensacine": {
+    "linea": "Mencionada por el Óscar de Paul Lukas en la edición de Casablanca, sin valoración personal.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 296,
+    "fa_titulo": "Alarma en el Rhin",
+    "fa_titulo_original": "Watch on the Rhine",
+    "fa_anio": 1943,
+    "fa_url": "https://www.filmaffinity.com/es/film181134.html",
+    "letterboxd": null,
+    "critica": "Metacritic 68; The New York Times y Variety elogiaron su humanidad, mientras Pauline Kael cuestionó su solemnidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film181134.html",
+     "https://www.imdb.com/title/tt0036515/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the goodbye girl:1977": {
+   "estado": "Probable",
+   "resumen": "The Goodbye Girl es una comedia romántica escrita por Neil Simon que consiguió cinco nominaciones al Óscar. Su principal atractivo es Richard Dreyfuss y la escritura de los diálogos, aunque el componente romántico reduce su prioridad para ti.",
+   "sensacine": {
+    "linea": "Mencionada por el Óscar de Richard Dreyfuss, sin valoración personal.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 1309,
+    "fa_titulo": "La chica del adiós",
+    "fa_titulo_original": "The Goodbye Girl",
+    "fa_anio": 1977,
+    "fa_url": "https://www.filmaffinity.com/es/film881594.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert destacó su humor y algunas escenas finales, aunque cuestionó la construcción de la primera mitad; Óscar a mejor actor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film881594.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1970",
+     "https://www.rogerebert.com/reviews/the-goodbye-girl-1977"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:coming home:1978": {
+   "estado": "Probable",
+   "resumen": "Coming Home aborda las secuelas físicas y emocionales de Vietnam desde la intimidad de sus personajes. Hal Ashby consiguió tres Óscar con un drama que tiene más interés por sus interpretaciones y discurso antibelicista que por su romance.",
+   "sensacine": {
+    "linea": "Mencionada en dos vídeos por los Óscar de Jon Voight y Jane Fonda, sin valoración personal.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 2202,
+    "fa_titulo": "El regreso",
+    "fa_titulo_original": "Coming Home",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/es/film163561.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar y premio a mejor actor en Cannes; Roger Ebert elogió su sensibilidad interpretativa, aunque encontró problemas en el desenlace.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film163561.html",
+     "https://www.rogerebert.com/reviews/coming-home-1978"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Sound of Metal (4,5★) la exploración de una discapacidad que transforma la identidad y las relaciones personales.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tender mercies:1983": {
+   "estado": "Probable",
+   "resumen": "Tender Mercies retrata la reconstrucción personal de un cantante de country alcohólico mediante una interpretación contenida de Robert Duvall. Su inclusión entre las grandes películas de Roger Ebert justifica darle una oportunidad.",
+   "sensacine": {
+    "linea": "Mencionada por el Óscar de Robert Duvall, sin valoración personal.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 1097,
+    "fa_titulo": "Gracias y favores",
+    "fa_titulo_original": "Tender Mercies",
+    "fa_anio": 1983,
+    "fa_url": "https://www.filmaffinity.com/es/film348874.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar y cinco nominaciones; Roger Ebert la incluyó en Great Movies por su extraordinaria contención emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film348874.html",
+     "https://www.rogerebert.com/reviews/great-movie-tender-mercies-1983"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de un músico obligado a reconstruir su vida tiene una conexión temática con Sound of Metal (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:de r de enge:1945": {
+   "estado": "En observación",
+   "resumen": "De røde enge retrata la resistencia danesa contra la ocupación nazi desde la experiencia de un condenado a muerte. Su Gran Premio de Cannes y recuperación en la Viennale le aportan interés histórico, pero solo cuenta con 62 votos.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 62,
+    "fa_titulo": "La tierra será roja",
+    "fa_titulo_original": "De røde enge",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film734691.html",
+    "letterboxd": null,
+    "critica": "La retrospectiva de la Viennale de 2019 reivindicó su construcción dramática y su importancia dentro del cine europeo de resistencia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film734691.html",
+     "https://www.viennale.at/en/films/rode-enge"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:neecha nagar:1946": {
+   "estado": "En observación",
+   "resumen": "Neecha Nagar fue pionera del realismo social indio y denuncia la explotación económica mediante el conflicto entre dos comunidades de distinta clase. Ganó el Gran Premio de Cannes de 1946, pero su 5,6 procede de únicamente 24 votos.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 24,
+    "fa_titulo": "Los bajos de la ciudad",
+    "fa_titulo_original": "Neecha Nagar (Lowly City)",
+    "fa_anio": 1946,
+    "fa_url": "https://www.filmaffinity.com/es/film741094.html",
+    "letterboxd": null,
+    "critica": "The Daily Star reivindica su denuncia de la desigualdad económica y la música de Ravi Shankar; Gran Premio de Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film741094.html",
+     "https://www.thedailystar.net/showbiz/movie-review/classic/neecha-nagar-1946-126949"
+    ]
+   },
+   "encaje": {
+    "texto": "Su representación espacial de la desigualdad entre ricos y pobres tiene una conexión temática con Parasite (5★), aunque no estilística.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:maria candelaria:1944": {
+   "estado": "Probable",
+   "resumen": "María Candelaria es una obra fundamental de la edad de oro del cine mexicano, centrada en la marginación de una mujer indígena. Su 7,2 en FilmAffinity y la premiada fotografía de Gabriel Figueroa respaldan su interés cinematográfico.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 590,
+    "fa_titulo": "María Candelaria (Xochimilco)",
+    "fa_titulo_original": "María Candelaria",
+    "fa_anio": 1944,
+    "fa_url": "https://www.filmaffinity.com/es/film812069.html",
+    "letterboxd": null,
+    "critica": "Gran Premio y mejor fotografía en Cannes 1946; Eye For Film destaca sus composiciones visuales y su representación del prejuicio social.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/award-edition.php?edition-id=cannes_1946",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=810993578",
+     "https://www.eyeforfilm.co.uk/review/maria-candelaria-1944-film-review-by-rebecca-naughten"
+    ]
+   },
+   "encaje": {
+    "texto": "La marginación colectiva de su protagonista tiene un paralelismo temático con Dogville (4,5★), aunque su tratamiento es melodramático.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:velikiy perelom:1945": {
+   "estado": "En observación",
+   "resumen": "Velikiy perelom es una película bélica soviética centrada en las decisiones del alto mando durante la batalla de Stalingrado. Su reconocimiento en Cannes aporta valor histórico, pero el 5,8 de FilmAffinity se basa en solo 25 votos.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 25,
+    "fa_titulo": "El punto decisivo",
+    "fa_titulo_original": "Velikiy perelom",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film105279.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 1946; The Daily Star destaca sus composiciones panorámicas y la atmósfera melancólica de los diálogos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film105279.html",
+     "https://www.thedailystar.net/showbiz/classic-review/the-turning-point-1945-141568"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la symphonie pastorale:1946": {
+   "estado": "En observación",
+   "resumen": "La Symphonie pastorale adapta a André Gide mediante un drama sobre deseo, religión y contradicciones morales. Su doble reconocimiento en Cannes resulta atractivo, aunque los 89 votos de FilmAffinity todavía son insuficientes.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 89,
+    "fa_titulo": "Sinfonía pastoral",
+    "fa_titulo_original": "La symphonie pastorale",
+    "fa_anio": 1946,
+    "fa_url": "https://www.filmaffinity.com/es/film895829.html",
+    "letterboxd": null,
+    "critica": "Gran Premio y mejor actriz en Cannes; la crítica contemporánea de Le Monde cuestionó la interpretación excesivamente enfática de Pierre Blanchar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film895829.html",
+     "https://www.lemonde.fr/disparitions/article/2008/06/19/la-symphonie-pastorale_1060257_3382.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:die letzte chance:1945": {
+   "estado": "En observación",
+   "resumen": "Die letzte Chance aborda la huida de un grupo de refugiados hacia Suiza durante la Segunda Guerra Mundial. Su humanismo y el reconocimiento internacional de 1946 le dan relevancia histórica, pero únicamente tiene 68 votos.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 68,
+    "fa_titulo": "La última oportunidad",
+    "fa_titulo_original": "Die Letzte Chance",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film697418.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes, premio internacional de la paz y reconocimiento del National Board of Review; reivindicada por su humanismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film697418.html",
+     "https://ticinofilmcommission.ch/en/video/245fa2d8a4e574afbc2838a3d7df0c69/the-last-chance",
+     "https://cinematopedia.com/p/la-ultima-oportunidad-1945.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:muzi bez kridel:1946": {
+   "estado": "En observación",
+   "resumen": "Muži bez křídel plantea un dilema de sacrificio individual y responsabilidad colectiva durante la ocupación nazi de Checoslovaquia. Ganó el Gran Premio de Cannes, aunque apenas reúne 27 votos en FilmAffinity.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Gran Premio compartido de Cannes 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 27,
+    "fa_titulo": "Los hombres sin alas",
+    "fa_titulo_original": "Muzi bez krídel",
+    "fa_anio": 1946,
+    "fa_url": "https://www.filmaffinity.com/es/film540758.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 1946; The Daily Star destaca la tensión de su representación de la ocupación alemana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film540758.html",
+     "https://www.thedailystar.net/showbiz/movie-review/classic/men-without-wings-1946-137869"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ziegfeld follies:1945": {
+   "estado": "En observación",
+   "resumen": "Ziegfeld Follies reúne a Fred Astaire, Gene Kelly y Judy Garland en una sucesión de números musicales sin argumento central. Su interés reside en la historia del musical hollywoodiense, con una recepción desigual y 383 votos en FilmAffinity.",
+   "sensacine": {
+    "linea": "Mencionada por el premio a mejor comedia musical de Cannes 1947.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 383,
+    "fa_titulo": "Ziegfeld Follies",
+    "fa_titulo_original": "Ziegfeld Follies",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film936728.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 69% con 13 críticas; Time Out considera irregular la sucesión de números y reconoce el talento visual de Minnelli.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film936728.html",
+     "https://www.timeout.com/movies/ziegfeld-follies",
+     "https://www.rottentomatoes.com/m/ziegfeld_follies"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:antoine et antoinette:1947": {
+   "estado": "En observación",
+   "resumen": "Antoine et Antoinette convierte la pérdida de un billete de lotería en un retrato de la clase trabajadora parisina. Jacques Becker combina observación social y romance cotidiano, con un 7,0 en FilmAffinity todavía por debajo de los 500 votos.",
+   "sensacine": {
+    "linea": "Mencionada por el premio de la categoría romántica en Cannes 1947.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 438,
+    "fa_titulo": "Se escapó la suerte",
+    "fa_titulo_original": "Antoine et Antoinette",
+    "fa_anio": 1947,
+    "fa_url": "https://www.filmaffinity.com/es/film997803.html",
+    "letterboxd": null,
+    "critica": "BFI y Time Out reivindican su retrato vitalista del matrimonio obrero; premiada en Cannes 1947.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film997803.html",
+     "https://www.bfi.org.uk/film/a19cd659-0e55-56b8-9b64-899e60e0ec6e/antoine-et-antoinette",
+     "https://www.timeout.com/movies/antoine-and-antoinette-movie-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crossfire:1947": {
+   "estado": "Probable",
+   "resumen": "Crossfire utiliza una investigación criminal para explorar el antisemitismo y los prejuicios sociales. Su combinación de cine negro, tensión moral y cinco nominaciones al Óscar encaja con tu interés por el cine criminal con contenido social.",
+   "sensacine": {
+    "linea": "Mencionada por el premio de cine social en Cannes 1947.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 2168,
+    "fa_titulo": "Encrucijada de odios",
+    "fa_titulo_original": "Crossfire",
+    "fa_anio": 1947,
+    "fa_url": "https://www.filmaffinity.com/es/film743699.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar; Variety elogió la contundencia de su denuncia y The New York Times reconoció su fuerza pese a ciertos excesos didácticos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film743699.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1940",
+     "https://www.rottentomatoes.com/m/crossfire_1989"
+    ]
+   },
+   "encaje": {
+    "texto": "La investigación criminal como vehículo de crítica social recuerda temáticamente a Memories of Murder (5★); también aborda prejuicios presentes en 12 Angry Men (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:froken julie:1951": {
+   "estado": "En observación",
+   "resumen": "Fröken Julie transforma el teatro de Strindberg en un drama cinematográficamente experimental sobre poder, deseo y clase social. Criterion reivindica su innovación formal, pero sus 288 votos impiden elevar su estado.",
+   "sensacine": {
+    "linea": "Mencionada por el Gran Premio de Cannes 1951, compartido con Miracolo a Milano.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 288,
+    "fa_titulo": "La señorita Julie",
+    "fa_titulo_original": "Fröken Julie",
+    "fa_anio": 1951,
+    "fa_url": "https://www.filmaffinity.com/es/film633264.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes y edición Criterion; el historiador Peter Cowie reivindicó su aportación al lenguaje cinematográfico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film633264.html",
+     "https://www.filmaffinity.com/es/award-edition.php?edition-id=cannes_1951",
+     "https://www.criterion.com/films/361-miss-julie",
+     "https://www.criterion.com/current/posts/624-miss-julie-the-three-bergs"
+    ]
+   },
+   "encaje": {
+    "texto": "Su transformación experimental del teatro y sus relaciones de dominación social presentan conexiones con Dogville (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:due soldi di speranza:1952": {
+   "estado": "En observación",
+   "resumen": "Due soldi di speranza utiliza una historia amorosa para retratar la pobreza y las dificultades laborales de la Italia de posguerra. Su 7,3 y el Gran Premio de Cannes respaldan su calidad, aunque solo tiene 284 votos.",
+   "sensacine": {
+    "linea": "Mencionada por el Gran Premio compartido de Cannes 1952 con Othello.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 284,
+    "fa_titulo": "Dos centavos de esperanza",
+    "fa_titulo_original": "Due soldi di speranza",
+    "fa_anio": 1952,
+    "fa_url": "https://www.filmaffinity.com/es/film350933.html",
+    "letterboxd": null,
+    "critica": "Gran Premio de Cannes 1952; The Daily Star destaca su realismo, ritmo y retrato de la población rural napolitana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film350933.html",
+     "https://www.filmaffinity.com/es/award-edition.php?edition-id=cannes_1952",
+     "https://www.thedailystar.net/showbiz/movie-review/classic/two-cents-worth-hope-1952-175462"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:une aussi longue absence:1961": {
+   "estado": "En observación",
+   "resumen": "Une aussi longue absence explora la memoria, la identidad y el trauma mediante una mujer que cree reconocer a su marido desaparecido. Su guion de Marguerite Duras y la Palma de Oro justifican recuperarla, aunque tiene 416 votos.",
+   "sensacine": {
+    "linea": "Calvo señala que esta Palma de Oro compartida de 1961 ha caído en el olvido frente a Viridiana.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 416,
+    "fa_titulo": "Una larga ausencia",
+    "fa_titulo_original": "Une aussi longue absence",
+    "fa_anio": 1961,
+    "fa_url": "https://www.filmaffinity.com/es/film813789.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio Louis-Delluc; Jean de Baroncelli defendió en Le Monde su desarrollo trágico y la interpretación de Georges Wilson.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film813789.html",
+     "https://www.filmaffinity.com/es/award-edition.php?edition-id=cannes_1961",
+     "https://www.lemonde.fr/archives/article/1961/05/16/la-france-presente-une-aussi-longue-absence_2277309_1819218.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the knack and how to get it:1965": {
+   "estado": "Probable",
+   "resumen": "The Knack ...and How to Get It representa la experimentación visual y cultural del Londres de los sesenta. Su Palma de Oro y la dirección de Richard Lester aportan interés histórico, aunque su humor sexual ha envejecido de manera desigual.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora de la Palma de Oro de Cannes 1965, sin valoración personal.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 1342,
+    "fa_titulo": "El knack... y cómo conseguirlo",
+    "fa_titulo_original": "The Knack ...and How to Get It",
+    "fa_anio": 1965,
+    "fa_url": "https://www.filmaffinity.com/es/film370116.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1965; Time Out considera irregular y anticuado su tratamiento de las relaciones sexuales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/award-edition.php?edition-id=cannes_1965",
+     "https://www.timeout.com/movies/the-knack-and-how-to-get-it"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:signore signori:1966": {
+   "estado": "Probable",
+   "resumen": "Signore e signori disecciona la hipocresía sexual y moral de la burguesía italiana mediante una comedia negra de estructura episódica. Su Palma de Oro y la recuperación de su versión restaurada en Cannes 2016 respaldan su condición de cine de autor reivindicable.",
+   "sensacine": {
+    "linea": "Mencionada por la Palma de Oro compartida de Cannes 1966 con Un homme et une femme.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 763,
+    "fa_titulo": "Señoras y señores",
+    "fa_titulo_original": "Signore e signori",
+    "fa_anio": 1966,
+    "fa_url": "https://www.filmaffinity.com/es/film208996.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1966; Variety elogió la capacidad de Germi para convertir asuntos crueles en sátira accesible y La Repubblica reivindicó la película como una obra maestra.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film208996.html",
+     "https://www.filmoteca.cat/web/es/node/41696",
+     "https://www.repubblica.it/speciali/cinema/cannes/festival2016/2016/05/05/news/_signore_e_signori_germi_e_la_sua_denuncia_alla_provincia_bigotta_restaurato_per_cannes_classic-139096202/amp/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su humor cruel y su denuncia de la hipocresía colectiva tienen conexiones temáticas con Dogville (4,5★) y Parasite (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:37",
+ "actualizado": "2026-12-07 04:46",
  "cuenta": {
   "Imprescindible": 293,
-  "Probable": 476,
-  "En observación": 203,
+  "Probable": 483,
+  "En observación": 216,
   "Pasa": 254
  }
 }
