@@ -24561,13 +24561,661 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:it happened one night:1934": {
+   "estado": "Imprescindible",
+   "resumen": "It Happened One Night es una de las películas fundacionales de la comedia romántica clásica. Sus cinco grandes Óscar, el 7,9 de FilmAffinity y el entusiasmo de Calvo justifican verla pese a que el romance no sea tu género predilecto.",
+   "sensacine": {
+    "linea": "La considera una delicia de Frank Capra y una de las primeras grandes ganadoras del Óscar.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 18600,
+    "fa_titulo": "Sucedió una noche",
+    "fa_titulo_original": "It Happened One Night",
+    "fa_anio": 1934,
+    "fa_url": "https://www.filmaffinity.com/es/film118834.html",
+    "letterboxd": null,
+    "critica": "Criterion destaca su influencia sobre la comedia estadounidense y la química entre Gable y Colbert; primera película en ganar los cinco grandes Óscar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1930",
+     "https://www.criterion.com/films/27900-it-happened-one-night"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Su importancia histórica compensa el posible menor interés por la comedia romántica.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:boys town:1938": {
+   "estado": "Probable",
+   "resumen": "Boys Town es un drama humanista sobre la reinserción de menores marginados, con Spencer Tracy como protagonista. Tiene reconocimiento histórico, aunque su sentimentalismo y su mensaje moral explícito limitan su atractivo como cine de autor.",
+   "sensacine": {
+    "linea": "Recuerda el segundo Óscar consecutivo de Spencer Tracy, aunque personalmente prefería a James Cagney.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 1346,
+    "fa_titulo": "Forja de hombres",
+    "fa_titulo_original": "Boys Town",
+    "fa_anio": 1938,
+    "fa_url": "https://www.filmaffinity.com/es/film281676.html",
+    "letterboxd": null,
+    "critica": "90% en Rotten Tomatoes sobre 20 críticas y dos Óscar; drama clásico de marcado carácter sentimental.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film281676.html",
+     "https://www.rottentomatoes.com/m/boys_town"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the philadelphia story:1940": {
+   "estado": "Probable",
+   "resumen": "The Philadelphia Story es una comedia sofisticada de George Cukor sobre el matrimonio, las apariencias y las diferencias sociales. Su 8,0 en FilmAffinity y la combinación de Hepburn, Grant y Stewart justifican su condición de clásico.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de James Stewart en una edición en la que consideraba favorito a Henry Fonda.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 28490,
+    "fa_titulo": "Historias de Filadelfia",
+    "fa_titulo_original": "The Philadelphia Story",
+    "fa_anio": 1940,
+    "fa_url": "https://www.filmaffinity.com/es/film567410.html",
+    "letterboxd": null,
+    "critica": "Bosley Crowther destacó su ingenio verbal, elegancia y reparto; dos Óscar y reconocimiento en el canon de Criterion.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1940",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=567410",
+     "https://www.criterion.com/films/29029-the-philadelphia-story"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. El predominio de la comedia romántica reduce ligeramente su prioridad.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sergeant york:1941": {
+   "estado": "Probable",
+   "resumen": "Sergeant York enfrenta las convicciones pacifistas de un soldado con su participación en la Primera Guerra Mundial. El 7,2 de FilmAffinity respalda su calidad, aunque Calvo la considera una de las obras menos logradas de Howard Hawks.",
+   "sensacine": {
+    "linea": "Admira a Howard Hawks, pero sitúa esta película entre las que menos le gustan del director; recuerda el Óscar de Gary Cooper.",
+    "tono": "mixto",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 3019,
+    "fa_titulo": "El sargento York",
+    "fa_titulo_original": "Sergeant York",
+    "fa_anio": 1941,
+    "fa_url": "https://www.filmaffinity.com/es/film620744.html",
+    "letterboxd": null,
+    "critica": "80% en Rotten Tomatoes; Bosley Crowther destacó la interpretación de Cooper incluso por encima de las limitaciones narrativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1940",
+     "https://www.rottentomatoes.com/m/sergeant_york"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:all the king s men:1949": {
+   "estado": "Imprescindible",
+   "resumen": "All the King's Men retrata la transformación de un político idealista en un dirigente corrupto y autoritario. Su visión del poder, la interpretación de Broderick Crawford y el entusiasmo de Calvo la convierten en una apuesta especialmente sólida.",
+   "sensacine": {
+    "linea": "La considera una obra maestra de Robert Rossen y destaca especialmente a Broderick Crawford, ganador del Óscar.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 3632,
+    "fa_titulo": "El político",
+    "fa_titulo_original": "All the King's Men",
+    "fa_anio": 1949,
+    "fa_url": "https://www.filmaffinity.com/es/film736868.html",
+    "letterboxd": null,
+    "critica": "97% en Rotten Tomatoes sobre 72 críticas; tres Óscar, incluida mejor película, y reconocimiento por su incisivo retrato de la corrupción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=736868",
+     "https://www.filmaffinity.com/uy/award-edition.php?edition-id=academy_awards_1950",
+     "https://www.rottentomatoes.com/m/1000654-all_the_kings_men"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Su exploración de la ambición y la degradación moral encaja temáticamente con tu interés por personajes complejos.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:separate tables:1958": {
+   "estado": "Probable",
+   "resumen": "Separate Tables reúne a varios personajes solitarios en un hotel británico, explorando la represión emocional y los prejuicios sociales. Su origen teatral favorece la importancia de los diálogos y las interpretaciones, especialmente la de David Niven.",
+   "sensacine": {
+    "linea": "La menciona al recordar el Óscar de David Niven.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 3902,
+    "fa_titulo": "Mesas separadas",
+    "fa_titulo_original": "Separate Tables",
+    "fa_anio": 1958,
+    "fa_url": "https://www.filmaffinity.com/es/film423358.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar interpretativos y reconocimiento crítico por la adaptación de Terence Rattigan y el retrato de la soledad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1950",
+     "https://www.metacritic.com/movie/separate-tables/",
+     "https://www.rottentomatoes.com/m/1018587-separate_tables"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción teatral y la exposición de prejuicios mediante diálogos tienen cierta afinidad con 12 Angry Men (5★), aunque aquí predomina el drama emocional.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:to kill a mockingbird:1962": {
+   "estado": "Imprescindible",
+   "resumen": "To Kill a Mockingbird utiliza un juicio marcado por el racismo para explorar los prejuicios y la justicia desde una perspectiva moral. Con un 8,3 en FilmAffinity y el respaldo absoluto de Calvo, tiene un encaje especialmente claro con 12 Angry Men.",
+   "sensacine": {
+    "linea": "La considera la obra maestra de Robert Mulligan; destaca a Gregory Peck y recuerda su presencia en Cannes 1963.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.3,
+    "fa_votos": 50566,
+    "fa_titulo": "Matar a un ruiseñor",
+    "fa_titulo_original": "To Kill a Mockingbird",
+    "fa_anio": 1962,
+    "fa_url": "https://www.filmaffinity.com/es/film513636.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar y reconocimiento como clásico del cine judicial y de denuncia social; la crítica destaca su equilibrio entre mensaje y dramatismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film513636.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1960",
+     "https://www.rottentomatoes.com/m/to_kill_a_mockingbird"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con 12 Angry Men (5★) la denuncia de los prejuicios raciales y la defensa de la justicia frente a la presión social.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:lilies of the field:1963": {
+   "estado": "Probable",
+   "resumen": "Lilies of the Field tiene su principal interés en Sidney Poitier y en su importancia histórica para la representación racial en Hollywood. Es una comedia dramática amable y humanista, alejada del cine psicológicamente más incómodo que sueles valorar.",
+   "sensacine": {
+    "linea": "Subraya que Sidney Poitier fue el primer intérprete negro en ganar el Óscar a mejor actor protagonista.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1251,
+    "fa_titulo": "Los lirios del valle",
+    "fa_titulo_original": "Lilies of the Field",
+    "fa_anio": 1963,
+    "fa_url": "https://www.filmaffinity.com/es/film617622.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar; la crítica histórica destaca su humanidad y capacidad para emocionar con medios modestos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1960",
+     "https://www.rottentomatoes.com/m/1012370-lilies_of_the_field",
+     "https://www.imdb.com/title/tt0057251/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cat ballou:1965": {
+   "estado": "Pasa",
+   "resumen": "Cat Ballou es una parodia del wéstern conocida por el doble papel de Lee Marvin. Aunque tiene defensores entre la crítica estadounidense, su 5,7 en FilmAffinity y su carácter de comedia ligera no justifican priorizarla.",
+   "sensacine": {
+    "linea": "La menciona por el Óscar de Lee Marvin, sin formular un juicio sobre la película.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 1078,
+    "fa_titulo": "La ingenua explosiva",
+    "fa_titulo_original": "Cat Ballou",
+    "fa_anio": 1965,
+    "fa_url": "https://www.filmaffinity.com/es/film534061.html",
+    "letterboxd": null,
+    "critica": "90% en Rotten Tomatoes sobre 31 críticas, aunque The New York Times señaló limitaciones en su sátira; recepción española considerablemente inferior.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film534061.html",
+     "https://www.rottentomatoes.com/m/cat_ballou",
+     "https://www.metacritic.com/movie/cat-ballou/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:in the heat of the night:1967": {
+   "estado": "Imprescindible",
+   "resumen": "In the Heat of the Night convierte una investigación criminal en una confrontación con el racismo estructural del sur estadounidense. Su combinación de tensión policial, conflicto social y personajes enfrentados tiene un encaje claro con varias de tus favoritas.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de Rod Steiger y su victoria como mejor película en una edición especialmente competitiva.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 15778,
+    "fa_titulo": "En el calor de la noche",
+    "fa_titulo_original": "In the Heat of the Night",
+    "fa_anio": 1967,
+    "fa_url": "https://www.filmaffinity.com/es/film927333.html",
+    "letterboxd": null,
+    "critica": "Cinco Óscar, incluida mejor película; incorporada a Criterion por su relevancia cinematográfica y social.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1960",
+     "https://www.criterion.com/films/29459-in-the-heat-of-the-night",
+     "https://www.rottentomatoes.com/m/in_the_heat_of_the_night"
+    ]
+   },
+   "encaje": {
+    "texto": "Combina la investigación criminal y el contexto social de Memories of Murder (5★) con los conflictos raciales y morales de 12 Angry Men (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:true grit:1969": {
+   "estado": "Imprescindible",
+   "resumen": "True Grit es un wéstern de venganza construido alrededor de un veterano agente alcohólico y una joven decidida a encontrar al asesino de su padre. El entusiasmo de Calvo, la interpretación de John Wayne y su consolidación como clásico justifican verla.",
+   "sensacine": {
+    "linea": "Lo considera un wéstern maravilloso y recuerda el Óscar de John Wayne.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 6078,
+    "fa_titulo": "Valor de ley",
+    "fa_titulo_original": "True Grit",
+    "fa_anio": 1969,
+    "fa_url": "https://www.filmaffinity.com/es/film451812.html",
+    "letterboxd": null,
+    "critica": "Recepción favorable de Roger Ebert, Óscar para John Wayne y selección entre las diez mejores películas del año por el National Board of Review.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=340290947",
+     "https://www.rogerebert.com/reviews/true-grit-1969",
+     "https://catalog.afi.com/Film/23723-TRUE-GRIT"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:patton:1970": {
+   "estado": "Probable",
+   "resumen": "Patton es una superproducción bélica centrada en la personalidad contradictoria de un general obsesionado con la gloria militar. Su interés está tanto en el espectáculo como en el retrato psicológico de un personaje megalómano interpretado por George C. Scott.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de George C. Scott y la victoria de la película frente a Love Story.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 23558,
+    "fa_titulo": "Patton",
+    "fa_titulo_original": "Patton",
+    "fa_anio": 1970,
+    "fa_url": "https://www.filmaffinity.com/es/film495470.html",
+    "letterboxd": null,
+    "critica": "Siete Óscar y presencia en Great Movies de Roger Ebert, quien analiza su ambigüedad respecto a la glorificación de la guerra.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film495470.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1970",
+     "https://www.rogerebert.com/reviews/great-movie-patton-1970"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the french connection:1971": {
+   "estado": "Imprescindible",
+   "resumen": "The French Connection es uno de los grandes referentes del thriller criminal moderno: violencia seca, realismo urbano y un protagonista moralmente cuestionable. Su influencia sobre el Nuevo Hollywood y el entusiasmo de Calvo encajan especialmente bien con tus preferencias.",
+   "sensacine": {
+    "linea": "Celebra con entusiasmo la película de Friedkin, recuerda el Óscar de Gene Hackman y la menciona como referente citado por Paul Thomas Anderson.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 27098,
+    "fa_titulo": "French Connection. Contra el imperio de la droga",
+    "fa_titulo_original": "The French Connection",
+    "fa_anio": 1971,
+    "fa_url": "https://www.filmaffinity.com/es/film587161.html",
+    "letterboxd": null,
+    "critica": "Cinco Óscar, incluida mejor película; Roger Ebert destacó su eficacia como thriller y su aproximación realista al trabajo policial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film587161.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1970",
+     "https://www.rogerebert.com/reviews/the-french-connection-1971"
+    ]
+   },
+   "encaje": {
+    "texto": "Su realismo urbano y sus personajes moralmente ambiguos conectan con Taxi Driver (4,5★), mientras que su investigación policial recuerda a Memories of Murder (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kramer vs kramer:1979": {
+   "estado": "Probable",
+   "resumen": "Kramer vs. Kramer aborda el divorcio y la custodia infantil mediante interpretaciones naturalistas y conflictos familiares sin respuestas sencillas. Su tratamiento de la intimidad familiar puede interesarte por razones similares a Querer.",
+   "sensacine": {
+    "linea": "La considera un referente del drama sobre divorcios y paternidad, aunque cuestiona que ganase el Óscar frente a Apocalypse Now.",
+    "tono": "mixto",
+    "video": "uvkDYA1BvVA"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 44351,
+    "fa_titulo": "Kramer contra Kramer",
+    "fa_titulo_original": "Kramer vs. Kramer",
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film257947.html",
+    "letterboxd": null,
+    "critica": "Cinco Óscar; Roger Ebert destacó que evita simplificar el conflicto matrimonial tomando partido por uno de sus protagonistas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film257947.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1980",
+     "https://www.rogerebert.com/reviews/kramer-vs-kramer"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Querer (4,5★) la exploración de una ruptura matrimonial mediante conflictos íntimos, familiares y judiciales, aunque desde perspectivas distintas.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the color of money:1986": {
+   "estado": "Probable",
+   "resumen": "The Color of Money muestra a Scorsese explorando la competitividad, las apuestas y la ambición mediante el billar profesional. Su energía visual y sus personajes obsesionados con ganar encajan contigo, aunque la crítica señala una estructura narrativa más convencional.",
+   "sensacine": {
+    "linea": "La menciona por el Óscar de Paul Newman, sin expresar una valoración concreta.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 37235,
+    "fa_titulo": "El color del dinero",
+    "fa_titulo_original": "The Color of Money",
+    "fa_anio": 1986,
+    "fa_url": "https://www.filmaffinity.com/es/film583203.html",
+    "letterboxd": null,
+    "critica": "Óscar para Paul Newman; Roger Ebert reconoce sus virtudes, pero considera que su argumento depende demasiado de fórmulas hollywoodienses.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=583203",
+     "https://www.rogerebert.com/reviews/the-color-of-money-1986"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese tiene una media de 4,25★ en cuatro películas tuyas. Además, su combinación de competición, dinero y obsesión conecta con Uncut Gems (4,5★) y Marty Supreme (5★).",
+    "a_favor": [
+     "Martin Scorsese: 4,25★ de media en 4 películas.",
+     "GoodFellas: 5★.",
+     "Taxi Driver: 4,5★.",
+     "Shutter Island: 4★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:my left foot:1989": {
+   "estado": "Imprescindible",
+   "resumen": "My Left Foot retrata la vida del artista Christy Brown sin reducirlo a su discapacidad ni idealizar su personalidad. La interpretación de Daniel Day-Lewis y su tratamiento de la identidad artística y las limitaciones físicas ofrecen un encaje claro con Sound of Metal.",
+   "sensacine": {
+    "linea": "Recuerda el primer Óscar de Daniel Day-Lewis y lo utiliza como ejemplo del interés de la Academia por personajes con discapacidad.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 16940,
+    "fa_titulo": "Mi pie izquierdo",
+    "fa_titulo_original": "My Left Foot: The Story of Christy Brown",
+    "fa_anio": 1989,
+    "fa_url": "https://www.filmaffinity.com/es/film363767.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert le otorgó 4/4 por su retrato integral de Brown; dos Óscar y premio a mejor película del Círculo de Críticos de Nueva York.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film363767.html",
+     "https://www.filmaffinity.com/us/film363767.html",
+     "https://www.rottentomatoes.com/m/my_left_foot"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Sound of Metal (4,5★) la relación entre discapacidad, autonomía e identidad artística, evitando definir completamente al protagonista por su condición física.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:reversal of fortune:1990": {
+   "estado": "Probable",
+   "resumen": "Reversal of Fortune reconstruye un controvertido proceso judicial desde la ambigüedad, el humor negro y las contradicciones de sus protagonistas. Su interés reside en la incertidumbre moral y en Jeremy Irons, aunque el 6,3 de FilmAffinity aconseja moderar las expectativas.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de Jeremy Irons en una edición en la que personalmente destacaba a Gérard Depardieu.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4137,
+    "fa_titulo": "El misterio Von Bülow",
+    "fa_titulo_original": "Reversal of Fortune",
+    "fa_anio": 1990,
+    "fa_url": "https://www.filmaffinity.com/es/film964914.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert destacó su ambigüedad narrativa y El País elogió la combinación de drama y comedia negra; presentada en Telluride y Toronto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=922685151",
+     "https://www.filmaffinity.com/us/movie-awards.php?movie-id=964914",
+     "https://www.rogerebert.com/reviews/reversal-of-fortune-1990",
+     "https://elpais.com/diario/1996/03/17/radiotv/827017211_850215.html",
+     "https://catalog.afi.com/Film/58671-REVERSAL-OF-FORTUNE"
+    ]
+   },
+   "encaje": {
+    "texto": "Su incertidumbre sobre la culpabilidad y el desarrollo de una defensa judicial guardan afinidad temática con 12 Angry Men (5★), aunque su enfoque es más cínico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:leaving las vegas:1995": {
+   "estado": "Imprescindible",
+   "resumen": "Leaving Las Vegas es un drama independiente sobre la adicción, la autodestrucción y la necesidad de afecto que rechaza las soluciones reconfortantes. Nicolas Cage ofrece una interpretación extrema que encaja con tu interés por protagonistas psicológicamente deteriorados.",
+   "sensacine": {
+    "linea": "Celebra con especial entusiasmo la interpretación de Nicolas Cage al recordar su victoria en los Óscar.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 57706,
+    "fa_titulo": "Adiós a Las Vegas",
+    "fa_titulo_original": "Leaving Las Vegas",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film200074.html",
+    "letterboxd": null,
+    "critica": "Incluida en Great Movies de Roger Ebert; mejor película y actor para el Círculo de Críticos de Nueva York y Óscar para Nicolas Cage.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film200074.html",
+     "https://www.rogerebert.com/reviews/great-movie-leaving-las-vegas-1995",
+     "https://www.rottentomatoes.com/m/leaving_las_vegas"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de la soledad y la degradación psicológica conecta con Taxi Driver (4,5★) y Joker (4,5★), aunque utiliza un registro más íntimo y melancólico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:shine:1996": {
+   "estado": "Probable",
+   "resumen": "Shine explora la relación entre el talento musical, la presión familiar y el deterioro psicológico de un pianista prodigioso. Su estructura biográfica es relativamente convencional, pero sus conflictos artísticos y emocionales tienen un encaje claro contigo.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de Geoffrey Rush y señala la combinación de biografía y enfermedad mental como elementos habituales del cine premiado por la Academia.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 10684,
+    "fa_titulo": "Shine. El resplandor de un genio",
+    "fa_titulo_original": "Shine",
+    "fa_anio": 1996,
+    "fa_url": "https://www.filmaffinity.com/es/film810331.html",
+    "letterboxd": null,
+    "critica": "Siete nominaciones al Óscar; Roger Ebert y Michael Wilmington destacaron su fuerza emocional, interpretación y tratamiento de la música.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cr/film810331.html",
+     "https://www.rogerebert.com/reviews/shine-1996",
+     "https://www.metacritic.com/movie/shine/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Whiplash (4,5★) y Black Swan (5★) la presión por alcanzar la excelencia artística y sus consecuencias psicológicas, aunque su enfoque es más humanista.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:as good as it gets:1997": {
+   "estado": "Probable",
+   "resumen": "As Good as It Gets destaca por Jack Nicholson interpretando a un escritor hostil, obsesivo y socialmente disfuncional. Su humor ácido y sus personajes imperfectos pueden interesarte, aunque la reconciliación sentimental y romántica ocupa un lugar central.",
+   "sensacine": {
+    "linea": "Recuerda el tercer Óscar interpretativo de Jack Nicholson y también el premio a Helen Hunt.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 137140,
+    "fa_titulo": "Mejor... imposible",
+    "fa_titulo_original": "As Good as It Gets",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film256051.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar interpretativos; Roger Ebert elogió los diálogos y las actuaciones, aunque cuestionó algunos aspectos de su construcción narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509",
+     "https://www.filmaffinity.com/en/film256051.html",
+     "https://www.rottentomatoes.com/m/as_good_as_it_gets",
+     "https://www.imdb.com/title/tt0119822/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Jack Nicholson tiene una media de 4,75★ en dos películas tuyas. El componente romántico y el tono conciliador son menos próximos a tus preferencias que sus interpretaciones más oscuras.",
+    "a_favor": [
+     "Jack Nicholson: 4,75★ de media en 2 películas.",
+     "The Shining: 5★.",
+     "One Flew Over the Cuckoo's Nest: 4,5★."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:26",
+ "actualizado": "2026-12-07 02:31",
  "cuenta": {
-  "Imprescindible": 193,
-  "Probable": 255,
+  "Imprescindible": 201,
+  "Probable": 266,
   "En observación": 182,
-  "Pasa": 142
+  "Pasa": 143
  }
 }
