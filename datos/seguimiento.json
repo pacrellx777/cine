@@ -15722,6 +15722,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
    "tmdb_poster_id": "tv/171802",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Blade Runner 2099"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/171802"
   },
   "sc:the further mis adventures of cliff booth:2026": {
@@ -15782,7 +15785,10 @@
     "digital": "2026-12-23"
    },
    "oscars": 14,
-   "vista_segun_cerebro": false
+   "vista_segun_cerebro": false,
+   "alias_es": [
+    "Las nuevas desventuras de Cliff Booth"
+   ]
   },
   "sc:you can see everything:2026": {
    "titulo": "You Can See Everything",
@@ -16973,6 +16979,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
    "tmdb_poster_id": "tv/288673",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Carrie"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/288673"
   },
   "sc:the incomer:2026": {
@@ -16990,7 +16999,10 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
    "tmdb_poster_id": "movie/1554956",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "El entrante"
+   "titulo_es_verificado": "El entrante",
+   "alias_es": [
+    "The Incomer"
+   ]
   },
   "sc:leviticus:2024": {
    "titulo": "Leviticus",
@@ -17081,7 +17093,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2026-10-08"
-   }
+   },
+   "alias_es": [
+    "River"
+   ]
   },
   "sc:the social reckoning:2026": {
    "titulo": "The Social Reckoning",
@@ -17487,7 +17502,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 10
+   "peso_fuentes": 10,
+   "alias_es": [
+    "Bucking Bastard"
+   ]
   },
   "sc:primetime:2026": {
    "titulo": "Primetime",
@@ -17521,7 +17539,10 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "tmdb_poster_id": "movie/1375441",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Primetime"
+   "titulo_es_verificado": "Primetime",
+   "alias_es": [
+    "Primetime"
+   ]
   },
   "sc:wild horse nine:2026": {
    "titulo": "Wild Horse Nine",
@@ -18794,7 +18815,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 45
+   "peso_fuentes": 45,
+   "alias_es": [
+    "Possible Love"
+   ]
   },
   "sc:basics of philosophy:2024": {
    "titulo": "Basics of Philosophy",
@@ -19304,7 +19328,15 @@
    "poster": "https://image.tmdb.org/t/p/w342/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
    "tmdb_poster_id": "movie/1476614",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "alias_es": [
+    "All of a Sudden"
+   ],
+   "titulo_es_verificado": "De repente",
+   "fuente_estreno_es": "https://www.caramelfilms.es/peliculas/all-of-a-sudden/",
+   "fechas_es": {
+    "cines": "2027-02-19"
+   }
   },
   "sc:teenage sex and death at camp miasma:2026": {
    "titulo": "Teenage Sex and Death at Camp Miasma",
@@ -19702,7 +19734,10 @@
      "peso": 10
     }
    ],
-   "peso_fuentes": 10
+   "peso_fuentes": 10,
+   "alias_es": [
+    "Rosebush Pruning"
+   ]
   },
   "sc:kabul jan:2025": {
    "titulo": "Kabul Jan",
@@ -19719,7 +19754,10 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
    "tmdb_poster_id": "movie/1241574",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Kabul Jan"
+   "titulo_es_verificado": "Kabul Jan",
+   "alias_es": [
+    "No Good Men"
+   ]
   },
   "sc:black phone 2:2025": {
    "titulo": "Black Phone 2",
@@ -20116,7 +20154,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-10-24"
-   }
+   },
+   "alias_es": [
+    "Una casa llena de dinamita"
+   ]
   },
   "sc:after the hunt:2025": {
    "titulo": "After the Hunt",
@@ -20728,7 +20769,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-09-05"
-   }
+   },
+   "alias_es": [
+    "Highest 2 Lowest"
+   ]
   },
   "sc:alpha:2025": {
    "titulo": "Alpha",
@@ -21058,7 +21102,10 @@
    "imdb_nota": 6.2,
    "imdb_votos": 1678,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "alias_es": [
+    "Partir un jour"
+   ]
   },
   "sc:mission impossible the final reckoning:2025": {
    "titulo": "Mission: Impossible - The Final Reckoning",
@@ -21475,7 +21522,10 @@
    "poster": "https://image.tmdb.org/t/p/w342/8Yc9eR3DOGw4jokqHjA7vS1CERC.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/nbTPbquvZHJpL5WM5mF2ArRYBEc.jpg",
    "tmdb_poster_id": "tv/255522",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "alias_es": [
+    "Si es martes, es asesinato"
+   ]
   },
   "sc:good boy:2025": {
    "titulo": "Good Boy",
@@ -21828,6 +21878,9 @@
     "preestreno": "2024-10-10",
     "cines": "2025-09-12"
    },
+   "alias_es": [
+    "The Rule of Jenny Pen"
+   ],
    "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/the-rule-of-jenny-pen-27944.html",
    "titulo_es_verificado": "La ley de Jenny Pen"
   },
@@ -21896,7 +21949,11 @@
    "fechas_es": {
     "preestreno": "2025-07-05",
     "digital": "2025-09-19"
-   }
+   },
+   "alias_es": [
+    "Los sudarios",
+    "The Shrouds"
+   ]
   },
   "sc:the room next door:2024": {
    "titulo": "The Room Next Door",
@@ -22105,7 +22162,10 @@
    "imdb_nota": 5.9,
    "imdb_votos": 23093,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "alias_es": [
+    "The Surfer"
+   ]
   },
   "sc:hit man:2023": {
    "titulo": "Hit Man",
@@ -28337,7 +28397,10 @@
    "poster": "https://image.tmdb.org/t/p/w342/raCZsl0tmpNjSSWfmTZHfleECDF.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/maOzDEEudq82nN9lRTumrGo9MvJ.jpg",
    "tmdb_poster_id": "tv/277439",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "alias_es": [
+    "Cape Fear"
+   ]
   },
   "sc:avatar fire and ash:2025": {
    "titulo": "Avatar: Fire and Ash",
@@ -28468,6 +28531,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
    "tmdb_poster_id": "tv/224372",
    "poster_de": "tmdb",
+   "alias_es": [
+    "El caballero de los Siete Reinos"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/224372"
   },
   "sc:keeper:2025": {
@@ -28773,7 +28839,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2026-03-20"
-   }
+   },
+   "alias_es": [
+    "Peaky Blinders: El hombre inmortal"
+   ]
   },
   "sc:torrente presidente:2026": {
    "titulo": "Torrente Presidente",
@@ -28994,7 +29063,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "alias_es": [
+    "La maldición de Widow's Bay"
+   ]
   },
   "sc:28 years later the temple of bones:2026": {
    "titulo": "28 Years Later: The Temple of Bones",
@@ -29167,6 +29239,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
    "tmdb_poster_id": "tv/220102",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Spider-Noir"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/220102"
   },
   "sc:crime 101:2026": {
@@ -29546,7 +29621,10 @@
    "poster": "https://image.tmdb.org/t/p/w342/fL3s9ydeK0kabIOa9CwmhTpIluj.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/2eZle5EPAEy3lHNs1DSzTg6LPhc.jpg",
    "tmdb_poster_id": "movie/1782762",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "alias_es": [
+    "Zona 3"
+   ]
   },
   "sc:something terrible is about to happen:2026": {
    "titulo": "Something Terrible Is About to Happen",
@@ -29559,7 +29637,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "alias_es": [
+    "Algo terrible está a punto de suceder"
+   ]
   },
   "sc:toy story 5:2026": {
    "titulo": "Toy Story 5",
@@ -29666,7 +29747,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-02-27"
-   }
+   },
+   "alias_es": [
+    "Nickel Boys"
+   ]
   },
   "sc:thor love and thunder:2022": {
    "titulo": "Thor: Love and Thunder",
@@ -30074,7 +30158,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-06-06"
-   }
+   },
+   "alias_es": [
+    "Predator: Asesino de asesinos"
+   ]
   },
   "sc:atlas:2024": {
    "titulo": "Atlas",
@@ -30637,7 +30724,10 @@
    "poster": "https://image.tmdb.org/t/p/w342/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
    "tmdb_poster_id": "tv/100088",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "alias_es": [
+    "The Last of Us"
+   ]
   },
   "sc:cry macho:2021": {
    "titulo": "Cry Macho",
@@ -30799,6 +30889,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/yMjGzK7L4gwzpQNNtFKDeG79upo.jpg",
    "tmdb_poster_id": "tv/226362",
    "poster_de": "tmdb",
+   "alias_es": [
+    "El Eternauta"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/226362"
   },
   "sc:guillermo del toro s cabinet of curiosities:2022": {
@@ -32934,6 +33027,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/llZodlkVKRkTdUsiRxvn8h80hhx.jpg",
    "tmdb_poster_id": "tv/249042",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Adolescencia"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/249042"
   },
   "sc:3 body problem:2024": {
@@ -37206,6 +37302,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/lxQMxqao3vs2ehxESrkQU6acU86.jpg",
    "tmdb_poster_id": "tv/138505",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Marvel Zombies"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/138505"
   },
   "sc:elemental:2023": {
@@ -37480,6 +37579,9 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg",
    "tmdb_poster_id": "tv/157239",
    "poster_de": "tmdb",
+   "alias_es": [
+    "Alien: Planeta Tierra"
+   ],
    "serie_verificada_es": "https://www.themoviedb.org/tv/157239"
   },
   "sc:west side story:2021": {
@@ -37706,7 +37808,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-02-14"
-   }
+   },
+   "alias_es": [
+    "El abismo secreto"
+   ]
   },
   "sc:the iron claw:2023": {
    "titulo": "The Iron Claw",
@@ -39711,7 +39816,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-03-21"
-   }
+   },
+   "alias_es": [
+    "La casa del dragón (Temporada 2)"
+   ]
   },
   "sc:no time to die:2021": {
    "titulo": "No Time to Die",
@@ -39881,7 +39989,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-03-14"
-   }
+   },
+   "alias_es": [
+    "Electric State"
+   ]
   },
   "sc:blue beetle:2023": {
    "titulo": "Blue Beetle",
@@ -44513,7 +44624,10 @@
    "imdb_nota": 4.3,
    "imdb_votos": 939,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "alias_es": [
+    "Leaving Neverland"
+   ]
   },
   "sc:dumbo:2019": {
    "titulo": "Dumbo",
@@ -46960,7 +47074,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-07-02"
-   }
+   },
+   "alias_es": [
+    "Estado de Fuga"
+   ]
   },
   "sc:anatomia de un instante:2024": {
    "titulo": "Anatomía de un instante",
@@ -47080,7 +47197,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-10-15"
-   }
+   },
+   "alias_es": [
+    "Daredevil: Born Again (Temporada 2)"
+   ]
   },
   "sc:deadpool:2016": {
    "titulo": "Deadpool",
@@ -47757,7 +47877,10 @@
    ],
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "alias_es": [
+    "Despelote"
+   ]
   },
   "sc:caught by the tides:2024": {
    "titulo": "Caught by the Tides",
@@ -48062,7 +48185,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-12-12"
-   }
+   },
+   "alias_es": [
+    "The Mastermind"
+   ]
   },
   "sc:a son giu:2024": {
    "titulo": "A son giu",
@@ -48349,7 +48475,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-09-11"
-   }
+   },
+   "alias_es": [
+    "Friendship"
+   ]
   },
   "sc:tardes de soledad:2024": {
    "titulo": "Tardes de soledad",
@@ -48464,7 +48593,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-04-25"
-   }
+   },
+   "alias_es": [
+    "Estragos"
+   ]
   },
   "sc:sentimental value:2025": {
    "titulo": "Sentimental Value",
@@ -68617,11 +68749,7 @@
    "imdb_nota": 7.2,
    "imdb_votos": 2189,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "cines": "2027-01-06"
-   },
-   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/behemoth-29284.html",
-   "titulo_es_verificado": "¡Behemoth!"
+   "fechas_es": {}
   },
   "os:once upon a time in harlem": {
    "titulo": "Once Upon a Time in Harlem",
@@ -68939,11 +69067,8 @@
    "imdb_votos": 680,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2026-12-18",
-    "cines": "2026-12-04"
-   },
-   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/ray-gunn-28986.html",
-   "titulo_es_verificado": "Ray Gunn"
+    "digital": "2026-12-18"
+   }
   },
   "os:iron boy": {
    "titulo": "Iron Boy",
@@ -78177,11 +78302,7 @@
    "imdb_nota": 6.6,
    "imdb_votos": 8078,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "cines": "2026-01-16"
-   },
-   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/el-sendero-de-la-sal-28687.html",
-   "titulo_es_verificado": "El sendero de la sal"
+   "fechas_es": {}
   },
   "fu:making marie antoinette:2026": {
    "titulo": "Making Marie Antoinette",
@@ -79670,7 +79791,10 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-10-25"
-   }
+   },
+   "alias_es": [
+    "La chica zurda"
+   ]
   },
   "fu:el 47:2024": {
    "titulo": "El 47",
@@ -79903,20 +80027,20 @@
    "fecha": "2026-12-07"
   },
   {
+   "pelicula": "sc:soudain:2026",
+   "titulo": "Soudain",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-02-19"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
    "pelicula": "os:artificial",
    "titulo": "Artificial",
    "campo": "fecha_cines_es",
    "nuevo": [
     "2027-02-12"
-   ],
-   "fecha": "2026-12-07"
-  },
-  {
-   "pelicula": "os:behemoth",
-   "titulo": "Behemoth!",
-   "campo": "fecha_cines_es",
-   "nuevo": [
-    "2027-01-06"
    ],
    "fecha": "2026-12-07"
   }
