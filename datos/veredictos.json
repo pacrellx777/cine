@@ -38545,13 +38545,688 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:capone:2020": {
+   "estado": "Pasa",
+   "resumen": "Josh Trank transforma los últimos días de Al Capone en una pesadilla psicológica protagonizada por Tom Hardy. Su singularidad formal resulta atractiva, pero FilmAffinity le da un 4,4 y Calvo considera que su narración acaba estancándose.",
+   "sensacine": {
+    "linea": "Valora su perspectiva pesadillesca dentro del cine de gánsteres, pero critica sus reiteraciones y desequilibrios narrativos.",
+    "tono": "mixto",
+    "video": "LuPBO1AazAI"
+   },
+   "consenso": {
+    "filmaffinity": 4.4,
+    "fa_votos": 1623,
+    "fa_titulo": "Capone",
+    "fa_titulo_original": "Capone",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film253831.html",
+    "letterboxd": null,
+    "critica": "Metacritic 45/100; The Guardian reivindica la extrañeza de la propuesta y la interpretación de Hardy, pero la recepción general es negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=902393718",
+     "https://www.theguardian.com/film/2020/may/11/capone-review-tom-hardy-entertainingly-feral-as-a-gangster-at-the-end-of-the-road",
+     "https://www.rottentomatoes.com/m/fonzo"
+    ]
+   },
+   "encaje": {
+    "texto": "La degradación psicológica de su protagonista tiene puntos de contacto con The Lighthouse (5★), aunque tus dos películas con Tom Hardy promedian 3,5★.",
+    "a_favor": [
+     "Descomposición psicológica y estética pesadillesca próxima a The Lighthouse (5★)."
+    ],
+    "en_contra": [
+     "Tom Hardy: 3,5★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:patria:2020": {
+   "estado": "Imprescindible",
+   "resumen": "Miniserie de ocho episodios que aborda las consecuencias familiares y sociales del terrorismo de ETA. Su 7,9 en FilmAffinity, el Premio Ondas y su aproximación íntima a un conflicto colectivo justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Tras su paso por San Sebastián, Calvo destaca la cercanía y el realismo doméstico del drama, aunque cuestiona el exceso de melodrama y la ausencia del euskera.",
+    "tono": "positivo",
+    "video": "NBEduU6iJlY"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 24672,
+    "fa_titulo": "Patria (Miniserie de TV)",
+    "fa_titulo_original": "Patria",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film540542.html",
+    "letterboxd": null,
+    "critica": "Premio Ondas a mejor serie dramática; la crítica española destacó su adaptación de Aramburu y la dimensión humana del conflicto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film540542.html",
+     "https://www.sensacine.com/series/serie-22748/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la violencia y sus consecuencias familiares recuerda a la dimensión social e intimista de Querer (4,5★) y Adolescence (5★).",
+    "a_favor": [
+     "Querer (4,5★).",
+     "Adolescence (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:malcolm marie:2021": {
+   "estado": "Probable",
+   "resumen": "Drama de pareja en blanco y negro construido alrededor de dos interpretaciones y una única localización. Su 6,3 en FilmAffinity y el trabajo de Zendaya lo sostienen, aunque la artificiosidad de sus diálogos puede dificultar tu conexión.",
+   "sensacine": {
+    "linea": "Calvo admira su fotografía y su sátira del ego cinematográfico, pero encuentra teatrales y emocionalmente fallidas las discusiones de pareja.",
+    "tono": "mixto",
+    "video": "RJSkhOGuMsE"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4477,
+    "fa_titulo": "Malcolm y Marie",
+    "fa_titulo_original": "Malcolm & Marie",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/pe/film520375.html",
+    "letterboxd": null,
+    "critica": "Variety, BBC y The Hollywood Reporter destacan las interpretaciones; IndieWire y Screen Daily cuestionan su ensimismamiento.",
+    "fuentes": [
+     "https://www.filmaffinity.com/pe/film520375.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La confrontación sentimental recuerda parcialmente a The Drama (2,5★). Tus cuatro películas con Zendaya promedian 3,38★.",
+    "a_favor": [
+     "Zendaya en Dune: Part Two (5★)."
+    ],
+    "en_contra": [
+     "The Drama (2,5★).",
+     "Zendaya: 3,38★ de media en cuatro películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rebecca:2020": {
+   "estado": "Pasa",
+   "resumen": "Ben Wheatley adapta la novela de Daphne du Maurier sin recuperar la tensión psicológica del clásico de Hitchcock. El 4,8 de FilmAffinity y el rechazo de Calvo y Sight and Sound desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Calvo la considera un melodrama fallido, carente de atmósfera opresiva y de la personalidad autoral de Wheatley.",
+    "tono": "negativo",
+    "video": "TYlTWlxXLrM"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 3546,
+    "fa_titulo": "Rebeca",
+    "fa_titulo_original": "Rebecca",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film187222.html",
+    "letterboxd": null,
+    "critica": "Sight and Sound y The Guardian cuestionan la escasa profundidad de los personajes y la falta de tensión de esta adaptación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/pe/film187222.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/rebecca-2020-ben-wheatley-du-maurier-adaptation",
+     "https://www.theguardian.com/film/2020/oct/15/rebecca-review-ben-wheatley-armie-hammer-lily-james-kristin-scott-thomas"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pinocchio:2022": {
+   "estado": "Pasa",
+   "resumen": "Robert Zemeckis reproduce el clásico animado de Disney mediante actores reales y efectos digitales. Su 4,7 en FilmAffinity y la falta de aportaciones creativas señalada por la crítica lo convierten en un remake prescindible.",
+   "sensacine": {
+    "linea": "Calvo destaca a Tom Hanks y la fidelidad al original, pero posteriormente califica de insulso este remake.",
+    "tono": "mixto",
+    "video": "a_PlYEYHQxE"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 4208,
+    "fa_titulo": "Pinocho",
+    "fa_titulo_original": "Pinocchio",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film173607.html",
+    "letterboxd": null,
+    "critica": "FilmAffinity recoge 17 críticas profesionales negativas de 29; The Guardian considera que su corrección técnica no compensa su frialdad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film173607.html",
+     "https://www.theguardian.com/film/2022/sep/08/pinocchio-review-robert-zemeckis-tom-hanks"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus dos películas con Joseph Gordon-Levitt promedian 3,5★. No existe un encaje estilístico claro con tus favoritas.",
+    "a_favor": [],
+    "en_contra": [
+     "Joseph Gordon-Levitt: 3,5★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:extraction:2020": {
+   "estado": "Probable",
+   "resumen": "Thriller de acción ultraviolento dirigido por el especialista en escenas de riesgo Sam Hargrave. Su 6,0 en FilmAffinity y la defensa de Calvo de sus coreografías justifican considerarlo como entretenimiento de género, no por su argumento.",
+   "sensacine": {
+    "linea": "Calvo disfruta su violencia estilizada y su herencia de la serie B ochentera, aunque cuestiona el drama y algunos trucajes digitales.",
+    "tono": "positivo",
+    "video": "__8Iw_WOJhE"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 14715,
+    "fa_titulo": "Tyler Rake",
+    "fa_titulo_original": "Extraction",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film320495.html",
+    "letterboxd": null,
+    "critica": "15 críticas profesionales positivas de 31 en FilmAffinity; The Guardian reconoce el impacto de la acción, pero cuestiona el guion.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film320495.html",
+     "https://www.theguardian.com/film/2020/apr/26/extraction-review-kidnap-thriller-chris-hemsworth-sam-hargrave"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the gray man:2022": {
+   "estado": "Pasa",
+   "resumen": "Superproducción de espionaje de los hermanos Russo centrada en persecuciones y enfrentamientos espectaculares. Su 5,6 en FilmAffinity y la ausencia de personalidad cinematográfica denunciada por Calvo e IndieWire reducen su interés.",
+   "sensacine": {
+    "linea": "Calvo la considera un ejemplo de cine algorítmico donde los efectos digitales sustituyen al suspense y la personalidad.",
+    "tono": "negativo",
+    "video": "m41kO7OcfTw"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 11644,
+    "fa_titulo": "El agente invisible",
+    "fa_titulo_original": "The Gray Man",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film141939.html",
+    "letterboxd": null,
+    "critica": "15 críticas profesionales negativas de 37 en FilmAffinity; IndieWire cuestiona especialmente su dirección impersonal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film141939.html",
+     "https://www.imdb.com/title/tt1649418/criticreviews/",
+     "https://www.theguardian.com/film/2022/jul/16/the-gray-man-review-ryan-gosling-fun-but-frenetic-secret-agent-caper-from-the-russo-brothers"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:news of the world:2020": {
+   "estado": "Probable",
+   "resumen": "Paul Greengrass construye un western humanista sobre la reconstrucción estadounidense tras la Guerra Civil. Su 6,4 en FilmAffinity, cuatro nominaciones al Oscar y la valoración positiva de Calvo respaldan su interés.",
+   "sensacine": {
+    "linea": "Calvo reivindica su carácter elegíaco, su humanismo y la presencia interpretativa de Tom Hanks.",
+    "tono": "positivo",
+    "video": "r0RW_HVG7V4"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 12894,
+    "fa_titulo": "Noticias del gran mundo",
+    "fa_titulo_original": "News of the World",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film356887.html",
+    "letterboxd": null,
+    "critica": "Cuatro nominaciones al Oscar; The Guardian destaca su combinación de amplitud visual e intimidad, mientras Sight and Sound cuestiona su convencionalismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film356887.html",
+     "https://www.theguardian.com/film/2021/feb/14/news-of-the-world-review-tom-hanks-paul-greengrass-helena-zengel",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/news-world-paul-greengrass-tom-hanks-paula-jiles-adaptation-post-civil-war-reconstruction-fable"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:texas chainsaw massacre:2022": {
+   "estado": "Pasa",
+   "resumen": "Secuela de 82 minutos que apuesta por el impacto gore antes que por la construcción del terror. Aunque Calvo disfruta su violencia, el 4,4 en FilmAffinity y las críticas al guion desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Calvo disfruta su brutalidad como espectáculo gore, aunque reconoce que no es una buena película de terror.",
+    "tono": "positivo",
+    "video": "zCCZCa4qZY8"
+   },
+   "consenso": {
+    "filmaffinity": 4.4,
+    "fa_votos": 5744,
+    "fa_titulo": "La matanza de Texas",
+    "fa_titulo_original": "Texas Chainsaw Massacre",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film614686.html",
+    "letterboxd": null,
+    "critica": "Solo cuatro críticas profesionales positivas de 27 en FilmAffinity; Rotten Tomatoes recoge un consenso desfavorable sobre su narrativa y capacidad para generar miedo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film614686.html",
+     "https://www.rottentomatoes.com/m/texas_chainsaw_massacre_2022"
+    ]
+   },
+   "encaje": {
+    "texto": "Su explotación comercial del terror se acerca más a propuestas como The Black Phone (2★) que al trabajo atmosférico de Midsommar (5★).",
+    "a_favor": [],
+    "en_contra": [
+     "The Black Phone (2★).",
+     "Ma (2,5★)."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:american gods:2017": {
+   "estado": "Probable",
+   "resumen": "Bryan Fuller y Michael Green adaptan la novela de Neil Gaiman mediante una fantasía mitológica de estética surrealista. La primera temporada recibió un 77 en Metacritic, pero su irregularidad posterior y su cancelación reducen la prioridad.",
+   "sensacine": {
+    "linea": "Calvo valora los conceptos mitológicos y la dualidad estética de la primera temporada, pero critica su lentitud y dispersión narrativa.",
+    "tono": "mixto",
+    "video": "aXq9f82wwcE"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 7407,
+    "fa_titulo": "American Gods (TV Series)",
+    "fa_titulo_original": "American Gods",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/en/film720439.html",
+    "letterboxd": null,
+    "critica": "Metacritic: 77, 47 y 69 para sus tres temporadas; tres nominaciones a los Critics Choice Awards en 2017. Corresponde a la serie estadounidense, no a Along with the Gods.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film720439.html",
+     "https://www.metacritic.com/tv/american-gods/",
+     "https://www.rottentomatoes.com/tv/american_gods/s01"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la mitología y el simbolismo fantástico conecta parcialmente con The Sandman cinematográfico de referentes como The Seventh Seal (5★), aunque no hay notas directas de sus responsables.",
+    "a_favor": [
+     "Simbolismo mitológico y fantástico próximo a The Seventh Seal (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:quien te cantara:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Carlos Vermut desarrolla un inquietante drama sobre la identidad, la imitación y la destrucción emocional. Ganó el Feroz Zinemaldia en San Sebastián y el Goya a actriz revelación, con una propuesta psicológica especialmente afín a Black Swan.",
+   "sensacine": {
+    "linea": "Calvo elogia su rigor formal y la violencia emocional de sus interpretaciones, aunque la considera más fría que anteriores trabajos de Vermut.",
+    "tono": "positivo",
+    "video": "cn011_-xaFE"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 10551,
+    "fa_titulo": "Quién te cantará",
+    "fa_titulo_original": "Quién te cantará",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film978147.html",
+    "letterboxd": null,
+    "critica": "Premio Feroz Zinemaldia, cuatro premios Feroz y siete nominaciones al Goya, con victoria de Eva Llorach como actriz revelación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film978147.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La disolución de la identidad femenina mediante la interpretación artística y la obsesión recuerda directamente a Black Swan (5★).",
+    "a_favor": [
+     "Black Swan (5★).",
+     "Identidad, obsesión artística y violencia psicológica."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:anihilation:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Alex Garland combina ciencia ficción filosófica, terror corporal y una exploración de la autodestrucción. Su recepción especializada y su proximidad al fantástico atmosférico de tus favoritas compensan un 6,0 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo destaca su tratamiento serio del fantástico y la potencia estética y atmosférica de la puesta en escena.",
+    "tono": "positivo",
+    "video": "gRixKiVuPnk"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 30814,
+    "fa_titulo": "Aniquilación",
+    "fa_titulo_original": "Annihilation",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film253007.html",
+    "letterboxd": null,
+    "critica": "La crítica especializada reivindica su ciencia ficción de autor, sus imágenes inquietantes y su dimensión filosófica; nominada a los Critics Choice Awards de ciencia ficción y terror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film253007.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de ciencia ficción metafísica y terror atmosférico conecta con 2001: A Space Odyssey (5★), The Lighthouse (5★) y Midsommar (5★).",
+    "a_favor": [
+     "2001: A Space Odyssey (5★).",
+     "The Lighthouse (5★).",
+     "Midsommar (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:triple frontier:2019": {
+   "estado": "Probable",
+   "resumen": "J.C. Chandor convierte un atraco militar en un thriller sobre la codicia y sus consecuencias. Aunque FilmAffinity le concede un 5,8, la defensa de su dirección por Calvo y Javier Ocaña justifica mantenerla como candidata.",
+   "sensacine": {
+    "linea": "Calvo elogia especialmente la precisión del atraco, la violencia del thriller y el reparto, aunque encuentra inferior su segunda mitad.",
+    "tono": "positivo",
+    "video": "qoOnPKteNns"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 13141,
+    "fa_titulo": "Triple frontera",
+    "fa_titulo_original": "Triple Frontier",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film254343.html",
+    "letterboxd": null,
+    "critica": "El País reivindica la precisión de Chandor y su montaje; The New York Times e IndieWire valoran la tensión y la camaradería del grupo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film254343.html"
+    ]
+   },
+   "encaje": {
+    "texto": "El thriller criminal impulsado por la codicia comparte elementos con Uncut Gems (4,5★), aunque tus tres trabajos con Oscar Isaac promedian 3,33★.",
+    "a_favor": [
+     "Uncut Gems (4,5★).",
+     "BEEF (4★)."
+    ],
+    "en_contra": [
+     "Oscar Isaac: 3,33★ de media en tres títulos."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:velvet buzzsaw:2019": {
+   "estado": "Probable",
+   "resumen": "Dan Gilroy utiliza el terror sobrenatural para satirizar el mercado del arte. Su 4,8 en FilmAffinity es una advertencia importante, pero la defensa de Calvo en Sundance y de varios críticos especializados justifica conservarla como candidata de género.",
+   "sensacine": {
+    "linea": "En Sundance, Calvo defiende su humor negro, sus personajes desagradables y su terror de serie B, aunque después la sitúa por debajo del nivel habitual de Gilroy.",
+    "tono": "positivo",
+    "video": "v475uCnVezw"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 5434,
+    "fa_titulo": "Velvet Buzzsaw",
+    "fa_titulo_original": "Velvet Buzzsaw",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/us/film301052.html",
+    "letterboxd": null,
+    "critica": "Nueve críticas profesionales positivas de 14 en FilmAffinity; Bloody Disgusting le concede 5/5 y Variety reivindica su sátira del mundo de las galerías.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film301052.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Gilroy, Nightcrawler (3★). Toni Collette promedia 4,12★ en cuatro películas, mientras Jake Gyllenhaal promedia 3,5★ en dos.",
+    "a_favor": [
+     "Toni Collette: 4,12★ de media en cuatro películas.",
+     "The Sixth Sense (5★).",
+     "Hereditary (4★)."
+    ],
+    "en_contra": [
+     "Nightcrawler (3★), único trabajo visto de Dan Gilroy.",
+     "Jake Gyllenhaal: 3,5★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dragon ball daima:2024": {
+   "estado": "Probable",
+   "resumen": "Último proyecto de Dragon Ball en el que participó Akira Toriyama, recuperando la aventura y la comedia de los orígenes de la franquicia. Su 6,4 en FilmAffinity y su inclusión entre las mejores series del año de Calvo respaldan su interés, especialmente desde la nostalgia.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre sus mejores series de 2024 y celebra el regreso a la aventura y la comedia del Dragon Ball original.",
+    "tono": "positivo",
+    "video": "LqVMjDi3PPg"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 1164,
+    "fa_titulo": "Dragon Ball Daima (Serie de TV)",
+    "fa_titulo_original": "Dragon Ball Daima",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film358003.html",
+    "letterboxd": null,
+    "critica": "Las cinco críticas profesionales recogidas en FilmAffinity son positivas; Espinof celebra su regreso a los orígenes, aunque cuestiona parte de su desarrollo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film358003.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=407749338",
+     "https://www.espinof.com/criticas/dragon-ball-daima-no-regreso-triunfal-goku-que-deseabamos-vuelta-necesaria-a-origenes-plantea-futuro-esperanzador-para-anime",
+     "https://letterboxd.com/film/dragon-ball-daima/details/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:shatterbelt:2024": {
+   "estado": "En observación",
+   "resumen": "James Ward Byrkit, director de Coherence, firma una antología de cuatro episodios sobre la conciencia y la alteración de la realidad. Calvo la incluyó entre sus mejores series de 2024, pero sus 378 votos en FilmAffinity aconsejan mantenerla en observación.",
+   "sensacine": {
+    "linea": "Calvo destaca su ciencia ficción minimalista, sus ideas sobre la tecnología y la realidad y su sentido del humor.",
+    "tono": "positivo",
+    "video": "LqVMjDi3PPg"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 378,
+    "fa_titulo": "Shatter Belt (Miniserie de TV)",
+    "fa_titulo_original": "Shatter Belt",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/pe/film974590.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 80% con cinco críticas; la recepción especializada destaca su inventiva conceptual, pero todavía cuenta con una muestra reducida.",
+    "fuentes": [
+     "https://www.filmaffinity.com/pe/film974590.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=974590",
+     "https://www.rottentomatoes.com/tv/shatter_belt/s01",
+     "https://letterboxd.com/film/shatter-belt/details/"
+    ]
+   },
+   "encaje": {
+    "texto": "La alteración de la realidad y las preguntas sobre la conciencia conectan con Everything Everywhere All at Once (5★) y 2001: A Space Odyssey (5★).",
+    "a_favor": [
+     "Everything Everywhere All at Once (5★).",
+     "2001: A Space Odyssey (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a son giu:2024": {
+   "estado": "En observación",
+   "resumen": "À son image, de Thierry de Peretti, reconstruye la historia del nacionalismo corso mediante la mirada de una fotógrafa. Seleccionada en la Quincena de Cineastas de Cannes y reivindicada por Calvo, merece seguimiento pese a su 5,8 con solo 122 votos.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre sus mejores películas de 2025 y elogia la combinación de rigor formal, intimidad y ferocidad política.",
+    "tono": "positivo",
+    "video": "eKQLzFqZsVY"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 122,
+    "fa_titulo": "La fotógrafa corsa",
+    "fa_titulo_original": "À son image",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film799661.html",
+    "letterboxd": null,
+    "critica": "Quincena de Cineastas de Cannes 2024; AlloCiné recoge una media de prensa de 4,1/5 y Cineuropa elogia su tratamiento del nacionalismo corso.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/evideos.php?movie_id=799661",
+     "https://www.quinzaine-cineastes.fr/en/film/a-son-image",
+     "https://cineuropa.org/es/newsdetail/462364/",
+     "https://www.allocine.fr/article/fichearticle_gen_carticle%3D1000101366.html",
+     "https://letterboxd.com/film/in-his-own-image/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aproximación íntima a la violencia política y social comparte elementos con Querer (4,5★) y 20,000 Species of Bees (4,5★), especialmente en la relación entre individuo y comunidad.",
+    "a_favor": [
+     "Querer (4,5★).",
+     "20,000 Species of Bees (4,5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:chavalas:2021": {
+   "estado": "Pasa",
+   "resumen": "Debut de Carol Rodríguez Colás sobre la amistad femenina, la identidad de clase y el regreso al barrio. Calvo destaca su autenticidad y sus actrices, pero el 5,9 de FilmAffinity y la recepción crítica moderada no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo y Alberto Lechuga elogian su sencillez, su personalidad y el trabajo de sus cuatro protagonistas.",
+    "tono": "positivo",
+    "video": "A0lMgGeNExo"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 4954,
+    "fa_titulo": "Chavalas",
+    "fa_titulo_original": "Chavalas",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film329630.html",
+    "letterboxd": null,
+    "critica": "Tres críticas profesionales positivas y tres intermedias en FilmAffinity; la recepción destaca especialmente el reparto protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film329630.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Tus dos películas con Victoria Luengo, The Beloved y Bitter Christmas, recibieron 3★ cada una.",
+    "a_favor": [],
+    "en_contra": [
+     "Victoria Luengo: 3★ de media en dos películas."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dead buried:1981": {
+   "estado": "Probable",
+   "resumen": "Película de culto de Gary Sherman que combina misterio rural, horror atmosférico y efectos especiales de Stan Winston. Su 6,2 en FilmAffinity y la reivindicación de Calvo, Slant y The Playlist la convierten en una candidata sólida de terror clásico.",
+   "sensacine": {
+    "linea": "Calvo destaca su elegancia cercana a John Carpenter y la originalidad con la que relaciona los zombis con la tanatoestética.",
+    "tono": "positivo",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 2722,
+    "fa_titulo": "Muertos y enterrados",
+    "fa_titulo_original": "Dead & Buried",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film122832.html",
+    "letterboxd": null,
+    "critica": "Dos nominaciones a los Saturn Awards; Slant y The Playlist reivindican su atmósfera, su construcción narrativa y su aproximación al folk horror.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film122832.html",
+     "https://www.filmaffinity.com/es/moviegenre.php?chv=list&genre=TE&nodoc=&orderby=avg-desc&year=1981"
+    ]
+   },
+   "encaje": {
+    "texto": "El misterio de una comunidad aparentemente tranquila que esconde secretos siniestros recuerda al horror colectivo de Midsommar (5★) y al terror atmosférico de The Shining (5★).",
+    "a_favor": [
+     "Midsommar (5★).",
+     "The Shining (5★)."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:zombi 2:1979": {
+   "estado": "Probable",
+   "resumen": "Clásico de culto del splatter italiano dirigido por Lucio Fulci, conocido por sus imágenes grotescas y sus efectos artesanales. Aunque FilmAffinity le concede un 5,5, su relevancia histórica dentro del terror extremo y la reivindicación de Calvo justifican mantenerlo.",
+   "sensacine": {
+    "linea": "Calvo reivindica la inventiva visual de Fulci y destaca la película entre los títulos emblemáticos del cine de zombis.",
+    "tono": "positivo",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 2038,
+    "fa_titulo": "Nueva York bajo el terror de los zombies",
+    "fa_titulo_original": "Zombi 2",
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film520163.html",
+    "letterboxd": null,
+    "critica": "Nominada al Saturn de maquillaje; The Guardian reivindica la importancia de Fulci y la singularidad estética de su cine de terror dentro de la tradición italiana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film520163.html",
+     "https://www.theguardian.com/film/2021/aug/09/the-antonioni-of-splatter-welcome-to-the-gruesomely-elegant-world-of-lucio-fulci"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:27",
+ "actualizado": "2026-12-07 04:32",
  "cuenta": {
-  "Imprescindible": 288,
-  "Probable": 458,
-  "En observación": 196,
-  "Pasa": 247
+  "Imprescindible": 291,
+  "Probable": 467,
+  "En observación": 198,
+  "Pasa": 253
  }
 }
