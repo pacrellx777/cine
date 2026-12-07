@@ -39220,13 +39220,574 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:nimona:2023": {
+   "estado": "Probable",
+   "resumen": "Aventura animada irreverente que utiliza la fantasía para hablar de identidad, intolerancia y exclusión. Su nominación al Óscar, el 7,0 en FilmAffinity y la recomendación de Calvo justifican darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo destaca el carisma de la protagonista y el carácter trepidante de la aventura en su Top 50 de 2023.",
+    "tono": "positivo",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 6001,
+    "fa_titulo": "Nimona",
+    "fa_titulo_original": "Nimona",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film192216.html",
+    "letterboxd": 3.8,
+    "critica": "Rotten Tomatoes 92%; dos premios Annie y nominación al Óscar. Cinemanía le concede 4/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film192216.html",
+     "https://www.rottentomatoes.com/m/nimona",
+     "https://mdblist.com/movies/?q_tag=328154"
+    ]
+   },
+   "encaje": {
+    "texto": "Riz Ahmed promedia 3,75★ en dos películas tuyas, aunque aquí únicamente aporta su voz.",
+    "a_favor": [
+     "Sound of Metal (4,5★), con Riz Ahmed"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:skinamarink:2022": {
+   "estado": "Probable",
+   "resumen": "Terror experimental que convierte una casa oscura en una pesadilla infantil mediante encuadres fragmentados y sonido inquietante. Su 4,3 en FilmAffinity es preocupante, pero la defensa de Calvo y el debate sobre su radical propuesta formal justifican la excepción.",
+   "sensacine": {
+    "linea": "Calvo reivindica su singular terror liminal y la recreación de los miedos infantiles en su Top 50 de 2023.",
+    "tono": "positivo",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 4.3,
+    "fa_votos": 1505,
+    "fa_titulo": "Skinamarink",
+    "fa_titulo_original": "Skinamarink",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/us/film380339.html",
+    "letterboxd": 2.84,
+    "critica": "Metacritic 66; Rotten Tomatoes 72%. Variety defiende su capacidad para generar extrañeza, mientras Austin Chronicle cuestiona su duración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film380339.html",
+     "https://www.filmaffinity.com/es/similar-movies.php?chv=list&movie-id=380339",
+     "https://www.rottentomatoes.com/m/skinamarink",
+     "https://moviesranking.com/film/tt21307994-skinamarink-2023"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror atmosférico conecta con The Lighthouse (5★) y The Haunting of Hill House (5★), aunque su abstracción narrativa recuerda al riesgo experimental de Holy Motors (2,5★).",
+    "a_favor": [
+     "The Lighthouse (5★)",
+     "The Haunting of Hill House (5★)"
+    ],
+    "en_contra": [
+     "Holy Motors (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the fourth kind:2009": {
+   "estado": "Pasa",
+   "resumen": "Falso documental sobre abducciones extraterrestres que intenta inquietar mediante testimonios y supuestas grabaciones reales. El 5,3 en FilmAffinity y las críticas a su artificiosa puesta en escena aconsejan dejarla pasar.",
+   "sensacine": {
+    "linea": "Una colaboradora recomienda su terror de abducciones y recuerda su polémica campaña publicitaria en un especial de Halloween.",
+    "tono": "positivo",
+    "video": "hTHfpPFAg3Q"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 11767,
+    "fa_titulo": "La cuarta fase",
+    "fa_titulo_original": "The Fourth Kind",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film244231.html",
+    "letterboxd": null,
+    "critica": "Recepción mayoritariamente negativa; El Mundo le concede 1/5 y Los Angeles Times cuestiona la eficacia de su falso documental.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film244231.html",
+     "https://www.rogerebert.com/reviews/the-fourth-kind-2009"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror sobrenatural comercial presenta un riesgo de encaje similar al de The Black Phone (2★) y Veronica (2,5★).",
+    "a_favor": [],
+    "en_contra": [
+     "The Black Phone (2★)",
+     "Veronica (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:in old arizona:1928": {
+   "estado": "En observación",
+   "resumen": "Wéstern pionero del cine sonoro cuyo principal atractivo reside en su importancia histórica y la interpretación de Warner Baxter. El 5,6 con 108 votos en FilmAffinity aconseja mantenerlo en observación.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Warner Baxter durante su repaso histórico de los premios.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 108,
+    "fa_titulo": "En el viejo Arizona",
+    "fa_titulo_original": "In Old Arizona",
+    "fa_anio": 1928,
+    "fa_url": "https://www.filmaffinity.com/es/film660458.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar; Variety destacó su carácter pionero en el uso del sonido en exteriores.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film660458.html",
+     "https://moviesanywhere.com/movie/in-old-arizona"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:disraeli:1929": {
+   "estado": "En observación",
+   "resumen": "Drama político sobre las maniobras diplomáticas de Benjamin Disraeli para adquirir el canal de Suez. Su interés histórico y el Óscar de George Arliss contrastan con un 5,6 en FilmAffinity basado en solo 63 votos.",
+   "sensacine": {
+    "linea": "Calvo menciona el Óscar de George Arliss en su repaso de los ganadores históricos.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 63,
+    "fa_titulo": "Disraeli",
+    "fa_titulo_original": "Disraeli",
+    "fa_anio": 1929,
+    "fa_url": "https://www.filmaffinity.com/us/film750109.html",
+    "letterboxd": null,
+    "critica": "Tres nominaciones al Óscar; la crítica contemporánea de The New Yorker destacó la interpretación de Arliss.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film750109.html",
+     "https://film.one/film/disraeli"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a free soul:1931": {
+   "estado": "En observación",
+   "resumen": "Melodrama del Hollywood anterior al Código Hays que aborda la libertad sexual, el alcoholismo y las relaciones destructivas. Su 6,2 con 259 votos no permite establecer una recomendación firme.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Lionel Barrymore.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 259,
+    "fa_titulo": "Un alma libre",
+    "fa_titulo_original": "A Free Soul",
+    "fa_anio": 1931,
+    "fa_url": "https://www.filmaffinity.com/es/film786516.html",
+    "letterboxd": null,
+    "critica": "Óscar para Lionel Barrymore; recepción desigual, con objeciones de The New Yorker a su tratamiento melodramático.",
+    "fuentes": [
+     "https://www.filmaffinity.com/uy/reviews/1/786516.html",
+     "https://catalog.afi.com/Film/7362-A-FREE-SOUL",
+     "https://www.newyorker.com/magazine/1931/06/13/only-for-addicts"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the champ:1931": {
+   "estado": "Probable",
+   "resumen": "Drama de King Vidor sobre un boxeador venido a menos y su relación con su hijo. El 7,1 en FilmAffinity y sus dos Óscar respaldan un clásico del melodrama deportivo.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar compartido por Wallace Beery y Fredric March.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 930,
+    "fa_titulo": "El campeón",
+    "fa_titulo_original": "The Champ",
+    "fa_anio": 1931,
+    "fa_url": "https://www.filmaffinity.com/es/film163311.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 96% con 23 críticas; dos Óscar y elogios a la pareja protagonista en Boston Globe.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film163311.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=533533747",
+     "https://www.rottentomatoes.com/m/1030142-champ"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the private life of henry viii:1933": {
+   "estado": "Probable",
+   "resumen": "Retrato satírico de Enrique VIII construido alrededor de la interpretación de Charles Laughton. Su 6,9 en FilmAffinity y su importancia en la internacionalización del cine británico respaldan su visionado.",
+   "sensacine": {
+    "linea": "Calvo elogia a Charles Laughton al recordar su victoria en los Óscar.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 1397,
+    "fa_titulo": "La vida privada de Enrique VIII",
+    "fa_titulo_original": "The Private Life of Henry VIII",
+    "fa_anio": 1933,
+    "fa_url": "https://www.filmaffinity.com/es/film791734.html",
+    "letterboxd": null,
+    "critica": "Óscar para Laughton; el BFI reivindica su importancia histórica y su combinación de comedia y drama de época.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film791734.html",
+     "https://whatson.bfi.org.uk/online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=private-life-of-henry-viii"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the story of louis pasteur:1936": {
+   "estado": "En observación",
+   "resumen": "Biografía científica centrada en la lucha de Pasteur contra la resistencia de las instituciones médicas. Ganó el Óscar al mejor actor, pero su 6,7 con 367 votos en FilmAffinity mantiene abierta la valoración.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Paul Muni por interpretar a Louis Pasteur.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 367,
+    "fa_titulo": "The Story of Louis Pasteur",
+    "fa_titulo_original": "The Story of Louis Pasteur",
+    "fa_anio": 1936,
+    "fa_url": "https://www.filmaffinity.com/en/film297530.html",
+    "letterboxd": null,
+    "critica": "Elegida mejor película de 1936 por el National Board of Review; Graham Greene valoró favorablemente su realización.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/movie-awards.php?movie-id=297530",
+     "https://catalog.afi.com/Film/6481-THE-STORY-OF-LOUIS-PASTEUR",
+     "https://centipedia.org/articles/the-story-of-louis-pasteur"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:going my way:1944": {
+   "estado": "Probable",
+   "resumen": "Comedia musical de Leo McCarey sobre un sacerdote que transforma la vida de su parroquia. Sus siete Óscar y el 6,6 en FilmAffinity respaldan su relevancia histórica, aunque su sentimentalismo limita su atractivo.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Bing Crosby y su victoria frente a Double Indemnity.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY",
+    "videos": [
+     "9UdWEB6czXY",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1484,
+    "fa_titulo": "Siguiendo mi camino",
+    "fa_titulo_original": "Going My Way",
+    "fa_anio": 1944,
+    "fa_url": "https://www.filmaffinity.com/es/film238837.html",
+    "letterboxd": null,
+    "critica": "Siete Óscar y mejor película para el Círculo de Críticos de Nueva York; ReelViews considera que ha envejecido mal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=238837",
+     "https://every.film/movie/going-my-way/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the best years of our lives:1946": {
+   "estado": "Imprescindible",
+   "resumen": "William Wyler desmonta el relato heroico de la guerra mostrando las dificultades físicas, laborales y emocionales de tres veteranos. Su 8,1 en FilmAffinity, siete Óscar competitivos y extraordinaria sensibilidad psicológica la convierten en una prioridad.",
+   "sensacine": {
+    "linea": "Calvo recuerda el segundo Óscar de Fredric March, aunque personalmente prefiere It's a Wonderful Life.",
+    "tono": "mixto",
+    "video": "J_BmOXX8bNk",
+    "videos": [
+     "9UdWEB6czXY",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 9762,
+    "fa_titulo": "Los mejores años de nuestra vida",
+    "fa_titulo_original": "The Best Years of Our Lives",
+    "fa_anio": 1946,
+    "fa_url": "https://www.filmaffinity.com/ca/film501537.html",
+    "letterboxd": null,
+    "critica": "Siete Óscar competitivos y uno honorífico; Roger Ebert reivindica la vigencia de su retrato de la reinserción de los veteranos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ca/film501537.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=179534967",
+     "https://www.rogerebert.com/reviews/the-best-years-of-our-lives-1946"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tratamiento de la discapacidad y la reconstrucción de la identidad conecta directamente con Sound of Metal (4,5★).",
+    "a_favor": [
+     "Sound of Metal (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cyrano de bergerac:1950": {
+   "estado": "Probable",
+   "resumen": "Adaptación de Edmond Rostand centrada en el virtuosismo interpretativo de José Ferrer. Su 7,1 en FilmAffinity y el Óscar al protagonista respaldan un clásico cuya dimensión romántica y teatral puede resultar menos afín.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de José Ferrer por esta adaptación teatral.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 1830,
+    "fa_titulo": "Cyrano de Bergerac",
+    "fa_titulo_original": "Cyrano de Bergerac",
+    "fa_anio": 1950,
+    "fa_url": "https://www.filmaffinity.com/es/film593788.html",
+    "letterboxd": null,
+    "critica": "Óscar para José Ferrer y dos Globos de Oro; su interpretación concentra buena parte de los elogios críticos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film593788.html",
+     "https://www.rottentomatoes.com/m/cyrano_de_bergerac_1950"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the african queen:1951": {
+   "estado": "Probable",
+   "resumen": "Aventura de John Huston que enfrenta a dos personajes incompatibles a una odisea fluvial durante la Primera Guerra Mundial. El 7,9 con más de 35.000 votos en FilmAffinity y el reconocimiento crítico justifican recuperar este clásico.",
+   "sensacine": {
+    "linea": "Calvo recuerda la victoria de Humphrey Bogart frente a Marlon Brando y Montgomery Clift, entre otros.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 35011,
+    "fa_titulo": "La reina de África",
+    "fa_titulo_original": "The African Queen",
+    "fa_anio": 1951,
+    "fa_url": "https://www.filmaffinity.com/es/film914686.html",
+    "letterboxd": null,
+    "critica": "Metacritic 91; Óscar para Bogart y elogios unánimes de Roger Ebert, The Guardian y El País.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film914686.html",
+     "https://www.metacritic.com/movie/the-african-queen/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:high noon:1952": {
+   "estado": "Imprescindible",
+   "resumen": "Wéstern psicológico narrado prácticamente en tiempo real que convierte la espera en un conflicto moral sobre la cobardía colectiva. Su 8,0 en FilmAffinity, cuatro Óscar y precisión narrativa encajan especialmente bien con tu perfil.",
+   "sensacine": {
+    "linea": "Calvo la utiliza como referencia fundamental del wéstern y recuerda el segundo Óscar de Gary Cooper.",
+    "tono": "sin opinion",
+    "video": "d4duoE_XaWg",
+    "videos": [
+     "d4duoE_XaWg",
+     "9UdWEB6czXY"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 29596,
+    "fa_titulo": "Solo ante el peligro",
+    "fa_titulo_original": "High Noon",
+    "fa_anio": 1952,
+    "fa_url": "https://www.filmaffinity.com/es/film554741.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar; mejor película y director para el Círculo de Críticos de Nueva York. El País destaca su construcción del suspense.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film554741.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tensión moral, economía narrativa y confrontación del individuo con el grupo conectan con 12 Angry Men (5★).",
+    "a_favor": [
+     "12 Angry Men (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the king and i:1956": {
+   "estado": "Probable",
+   "resumen": "Musical clásico construido alrededor del enfrentamiento cultural entre una institutriz británica y el rey de Siam. Su 6,9 en FilmAffinity y cinco Óscar avalan su calidad, aunque su propuesta teatral y romántica reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Yul Brynner.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 2686,
+    "fa_titulo": "El rey y yo",
+    "fa_titulo_original": "The King and I (Rodgers and Hammerstein's The King and I)",
+    "fa_anio": 1956,
+    "fa_url": "https://www.filmaffinity.com/es/film649285.html",
+    "letterboxd": null,
+    "critica": "Metacritic 72; The New York Times y Variety elogiaron la adaptación del musical de Rodgers y Hammerstein.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/similar-movies.php?chv=grid&movie-id=649285",
+     "https://www.metacritic.com/movie/the-king-and-i-1956/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:charly:1968": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción psicológica sobre un hombre cuya inteligencia cambia radicalmente tras una intervención experimental. El 6,4 en FilmAffinity y el Óscar de Cliff Robertson respaldan una premisa potente, pese a su discutida ejecución.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Cliff Robertson en una edición en la que consideraba favorito a Peter O'Toole.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 572,
+    "fa_titulo": "Charly",
+    "fa_titulo_original": "Charly",
+    "fa_anio": 1968,
+    "fa_url": "https://www.filmaffinity.com/es/film172889.html",
+    "letterboxd": null,
+    "critica": "Óscar al mejor actor y sección oficial de Berlín; Roger Ebert le concede 3/4, aunque critica el tratamiento científico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film172889.html",
+     "https://www.rogerebert.com/reviews/charly-1968"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de una transformación personal y sus consecuencias psicológicas presenta afinidad temática con Sound of Metal (4,5★).",
+    "a_favor": [
+     "Sound of Metal (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:harry and tonto:1974": {
+   "estado": "En observación",
+   "resumen": "Road movie de Paul Mazursky sobre la vejez, la soledad y el desarraigo. Ebert defiende la interpretación de Art Carney mientras Calvo cuestiona su reconocimiento; sus 320 votos en FilmAffinity obligan a mantenerla en observación.",
+   "sensacine": {
+    "linea": "Calvo considera la película normalísima y cuestiona especialmente el Óscar concedido a Art Carney.",
+    "tono": "negativo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 320,
+    "fa_titulo": "Harry and Tonto",
+    "fa_titulo_original": "Harry and Tonto",
+    "fa_anio": 1974,
+    "fa_url": "https://www.filmaffinity.com/us/film832479.html",
+    "letterboxd": null,
+    "critica": "Óscar para Art Carney; Roger Ebert elogia su interpretación y la combinación de humor y melancolía.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movie-awards.php?movie-id=832479",
+     "https://www.rogerebert.com/reviews/harry-and-tonto-1974"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:32",
+ "actualizado": "2026-12-07 04:37",
  "cuenta": {
-  "Imprescindible": 291,
-  "Probable": 467,
-  "En observación": 198,
-  "Pasa": 253
+  "Imprescindible": 293,
+  "Probable": 476,
+  "En observación": 203,
+  "Pasa": 254
  }
 }
