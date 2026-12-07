@@ -29475,13 +29475,482 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:niu lai:2024": {
+   "estado": "En observación",
+   "resumen": "Fenómeno de culto involuntario que convirtió una animación casera de calidad deliberadamente cuestionada en un éxito viral chino. Su interés reside más en el fenómeno cultural que en sus virtudes cinematográficas.",
+   "sensacine": {
+    "linea": "El presentador celebra lo insólito de su éxito comercial y su atractivo como película desastrosa.",
+    "tono": "entusiasta",
+    "video": "JahgmFkQ9nM"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "letterboxd": null,
+    "critica": "The Guardian y El País documentan su fenómeno viral; superó los 62 millones de yuanes. Su estreno corresponde a 2026, no a 2024.",
+    "fuentes": [
+     "https://www.theguardian.com/world/2026/aug/17/niu-lai-derided-animated-film-challenges-blockbusters-at-chinese-box-office",
+     "https://elpais.com/internacional/historias-de-corresponsal/2026-09-12/la-pelicula-casera-que-ha-conquistado-la-taquilla-china.html",
+     "https://letterboxd.com/film/niu-lai/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:unicorn wars:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Animación adulta que convierte un universo aparentemente infantil en una pesadilla antibelicista, psicodélica y extremadamente violenta. Su imaginario perturbador y su crítica al fanatismo encajan especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra de la animación antibelicista y una de las mejores películas de 2022.",
+    "tono": "entusiasta",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 4090,
+    "fa_titulo": "Unicorn Wars",
+    "fa_titulo_original": "Unicorn Wars",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film463404.html",
+    "letterboxd": null,
+    "critica": "Goya a mejor película de animación; 81% en Rotten Tomatoes y respaldo crítico a su combinación de horror, fantasía y sátira militar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/463404.html",
+     "https://www.rottentomatoes.com/m/unicorn_wars",
+     "https://www.premiosgoya.com/pelicula/unicorn-wars/"
+    ]
+   },
+   "encaje": {
+    "texto": "La violencia estilizada, el fanatismo y la perversión de una estética aparentemente inocente conectan con Midsommar (5★) y A Clockwork Orange (5★).",
+    "a_favor": [
+     "Midsommar (5★)",
+     "A Clockwork Orange (5★)",
+     "Terror de autor y cine extremo."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the stranger:2022": {
+   "estado": "Probable",
+   "resumen": "Thriller australiano de atmósfera asfixiante sobre una investigación policial encubierta. Su principal atractivo es la construcción psicológica de la amenaza, sin depender de la acción convencional.",
+   "sensacine": {
+    "linea": "Calvo celebra su oscuridad, perversidad y elementos cercanos al cine de David Lynch.",
+    "tono": "entusiasta",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 5482,
+    "fa_titulo": "El extraño",
+    "fa_titulo_original": "The Stranger",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film224758.html",
+    "letterboxd": null,
+    "critica": "The Guardian elogia su atmósfera y la interpretación de Joel Edgerton; dos premios AACTA y diez nominaciones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film224758.html",
+     "https://www.theguardian.com/film/2022/aug/06/the-stranger-review-joel-edgerton-is-at-his-brooding-best-in-this-sophisticated-drama",
+     "https://www.metacritic.com/movie/the-stranger-2022/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal sombría y psicológica conecta con Memories of Murder (5★), aunque es considerablemente más minimalista.",
+    "a_favor": [
+     "Memories of Murder (5★)"
+    ],
+    "en_contra": [
+     "FilmAffinity relativamente discreto."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mientras dure la guerra:2019": {
+   "estado": "Probable",
+   "resumen": "Amenábar explora las contradicciones morales de Unamuno durante el comienzo de la Guerra Civil. Su interés está en el conflicto ideológico y la responsabilidad individual frente al autoritarismo.",
+   "sensacine": {
+    "linea": "Amenábar y el reparto explican sus decisiones sobre Unamuno, la equidistancia y la representación de los militares sublevados.",
+    "tono": "positivo",
+    "video": "148rmQwao_M"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 29153,
+    "fa_titulo": "Mientras dure la guerra",
+    "fa_titulo_original": "Mientras dure la guerra",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film557902.html",
+    "letterboxd": null,
+    "critica": "Cinco premios Goya; Miguel Ángel Palomo destaca la puesta en escena y el retrato crítico de las contradicciones de Unamuno.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film557902.html",
+     "https://www.filmaffinity.com/es/movietopic.php?chv=list&nodoc=¬vse=&orderby=ratcount&topic=607659",
+     "https://www.filmaffinity.com/es/fa-review.php?review-id=646242",
+     "https://www.premiosgoya.com/pelicula/mientras-dure-la-guerra/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Amenábar, Thesis (4★). Patricia López Arnaiz tiene una media de 4★ en dos películas que has visto.",
+    "a_favor": [
+     "Thesis (4★)",
+     "Patricia López Arnaiz: 4★ de media en dos películas."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:miyamoto musashi:1954": {
+   "estado": "Probable",
+   "resumen": "Inicio de la trilogía de Inagaki sobre la transformación de Musashi en samurái. Destaca por el tratamiento del paisaje, la interpretación de Toshirō Mifune y su influencia dentro del cine japonés clásico.",
+   "sensacine": {
+    "linea": "Calvo elogia la integración del paisaje en la acción y su parentesco con los westerns de Anthony Mann.",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 1515,
+    "fa_titulo": "Samurái",
+    "fa_titulo_original": "Samurai I - Musashi Miyamoto",
+    "fa_anio": 1954,
+    "fa_url": "https://www.filmaffinity.com/es/film855634.html",
+    "letterboxd": null,
+    "critica": "Óscar honorífico a mejor película extranjera; Criterion destaca su importancia en la trayectoria de Mifune y la tradición clásica japonesa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film855634.html",
+     "https://www.criterion.com/current/posts/2358-the-samurai-trilogy-musashi-mifune"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ruroni kenshin meiji kenkaku romantan tsuioku hen:1999": {
+   "estado": "Probable",
+   "resumen": "Tragedia japonesa de cuatro episodios que aborda la violencia, la culpa y la pérdida mediante una animación especialmente atmosférica. Su tratamiento adulto del personaje trasciende las convenciones del anime de acción.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las mejores colecciones de OVA sobre samuráis y destaca su belleza visual.",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 5566,
+    "fa_titulo": "Kenshin, El Guerrero Samurái: Recuerdos",
+    "fa_titulo_original": "Rurouni Kenshin: Tsuiokuhen",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film762757.html",
+    "letterboxd": null,
+    "critica": "Excelente consenso del público; THEM Anime Reviews destaca su potencia emocional y su capacidad para superar las limitaciones narrativas de la franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film762757.html",
+     "https://www.filmaffinity.com/es/movie-group.php?chv=list&group-id=151&orderby=pos",
+     "https://themanime.org/viewreview.php?id=338"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:elmer gantry:1960": {
+   "estado": "Probable",
+   "resumen": "Retrato de un predicador oportunista que explora el poder de la manipulación, el espectáculo religioso y la hipocresía colectiva. Burt Lancaster sostiene una sátira social especialmente incisiva.",
+   "sensacine": {
+    "linea": "Calvo expresa una admiración rotunda por la película al recordar el Óscar de Lancaster.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 3981,
+    "fa_titulo": "El fuego y la palabra",
+    "fa_titulo_original": "Elmer Gantry",
+    "fa_anio": 1960,
+    "fa_url": "https://www.filmaffinity.com/es/film593759.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar; The New Yorker destaca su contundente denuncia del negocio religioso y Time Out el magnetismo de Lancaster.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film593759.html",
+     "https://www.newyorker.com/magazine/1960/07/16/that-old-time-religion",
+     "https://www.timeout.com/movies/elmer-gantry"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la hipocresía social y los mecanismos de manipulación colectiva tiene puntos de contacto con Dogville (4,5★).",
+    "a_favor": [
+     "Dogville (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:judgment at nuremberg:1961": {
+   "estado": "Imprescindible",
+   "resumen": "Uno de los grandes dramas judiciales del cine, centrado en la responsabilidad moral y jurídica de quienes colaboraron con el nazismo. Sus dilemas éticos, sus diálogos y su reparto excepcional ofrecen un encaje muy claro contigo.",
+   "sensacine": {
+    "linea": "Calvo destaca la extraordinaria interpretación de Maximilian Schell, ganadora del Óscar.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 14903,
+    "fa_titulo": "¿Vencedores o vencidos? (El juicio de Nuremberg)",
+    "fa_titulo_original": "Judgment at Nuremberg",
+    "fa_anio": 1961,
+    "fa_url": "https://www.filmaffinity.com/es/film192148.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar y once nominaciones; Bosley Crowther destacó en The New York Times la fuerza de su argumentación sobre la responsabilidad colectiva.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=192148",
+     "https://every.film/movie/judgment-at-nuremberg/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Encaje directo con 12 Angry Men (5★) por su estructura judicial, sus enfrentamientos dialécticos y sus dilemas sobre la justicia.",
+    "a_favor": [
+     "12 Angry Men (5★)",
+     "Conflictos morales y dramas judiciales."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:on golden pond:1981": {
+   "estado": "Probable",
+   "resumen": "Drama familiar sobre el envejecimiento, la reconciliación y la proximidad de la muerte. Su mayor atractivo son las interpretaciones de Henry Fonda y Katharine Hepburn, más que la originalidad formal.",
+   "sensacine": {
+    "linea": "Calvo destaca la importancia histórica de los Óscar de Fonda y Hepburn.",
+    "tono": "entusiasta",
+    "video": "BnAOITLrOlI"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 8194,
+    "fa_titulo": "En el estanque dorado",
+    "fa_titulo_original": "On Golden Pond",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film339985.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar, incluidos los dos protagonistas; Roger Ebert destaca la credibilidad emocional de sus personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film339985.html",
+     "https://www.rogerebert.com/reviews/on-golden-pond-1981"
+    ]
+   },
+   "encaje": {
+    "texto": "El tratamiento del envejecimiento y los vínculos familiares conecta temáticamente con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kiss of the spider woman:1985": {
+   "estado": "Probable",
+   "resumen": "Drama carcelario que enfrenta la imaginación cinematográfica con la represión política y el aislamiento. Su mezcla de ficción dentro de la ficción, identidad y dependencia emocional ofrece un planteamiento poco convencional.",
+   "sensacine": {
+    "linea": "Calvo la considera maravillosa y lamenta que haya quedado relativamente olvidada.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 4043,
+    "fa_titulo": "El beso de la mujer araña",
+    "fa_titulo_original": "O Beijo da Mulher Aranha (Kiss of the Spider Woman)",
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film196180.html",
+    "letterboxd": null,
+    "critica": "William Hurt ganó el Óscar y el premio de interpretación en Cannes; Roger Ebert elogia su complejidad narrativa y psicológica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/196180.html",
+     "https://www.rogerebert.com/reviews/kiss-of-the-spider-woman-1985"
+    ]
+   },
+   "encaje": {
+    "texto": "El aislamiento de dos personajes y su dependencia psicológica recuerdan parcialmente a The Lighthouse (5★), aunque sin sus elementos de terror.",
+    "a_favor": [
+     "The Lighthouse (5★): aislamiento y conflicto interpersonal."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:brief encounter:1945": {
+   "estado": "Probable",
+   "resumen": "Clásico romántico de David Lean sobre el deseo reprimido y la renuncia. Su extraordinario consenso justifica considerarla, aunque el romance sea uno de los géneros menos afines a tus preferencias.",
+   "sensacine": {
+    "linea": "Calvo la considera un clásico romántico imprescindible y la utiliza como referencia al hablar de Lost in Translation.",
+    "tono": "entusiasta",
+    "video": "aVAX0eoDPfA"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 14385,
+    "fa_titulo": "Breve encuentro",
+    "fa_titulo_original": "Brief Encounter",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film553666.html",
+    "letterboxd": null,
+    "critica": "Gran Premio compartido de Cannes 1946; Peter Bradshaw le concede cinco estrellas en The Guardian.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film553666.html?facet=app&mode=light",
+     "https://www.theguardian.com/culture/2006/feb/10/13",
+     "https://www.theguardian.com/film/movie/35664/brief.encounter"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": [
+     "El romance es uno de tus géneros menos afines."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:le monde du silence:1956": {
+   "estado": "En observación",
+   "resumen": "Documental pionero en la exploración cinematográfica del mundo submarino, firmado por Cousteau y Louis Malle. Su importancia histórica es indiscutible, aunque sus prácticas con animales han envejecido mal.",
+   "sensacine": {
+    "linea": "Calvo lo considera una maravilla y celebra que un documental submarino ganase Cannes.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 468,
+    "fa_titulo": "El mundo del silencio",
+    "fa_titulo_original": "Le Monde du silence",
+    "fa_anio": 1956,
+    "fa_url": "https://www.filmaffinity.com/es/film939233.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1956 y Óscar al mejor documental; reconocimiento histórico por sus innovaciones en la filmación submarina.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film939233.html",
+     "https://www.filmaffinity.com/es/movietopic.php?chv=list&orderby=ratcount&topic=760042"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:letyat zhuravli:1957": {
+   "estado": "Imprescindible",
+   "resumen": "Obra fundamental del cine soviético que utiliza una fotografía extraordinariamente expresiva para transmitir el trauma individual de la guerra. Su audacia visual y su intensidad emocional justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Calvo expresa una admiración rotunda por esta ganadora de la Palma de Oro.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 3674,
+    "fa_titulo": "Cuando pasan las cigüeñas",
+    "fa_titulo_original": "Letyat zhuravli (The Cranes are Flying)",
+    "fa_anio": 1957,
+    "fa_url": "https://www.filmaffinity.com/es/film340623.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1958; Criterion reivindica la libertad expresiva de su cámara y The New York Times destaca su potencia emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/340623.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=340623",
+     "https://www.criterion.com/current/posts/200-the-cranes-are-flying"
+    ]
+   },
+   "encaje": {
+    "texto": "Su fotografía expresiva y su utilización de los recursos visuales para construir emociones conectan con tu valoración del cine formalmente ambicioso, como The Lighthouse (5★).",
+    "a_favor": [
+     "The Lighthouse (5★): expresividad fotográfica.",
+     "Cine de autor formalmente innovador."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:o pagador de promessas:1962": {
+   "estado": "Probable",
+   "resumen": "Drama brasileño sobre un hombre cuya promesa religiosa termina enfrentándolo a las instituciones y al juicio colectivo. Su crítica del dogmatismo y la hipocresía social tiene especial interés para tu perfil.",
+   "sensacine": {
+    "linea": "Calvo la considera buenísima al repasar las ganadoras históricas de Cannes.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 782,
+    "fa_titulo": "El pagador de promesas",
+    "fa_titulo_original": "O Pagador de Promessas",
+    "fa_anio": 1962,
+    "fa_url": "https://www.filmaffinity.com/es/film290843.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1962 y nominación al Óscar a mejor película extranjera; cuarta película brasileña mejor valorada en el ranking de FilmAffinity consultado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film290843.html",
+     "https://www.festival-cannes.com/en/f/o-pagador-de-promessas-2/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de un individuo enfrentado a la intolerancia y la hipocresía de una comunidad conecta con Dogville (4,5★).",
+    "a_favor": [
+     "Dogville (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:15",
+ "actualizado": "2026-12-07 03:21",
  "cuenta": {
-  "Imprescindible": 241,
-  "Probable": 319,
-  "En observación": 184,
+  "Imprescindible": 244,
+  "Probable": 328,
+  "En observación": 186,
   "Pasa": 174
  }
 }
