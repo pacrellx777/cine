@@ -113,14 +113,14 @@ const reciente = p => (p.anio || 0) >= AÑO - 1;
 function fechaCines(p) { const f = p.fechas_es || {}; return fecha(f.cines || f.cines_limitado || f.preestreno); }
 
 /* Dónde se puede ver HOY: cines (si es estreno), sus plataformas o Stremio (ya hay copia digital) */
-function donde(p) {
+function donde(p, dia = HOY) {
   const fc = fechaCines(p);
   // Solo estrenos de verdad (5-dic-2026, Pablo): estrenada en España hace 5 meses o menos (incluye las que tardan en irse
   // de algún cine). Más antiguas = reestrenos o sesiones sueltas: fuera. Sin fecha española, solo si es del año en curso.
-  const enCines = p.cines?.length && (fc ? dias(fc) > -150 && dias(fc) <= 0 : (p.anio || 0) >= AÑO);
+  const enCines = p.cines?.length && (fc ? fc <= dia && (dia - fc) / 864e5 < 150 : (p.anio || 0) >= dia.getFullYear());
   if (enCines) return { tipo: "cine", txt: "En cines", clase: "donde-cine" };
   if (p.mis_plataformas?.length) return { tipo: "casa", txt: "En " + p.mis_plataformas[0], clase: "donde-casa" };
-  if (enStremio(p)) return { tipo: "stremio", txt: "En Stremio", clase: "donde-stremio" };
+  if (enStremio(p)) return { tipo: "stremio", txt: "Buscar en Stremio", clase: "donde-stremio" };
   return null;
 }
 
@@ -128,22 +128,38 @@ function donde(p) {
 function semilla(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => ((h = Math.imul(h ^ h >>> 15, 2246822507), h = Math.imul(h ^ h >>> 13, 3266489909), (h ^= h >>> 16) >>> 0) / 4294967296); }
 
 function sesionDeHoy() {
-  const rnd = semilla(ISO(HOY));
   const vistas = local.vistas;
-  const nota = p => p.fa?.nota || 6;
-  const pool = PELIS.filter(p => !vistas[p.k] && donde(p) && PESO[estadoDe(p)] >= 8)
-    .map(p => ({ p, s: PESO[estadoDe(p)] + (reciente(p) ? 25 : 0) + nota(p) * 1.5 + rnd() * 14 }))
-    .sort((a, b) => b.s - a.s);
-  const elegidas = [], porTipo = {};
-  const tomar = filtro => { for (const { p } of pool) {
-    if (elegidas.length >= 4) break;
-    const t = donde(p).tipo;
-    if (elegidas.includes(p) || !filtro(p) || (porTipo[t] || 0) >= 2) continue;
-    elegidas.push(p); porTipo[t] = (porTipo[t] || 0) + 1;
-  } };
-  tomar(p => reciente(p) && estadoDe(p) !== "En observación"); // estrenos primero
-  tomar(p => reciente(p));                                       // estrenos en observación
-  tomar(() => true);                                             // lo antiguo, solo de relleno
+  const candidatas = PELIS.filter(p => !vistas[p.k] && PESO[estadoDe(p)] >= 8);
+  const recientes = [];
+  let elegidas = [];
+  // Reproducir la rotación desde su estreno con el catálogo disponible en esta versión.
+  const dia = new Date(2026, 11, 7);
+  for (; dia <= HOY; dia.setDate(dia.getDate() + 1)) {
+    const rnd = semilla(ISO(dia));
+    const repetidas = new Set(recientes.flat());
+    const pool = [];
+    for (const p of candidatas) {
+      const tipo = donde(p, dia)?.tipo;
+      if (!tipo) continue;
+      const puntos = PESO[estadoDe(p)] + (p.anio >= dia.getFullYear() - 1 ? 25 : 0)
+        + (p.fa?.nota || 6) * 1.5 + rnd() * 18 - (repetidas.has(p.k) ? 28 : 0);
+      pool.push({ p, tipo, puntos });
+    }
+    pool.sort((a, b) => b.puntos - a.puntos);
+    elegidas = [];
+    const tipos = new Map();
+    function tomar(filtro) {
+      const item = pool.find(({ p, tipo }) => !elegidas.includes(p) && (tipos.get(tipo) || 0) < 2 && filtro(p));
+      if (!item) return;
+      elegidas.push(item.p);
+      tipos.set(item.tipo, (tipos.get(item.tipo) || 0) + 1);
+    }
+    tomar(p => p.origen?.includes("watchlist"));
+    tomar(p => !p.origen?.includes("watchlist"));
+    for (let i = elegidas.length; i < 4; i++) tomar(() => true);
+    recientes.push(elegidas.map(p => p.k));
+    if (recientes.length > 5) recientes.shift();
+  }
   return elegidas;
 }
 
@@ -205,6 +221,7 @@ function vistaHoy() {
   } else {
     h += `<p class="vacio">Todavía no hay veredictos. La rutina los escribe cada mañana a las 8:00; mañana tendrás aquí tus películas del día.</p>`;
   }
+  h += radar();
   h += novedades();
   h += fila("Al cine", "Estrenos en cartelera que te encajan", alCine);
   h += fila("En casa", "Estrenos ya en tus plataformas o en digital", enCasa);
@@ -230,6 +247,36 @@ function novedades() {
   PELIS.filter(p => p.v && fecha(p.v.fecha) > ULTIMA && p.v.estado_antes && p.v.estado_antes !== p.v.estado).slice(0, 6).forEach(p =>
     items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo)}</b> pasa de ${esc(p.v.estado_antes)} a ${esc(p.v.estado)}</button></li>`));
   return items.length ? `<div class="novedades"><h3>Desde tu última visita</h3><ul>${items.join("")}</ul></div>` : "";
+}
+
+function radar() {
+  const avisos = new Map();
+  const vistas = local.vistas;
+  const catalogo = new Map(PELIS.filter(p => !vistas[p.k]).map(p => [p.k, p]));
+  function incluir(p, dia, texto, peso) {
+    const f = fecha(dia);
+    if (!p || !f || dias(f) > 0 || dias(f) < -6) return;
+    const orden = peso + (p.origen?.includes("watchlist") ? 8 : 0)
+      + (p.sc?.tono === "entusiasta" ? 6 : 0) + dias(f);
+    if (!avisos.has(p.k) || avisos.get(p.k).orden < orden)
+      avisos.set(p.k, { p, f, texto, orden });
+  }
+  for (const c of DATOS.seg?.cambios || []) {
+    const p = catalogo.get(c.pelicula);
+    if (!p || !c.nuevo?.length || PESO[estadoDe(p)] < 20 || !p.v) continue;
+    const d = donde(p);
+    if (c.campo === "mis_plataformas") {
+      const plat = c.nuevo.find(x => p.mis_plataformas?.includes(x));
+      if (plat) incluir(p, c.fecha, "Disponible en " + plat, 20);
+    } else if (c.campo === "cines" && d?.tipo === "cine")
+      incluir(p, c.fecha, "Ha llegado a los cines", 20);
+    else if (c.campo === "digital" && p.digital?.length)
+      incluir(p, c.fecha, "Ya tiene edición digital", 12);
+  }
+  const lista = [...avisos.values()].sort((a,b) => b.orden - a.orden || b.f - a.f).slice(0,3);
+  return lista.length ? `<section class="novedades"><h3>Radar de novedades</h3><ul>${lista.map(({p,f,texto}) =>
+    `<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo)}</b> · ${esc(texto)}${p.origen?.includes("watchlist") ? " · En tu watchlist" : p.sc?.tono === "entusiasta" ? " · Calvo la recomienda" : ""} · ${esc(fmt(f))}</button></li>`).join("")}</ul></section>` : "";
+
 }
 
 /* Agenda (rediseño 5-dic-2026, Pablo: «sosa, una lista sin más»): calendario del mes con el cartel de la mejor
@@ -369,8 +416,8 @@ function abrirFicha(k) {
   const casas = [];
   if (d?.tipo === "cine") casas.push(`<span class="chip donde-cine">En cines${p.cines?.length ? ": " + esc(p.cines.filter(x => x !== "Entradas").slice(0, 3).join(", ")) : ""}</span>`);
   (p.mis_plataformas || []).forEach(x => casas.push(platUrl(p, x) ? `<a class="chip donde-casa" href="${esc(platUrl(p, x))}" target="_blank" rel="noopener">En ${esc(x)}</a>` : `<span class="chip donde-casa">En ${esc(x)}</span>`));
-  if (enStremio(p)) casas.push(p.imdb ? `<a class="chip donde-stremio" href="${stremioUrl(p)}" target="_blank" rel="noopener">En Stremio</a>` : `<span class="chip donde-stremio">Ya en digital</span>`);
-  if (!casas.length) casas.push(`<span class="chip">Aún no se puede ver en España</span>`);
+  if (enStremio(p)) casas.push(p.imdb ? `<a class="chip donde-stremio" href="${stremioUrl(p)}" target="_blank" rel="noopener">Buscar en Stremio</a>` : `<span class="chip donde-stremio">Ya en digital</span>`);
+  if (!casas.length) casas.push(`<span class="chip">Sin disponibilidad confirmada</span>`);
   const filasF = [["En cines", f.cines || f.cines_limitado || f.preestreno], ["Digital", f.digital], ["Blu-ray", f.fisico]]
     .filter(x => x[1]).map(([t, x]) => `<div><span>${t}</span><span>${esc(fmt(fecha(x), { day: "numeric", month: "long", year: "numeric" }))}</span></div>`).join("");
   const ya = !!local.vistas[p.k];
@@ -378,8 +425,8 @@ function abrirFicha(k) {
   const flecha = `<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg>`;
   let principal = "";
   // En casa, el botón lleva el color y el logo de la plataforma y abre la película allí mismo (enlace de JustWatch)
-  const botonPlat = (n, url) => `<a class="boton principal plat" style="--plat:${PLAT[n].color}" href="${esc(url)}" target="_blank" rel="noopener">${PLAT[n].marca ? "Ver en " + logo(n) : logo(n) + "Ver en " + esc(n)}</a>`;
-  if (d?.tipo === "stremio" && p.imdb) principal = botonPlat("Stremio", stremioUrl(p));
+  const botonPlat = (n, url) => `<a class="boton principal plat" style="--plat:${PLAT[n].color}" href="${esc(url)}" target="_blank" rel="noopener">${PLAT[n].marca ? "Ver en " + logo(n) : logo(n) + (n === "Stremio" ? "Buscar en " : "Ver en ") + esc(n)}</a>`;
+  if ((!d || d.tipo === "stremio") && p.imdb) principal = botonPlat("Stremio", stremioUrl(p));
   else if (d?.tipo === "casa" && platUrl(p, p.mis_plataformas[0])) principal = botonPlat(p.mis_plataformas[0], platUrl(p, p.mis_plataformas[0]));
   else if (d?.tipo === "cine") principal = `<a class="boton principal" href="https://www.google.com/search?q=${encodeURIComponent((p.titulo_es || p.titulo) + " cartelera horarios")}" target="_blank" rel="noopener">${flecha}Buscar sesiones</a>`;
   $("#ficha").innerHTML = `
