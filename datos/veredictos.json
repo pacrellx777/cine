@@ -41022,13 +41022,550 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:wings:1927": {
+   "estado": "Probable",
+   "resumen": "Wings es un clásico fundamental del cine mudo por sus innovadoras secuencias de combate aéreo y por inaugurar el palmarés del Óscar a mejor película.",
+   "sensacine": {
+    "linea": "Abre su recorrido histórico por las ganadoras del Óscar a mejor película, sin valoración explícita.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 1898,
+    "fa_titulo": "Alas",
+    "fa_titulo_original": "Wings",
+    "fa_anio": 1927,
+    "fa_url": "https://www.filmaffinity.com/es/film415986.html",
+    "letterboxd": null,
+    "critica": "The Guardian y The New York Times destacan su extraordinaria fotografía aérea y su importancia cinematográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film415986.html",
+     "https://www.filmaffinity.com/mx/pro-reviews.php?movie-id=415986"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the broadway melody:1929": {
+   "estado": "Pasa",
+   "resumen": "The Broadway Melody tiene importancia histórica como musical pionero del cine sonoro, pero su 5,8 en FilmAffinity y las críticas retrospectivas a su puesta en escena reducen su prioridad.",
+   "sensacine": {
+    "linea": "Mencionada en el recorrido histórico por las ganadoras del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 651,
+    "fa_titulo": "La melodía de Broadway",
+    "fa_titulo_original": "The Broadway Melody",
+    "fa_anio": 1929,
+    "fa_url": "https://www.filmaffinity.com/es/film602893.html",
+    "letterboxd": null,
+    "critica": "Chicago Reader reconoce su carácter revolucionario, pero critica la rigidez de la realización; ReelViews le concede 2/4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film602893.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cimarron:1931": {
+   "estado": "Probable",
+   "resumen": "Cimarron ganó tres Óscar y convirtió la colonización de Oklahoma en una epopeya familiar de cuatro décadas. Tiene interés histórico, aunque su reputación crítica contemporánea es más discreta.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 1046,
+    "fa_titulo": "Cimarrón",
+    "fa_titulo_original": "Cimarron",
+    "fa_anio": 1931,
+    "fa_url": "https://www.filmaffinity.com/es/film443711.html",
+    "letterboxd": null,
+    "critica": "Variety celebró su espectacularidad; la revisión de ReelViews, 2/4, cuestiona su profundidad narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film443711.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cavalcade:1933": {
+   "estado": "Probable",
+   "resumen": "Cavalcade recorre tres décadas de historia británica mediante una familia londinense. Sus tres Óscar y su perspectiva histórica le dan interés, aunque predomina el melodrama tradicional.",
+   "sensacine": {
+    "linea": "Mencionada como ganadora del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 722,
+    "fa_titulo": "Cabalgata",
+    "fa_titulo_original": "Cavalcade",
+    "fa_anio": 1933,
+    "fa_url": "https://www.filmaffinity.com/es/film294728.html",
+    "letterboxd": null,
+    "critica": "Variety y The New York Times la elogiaron en su estreno; ReelViews le concede 3/4 por su valor histórico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film294728.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:las leyes de la frontera:2021": {
+   "estado": "Probable",
+   "resumen": "Las leyes de la frontera recupera el cine quinqui mediante atracos, delincuencia juvenil y tensión social. Ganó cinco Goya y Calvo la incluyó entre las mejores películas de 2021.",
+   "sensacine": {
+    "linea": "Celebra su recuperación del cine quinqui, el suspense y las interpretaciones en su top de 2021.",
+    "tono": "positivo",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 18960,
+    "fa_titulo": "Las leyes de la frontera",
+    "fa_titulo_original": "Las leyes de la frontera",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film534787.html",
+    "letterboxd": null,
+    "critica": "Cinco Goya; Javier Ocaña destaca las interpretaciones protagonistas y la reconstrucción emocional de la época.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film534787.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aproximación a la delincuencia juvenil y la tensión criminal presenta afinidades con Adolescence (5★) y Uncut Gems (4,5★), aunque desde un registro más romántico.",
+    "a_favor": [
+     "Adolescence (5★)",
+     "Uncut Gems (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a l abordage:2020": {
+   "estado": "Probable",
+   "resumen": "À l'abordage! es cine francés naturalista de escala pequeña, centrado en la amistad y los encuentros estivales. Calvo y Fotogramas defienden su delicadeza, aunque su 6,2 en FilmAffinity aconseja moderar las expectativas.",
+   "sensacine": {
+    "linea": "Considera deliciosa su comedia sobre la amistad y la bondad humana; incluida en su top de 2021.",
+    "tono": "positivo",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 1294,
+    "fa_titulo": "¡Al abordaje!",
+    "fa_titulo_original": "À l'abordage!",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film435094.html",
+    "letterboxd": null,
+    "critica": "Fotogramas celebra su naturalidad, optimismo y capacidad para construir personajes con pocos elementos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/435094.html",
+     "https://www.filmaffinity.com/es/media-critics.php?media-id=516521574&order=3&p=67"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:guzen to sozo:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Gūzen to sōzō reúne tres historias de encuentros, identidades y fracturas emocionales construidas mediante diálogos de enorme precisión. Gran Premio del Jurado en Berlín y considerada una obra maestra por Calvo.",
+   "sensacine": {
+    "linea": "La considera una obra maestra de Hamaguchi y destaca la belleza de sus tres historias.",
+    "tono": "entusiasta",
+    "video": "e0-ye6gyGnI"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 2898,
+    "fa_titulo": "La ruleta de la fortuna y la fantasía",
+    "fa_titulo_original": "Guzen to sozo",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film645043.html",
+    "letterboxd": null,
+    "critica": "Oso de Plata en Berlín; Wendy Ide, en The Guardian, la considera una pequeña obra maestra por su precisión narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/645043.html",
+     "https://www.theguardian.com/film/2022/feb/13/wheel-of-fortune-and-fantasy-ryusuke-hamaguchi-review-a-minor-masterpiece"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kirikou et la sorciere:1998": {
+   "estado": "Probable",
+   "resumen": "Kirikou et la Sorcière es una fábula africana que utiliza una identidad visual propia y se distancia de las convenciones de Disney. Ganó el premio al mejor largometraje en Annecy.",
+   "sensacine": {
+    "linea": "Destaca su relato de aprendizaje, curiosidad y convivencia en su selección de 31 películas de animación.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 4552,
+    "fa_titulo": "Kirikú y la bruja",
+    "fa_titulo_original": "Kirikou et la sorcière (Kirikou and the Sorceress)",
+    "fa_anio": 1998,
+    "fa_url": "https://www.filmaffinity.com/es/film530757.html",
+    "letterboxd": null,
+    "critica": "Ganadora de Annecy 1999; AV Club y Empire reivindican su imaginación visual y su singularidad frente a la animación comercial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film530757.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:vampiros en la habana:1985": {
+   "estado": "Probable",
+   "resumen": "Vampiros en La Habana combina terror, humor negro y sátira política mediante una guerra entre clanes vampíricos. Su condición de película de culto latinoamericana la aleja de la animación convencional.",
+   "sensacine": {
+    "linea": "Reivindica su humor vampírico y su crítica al capitalismo como un hito de la animación latinoamericana.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 5574,
+    "fa_titulo": "¡Vampiros en La Habana!",
+    "fa_titulo_original": null,
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film245579.html",
+    "letterboxd": null,
+    "critica": "Ibermedia documenta su reconocimiento internacional; Rialta reivindica su sátira cultural y su condición de animación adulta de culto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film245579.html",
+     "https://ibermediadigital.com/vampiros-en-la-habana/",
+     "https://rialta.org/el-etnocentrismo-blando-en-el-cine-de-juan-padron-mambises-y-vampiros-como-guerrilla-anticolonial/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sama wozu:2009": {
+   "estado": "Probable",
+   "resumen": "Samā Wōzu combina una reunión familiar japonesa con una catástrofe informática mundial. Su reflexión sobre la dependencia tecnológica conserva actualidad y cuenta con el respaldo de Calvo.",
+   "sensacine": {
+    "linea": "Destaca la combinación de intimidad familiar, amenaza apocalíptica y crítica a la hiperconexión digital.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 5215,
+    "fa_titulo": "Summer Wars",
+    "fa_titulo_original": "Sama Wozu",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film222123.html",
+    "letterboxd": null,
+    "critica": "La crítica especializada destaca su combinación de tradición familiar y vulnerabilidad tecnológica; The Guardian recuperó la película en 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film222123.html",
+     "https://www.theguardian.com/film/2025/jul/28/summer-wars-review-mamoru-hosodas-birthday-party-anime-puts-the-world-at-risk-from-ai-baddie"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Everything Everywhere All at Once (5★) la combinación de caos fantástico y vínculos familiares, aunque su tono es más juvenil.",
+    "a_favor": [
+     "Everything Everywhere All at Once (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:panique au village:2009": {
+   "estado": "Probable",
+   "resumen": "Panique au village convierte figuras de juguete en protagonistas de una comedia stop-motion completamente anárquica. Su velocidad narrativa y humor absurdo representan una alternativa singular a la animación convencional.",
+   "sensacine": {
+    "linea": "Celebra su locura narrativa y compara su humor con una versión de Toy Story realizada por los Monty Python.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 1055,
+    "fa_titulo": "Pánico en la granja",
+    "fa_titulo_original": "Panique au Village (A Town Called Panic)",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film244158.html",
+    "letterboxd": null,
+    "critica": "Jordi Batlle Caminal le concede 4/4 en La Vanguardia; The New York Times destaca su extraordinario ritmo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film244158.html",
+     "https://www.cinesagunto.es/panico-en-la-granja/",
+     "https://watch.plex.tv/es/movie/a-town-called-panic-2009"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:avril et le monde truque:2015": {
+   "estado": "Probable",
+   "resumen": "Avril et le Monde truqué imagina una historia alternativa dominada por la tecnología del vapor. Su diseño inspirado en Jacques Tardi y el premio principal de Annecy respaldan su singularidad artística.",
+   "sensacine": {
+    "linea": "La considera una maravilla steampunk y destaca su universo alternativo sin electricidad.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1132,
+    "fa_titulo": "Avril y el mundo alterado",
+    "fa_titulo_original": "Avril et le monde truqué",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film182143.html",
+    "letterboxd": null,
+    "critica": "Ganadora de Annecy 2015; seis críticas profesionales positivas en FilmAffinity, con elogios de Cinemanía y Variety.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film182143.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kanashimi no belladonna:1973": {
+   "estado": "Imprescindible",
+   "resumen": "Kanashimi no Belladonna es una obra de culto que mezcla acuarelas psicodélicas, violencia, brujería y opresión femenina. Su radicalidad estética y su aproximación al terror sobrenatural encajan especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Reivindica su experimentación visual y su condición de obra de culto en la historia de la animación.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 1723,
+    "fa_titulo": "Belladonna of Sadness",
+    "fa_titulo_original": "Kanashimi no Beradona (Belladonna of Sadness)",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/es/film785669.html",
+    "letterboxd": null,
+    "critica": "Selección oficial de Berlín 1973; Glenn Kenny y Cinemanía la consideran un hito de la animación experimental.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film785669.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su pesadilla simbólica, violencia ritual y desbordamiento visual conectan con Midsommar (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Midsommar (5★)",
+     "The Lighthouse (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pioneras solo querian jugar:2024": {
+   "estado": "Probable",
+   "resumen": "Pioneras. Solo querían jugar recupera los orígenes del fútbol femenino español durante el franquismo. Ganó el Premio del Público en Málaga y cuenta con buenas críticas de la prensa española.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1617,
+    "fa_titulo": "Pioneras. Solo querían jugar",
+    "fa_titulo_original": "Pioneras. Solo querían jugar",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film358387.html",
+    "letterboxd": null,
+    "critica": "Premio del Público en Málaga; Fotogramas 4/5 y crítica favorable de Javier Ocaña en El País.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film358387.html",
+     "https://elpais.com/cultura/cine/2026-06-12/pioneras-bonito-gol-por-la-escuadra-del-cine-popular-mas-emocionante.html",
+     "https://embed.letterboxd.com/film/another-league/details/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:rondallas:2024": {
+   "estado": "Probable",
+   "resumen": "Rondallas utiliza una agrupación musical gallega para abordar el duelo colectivo tras una tragedia marítima. La recepción del público y la crítica respaldan el regreso de Daniel Sánchez Arévalo a la dirección cinematográfica.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 7777,
+    "fa_titulo": "Rondallas",
+    "fa_titulo_original": "Rondallas",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film683814.html",
+    "letterboxd": 3.6,
+    "critica": "Buena recepción en San Sebastián; SensaCine celebra su tratamiento de la recuperación emocional mediante la comunidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/film683814.html",
+     "https://www.sensacine.com/peliculas/pelicula-320608/",
+     "https://letterboxd.com/film/band-together-2025/",
+     "https://evenitto.com/es/es/movies/band-together"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:breathless": {
+   "estado": "Imprescindible",
+   "resumen": "À bout de souffle revolucionó el lenguaje cinematográfico mediante su montaje discontinuo, su libertad narrativa y su ruptura con las convenciones clásicas. Es una pieza esencial para comprender la Nouvelle Vague y el cine moderno.",
+   "sensacine": {
+    "linea": "La considera la película definitiva que rompió con el cine clásico e inauguró la modernidad cinematográfica.",
+    "tono": "entusiasta",
+    "video": "LpXjqV9BCOQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 24623,
+    "fa_titulo": "Al final de la escapada",
+    "fa_titulo_original": null,
+    "fa_anio": 1960,
+    "fa_url": "https://www.filmaffinity.com/es/film864598.html",
+    "letterboxd": 3.89,
+    "critica": "Incluida en Great Movies de Roger Ebert, quien sitúa en ella el nacimiento del cine moderno.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film864598.html",
+     "https://www.rogerebert.com/reviews/great-movie-breathless-1960"
+    ]
+   },
+   "encaje": {
+    "texto": "El cine criminal promedia 3,91★ en tus 27 valoraciones y el francés 3,83★ en 15. Su componente romántico presenta menor afinidad.",
+    "a_favor": [
+     "Crimen: 3,91★ en 27 películas",
+     "Cine francés: 3,83★ en 15 películas",
+     "Drama: 3,79★ en 98 películas"
+    ],
+    "en_contra": [
+     "Romance: 3,50★ en 11 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rashomon": {
+   "estado": "Imprescindible",
+   "resumen": "Rashōmon transformó la narrativa cinematográfica al reconstruir un crimen mediante testimonios contradictorios. León de Oro en Venecia, 8,0 en FilmAffinity y una influencia decisiva sobre el cine psicológico y de misterio.",
+   "sensacine": {
+    "linea": "Obra maestra de Kurosawa que inaugura una edad de oro del cine japonés y revoluciona la narración mediante perspectivas enfrentadas.",
+    "tono": "entusiasta",
+    "video": "64-9R7-JSCg"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 23860,
+    "fa_titulo": "Rashomon",
+    "fa_titulo_original": null,
+    "fa_anio": 1950,
+    "fa_url": "https://www.filmaffinity.com/es/film164638.html",
+    "letterboxd": 4.19,
+    "critica": "León de Oro de 1951 e incluida en Great Movies de Roger Ebert por su revolucionaria exploración de la verdad subjetiva.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film164638.html",
+     "https://www.rogerebert.com/reviews/great-movie-rashomon-1950"
+    ]
+   },
+   "encaje": {
+    "texto": "Su investigación criminal y ambigüedad narrativa conectan con Memories of Murder (5★) y Oldboy (5★). El crimen y el misterio superan tu media general.",
+    "a_favor": [
+     "Crimen: 3,91★ en 27 películas",
+     "Misterio: 3,82★ en 25 películas",
+     "Drama: 3,79★ en 98 películas",
+     "Memories of Murder (5★)",
+     "Oldboy (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:51",
+ "actualizado": "2026-12-07 04:55",
  "cuenta": {
-  "Imprescindible": 301,
-  "Probable": 492,
+  "Imprescindible": 305,
+  "Probable": 504,
   "En observación": 217,
-  "Pasa": 254
+  "Pasa": 255
  }
 }
