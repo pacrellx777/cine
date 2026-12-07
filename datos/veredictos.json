@@ -25880,13 +25880,672 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:driving miss daisy:1989": {
+   "estado": "Probable",
+   "resumen": "Drama humanista sostenido por Morgan Freeman y Jessica Tandy, ganador de cuatro Óscar. Su tratamiento clásico y conciliador del racismo tiene menos riesgo formal que tu cine favorito.",
+   "sensacine": {
+    "linea": "Calvo la considera el equivalente ochentero de Green Book y recuerda su victoria en los Óscar.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 39146,
+    "fa_titulo": "Paseando a Miss Daisy",
+    "fa_titulo_original": "Driving Miss Daisy",
+    "fa_anio": 1989,
+    "fa_url": "https://www.filmaffinity.com/es/film336490.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar y cuatro estrellas sobre cuatro de Roger Ebert, que destaca la sutileza de sus interpretaciones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film336490.html",
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1038&user_id=391825",
+     "https://www.rogerebert.com/reviews/driving-miss-daisy-1990"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the lord of the rings the return of the king:2003": {
+   "estado": "Probable",
+   "resumen": "Una culminación monumental del cine fantástico, ganadora de once Óscar. Su escala narrativa y espectacularidad justifican verla, aunque Calvo cuestiona su victoria como mejor película.",
+   "sensacine": {
+    "linea": "Calvo admira la trilogía, pero considera superiores Mystic River, Lost in Translation y Master and Commander.",
+    "tono": "mixto",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 189981,
+    "fa_titulo": "El señor de los anillos: El retorno del rey",
+    "fa_titulo_original": "The Lord of the Rings: The Return of the King",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film226427.html",
+    "letterboxd": null,
+    "critica": "Once Óscar de once nominaciones; Roger Ebert elogia la dimensión monumental de la adaptación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film226427.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php",
+     "https://www.rogerebert.com/reviews/lord-of-the-rings-the-return-of-the-king-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción de un universo fantástico y su ambición épica pueden conectar con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crash:2004": {
+   "estado": "Probable",
+   "resumen": "Drama coral sobre el racismo y los prejuicios en Los Ángeles, con personajes cuyas decisiones terminan entrecruzándose. Su Óscar sigue siendo polémico por el tratamiento explícitamente moralizante del conflicto.",
+   "sensacine": {
+    "linea": "Calvo considera injusta su victoria en los Óscar frente a Brokeback Mountain.",
+    "tono": "negativo",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 110084,
+    "fa_titulo": "Crash (Colisión)",
+    "fa_titulo_original": "Crash",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film707094.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar; Roger Ebert defendió su escritura y personajes, aunque su victoria frente a Brokeback Mountain generó controversia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film707094.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=600",
+     "https://www.imdb.com/title/tt0375679/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:argo:2012": {
+   "estado": "Probable",
+   "resumen": "Thriller político sobre una operación de rescate en Irán mediante la simulación de un rodaje cinematográfico. Ganó tres Óscar y destaca por la precisión con la que Affleck construye la tensión.",
+   "sensacine": {
+    "linea": "Calvo la menciona como ganadora del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 80679,
+    "fa_titulo": "Argo",
+    "fa_titulo_original": "Argo",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film917469.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar, incluido mejor película; The Guardian y la prensa estadounidense respaldaron su eficaz combinación de suspense y humor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film917469.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2012/nov/08/argo-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the king of staten island:2020": {
+   "estado": "Probable",
+   "resumen": "Comedia semiautobiográfica de Pete Davidson sobre el duelo, la inmadurez y la autodestrucción. Calvo la situó entre sus favoritas de 2020 por su equilibrio entre humor y derrumbe emocional.",
+   "sensacine": {
+    "linea": "Puesto 14 de 2020 para Calvo, que celebra la recuperación del mejor Apatow y la crudeza emocional de Davidson.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 3678,
+    "fa_titulo": "El rey del barrio",
+    "fa_titulo_original": "The King of Staten Island",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film697728.html",
+    "letterboxd": null,
+    "critica": "IndieWire destaca a Davidson y la considera la mejor película de Apatow desde Funny People; crítica favorable con reservas sobre su duración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=697728",
+     "https://www.filmaffinity.com/us/similar-movies.php?chv=list&movie-id=154666",
+     "https://www.theguardian.com/film/2020/jun/08/the-king-of-staten-island-review-judd-apatow-pete-davidson-marisa-tomei"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the souvenir:2019": {
+   "estado": "Probable",
+   "resumen": "Cine autobiográfico de autora sobre una estudiante de cine atrapada en una relación destructiva. Su premio en Sundance y el entusiasmo unánime de la crítica justifican darle una oportunidad pese al 5,8 de FilmAffinity.",
+   "sensacine": {
+    "linea": "Puesto 13 de 2020 para Calvo, que destaca sus elipsis, encuadres, reflejos y la interpretación de Tom Burke.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 1590,
+    "fa_titulo": "The Souvenir",
+    "fa_titulo_original": "The Souvenir",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film413250.html",
+    "letterboxd": null,
+    "critica": "Gran Premio del Jurado de Sundance; 15 críticas profesionales positivas de 15 en FilmAffinity, con elogios de El Mundo y The Guardian.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film413250.html",
+     "https://www.theguardian.com/film/2019/jan/28/the-souvenir-review-joanna-hogg-honor-swinton-byrne"
+    ]
+   },
+   "encaje": {
+    "texto": "Richard Ayoade promedia 3,5★ en dos películas que has visto, ligeramente por debajo de tu media general de 3,75★.",
+    "a_favor": [],
+    "en_contra": [
+     "Richard Ayoade: 3,5★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:snake eyes g i joe origins:2021": {
+   "estado": "Pasa",
+   "resumen": "Precuela comercial de G.I. Joe con un 4,6 en FilmAffinity y escaso reconocimiento crítico. La entrevista de Úrsula Corberó aporta información sobre el rodaje, pero no constituye una recomendación cinematográfica.",
+   "sensacine": {
+    "linea": "Úrsula Corberó celebra interpretar a la Baronesa y recuerda su primer rodaje estadounidense, de casi seis meses.",
+    "tono": "entusiasta",
+    "video": "Ux5bOIHZXkw"
+   },
+   "consenso": {
+    "filmaffinity": 4.6,
+    "fa_votos": 2129,
+    "fa_titulo": "Snake Eyes: El origen",
+    "fa_titulo_original": "Snake Eyes: G.I. Joe Origins",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film279247.html",
+    "letterboxd": null,
+    "critica": "Recepción desfavorable, con críticas a la escritura y a su dependencia de la construcción de una franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film279247.html",
+     "https://www.imdb.com/title/tt8404256/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mandibules:2020": {
+   "estado": "Probable",
+   "resumen": "Dos idiotas intentan domesticar una mosca gigante para ganar dinero. Una comedia surrealista de Quentin Dupieux, premiada en Sitges, cuya premisa absurda y tratamiento impasible encajan con tu interés por el cine excéntrico.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las mejores de 2021 y considera que es el mejor Dupieux desde Rubber.",
+    "tono": "positivo",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 3447,
+    "fa_titulo": "Mandíbulas",
+    "fa_titulo_original": "Mandibules",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film990661.html",
+    "letterboxd": null,
+    "critica": "Venecia fuera de concurso y premio de interpretación en Sitges; El Confidencial le concede 5/5 y Fotogramas 4/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film990661.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=990661"
+    ]
+   },
+   "encaje": {
+    "texto": "Su humor absurdo y la naturalización de situaciones imposibles pueden conectar con Bugonia (5★), aunque Dupieux apuesta más por el gag.",
+    "a_favor": [
+     "Bugonia (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:summer of soul or when the revolution could not be televised:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Questlove recupera imágenes del Harlem Cultural Festival de 1969 para reconstruir un momento decisivo de la música y la cultura afroamericana. Ganó el Óscar y los dos principales premios de documental en Sundance.",
+   "sensacine": {
+    "linea": "Calvo lo considera el documental más destacado de 2021 por su valor musical e histórico.",
+    "tono": "entusiasta",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 1682,
+    "fa_titulo": "Summer of Soul",
+    "fa_titulo_original": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film747914.html",
+    "letterboxd": null,
+    "critica": "Óscar y BAFTA a mejor documental, Gran Premio del Jurado y Premio del Público en Sundance; The Guardian reivindica su importancia histórica y musical.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film747914.html",
+     "https://www.theguardian.com/film/2021/jul/18/summer-of-soul-review-questlove-documentary-harlem-cultural-festival-1969"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the empty man:2020": {
+   "estado": "Probable",
+   "resumen": "Terror de culto que transforma una leyenda urbana en una investigación sobre sectas, identidad y horror cósmico. Su 5,4 en FilmAffinity queda compensado por el entusiasmo de Calvo y su afinidad con el terror psicológico que mejor valoras.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las mejores de 2021 y reivindica su potencia como película de terror místico de culto.",
+    "tono": "entusiasta",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 3954,
+    "fa_titulo": "The Empty Man",
+    "fa_titulo_original": "The Empty Man",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film666158.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida y posterior reivindicación como película de culto; Brian Tallerico reconoce su ambición, pero cuestiona su duración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film666158.html",
+     "https://www.filmaffinity.com/ca/movietopic.php?chv=grid&nodoc=&orderby=ratcount&topic=511537",
+     "https://www.rogerebert.com/reviews/the-empty-man-movie-review-2021"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de sectas, duelo y horror metafísico tiene conexiones claras con Midsommar (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Midsommar (5★)",
+     "The Lighthouse (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:quo vadis aida:2020": {
+   "estado": "Imprescindible",
+   "resumen": "Jasmila Žbanić reconstruye el genocidio de Srebrenica desde la perspectiva de una intérprete de Naciones Unidas que intenta salvar a su familia. Una película de enorme tensión moral, reconocida por la Academia de Cine Europeo.",
+   "sensacine": {
+    "linea": "Calvo destaca su fuerza demoledora, la interpretación protagonista y su valor como testimonio histórico.",
+    "tono": "entusiasta",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 5757,
+    "fa_titulo": "Quo Vadis, Aida?",
+    "fa_titulo_original": "Quo Vadis, Aida?",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film130859.html",
+    "letterboxd": null,
+    "critica": "Premios del Cine Europeo a mejor película, dirección y actriz; nominada al Óscar internacional y máxima valoración de The Guardian.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film130859.html",
+     "https://www.theguardian.com/film/2021/jan/20/quo-vadis-aida-review-srebrenica-massacre-bosnian-war",
+     "https://www.metacritic.com/movie/quo-vadis-aida/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "La tensión moral y la impotencia ante las instituciones conectan con el drama social de Querer (4,5★).",
+    "a_favor": [
+     "Querer (4,5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:petite maman:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Céline Sciamma convierte el duelo infantil y la relación maternofilial en una fábula fantástica de apenas 72 minutos. Su premisa sencilla esconde una reflexión emocional respaldada por la crítica y los festivales.",
+   "sensacine": {
+    "linea": "Calvo la considera un milagro cinematográfico construido con recursos narrativos mínimos.",
+    "tono": "entusiasta",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 5819,
+    "fa_titulo": "Petite maman",
+    "fa_titulo_original": "Petite maman",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film932245.html",
+    "letterboxd": null,
+    "critica": "Premio del Público en Perlas de San Sebastián y nominación al BAFTA internacional; The Guardian elogia su profundidad emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film932245.html",
+     "https://www.theguardian.com/film/2021/nov/21/petite-maman-review-celine-sciamma-heartbreakingly-hopeful-fairytale-for-all-ages",
+     "https://www.metacritic.com/movie/petite-maman/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su mirada infantil sobre los vínculos familiares y el duelo puede conectar con 20,000 Species of Bees (4,5★) y How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "20,000 Species of Bees (4,5★)",
+     "How to Make Millions Before Grandma Dies (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mononoke hime:1997": {
+   "estado": "Probable",
+   "resumen": "Fantasía épica de Miyazaki sobre el conflicto entre naturaleza, industrialización y violencia, sin una división sencilla entre héroes y villanos. Su enorme prestigio justifica verla, aunque tu experiencia anterior con el director fue discreta.",
+   "sensacine": {
+    "linea": "Calvo destaca su espectacularidad, riqueza mitológica y madurez al abordar la guerra y la muerte.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 73120,
+    "fa_titulo": "La princesa Mononoke",
+    "fa_titulo_original": "Mononoke-hime",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film890814.html",
+    "letterboxd": null,
+    "critica": "Premio de la Academia Japonesa a mejor película; Roger Ebert reivindica su grandeza artística y complejidad temática.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film890814.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=710",
+     "https://www.rogerebert.com/reviews/princess-mononoke-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Miyazaki, The Boy and the Heron (2,5★). Es una señal de cautela, no una valoración concluyente del director.",
+    "a_favor": [],
+    "en_contra": [
+     "The Boy and the Heron (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kokaku kidotai:1995": {
+   "estado": "Imprescindible",
+   "resumen": "Anime adulto de ciencia ficción que investiga la identidad y la conciencia en un mundo donde la frontera entre humanidad y tecnología desaparece. Una obra de culto fundamental para entender el desarrollo posterior del cyberpunk cinematográfico.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las películas anime más importantes de la historia y destaca su dimensión existencialista.",
+    "tono": "entusiasta",
+    "video": "p8tg-JHeT1I"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 38145,
+    "fa_titulo": "Ghost in the Shell",
+    "fa_titulo_original": "Kōkaku Kidōtai",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film523268.html",
+    "letterboxd": null,
+    "critica": "Clásico del cyberpunk; Peter Bradshaw destaca su vigencia y Time Out su extraordinaria poesía visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film523268.html",
+     "https://www.filmaffinity.com/us/listtopmovies.php?list_id=507",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=523268"
+    ]
+   },
+   "encaje": {
+    "texto": "Sus preguntas sobre la conciencia, la tecnología y la identidad conectan con la ciencia ficción filosófica de 2001: A Space Odyssey (5★).",
+    "a_favor": [
+     "2001: A Space Odyssey (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:inside out:2015": {
+   "estado": "Imprescindible",
+   "resumen": "Pixar convierte las emociones humanas en personajes y construye una historia sobre la necesidad de aceptar la tristeza. Ganadora del Óscar de animación, destaca por su originalidad conceptual y su lectura adulta del crecimiento.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las mejores películas de Pixar y un punto de inflexión hacia una animación más compleja.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 87160,
+    "fa_titulo": "Del revés (Inside Out)",
+    "fa_titulo_original": "Inside Out",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film135623.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor animación y selección oficial de Cannes fuera de concurso; The Guardian destaca su inteligencia emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film135623.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2015/jul/26/inside-out-review-pixar-emotional-rollercoaster"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Pete Docter, Soul (3,5★), con una premisa igualmente abstracta y emocional.",
+    "a_favor": [],
+    "en_contra": [
+     "Soul (3,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:south park bigger longer uncut:1999": {
+   "estado": "Probable",
+   "resumen": "Musical de animación para adultos que utiliza la obscenidad y el humor extremo para satirizar la censura, el conservadurismo y el belicismo estadounidense. Su audacia política trasciende el formato televisivo.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las 31 mejores películas de animación por su acidez y atrevimiento.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 28455,
+    "fa_titulo": "South Park: Más grande, más largo y sin cortes",
+    "fa_titulo_original": "South Park - Bigger, Longer & Uncut (South Park: The Movie)",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film496827.html",
+    "letterboxd": null,
+    "critica": "Premio del Círculo de Críticos de Nueva York a mejor animación; El País destaca su sátira política radical.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=496827",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=496827"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:paprika:2006": {
+   "estado": "Imprescindible",
+   "resumen": "Satoshi Kon convierte una investigación criminal en un laberinto visual donde sueño y realidad se contaminan. Una pieza de culto de animación adulta, surrealismo psicológico y experimentación narrativa especialmente cercana a tus preferencias.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra visual y la película más revolucionaria de Satoshi Kon; Faty Martin también la reivindica.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 15744,
+    "fa_titulo": "Paprika, detective de los sueños",
+    "fa_titulo_original": "Paprika",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film292688.html",
+    "letterboxd": null,
+    "critica": "Metacritic 81; The New Yorker y The New York Times celebran su imaginación visual y su condición de animación adulta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film292688.html",
+     "https://www.filmaffinity.com/cr/listtopmovies.php?list_id=111",
+     "https://www.imdb.com/title/tt0851578/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "La fragmentación de la realidad y la exploración de la identidad conectan con Black Swan (5★) y Everything Everywhere All at Once (5★).",
+    "a_favor": [
+     "Black Swan (5★)",
+     "Everything Everywhere All at Once (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:les douze travaux d asterix:1976": {
+   "estado": "Probable",
+   "resumen": "Clásico de la animación francesa estructurado mediante doce desafíos absurdos, con una célebre sátira de la burocracia. Su humor surrealista y su 7,4 en FilmAffinity justifican considerarla más allá de su apariencia infantil.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de Astérix y destaca sus influencias de Tex Avery y Chuck Jones.",
+    "tono": "positivo",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 35449,
+    "fa_titulo": "Astérix y las 12 pruebas",
+    "fa_titulo_original": "Les douze travaux d'Astérix",
+    "fa_anio": 1976,
+    "fa_url": "https://www.filmaffinity.com/es/film352449.html",
+    "letterboxd": null,
+    "critica": "Clásico popular de la animación francesa; SensaCine destaca su excepcional acogida dentro de las adaptaciones de Astérix.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=352449",
+     "https://www.sensacine.com/peliculas/pelicula-4365/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:toy story 3:2010": {
+   "estado": "Imprescindible",
+   "resumen": "Una película sobre el abandono, el paso del tiempo y la despedida de la infancia, construida como una aventura carcelaria. Su dimensión emocional adulta y su reconocimiento crítico justifican superar cualquier prejuicio hacia la animación familiar.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor entrega de la saga y una obra maestra sobre el dolor de crecer.",
+    "tono": "entusiasta",
+    "video": "tNVZ44-PoKc"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 119476,
+    "fa_titulo": "Toy Story 3",
+    "fa_titulo_original": "Toy Story 3",
+    "fa_anio": 2010,
+    "fa_url": "https://www.filmaffinity.com/es/film612761.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar y nominación a mejor película; Peter Bradshaw destaca su tratamiento adulto de la pérdida y la mortalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film612761.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.theguardian.com/film/2010/jul/15/toy-story-3-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sen to chihiro no kamikakushi:2001": {
+   "estado": "Probable",
+   "resumen": "La gran fábula fantástica de Miyazaki sobre la identidad, el crecimiento y la codicia. Ganadora del Oso de Oro y del Óscar, merece una oportunidad pese a que tu experiencia previa con el director no fue especialmente positiva.",
+   "sensacine": {
+    "linea": "Calvo la considera la mejor película de animación del siglo XXI por su imaginación, humanismo y sensibilidad ecologista.",
+    "tono": "entusiasta",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 117394,
+    "fa_titulo": "El viaje de Chihiro",
+    "fa_titulo_original": "Sen to Chihiro no Kamikakushi",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film759533.html",
+    "letterboxd": null,
+    "critica": "Oso de Oro en Berlín y Óscar a mejor animación; Roger Ebert le concede su máxima valoración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film759533.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.rogerebert.com/reviews/spirited-away-2002"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Miyazaki, The Boy and the Heron (2,5★), que comparte su fantasía simbólica y onírica.",
+    "a_favor": [],
+    "en_contra": [
+     "The Boy and the Heron (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:36",
+ "actualizado": "2026-12-07 02:42",
  "cuenta": {
-  "Imprescindible": 211,
-  "Probable": 276,
+  "Imprescindible": 218,
+  "Probable": 288,
   "En observación": 182,
-  "Pasa": 143
+  "Pasa": 144
  }
 }
