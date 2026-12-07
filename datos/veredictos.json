@@ -29944,13 +29944,618 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:biografia de jorge luis borges:2022": {
+   "estado": "En observación",
+   "resumen": "Mariano Llinás convierte la biografía de Borges en un experimento cinematográfico de cinco horas y media. El entusiasmo extraordinario de Calvo en Venecia justifica seguirla de cerca.",
+   "sensacine": {
+    "linea": "La considera una revolución cinematográfica y su película favorita de Venecia.",
+    "tono": "entusiasta",
+    "video": "hDtsL3lqCgM"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": "Biografía de Jorge Luis Borges",
+    "fa_titulo_original": "Biografía de Jorge Luis Borges",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film903781.html",
+    "letterboxd": null,
+    "critica": "OtrosCines: 4,5/5; SensaCine la considera lo mejor de Venecia 2026. La ficha de 2026 registra 8,3 con 49 votos, pero el candidato figura como 2022.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film903781.html",
+     "https://www.sensacine.com/noticias/cine/noticia-1000222082/",
+     "https://www.cinencuentro.com/2026/11/24/semana-del-cine-ulima-critica-de-biografia-de-jorge-luis-borges-2026-de-mariano-llinas/",
+     "https://letterboxd.com/film/life-of-jorge-luis-borges/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cinco minutos mas:2024": {
+   "estado": "En observación",
+   "resumen": "Comedia negra que transforma un bucle temporal de cinco minutos en una pesadilla violenta. Su premisa fantástica y la mezcla de géneros merecen atención.",
+   "sensacine": {
+    "linea": "Entusiasmado con el guion de Berto Romero, el plano secuencia y la transición de la comedia al terror.",
+    "tono": "entusiasta",
+    "video": "isLraGq9I14"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": "5 minutos más",
+    "fa_titulo_original": "5 minutos más",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film836838.html",
+    "letterboxd": null,
+    "critica": "El Mundo: 4/5; premiada en San Sebastián 2026. La ficha de 2026 registra 7,2 con 240 votos, pero el candidato figura como 2024.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film836838.html",
+     "https://cineuropa.org/es/newsdetail/495645/",
+     "https://letterboxd.com/film/5-more-minutes-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "La mezcla de comedia, violencia y ciencia ficción de concepto recuerda a Everything Everywhere All at Once (5★), aunque a menor escala.",
+    "a_favor": [
+     "Everything Everywhere All at Once (5★): experimentación narrativa y mezcla de géneros"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the last command:1928": {
+   "estado": "Imprescindible",
+   "resumen": "Clásico del cine mudo que utiliza Hollywood para explorar la pérdida de identidad y el derrumbe psicológico de un antiguo general ruso. Su prestigio histórico y el entusiasmo de Calvo justifican verla.",
+   "sensacine": {
+    "linea": "La considera una extraordinaria película muda y reivindica la interpretación de Emil Jannings.",
+    "tono": "entusiasta",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 1140,
+    "fa_titulo": "La última orden",
+    "fa_titulo_original": "The Last Command",
+    "fa_anio": 1928,
+    "fa_url": "https://www.filmaffinity.com/es/film167921.html",
+    "letterboxd": null,
+    "critica": "Primer Óscar al mejor actor para Emil Jannings, compartido en su reconocimiento con The Way of All Flesh; Criterion destaca su virtuosismo visual y su dimensión metacinematográfica.",
+    "fuentes": [
+     "https://www.criterion.com/films/6721-the-last-command",
+     "https://www.filmaffinity.com/en/name-movies.php?name-id=624535666&orderby=date-desc&p=1&role-cat=cas&v=list",
+     "https://data.marefa.org/wiki/Q205021"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hamlet:1948": {
+   "estado": "Probable",
+   "resumen": "Laurence Olivier transforma la tragedia de Shakespeare en un drama psicológico de atmósfera sombría y estética expresionista. Ganó el Óscar a mejor película y el León de Oro.",
+   "sensacine": {
+    "linea": "Recuerda los premios de Olivier como protagonista de una película que también dirigió.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 2925,
+    "fa_titulo": "Hamlet",
+    "fa_titulo_original": "Hamlet",
+    "fa_anio": 1948,
+    "fa_url": "https://www.filmaffinity.com/es/film902489.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar y León de Oro de Venecia; Criterion reconoce su importancia, aunque cuestiona algunas decisiones de la adaptación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?em=1&stext=hamlet",
+     "https://www.criterion.com/current/posts/85-hamlet",
+     "https://vinony.com/e/hamlet-q27178"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:il gattopardo:1963": {
+   "estado": "Probable",
+   "resumen": "Una de las grandes obras de Visconti, sobre la decadencia aristocrática durante la unificación italiana. Sus 186 minutos culminan en una célebre secuencia de baile que sintetiza la desaparición de una clase social.",
+   "sensacine": {
+    "linea": "La menciona como ganadora de la Palma de Oro de Cannes 1963.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 17665,
+    "fa_titulo": "El gatopardo",
+    "fa_titulo_original": "Il gattopardo",
+    "fa_anio": 1963,
+    "fa_url": "https://www.filmaffinity.com/es/film973364.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1963; clásico del cine italiano especialmente celebrado por su composición visual y su dimensión histórica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film973364.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the go between:1971": {
+   "estado": "Imprescindible",
+   "resumen": "Drama de Joseph Losey y Harold Pinter sobre la manipulación de un niño dentro de la aristocracia británica. Su estructura temporal, la música de Michel Legrand y el entusiasmo de Calvo respaldan su interés cinematográfico.",
+   "sensacine": {
+    "linea": "La considera maravillosa y destaca la banda sonora que Todd Haynes recuperó para May December.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw",
+    "videos_adicionales": [
+     "PAfYduQZSbo"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 2478,
+    "fa_titulo": "El mensajero",
+    "fa_titulo_original": "The Go-Between",
+    "fa_anio": 1971,
+    "fa_url": "https://www.filmaffinity.com/es/film987002.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1971; Roger Ebert valora su análisis de las diferencias de clase, aunque cuestiona su estructura temporal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film987002.html",
+     "https://www.rogerebert.com/reviews/the-go-between-1971"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:l albero degli zoccoli:1978": {
+   "estado": "Imprescindible",
+   "resumen": "Olmi retrata la vida campesina italiana mediante actores no profesionales y una puesta en escena cercana al documental. Sus casi tres horas de observación cotidiana tienen un respaldo crítico extraordinario.",
+   "sensacine": {
+    "linea": "La considera bellísima al repasar su Palma de Oro de Cannes 1978.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 3021,
+    "fa_titulo": "El árbol de los zuecos",
+    "fa_titulo_original": "L'albero degli zoccoli",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/es/film128392.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro; The Guardian y Empire: 5/5; Luis Martínez y Andrew Sarris la reivindican como una obra mayor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film128392.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cz owiek z zelaza:1981": {
+   "estado": "Imprescindible",
+   "resumen": "Wajda combina ficción y acontecimientos contemporáneos para retratar el nacimiento del sindicato Solidaridad. Su condición de testimonio político y obra de autor explica su relevancia dentro del cine europeo.",
+   "sensacine": {
+    "linea": "La considera maravillosa y dura al recordar la Palma de Oro de Cannes 1981.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 1038,
+    "fa_titulo": "El hombre de hierro",
+    "fa_titulo_original": "Człowiek z żelaza",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film267744.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y nominación al Óscar internacional; Roger Ebert: 4/4, destacando su humanismo por encima de la propaganda.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/userlist.php?list_id=1029&page=14&user_id=125994",
+     "https://www.filmlinc.org/films/nyff-81-man-of-iron/",
+     "https://filmforum.org/film/man-of-iron-wajda-100",
+     "https://vinony.com/e/man-of-iron-q959682"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sous le soleil de satan:1987": {
+   "estado": "Imprescindible",
+   "resumen": "Drama metafísico de Pialat sobre la fe, el mal y la desesperación de un sacerdote. Su austeridad y su dimensión existencial encajan con tu interés por el cine filosófico.",
+   "sensacine": {
+    "linea": "Celebra con entusiasmo la Palma de Oro de Pialat en Cannes 1987.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 1215,
+    "fa_titulo": "Bajo el sol de Satán",
+    "fa_titulo_original": "Sous le soleil de Satan",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/es/film547122.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1987, recibida con polémica; Philip French destaca la interpretación de Depardieu y la influencia de Bresson.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/userlist.php?list_id=1144&page=22&swv=1&user_id=9801356",
+     "https://www.theguardian.com/film/2010/apr/11/nos-amours-sous-soleil-satan-classic-dvd",
+     "https://vinony.com/e/under-the-sun-of-satan-q389971"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con The Seventh Seal (5★) la confrontación entre la fe, la muerte y el silencio divino.",
+    "a_favor": [
+     "The Seventh Seal (5★): conflictos espirituales y existenciales"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:underground:1995": {
+   "estado": "Imprescindible",
+   "resumen": "Una epopeya grotesca y surrealista sobre la historia de Yugoslavia, construida mediante humor negro, excesos visuales y tragedia. Su personalidad autoral y su condición de película polémica y de culto encajan especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Afirma que le encanta al recordar la segunda Palma de Oro de Kusturica.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 18880,
+    "fa_titulo": "Underground",
+    "fa_titulo_original": "Underground",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film647417.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1995; Slant: 4/4; Variety y The New York Times destacan su extraordinaria energía, aunque su alegoría política generó controversia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film647417.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=201"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de violencia, sátira y espectáculo grotesco conecta con A Clockwork Orange (5★).",
+    "a_favor": [
+     "A Clockwork Orange (5★): sátira violenta y estilización grotesca"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ta m e gilas:1997": {
+   "estado": "Imprescindible",
+   "resumen": "Kiarostami convierte una premisa existencial muy sencilla en una reflexión sobre la vida y el propio lenguaje cinematográfico. Una de las películas capitales del cine iraní moderno.",
+   "sensacine": {
+    "linea": "La considera una de las cimas del cine de los noventa y una obra capital de Kiarostami.",
+    "tono": "entusiasta",
+    "video": "lwfVHcAEo6s",
+    "videos_adicionales": [
+     "E_3WdtFdDWw"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 9099,
+    "fa_titulo": "El sabor de las cerezas",
+    "fa_titulo_original": "Ta'm e guilass",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film553110.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes 1997 y premio de la National Society of Film Critics; The Washington Post y Dave Kehr destacan su humanismo y depuración formal, aunque su ritmo divide opiniones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film553110.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=553110"
+    ]
+   },
+   "encaje": {
+    "texto": "Su reflexión sobre la existencia y la muerte conecta temáticamente con The Seventh Seal (5★), desde una puesta en escena minimalista.",
+    "a_favor": [
+     "The Seventh Seal (5★): cine filosófico y reflexión sobre la muerte"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dancer in the dark:2000": {
+   "estado": "Imprescindible",
+   "resumen": "Lars von Trier subvierte el musical mediante una tragedia de enorme intensidad emocional protagonizada por Björk. Su carácter extremo, experimental y controvertido ofrece un encaje especialmente fuerte contigo.",
+   "sensacine": {
+    "linea": "La considera increíble y defiende que su canción merecía haber ganado el Óscar.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw",
+    "videos_adicionales": [
+     "aUr2G9AdRUQ"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 49721,
+    "fa_titulo": "Bailar en la oscuridad",
+    "fa_titulo_original": "Dancer in the Dark",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film552917.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio a mejor actriz en Cannes; profundamente divisiva por su tratamiento del sufrimiento, especialmente cuestionado por Peter Bradshaw.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=600",
+     "https://www.filmaffinity.com/uk/pro-reviews.php?movie-id=552917",
+     "https://www.theguardian.com/film/2000/sep/15/1"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Lars von Trier, Dogville (4,5★). Comparten radicalidad formal, crueldad narrativa y una protagonista sometida a circunstancias extremas.",
+    "a_favor": [
+     "Lars von Trier: Dogville (4,5★), una película valorada",
+     "Experimentación formal y tragedia psicológica"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:amour:2012": {
+   "estado": "Imprescindible",
+   "resumen": "Haneke aborda el deterioro físico y la dependencia de una pareja anciana sin sentimentalismo fácil. Su mirada frontal sobre la pérdida de autonomía y la interpretación de Emmanuelle Riva la convierten en una apuesta muy sólida.",
+   "sensacine": {
+    "linea": "Reivindica la interpretación de Emmanuelle Riva y considera que habría sido una gran ganadora del Óscar.",
+    "tono": "positivo",
+    "video": "BnAOITLrOlI",
+    "videos_adicionales": [
+     "E_3WdtFdDWw",
+     "e0-ye6gyGnI"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 33577,
+    "fa_titulo": "Amor",
+    "fa_titulo_original": "Amour",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film768126.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro, Óscar internacional y cinco nominaciones al Óscar; Philip French la sitúa entre las grandes películas sobre la vejez y la muerte.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film768126.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=105",
+     "https://www.theguardian.com/film/2012/nov/18/amour-michael-haneke-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con How to Make Millions Before Grandma Dies (5★) la enfermedad, los cuidados familiares y la proximidad de la muerte, aunque desde una perspectiva mucho más cruel.",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies (5★): cuidados, vejez y pérdida"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:i daniel blake:2016": {
+   "estado": "Probable",
+   "resumen": "Ken Loach denuncia la deshumanización burocrática mediante la historia de un trabajador enfermo y una madre sin recursos. Su realismo social está respaldado por la Palma de Oro y el reconocimiento de la crítica.",
+   "sensacine": {
+    "linea": "Afirma que le gusta esta segunda Palma de Oro de Ken Loach.",
+    "tono": "positivo",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 13509,
+    "fa_titulo": "Yo, Daniel Blake",
+    "fa_titulo_original": "I, Daniel Blake",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film245859.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de Cannes, BAFTA a mejor película británica y premio del público en San Sebastián; Variety la considera una de las grandes obras de Loach.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film245859.html?idU=1",
+     "https://www.filmaffinity.com/es/cinema-guide-entry.php?entry-id=27"
+    ]
+   },
+   "encaje": {
+    "texto": "La dignidad de sus personajes frente a la exclusión institucional conecta con el drama social de 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "20,000 Species of Bees (4,5★): sensibilidad social y realismo"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dances with wolves:1990": {
+   "estado": "Probable",
+   "resumen": "Western épico de Kevin Costner que revisa la representación tradicional de los pueblos indígenas estadounidenses. Sus siete Óscar y la fotografía de Dean Semler justifican su importancia, aunque apuesta por una narración clásica.",
+   "sensacine": {
+    "linea": "Recuerda su victoria en los Óscar frente a GoodFellas, sin expresar una valoración personal.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 90792,
+    "fa_titulo": "Bailando con lobos",
+    "fa_titulo_original": "Dances with Wolves",
+    "fa_anio": 1990,
+    "fa_url": "https://www.filmaffinity.com/es/film239359.html",
+    "letterboxd": null,
+    "critica": "Siete Óscar, incluidos película y dirección; Roger Ebert: 4/4; Metacritic: 72/100.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film239359.html",
+     "https://www.rogerebert.com/reviews/dances-with-wolves-1990",
+     "https://www.imdb.com/title/tt0099348/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the hurt locker:2008": {
+   "estado": "Imprescindible",
+   "resumen": "Kathryn Bigelow construye un thriller bélico alrededor de la adicción al peligro y la tensión sostenida. Su intensidad física, su protagonista obsesivo y las reiteradas recomendaciones de Calvo apuntan a un encaje fuerte.",
+   "sensacine": {
+    "linea": "La considera un thriller bélico extraordinario y llega a calificarla como la mejor película bélica del siglo.",
+    "tono": "entusiasta",
+    "video": "GMfxp033FME",
+    "videos_adicionales": [
+     "-ddmQeSXIBc",
+     "wB8ch8zcqxI",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 68118,
+    "fa_titulo": "En tierra hostil",
+    "fa_titulo_original": "The Hurt Locker",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film588031.html",
+    "letterboxd": null,
+    "critica": "Seis Óscar, incluidos película y dirección; 29 críticas profesionales positivas en FilmAffinity, sin negativas ni mixtas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film588031.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La tensión continua y la dependencia psicológica del riesgo recuerdan a Uncut Gems (4,5★). Ralph Fiennes tiene una media tuya de 3,67★ en tres películas.",
+    "a_favor": [
+     "Uncut Gems (4,5★): tensión sostenida y protagonista adicto al riesgo"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the head:2020": {
+   "estado": "Pasa",
+   "resumen": "Thriller antártico de misterio y supervivencia con una ambientación atractiva, pero un guion que no alcanza el mismo nivel. Su 5,8 en FilmAffinity y las reservas de la crítica no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Álvaro Morte explica cuánto le engancharon los guiones y cómo construyó su personaje; es una entrevista al actor, no una recomendación crítica de Calvo.",
+    "tono": "entusiasta",
+    "video": "Pe4mF03Yykk"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 1299,
+    "fa_titulo": "The Head (Serie de TV)",
+    "fa_titulo_original": "The Head",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film216097.html",
+    "letterboxd": null,
+    "critica": "Espinof destaca la ambientación, pero cuestiona el guion; Cineuropa considera insuficiente su aproximación al terror científico. La entrevista y el director identifican la serie, aunque el reparto e IMDb del candidato corresponden a otra obra.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film216097.html",
+     "https://www.espinof.com/criticas/the-head-thriller-opresivo-ecos-agatha-christie-mejores-intenciones-que-resultados"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:thunder road:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Jim Cummings dirige, escribe e interpreta una comedia trágica sobre un policía emocionalmente desbordado. Su combinación de incomodidad, humor patético y autodestrucción psicológica tiene un encaje claro contigo.",
+   "sensacine": {
+    "linea": "La situó en el puesto 17 de su selección anual y destacó su secuencia inicial como una de las mejores del año.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 1026,
+    "fa_titulo": "Thunder Road",
+    "fa_titulo_original": "Thunder Road",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film462594.html",
+    "letterboxd": null,
+    "critica": "Gran Premio del Jurado en SXSW 2018; 14 críticas profesionales positivas y dos mixtas en FilmAffinity. Mark Kermode celebra su equilibrio entre comicidad y dolor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ve/film462594.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=462594",
+     "https://www.theguardian.com/film/2019/jun/02/thunder-road-review-jim-cummings"
+    ]
+   },
+   "encaje": {
+    "texto": "La desintegración emocional del protagonista conecta con Joker (4,5★), mientras que su humor incómodo y su exposición de la vulnerabilidad recuerdan a Bo Burnham: Inside (5★).",
+    "a_favor": [
+     "Joker (4,5★): deterioro psicológico",
+     "Bo Burnham: Inside (5★): humor incómodo y vulnerabilidad emocional"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:21",
+ "actualizado": "2026-12-07 03:26",
  "cuenta": {
-  "Imprescindible": 244,
-  "Probable": 328,
-  "En observación": 186,
-  "Pasa": 174
+  "Imprescindible": 255,
+  "Probable": 332,
+  "En observación": 188,
+  "Pasa": 175
  }
 }
