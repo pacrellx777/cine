@@ -31232,13 +31232,671 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the last witch hunter:2015": {
+   "estado": "Pasa",
+   "resumen": "Fantasía sobrenatural protagonizada por Vin Diesel con un 4,6 en FilmAffinity. Su tratamiento comercial de la brujería queda lejos del terror de autor que buscas.",
+   "sensacine": {
+    "linea": "Recuerda su fracaso comercial y la satisfacción de Diesel y Caine por trabajar juntos.",
+    "tono": "mixto",
+    "video": "uQuy2rwNJhY"
+   },
+   "consenso": {
+    "filmaffinity": 4.6,
+    "fa_votos": 8200,
+    "fa_titulo": "El último cazador de brujas",
+    "fa_titulo_original": "The Last Witch Hunter",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film845189.html",
+    "letterboxd": null,
+    "critica": "Variety critica su narrativa inconexa; Fotogramas encuentra virtudes en su fantasía gótica y le concede 3/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film845189.html",
+     "https://www.rogerebert.com/reviews/the-last-witch-hunter-2015"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the wiz:1978": {
+   "estado": "Probable",
+   "resumen": "Rareza musical de Sidney Lumet que reinterpreta The Wizard of Oz desde la cultura afroamericana. Pese a su 4,9 en FilmAffinity, su condición de película de culto y la reivindicación de SensaCine justifican recuperarla.",
+   "sensacine": {
+    "linea": "Alberto Corona reivindica su exuberancia visual, vestuario y reparto frente al espectáculo digital contemporáneo.",
+    "tono": "positivo",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 4.9,
+    "fa_votos": 655,
+    "fa_titulo": "El mago",
+    "fa_titulo_original": "The Wiz",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/co/film472801.html",
+    "letterboxd": null,
+    "critica": "Cuatro nominaciones al Oscar; The Washington Post la defendió con una crítica equivalente a 90/100.",
+    "fuentes": [
+     "https://www.filmaffinity.com/co/film472801.html",
+     "https://www.rogerebert.com/reviews/the-wiz-1978",
+     "https://www.metacritic.com/movie/the-wiz/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Sidney Lumet, 12 Angry Men (5★), aunque aquí cambia radicalmente de registro.",
+    "a_favor": [
+     "Sidney Lumet: 12 Angry Men (5★)"
+    ],
+    "en_contra": [
+     "Escasa similitud estilística con 12 Angry Men"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:music of the heart:1999": {
+   "estado": "Pasa",
+   "resumen": "Wes Craven abandona el terror para contar la historia real de una profesora de violín. Su principal atractivo es Meryl Streep, nominada al Oscar, pero el 5,5 de FilmAffinity limita su prioridad.",
+   "sensacine": {
+    "linea": "Alberto Corona defiende la sensibilidad del drama y la interpretación de Streep en este paréntesis entre Scream 2 y Scream 3.",
+    "tono": "positivo",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 1451,
+    "fa_titulo": "Music of the Heart",
+    "fa_titulo_original": "Music of the Heart",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/us/film712479.html",
+    "letterboxd": null,
+    "critica": "Dos nominaciones al Oscar; Roger Ebert valoró su contención emocional y fidelidad a la historia real.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film712479.html",
+     "https://www.rogerebert.com/reviews/music-of-the-heart-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:for the love of the game:1999": {
+   "estado": "Pasa",
+   "resumen": "Sam Raimi explora la psicología de un lanzador de béisbol mediante recuerdos de su relación sentimental. El 5,1 de FilmAffinity y el peso del melodrama romántico desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Alberto Corona reivindica sus primeros planos y la intensidad psicológica del drama deportivo.",
+    "tono": "positivo",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 3146,
+    "fa_titulo": "Entre el amor y el juego",
+    "fa_titulo_original": "For Love of the Game",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/us/film987941.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert le otorgó 1,5/4 y cuestionó especialmente su historia romántica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film987941.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=656770756",
+     "https://www.rogerebert.com/reviews/for-love-of-the-game-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:tully:2018": {
+   "estado": "Probable",
+   "resumen": "Drama psicológico sobre el agotamiento maternal escrito por Diablo Cody. Su retrato incómodo de la maternidad y la interpretación de Charlize Theron ofrecen más interés que su apariencia de comedia doméstica.",
+   "sensacine": {
+    "linea": "Destaca la transformación física de Theron, que ganó aproximadamente 23 kilos para interpretar a una madre exhausta.",
+    "tono": "positivo",
+    "video": "wuEK3iSyO7k"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 9478,
+    "fa_titulo": "Tully",
+    "fa_titulo_original": "Tully",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film636398.html",
+    "letterboxd": null,
+    "critica": "Fotogramas y Cinemanía le concedieron 4/5; Theron fue nominada al Globo de Oro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film636398.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Jason Reitman, Ghostbusters: Afterlife (3★), aunque pertenece a un género completamente diferente.",
+    "a_favor": [],
+    "en_contra": [
+     "Jason Reitman: Ghostbusters: Afterlife (3★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the incredibles:2004": {
+   "estado": "Probable",
+   "resumen": "Una de las películas de Pixar con mayor personalidad autoral, que combina superhéroes, sátira suburbana y conflictos familiares. Sus dos Oscar y su debate ideológico justifican superar la reserva hacia la animación familiar.",
+   "sensacine": {
+    "linea": "Calvo disfruta de la aventura, pero cuestiona sus conexiones con el individualismo elitista de Ayn Rand.",
+    "tono": "mixto",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 100952,
+    "fa_titulo": "Los increíbles",
+    "fa_titulo_original": "The Incredibles",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/cr/film288179.html",
+    "letterboxd": null,
+    "critica": "Dos Oscar y premio del Círculo de Críticos de Nueva York a mejor animación; Ebert elogió su combinación de acción y sátira.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cr/film288179.html",
+     "https://www.rogerebert.com/reviews/the-incredibles-2004"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:willy wonka the chocolate factory:1971": {
+   "estado": "Probable",
+   "resumen": "Clásico de culto cuya apariencia infantil esconde una fantasía macabra sobre el castigo y la moralidad. La inquietante interpretación de Gene Wilder y su humor perverso constituyen sus principales atractivos.",
+   "sensacine": {
+    "linea": "Calvo interpreta la fábrica como un espacio de castigo infantil con implicaciones profundamente perturbadoras.",
+    "tono": "negativo",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 7837,
+    "fa_titulo": "Un mundo de fantasía",
+    "fa_titulo_original": "Willy Wonka and the Chocolate Factory",
+    "fa_anio": 1971,
+    "fa_url": "https://www.filmaffinity.com/es/film594833.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert le concedió 4/4; Empire, 4/5. Gene Wilder fue nominado al Globo de Oro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film594833.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pinocchio:1940": {
+   "estado": "Probable",
+   "resumen": "Clásico fundamental de la animación cuya oscuridad resulta especialmente llamativa en las secuencias de explotación y transformación infantil. Ganó dos Oscar y conserva una considerable reputación artística.",
+   "sensacine": {
+    "linea": "Calvo destaca el carácter siniestro de la isla de los juegos y su representación de la explotación infantil.",
+    "tono": "negativo",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 45249,
+    "fa_titulo": "Pinocho",
+    "fa_titulo_original": "Disney's Pinocchio",
+    "fa_anio": 1940,
+    "fa_url": "https://www.filmaffinity.com/es/film878559.html",
+    "letterboxd": null,
+    "critica": "Dos Oscar y 11 críticas profesionales positivas de 12 en FilmAffinity; reconocida por su imaginación visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film878559.html",
+     "https://www.filmaffinity.com/en/film878559.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dumbo:1941": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las películas más crueles y experimentalmente atrevidas del Disney clásico. En apenas 64 minutos combina separación familiar, marginación y una célebre secuencia de animación psicodélica.",
+   "sensacine": {
+    "linea": "Calvo declara que le encanta y reivindica la dureza emocional de la separación maternal y la secuencia de los elefantes rosas.",
+    "tono": "entusiasta",
+    "video": "3bS-AZZX8Bo"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 82620,
+    "fa_titulo": "Dumbo",
+    "fa_titulo_original": "Dumbo",
+    "fa_anio": 1941,
+    "fa_url": "https://www.filmaffinity.com/es/film644188.html",
+    "letterboxd": null,
+    "critica": "Premiada en Cannes 1947; Time Out reivindica sus personajes y FilmAffinity recoge ocho críticas profesionales positivas de ocho.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film644188.html",
+     "https://www.timeout.com/movies/dumbo",
+     "https://www.metacritic.com/movie/dumbo-1941/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:super man the christopher reeve story:2024": {
+   "estado": "Probable",
+   "resumen": "Documental ganador del BAFTA que reconstruye la transformación personal de Christopher Reeve tras su accidente. Su 7,2 en FilmAffinity respalda una película cuyo sentimentalismo, sin embargo, incomodó a Calvo.",
+   "sensacine": {
+    "linea": "Vista en Sitges, Calvo considera que explota excesivamente el potencial lacrimógeno de la historia.",
+    "tono": "mixto",
+    "video": "gBwveenf1rw"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 1629,
+    "fa_titulo": "Super/Man: La historia de Christopher Reeve",
+    "fa_titulo_original": "Super/Man: The Christopher Reeve Story",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film791753.html",
+    "letterboxd": null,
+    "critica": "BAFTA a mejor documental; The Guardian publicó valoraciones dispares sobre su tratamiento emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film791753.html",
+     "https://www.theguardian.com/film/2024/oct/31/superman-the-christopher-reeve-story-review",
+     "https://www.theguardian.com/film/2024/nov/03/superman-the-christopher-reeve-story-review-respectful-documentary-gives-the-full-picture"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:coup de chance:2023": {
+   "estado": "Probable",
+   "resumen": "Comedia negra de Woody Allen que transforma una infidelidad en un thriller moral de inspiración chabroliana. Calvo la recibió como una sorpresa en Venecia y la crítica especializada respaldó su regreso a la intriga criminal.",
+   "sensacine": {
+    "linea": "Calvo elogia en Venecia su inteligencia, sutileza y combinación de comedia negra y thriller.",
+    "tono": "positivo",
+    "video": "ByH1s1SaOdM"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 8323,
+    "fa_titulo": "Golpe de suerte",
+    "fa_titulo_original": "Coup de chance",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film475620.html",
+    "letterboxd": null,
+    "critica": "83% de críticas positivas en Rotten Tomatoes; El País celebra su frescura, ironía y giros narrativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film475620.html",
+     "https://www.rottentomatoes.com/m/coup_de_chance_2023"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:megalopolis:2024": {
+   "estado": "Probable",
+   "resumen": "El desmesurado proyecto personal de Coppola provocó una enorme división crítica en Cannes. Su 4,5 en FilmAffinity advierte de sus problemas, pero su relevancia cinematográfica y radical libertad creativa justifican conocerlo.",
+   "sensacine": {
+    "linea": "Calvo la considera fallida y pretenciosa, pero también fascinante por la temeridad de sus decisiones artísticas.",
+    "tono": "mixto",
+    "video": "H8_UuqS-Hcg"
+   },
+   "consenso": {
+    "filmaffinity": 4.5,
+    "fa_votos": 5217,
+    "fa_titulo": "Megalópolis",
+    "fa_titulo_original": "Megalopolis",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film444733.html",
+    "letterboxd": 2.28,
+    "critica": "Competición oficial de Cannes 2024; The Guardian documentó una recepción polarizada entre su ambición artística y sus problemas narrativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=444733&state=ES-V",
+     "https://www.theguardian.com/film/article/2024/may/17/francis-ford-coppola-megalopolis-critic-reviews-roundup-cannes-film-festival",
+     "https://letterboxd.com/film/megalopolis-2024/",
+     "https://moviesranking.com/film/tt10128846-megalopolis-2024"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Coppola, The Conversation (4★). Su experimentación extrema también entraña el riesgo de una experiencia como Holy Motors (2,5★).",
+    "a_favor": [
+     "Francis Ford Coppola: The Conversation (4★)"
+    ],
+    "en_contra": [
+     "Experimentación narrativa asociable a Holy Motors (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:marco:2024": {
+   "estado": "Probable",
+   "resumen": "Thriller psicológico sobre un hombre que construyó su identidad pública mediante una mentira extraordinaria. Eduard Fernández ganó el Goya por una interpretación que sostiene la tensión moral y narrativa de la película.",
+   "sensacine": {
+    "linea": "Calvo destaca en Venecia su evolución hacia el thriller y la extraordinaria interpretación de Eduard Fernández.",
+    "tono": "positivo",
+    "video": "LUq9BZ2XcFI"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 9258,
+    "fa_titulo": "Marco",
+    "fa_titulo_original": "Marco",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film793818.html",
+    "letterboxd": 3.4,
+    "critica": "Dos premios Goya y selección en Orizzonti de Venecia 2024; elogios especializados a Fernández y su reflexión sobre la memoria.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film793818.html",
+     "https://goodwatch.app/movie/1195100-marco-the-invented-truth"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wolfs:2024": {
+   "estado": "Pasa",
+   "resumen": "Comedia criminal construida alrededor del carisma de Brad Pitt y George Clooney. Aunque Calvo defiende su eficacia, el 5,4 de FilmAffinity y su escasa ambición narrativa reducen su interés para ti.",
+   "sensacine": {
+    "linea": "Calvo la considera una película sencilla pero muy eficaz, con personalidad visual y una pareja protagonista carismática.",
+    "tono": "positivo",
+    "video": "acqDBnGWSDc"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 6601,
+    "fa_titulo": "Wolfs",
+    "fa_titulo_original": "Wolfs",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film646472.html",
+    "letterboxd": 3.13,
+    "critica": "Metacritic 60; Xan Brooks, de The Guardian, valora favorablemente su dinámica de comedia criminal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/evideos.php?movie_id=646472",
+     "https://www.theguardian.com/film/article/2024/sep/01/wolfs-review-pitt-and-clooney-are-job-sharing-loners-in-spidey-meme-of-a-thriller",
+     "https://filmdraft.co/movies/wolfs-2024/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una de Jon Watts, Spider-Man: No Way Home (3★). Brad Pitt promedia 3,5★ en cuatro películas y Austin Abrams, 3,25★ en dos.",
+    "a_favor": [],
+    "en_contra": [
+     "Jon Watts: una película, 3★",
+     "Brad Pitt: 3,5★ en cuatro películas",
+     "Austin Abrams: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:queer:2024": {
+   "estado": "Probable",
+   "resumen": "Adaptación de William S. Burroughs que combina deseo, dependencia emocional y experiencias alucinatorias. Su 5,8 en FilmAffinity y las reservas de Calvo se compensan parcialmente con la reivindicación especializada de su propuesta formal.",
+   "sensacine": {
+    "linea": "Calvo reconoce la interpretación de Daniel Craig, pero considera la película demasiado convencional para Guadagnino.",
+    "tono": "negativo",
+    "video": "c-l9tl4duAI"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 2765,
+    "fa_titulo": "Queer",
+    "fa_titulo_original": "Queer",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film203304.html",
+    "letterboxd": 3.34,
+    "critica": "Metacritic 72; competición oficial de Venecia y 4/5 de El Mundo, El Periódico y La Vanguardia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film203304.html",
+     "https://letterboxd.com/film/queer-2024/",
+     "https://filmdraft.co/movies/queer-2024/reviews"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:kinds of kindness:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Lanthimos reúne tres relatos crueles y absurdos sobre la sumisión, el control y la dependencia. Comparte director y protagonistas con Bugonia (5★), aunque recupera la incomodidad y sequedad de Dogtooth (3,5★).",
+   "sensacine": {
+    "linea": "Calvo considera el tríptico desigual y profundamente incómodo, pero elogia la entrega interpretativa de su reparto.",
+    "tono": "mixto",
+    "video": "k0yTH1lgSVE"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 9064,
+    "fa_titulo": "Kinds of Kindness",
+    "fa_titulo_original": "Kinds of Kindness",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film361960.html",
+    "letterboxd": 3.3,
+    "critica": "Jesse Plemons ganó el premio a mejor actor en Cannes 2024; The Guardian destacó el carácter perturbador de su estructura tripartita.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film361960.html",
+     "https://www.theguardian.com/film/article/2024/may/17/kinds-of-kindness-review-yorgos-lanthimos-stone-dafoe-plemons",
+     "https://letterboxd.com/film/kinds-of-kindness/",
+     "https://fametown.com/pelicula/kinds-of-kindness-2024/"
+    ]
+   },
+   "encaje": {
+    "texto": "Lanthimos promedia 4,25★ en dos películas. Bugonia (5★) comparte director, Emma Stone y Jesse Plemons; Dogtooth (3,5★) representa su vertiente más cercana.",
+    "a_favor": [
+     "Yorgos Lanthimos: 4,25★ en dos películas",
+     "Bugonia (5★)",
+     "Emma Stone: 4★ en tres películas",
+     "Jesse Plemons: 4★ en tres películas"
+    ],
+    "en_contra": [
+     "Dogtooth (3,5★)",
+     "Joe Alwyn: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:indiana jones and the dial of destiny:2023": {
+   "estado": "Probable",
+   "resumen": "Despedida de Harrison Ford que recupera el modelo clásico de aventuras. Calvo reivindica especialmente su último tramo, aunque el 6,1 de FilmAffinity y una crítica dividida impiden considerarla prioritaria.",
+   "sensacine": {
+    "linea": "Calvo cuestiona el rejuvenecimiento digital, pero defiende su concepción clásica de la aventura y las ideas de su última hora.",
+    "tono": "positivo",
+    "video": "Yepul3aFimk"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 22964,
+    "fa_titulo": "Indiana Jones y el dial del destino",
+    "fa_titulo_original": "Indiana Jones and the Dial of Destiny",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film989177.html",
+    "letterboxd": 2.9,
+    "critica": "Metacritic 58; The Guardian le concedió 3/5, mientras Sight and Sound cuestionó su eficacia como despedida.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film989177.html",
+     "https://www.theguardian.com/film/2023/may/18/indiana-jones-and-the-dial-of-destiny-review-harrison-ford-cracks-the-whip-in-taut-sequel",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/indiana-jones-dial-destiny-disappointing-sendoff-harrison-ford",
+     "https://mdblist.com/movie/1bpr-indiana-jones-and-the-dial-of-destiny"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:madres paralelas:2021": {
+   "estado": "Probable",
+   "resumen": "Almodóvar conecta un melodrama maternal con la recuperación de la memoria histórica española. Pese al 5,8 de FilmAffinity, la Copa Volpi de Penélope Cruz y la defensa de Calvo justifican mantenerla entre las posibilidades.",
+   "sensacine": {
+    "linea": "Calvo la incluyó entre sus mejores películas de 2021 por su drama doméstico y su tratamiento de la memoria histórica.",
+    "tono": "positivo",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 18158,
+    "fa_titulo": "Madres paralelas",
+    "fa_titulo_original": "Madres paralelas",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film242779.html",
+    "letterboxd": null,
+    "critica": "Copa Volpi a Penélope Cruz y dos nominaciones al Oscar; The Guardian elogió su construcción melodramática.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film242779.html",
+     "https://www.theguardian.com/film/2022/jan/27/parallel-mothers-review-pedro-almodovar"
+    ]
+   },
+   "encaje": {
+    "texto": "Almodóvar promedia 3,25★ en dos películas. Penélope Cruz alcanza 4★ de media, pero Milena Smit se queda en 2,5★.",
+    "a_favor": [
+     "Penélope Cruz: 4★ en dos películas",
+     "La Bola Negra (5★)"
+    ],
+    "en_contra": [
+     "Pedro Almodóvar: 3,25★ en dos películas",
+     "Milena Smit: 2,5★ en dos películas",
+     "Rossy de Palma: 3,25★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:solo a star wars story:2018": {
+   "estado": "Pasa",
+   "resumen": "Aventura espacial que traslada las convenciones del western y del cine de atracos al universo Star Wars. Calvo defiende su entretenimiento, pero el 6,0 de FilmAffinity y su carácter derivativo no ofrecen motivos suficientes para priorizarla.",
+   "sensacine": {
+    "linea": "Calvo reivindica su equilibrio, reparto y espíritu de western galáctico, tanto en Cannes como en comentarios posteriores.",
+    "tono": "positivo",
+    "video": "HdcFaOl3TTs"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 26199,
+    "fa_titulo": "Han Solo: Una historia de Star Wars",
+    "fa_titulo_original": "Solo: A Star Wars Story",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film113810.html",
+    "letterboxd": null,
+    "critica": "Nominada al Oscar a mejores efectos visuales; El País y El Mundo cuestionaron su falta de personalidad y energía.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film113810.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:where is anne frank:2021": {
+   "estado": "Probable",
+   "resumen": "Ari Folman utiliza la animación para vincular el diario de Anne Frank con la crisis contemporánea de los refugiados. Su enfoque autoral y su presencia en Cannes justifican considerarla, aunque su dimensión didáctica puede resultar demasiado explícita.",
+   "sensacine": {
+    "linea": "Calvo recomienda desde Sitges su sensibilidad y la conexión entre el Holocausto y los refugiados contemporáneos.",
+    "tono": "positivo",
+    "video": "Lta-kxya7NE"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 635,
+    "fa_titulo": "Dónde está Anne Frank",
+    "fa_titulo_original": "Where Is Anne Frank",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film836567.html",
+    "letterboxd": null,
+    "critica": "Presentada en Cannes 2021; The Guardian elogia su factura visual, aunque cuestiona la ingenuidad de su mensaje político.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film836567.html",
+     "https://www.theguardian.com/film/2022/aug/14/where-is-anne-frank-review-ari-folman"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:32",
+ "actualizado": "2026-12-07 03:38",
  "cuenta": {
-  "Imprescindible": 264,
-  "Probable": 339,
+  "Imprescindible": 266,
+  "Probable": 352,
   "En observación": 188,
-  "Pasa": 179
+  "Pasa": 184
  }
 }
