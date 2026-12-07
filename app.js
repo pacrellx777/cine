@@ -266,7 +266,9 @@ function radar() {
   }
   for (const c of DATOS.seg?.cambios || []) {
     const p = catalogo.get(c.pelicula);
-    if (!p || !c.nuevo?.length || PESO[estadoDe(p)] < 20 || !p.v) continue;
+    if (!p || !c.nuevo?.length) continue;
+    const estrenoSeguido = c.campo === "fecha_cines_es" && p.origen?.includes("watchlist");
+    if (!estrenoSeguido && !(PESO[estadoDe(p)] >= 20)) continue;
     const d = donde(p);
     if (c.campo === "fecha_cines_es" && c.nuevo[0] === p.fechas_es?.cines && fecha(c.nuevo[0]) >= HOY) incluir(p, c.fecha, "Estreno en España el " + fmt(fecha(c.nuevo[0])), 24);
     else if (c.campo === "mis_plataformas") {
@@ -455,7 +457,7 @@ function abrirFicha(k) {
       ${sc ? `<p class="critica"><b>SensaCine:</b> ${esc(String(sc.linea || "").replace(/[.\s]+$/, ""))}.${sc.contexto ? ` <span class="tenue">${esc(String(sc.contexto).replace(/[.s]+$/, ""))}.</span>` : ""}</p>` : ""}</section>
     ${e.texto ? `<section class="encaje"><h3>Por qué a ti</h3><p>${esc(e.texto)}</p><ul>
       ${(e.a_favor || []).map(x => `<li class="si">${esc(x)}</li>`).join("")}${(e.en_contra || []).map(x => `<li class="no">${esc(x)}</li>`).join("")}</ul></section>` : ""}
-    ${filasF || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || "Sin fecha de salas confirmada en las fuentes consultadas."}</div></section>` : ""}
+    ${filasF || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || (p.tmdb || p.titulo_es_verificado ? "Sin fecha de salas confirmada en las fuentes consultadas." : "Fecha de salas pendiente de verificar.")}</div></section>` : ""}
     ${p.sinopsis ? `<section><h3>De qué va</h3><p class="sinopsis">${esc(p.sinopsis)}</p></section>` : ""}
     <section><h3>Enlaces</h3><div class="enlaces">${enl.join("")}</div></section>
 `;
