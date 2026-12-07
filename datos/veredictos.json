@@ -33876,13 +33876,676 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:midway:2019": {
+   "estado": "Pasa",
+   "resumen": "Espectáculo bélico de Roland Emmerich con escasa profundidad dramática. Su 5,8 en FilmAffinity y la recepción tibia de Calvo no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo considera desequilibrada la combinación de drama y espectáculo patriótico.",
+    "tono": "mixto",
+    "video": "fDJZp7K45n4"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 7754,
+    "fa_titulo": "Midway",
+    "fa_titulo_original": "Midway",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film765932.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica su duración, el patriotismo y la incapacidad del espectáculo digital para transmitir peligro.",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/film765932.html",
+     "https://www.theguardian.com/film/2019/nov/06/midway-review-roland-emmerich-ed-skrein-aaron-eckhart"
+    ]
+   },
+   "encaje": {
+    "texto": "Media de 3,25★ en dos películas con Patrick Wilson, inferior a tu media general.",
+    "a_favor": [],
+    "en_contra": [
+     "Patrick Wilson: 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:good boys:2019": {
+   "estado": "Pasa",
+   "resumen": "Comedia adolescente que combina amistad y humor escatológico. Calvo aprecia su retrato generacional, pero considera que los excesos cómicos terminan perjudicándola.",
+   "sensacine": {
+    "linea": "Calvo elogia la representación de la amistad, aunque cuestiona el humor grueso; sus protagonistas destacan su química durante el rodaje en una entrevista promocional.",
+    "tono": "mixto",
+    "video": "hDDliR_CIK8"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 5885,
+    "fa_titulo": "Chicos buenos",
+    "fa_titulo_original": "Good Boys",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film492753.html",
+    "letterboxd": null,
+    "critica": "El Mundo destaca su ritmo y reparto; Víctor Esquirol le concede 3/5 sin encontrar demasiada originalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film492753.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dolittle:2020": {
+   "estado": "Pasa",
+   "resumen": "Aventura infantil convencional protagonizada por Robert Downey Jr. Su 4,7 en FilmAffinity y la ausencia de ambición autoral hacen que tenga poca prioridad.",
+   "sensacine": {
+    "linea": "Calvo discrepa de las críticas más destructivas, pero únicamente la defiende como entretenimiento infantil convencional.",
+    "tono": "mixto",
+    "video": "hjdZjMRgHMY"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 4510,
+    "fa_titulo": "Las aventuras del doctor Dolittle",
+    "fa_titulo_original": "Dolittle",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film468664.html",
+    "letterboxd": null,
+    "critica": "The Guardian la considera una aventura mediocre, aunque no tan desastrosa como sugería su problemática producción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film468664.html",
+     "https://www.theguardian.com/film/2020/jan/15/dolittle-review-robert-downey-jr"
+    ]
+   },
+   "encaje": {
+    "texto": "Has puntuado con 3,5★ tanto Hamnet como I'm Thinking of Ending Things, ambas con Jessie Buckley.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ford v ferrari:2019": {
+   "estado": "Probable",
+   "resumen": "Cine clásico de competición y obsesión profesional con Christian Bale. Su 7,1 en FilmAffinity y sus dos Oscar técnicos respaldan especialmente la intensidad de las carreras.",
+   "sensacine": {
+    "linea": "Calvo encuentra previsible el comienzo, pero elogia enormemente la narración de la carrera final y su factura clásica.",
+    "tono": "positivo",
+    "video": "hoPK58T3YIM"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 23931,
+    "fa_titulo": "Le Mans '66",
+    "fa_titulo_original": "Ford v Ferrari",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film274299.html",
+    "letterboxd": null,
+    "critica": "Cuatro nominaciones al Oscar y dos victorias, en montaje y montaje de sonido; The Guardian cuestiona su convencionalismo dramático.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film274299.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=126",
+     "https://www.filmaffinity.com/en/pro-reviews.php?movie-id=274299"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión competitiva y la tensión profesional guardan relación temática con Whiplash (4,5★).",
+    "a_favor": [
+     "Whiplash: 4,5★; obsesión por la excelencia"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pet sematary:2019": {
+   "estado": "Pasa",
+   "resumen": "Adaptación de Stephen King que aborda el duelo mediante mecanismos de terror convencionales. Su 5,1 en FilmAffinity y las objeciones de Calvo a su previsibilidad pesan especialmente.",
+   "sensacine": {
+    "linea": "Calvo considera que sustituye la profundidad dramática de la novela por sustos funcionales y previsibles.",
+    "tono": "negativo",
+    "video": "noElzO4-tEw"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 9754,
+    "fa_titulo": "Cementerio de animales",
+    "fa_titulo_original": "Pet Sematary",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film734867.html",
+    "letterboxd": null,
+    "critica": "El País cuestiona su convencionalismo y Cinemanía lamenta su escasa inventiva; Fotogramas le concede 3/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film734867.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror comercial basado en sustos presenta afinidades con The Black Phone (2★) y The Conjuring: Last Rites (2,5★).",
+    "a_favor": [],
+    "en_contra": [
+     "The Black Phone: 2★",
+     "The Conjuring: Last Rites: 2,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dumbo:2019": {
+   "estado": "Pasa",
+   "resumen": "Tim Burton introduce su sensibilidad hacia los personajes marginados en una adaptación familiar de Disney. Calvo rescata su personalidad, pero el 5,7 en FilmAffinity limita su prioridad.",
+   "sensacine": {
+    "linea": "Calvo quedó gratamente sorprendido por la recuperación de elementos personales de Burton, aunque posteriormente cuestionó aspectos estéticos.",
+    "tono": "positivo",
+    "video": "pQN9wKE_c94"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 13320,
+    "fa_titulo": "Dumbo",
+    "fa_titulo_original": "Dumbo",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film740441.html",
+    "letterboxd": null,
+    "critica": "FilmAffinity recoge 14 críticas positivas, 21 intermedias y 8 negativas; algunas reivindican su lectura crítica de la industria del espectáculo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film740441.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Burton, Edward Scissorhands (3,5★). Tus dos películas con Michael Keaton también promedian 3,5★.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:crawl:2019": {
+   "estado": "Probable",
+   "resumen": "Alexandre Aja construye 87 minutos de supervivencia, violencia y tensión física. Pese a su 5,4 en FilmAffinity, la defensa de Calvo y la crítica especializada justifican rescatarla como serie B.",
+   "sensacine": {
+    "linea": "Calvo recomienda su rapidez, claridad narrativa y eficacia como entretenimiento de terror veraniego.",
+    "tono": "positivo",
+    "video": "pVXbKHnCnKg"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 8587,
+    "fa_titulo": "Infierno bajo el agua",
+    "fa_titulo_original": "Crawl",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film131343.html",
+    "letterboxd": null,
+    "critica": "Cinemanía y Bloody Disgusting le conceden 4/5; El País y El Periódico destacan la eficacia de su puesta en escena.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film131343.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Jaws (4,5★) la amenaza animal y la construcción de suspense mediante espacios limitados.",
+    "a_favor": [
+     "Jaws: 4,5★; terror animal y suspense"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sicario day of the soldado:2018": {
+   "estado": "Probable",
+   "resumen": "Thriller fronterizo escrito por Taylor Sheridan sobre la violencia institucional y la guerra sucia. Su 6,4 en FilmAffinity y la valoración positiva de Calvo respaldan su crudeza moral.",
+   "sensacine": {
+    "linea": "Calvo destaca su potencia, acción y representación de la guerra sucia, aunque critica la duración y la acumulación de finales.",
+    "tono": "positivo",
+    "video": "r9MBchHBZE0"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 14228,
+    "fa_titulo": "Sicario: El día del soldado",
+    "fa_titulo_original": "Sicario: Day of the Soldado",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film108537.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 62% de 287 críticas; recepción dividida entre su eficacia como thriller y las objeciones a su tratamiento político.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film108537.html/",
+     "https://www.rottentomatoes.com/m/sicario_day_of_the_soldado",
+     "https://www.rogerebert.com/reviews/sicario-day-of-the-soldado-2018"
+    ]
+   },
+   "encaje": {
+    "texto": "Josh Brolin promedia 3,88★ en cuatro películas y Catherine Keener, 4★ en dos.",
+    "a_favor": [
+     "Josh Brolin: 3,88★ en 4 películas",
+     "Catherine Keener: 4★ en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:t2 trainspotting:2017": {
+   "estado": "Probable",
+   "resumen": "Danny Boyle recupera a sus personajes para explorar el envejecimiento, la adicción y el fracaso vital. Tiene un 6,2 en FilmAffinity y encaja con tus buenas valoraciones del director.",
+   "sensacine": {
+    "linea": "Calvo considera acertado el regreso de Boyle y destaca su reflexión sobre el paso del tiempo y la amistad.",
+    "tono": "positivo",
+    "video": "sqvXbQuGZPg"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 20695,
+    "fa_titulo": "T2: Trainspotting",
+    "fa_titulo_original": "T2: Trainspotting",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film464694.html",
+    "letterboxd": null,
+    "critica": "The Guardian reivindica el regreso de los personajes; otras críticas cuestionan su dependencia de la nostalgia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film464694.html",
+     "https://www.theguardian.com/film/2017/jan/29/t2-trainspotting-danny-boyle-sequel-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Has puntuado con 4★ las dos películas vistas de Danny Boyle: 28 Years Later y Slumdog Millionaire.",
+    "a_favor": [
+     "Danny Boyle: 4★ de media en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ralph breaks the internet:2018": {
+   "estado": "Pasa",
+   "resumen": "Animación familiar con una sátira ingeniosa de la cultura digital y las franquicias de Disney. Su 6,5 en FilmAffinity es respetable, pero su enfoque infantil reduce su prioridad para tu perfil.",
+   "sensacine": {
+    "linea": "Calvo elogia la representación de la toxicidad de internet y la secuencia de las princesas Disney, por encima de la aventura central.",
+    "tono": "positivo",
+    "video": "zQxKy2GlI9E"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 16090,
+    "fa_titulo": "Ralph rompe Internet",
+    "fa_titulo_original": "Ralph Breaks the Internet",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film760157.html",
+    "letterboxd": null,
+    "critica": "Nominada al Oscar a mejor película de animación; The Guardian destaca su funcionamiento como comedia de amistad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film760157.html",
+     "https://www.theguardian.com/film/2018/dec/02/ralph-breaks-internet-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:twister:1996": {
+   "estado": "Pasa",
+   "resumen": "Referente del espectáculo de catástrofes de los noventa, especialmente por sus efectos visuales. Su 5,3 en FilmAffinity refleja las limitaciones narrativas que acompañan a su despliegue técnico.",
+   "sensacine": {
+    "linea": "Zio reivindica su entretenimiento y la vigencia de sus efectos especiales al analizar la necesidad de una secuela.",
+    "tono": "positivo",
+    "video": "47vq3ZxHfMI"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 26337,
+    "fa_titulo": "Twister",
+    "fa_titulo_original": "Twister",
+    "fa_anio": 1996,
+    "fa_url": "https://www.filmaffinity.com/es/film748026.html",
+    "letterboxd": null,
+    "critica": "BAFTA a los efectos visuales y dos nominaciones al Oscar; Roger Ebert le concede 2,5/4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film748026.html",
+     "https://www.rogerebert.com/reviews/twister-1996"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:titanic:1997": {
+   "estado": "Probable",
+   "resumen": "Hito cinematográfico de James Cameron que combina melodrama romántico y espectáculo de catástrofes. Sus once Oscar y su impacto cultural justifican verla pese a que el romance no sea uno de tus géneros prioritarios.",
+   "sensacine": {
+    "linea": "Calvo considera extraordinaria su resistencia al paso del tiempo y la ejecución del naufragio, aunque cuestiona el comienzo romántico.",
+    "tono": "positivo",
+    "video": "HKIodbJDnGo"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 184744,
+    "fa_titulo": "Titanic",
+    "fa_titulo_original": "Titanic",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film814379.html",
+    "letterboxd": null,
+    "critica": "Once Oscar, incluidos película y dirección; Roger Ebert reivindica la capacidad de Cameron para combinar espectáculo y tragedia humana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film814379.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php",
+     "https://www.rogerebert.com/reviews/titanic-1997"
+    ]
+   },
+   "encaje": {
+    "texto": "Leonardo DiCaprio promedia 3,67★ en seis películas, con One Battle After Another (4,5★) como máxima valoración.",
+    "a_favor": [],
+    "en_contra": [
+     "El componente romántico no favorece tu perfil"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:avatar:2009": {
+   "estado": "Probable",
+   "resumen": "James Cameron convirtió la captura de movimiento y el 3D en protagonistas de un fenómeno cultural. Su 7,2 en FilmAffinity y su influencia tecnológica justifican verla, aunque su historia sea deliberadamente clásica.",
+   "sensacine": {
+    "linea": "Calvo reconoce su enorme impacto comercial y ecologista, aunque cuestiona la artificialidad de su construcción digital; Lume critica la falta de una melodía memorable.",
+    "tono": "mixto",
+    "video": "-ddmQeSXIBc"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 170220,
+    "fa_titulo": "Avatar",
+    "fa_titulo_original": "Avatar",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film495280.html",
+    "letterboxd": null,
+    "critica": "Tres Oscar técnicos; Roger Ebert la reivindica como un avance cinematográfico por su tecnología y construcción visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film495280.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
+     "https://www.rogerebert.com/reviews/avatar-2009"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ambición visual y construcción de un universo de ciencia ficción ofrecen un punto de conexión con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★; espectáculo visual y ciencia ficción"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:insomnia:2002": {
+   "estado": "Probable",
+   "resumen": "Thriller psicológico de Christopher Nolan centrado en la culpa, el agotamiento y la ambigüedad moral. El enfrentamiento entre Al Pacino y Robin Williams constituye su principal atractivo, respaldado por un 6,5 en FilmAffinity.",
+   "sensacine": {
+    "linea": "SensaCine reivindica el duelo interpretativo entre Pacino y Williams y la capacidad de Nolan para generar una atmósfera absorbente.",
+    "tono": "positivo",
+    "video": "EbzWEZzvf6k"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 37042,
+    "fa_titulo": "Insomnio",
+    "fa_titulo_original": "Insomnia",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film329292.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert elogia su tratamiento psicológico de la culpa y el insomnio, así como la interpretación dramática de Robin Williams.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film329292.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=308",
+     "https://www.rogerebert.com/reviews/insomnia-2002"
+    ]
+   },
+   "encaje": {
+    "texto": "Nolan promedia 3,62★ en cuatro películas, pero la investigación criminal y la ambigüedad moral conectan con Memories of Murder (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★; thriller criminal psicológico"
+    ],
+    "en_contra": [
+     "Christopher Nolan: 3,62★ en 4 películas, 0,58★ por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dellamorte dellamore:1994": {
+   "estado": "Imprescindible",
+   "resumen": "Película de culto italiana que combina zombis, surrealismo, humor negro y una reflexión existencial sobre la muerte. Su personalidad autoral, la defensa de Calvo y su reconocimiento por el BFI encajan con tus preferencias cinematográficas.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre sus diez películas de zombis de culto y destaca su combinación de absurdo, surrealismo y apatía existencial.",
+    "tono": "positivo",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 2225,
+    "fa_titulo": "Mi novia es un zombie",
+    "fa_titulo_original": "Dellamorte Dellamore (Cemetery Man)",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film780603.html",
+    "letterboxd": null,
+    "critica": "El BFI la incluye entre diez grandes películas del terror gótico italiano; Bloody Disgusting reivindica su progresiva consolidación como obra de culto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/780603.html",
+     "https://www.bfi.org.uk/lists/10-great-italian-gothic-horror-films",
+     "https://bloody-disgusting.com/editorials/3923709/dellamort-dellamore-30-years-later/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror existencial y surrealista conecta con The Lighthouse (5★), especialmente por el aislamiento y la progresiva disolución de la realidad.",
+    "a_favor": [
+     "The Lighthouse: 5★; terror existencial y surrealismo"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:demoni:1985": {
+   "estado": "Probable",
+   "resumen": "Terror italiano de culto dirigido por Lamberto Bava y producido por Dario Argento. Su 5,8 en FilmAffinity queda compensado por su importancia dentro del splatter italiano y la reivindicación de Calvo y el BFI.",
+   "sensacine": {
+    "linea": "Calvo celebra su cinefilia, violencia extrema y premisa metacinematográfica dentro de su selección de terror de culto.",
+    "tono": "positivo",
+    "video": "FR18z0bm-nQ"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 3852,
+    "fa_titulo": "Demonios",
+    "fa_titulo_original": "Dèmoni",
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film781940.html",
+    "letterboxd": null,
+    "critica": "Incluida por el BFI entre diez grandes películas del terror gótico italiano, con una reputación de culto dentro del cine splatter.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movietopic.php?chv=list&orderby=ratcount&topic=403677",
+     "https://www.filmaffinity.com/en/filmimages.php?movie_id=781940",
+     "https://www.bfi.org.uk/lists/10-great-italian-gothic-horror-films"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bringing out the dead:1999": {
+   "estado": "Imprescindible",
+   "resumen": "Scorsese y Paul Schrader construyen una pesadilla urbana sobre la culpa y el agotamiento psicológico de un sanitario. La conexión con Taxi Driver, tu valoración del director y el entusiasmo de Calvo hacen que sea una apuesta especialmente sólida.",
+   "sensacine": {
+    "linea": "Calvo la considera magnífica; SensaCine también reivindica su humor negro, la atmósfera febril y la interpretación de Nicolas Cage.",
+    "tono": "entusiasta",
+    "video": "nmhClFfC0Zg"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 10674,
+    "fa_titulo": "Al límite",
+    "fa_titulo_original": "Bringing Out the Dead",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film338734.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert reivindica su intensidad emocional y la capacidad de Scorsese para transmitir el sufrimiento urbano desde una perspectiva humana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/name-movies.php?name-id=594570295&orderby=date-desc&p=1&role-cat=dir&v=list",
+     "https://www.rogerebert.com/reviews/bringing-out-the-dead-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese promedia 4,25★ en cuatro películas. Comparte guionista, director y atmósfera urbana alienante con Taxi Driver (4,5★).",
+    "a_favor": [
+     "Martin Scorsese: 4,25★ en 4 películas",
+     "Taxi Driver: 4,5★",
+     "GoodFellas: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:new york stories:1989": {
+   "estado": "Probable",
+   "resumen": "Película episódica de Scorsese, Coppola y Woody Allen cuyo principal atractivo es Life Lessons, sobre la obsesión creativa de un pintor. El conjunto es irregular, pero tu valoración de Scorsese justifica recuperarla.",
+   "sensacine": {
+    "linea": "SensaCine destaca Life Lessons como demostración de la capacidad de Scorsese para trabajar en formatos breves.",
+    "tono": "positivo",
+    "video": "FSAKb1jZp2k"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 10613,
+    "fa_titulo": "Historias de Nueva York",
+    "fa_titulo_original": "New York Stories",
+    "fa_anio": 1989,
+    "fa_url": "https://www.filmaffinity.com/es/film946736.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert considera que el episodio dirigido por Scorsese es el único de los tres plenamente logrado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=946736",
+     "https://www.rogerebert.com/reviews/new-york-stories-1989"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese promedia 4,25★ en cuatro películas. Viste una película de Coppola, The Conversation (4★).",
+    "a_favor": [
+     "Martin Scorsese: 4,25★ en 4 películas",
+     "The Conversation: 4★, única película vista de Coppola"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la vie d adele chapitres 1 et 2:2013": {
+   "estado": "Imprescindible",
+   "resumen": "Drama de autor de tres horas que convierte el enamoramiento, la intimidad y la ruptura en una experiencia física e hiperrealista. Su Palma de Oro, el 7,4 en FilmAffinity y el debate cinematográfico sobre su mirada y rodaje justifican conocerla.",
+   "sensacine": {
+    "linea": "Calvo reivindica la intensidad naturalista y poética de Kechiche; Marta Medina y Alberto Lechuga elogian su realismo y examinan las polémicas del rodaje.",
+    "tono": "mixto",
+    "video": "HDtoytJyqK8"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 40999,
+    "fa_titulo": "La vida de Adèle",
+    "fa_titulo_original": "La vie d'Adèle - Chapitre 1 & 2 (Blue Is the Warmest Color)",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film361182.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio FIPRESCI en Cannes 2013; reconocimiento excepcional del jurado tanto al director como a sus dos protagonistas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film361182.html",
+     "https://www.theguardian.com/film/2013/nov/24/blue-is-the-warmest-colour-review",
+     "https://www.theguardian.com/film/2013/may/23/cannes-2013-blue-warmest-colour-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Su intimidad naturalista y atención al sufrimiento emocional guardan afinidad con 20,000 Species of Bees (4,5★) y Querer (4,5★), pese a su componente romántico.",
+    "a_favor": [
+     "20,000 Species of Bees: 4,5★; naturalismo",
+     "Querer: 4,5★; intimidad y complejidad emocional"
+    ],
+    "en_contra": [
+     "Protagonismo de la historia romántica"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la espera:2023": {
+   "estado": "Probable",
+   "resumen": "Fantaterror rural español que mezcla western, culpa, caciquismo y horror sobrenatural. Aunque tiene un 5,8 en FilmAffinity, su presencia en Sitges, la defensa de Fotogramas y su inclusión en el top anual de Calvo justifican recuperarla.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre sus cincuenta películas de 2023 y reivindica su recuperación de las tradiciones del cine de género español.",
+    "tono": "positivo",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 3519,
+    "fa_titulo": "La espera",
+    "fa_titulo_original": "La espera",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film367157.html",
+    "letterboxd": null,
+    "critica": "Nominada a mejor película en Sitges 2023; Fotogramas la reivindica como uno de los grandes thrillers españoles del año y destaca a Víctor Clavijo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film367157.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=367157",
+     "https://elpais.com/cultura/2023-12-15/la-lucha-agridulce-de-un-cineasta-espanol-en-hollywood.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su horror rural, fatalismo y dimensión ritual conectan con Midsommar (5★). Pedro Casablanc promedia 3,75★ en dos producciones.",
+    "a_favor": [
+     "Midsommar: 5★; horror rural y ritual"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:54",
+ "actualizado": "2026-12-07 03:59",
  "cuenta": {
-  "Imprescindible": 269,
-  "Probable": 377,
+  "Imprescindible": 272,
+  "Probable": 387,
   "En observación": 190,
-  "Pasa": 213
+  "Pasa": 220
  }
 }
