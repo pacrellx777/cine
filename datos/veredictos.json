@@ -41814,13 +41814,894 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:the thing:1982": {
+   "estado": "Imprescindible",
+   "resumen": "Obra de culto de Carpenter: FilmAffinity 7,3 e IMDb 8,2, aunque Metacritic se queda en 57 porque la crítica de 1982 la masacró. Calvo la llama «una de las mejores películas de la historia». Efectos prácticos y nihilismo; terror de autor puro para tu perfil.",
+   "sensacine": {
+    "linea": "Unánime en SensaCine: «una de las mejores películas de la historia»",
+    "contexto": "Coloquio tras proyección en el cine Paz de Madrid",
+    "tono": "entusiasta",
+    "video": "dzt4jdSQYRk"
+   },
+   "consenso": {
+    "letterboxd": null,
+    "critica": "Metacritic 57 (estreno maldito, reivindicada después); IMDb 8,2; FilmAffinity 7,3",
+    "fuentes": [
+     "https://filmaffinity.com/es/film313264.html",
+     "https://legacy.prod.metacritic.com/movie/the-thing-1982/critic-reviews"
+    ],
+    "filmaffinity": 7.3,
+    "fa_votos": 53398,
+    "fa_titulo": "La cosa (El enigma de otro mundo)",
+    "fa_anio": 1982,
+    "fa_url": "https://filmaffinity.com/es/film313264.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Carpenter; el terror (34 películas, media 3,65) y la ciencia ficción (29) sí te encajan.",
+    "a_favor": [
+     "Terror: 34 películas vistas, media 3,65",
+     "SensaCine la pone entre las mejores de la historia"
+    ],
+    "en_contra": [
+     "Ninguna nota tuya a Carpenter"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the hireling:1973": {
+   "estado": "En observación",
+   "resumen": "Drama de clases con Robert Shaw y Sarah Miles; compartió el máximo premio de Cannes 1973 con Scarecrow. Ebert lo ve bien dirigido pero demasiado previsible, y SensaCine discrepa del premio. Sin nota de FilmAffinity ni encaje tuyo: queda en observación.",
+   "sensacine": {
+    "linea": "Discrepa del premio: prefiere ampliamente a tres de sus competidoras",
+    "contexto": "Debate sobre ganadores de Cannes",
+    "tono": "mixto",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "letterboxd": null,
+    "critica": "Gran Premio ex aequo en Cannes 1973; Ebert: bien dirigida pero previsible; Winnert 4 estrellas",
+    "fuentes": [
+     "https://www.rogerebert.com/reviews/the-hireling-1973",
+     "https://www.derekwinnert.com/?p=78689"
+    ],
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso, que es tibio.",
+    "a_favor": [],
+    "en_contra": [
+     "Crítica dividida y SensaCine la ve inferior a sus rivales en Cannes"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fahrenheit 9 11:2004": {
+   "estado": "Pasa",
+   "resumen": "Panfleto político de Michael Moore: Metacritic 67 y Palma de Oro en 2004 por el contexto post-11S. SensaCine la considera una mala película y le molesta que ganara frente a Oldboy. Sin encaje con tus notas; puede revisarse.",
+   "sensacine": {
+    "linea": "Mala película que ganó Cannes por el contexto político; prefería Oldboy",
+    "contexto": "Debate sobre Palmas de Oro",
+    "tono": "negativo",
+    "video": "VjfhapV2ERc"
+   },
+   "consenso": {
+    "letterboxd": null,
+    "critica": "Metacritic 67 (43 reseñas); Rotten Tomatoes ~82%; Palma de Oro 2004 polémica",
+    "fuentes": [
+     "https://www.rogerebert.com/festivals/moore-takes-top-award-for-fahrenheit-911",
+     "https://legacy.prod.metacritic.com/movie/fahrenheit-911/critic-reviews"
+    ],
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan al documental político.",
+    "a_favor": [
+     "Oldboy es de tus 5★ y SensaCine la defiende frente a esta"
+    ],
+    "en_contra": [
+     "Documental unilateral según el consenso de Rotten Tomatoes"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:leaving neverland:2019": {
+   "estado": "Pasa",
+   "resumen": "Secuela de 53 minutos de Leaving Neverland (Dan Reed, 2025) centrada en los juicios; IMDb 4,3 y crítica discreta (The Times 4/5, FT 3/5). Es seguimiento de un documental ya visto, sin SensaCine ni encaje con tus notas.",
+   "sensacine": null,
+   "consenso": {
+    "letterboxd": null,
+    "critica": "IMDb 4,3; The Times 4/5, Financial Times 3/5, Slate 4/5; HBO no la emitió",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/leaving_neverland_2_surviving_michael_jackson"
+    ],
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso flojo.",
+    "a_favor": [],
+    "en_contra": [
+     "IMDb 4,3 y solo 53 minutos de actualización judicial"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-graduate": {
+   "estado": "Probable",
+   "resumen": "Clásico de Mike Nichols: Metacritic 83, FilmAffinity 7,5 (52.000 votos) y Letterboxd 4,1. Comedia-drama sobre el vacío tras la carrera; tu media en drama es 3,79. Buen consenso sin señales en contra, sin opinión de SensaCine.",
+   "sensacine": null,
+   "consenso": {
+    "letterboxd": 4.1,
+    "critica": "Metacritic 83; Rotten Tomatoes ~88%; nominada a 7 Oscar",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/the-graduate/critic-reviews",
+     "https://static.rottentomatoes.com/m/graduate"
+    ],
+    "filmaffinity": 7.5,
+    "fa_votos": 51944,
+    "fa_titulo": "El graduado",
+    "fa_anio": 1967,
+    "fa_url": "https://www.filmaffinity.com/es/film359061.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Drama (98 películas, media 3,79) y comedia (28, 3,71) sin sesgo claro; ninguna nota a Nichols.",
+    "a_favor": [
+     "Drama: 98 películas, media 3,79"
+    ],
+    "en_contra": [
+     "Ninguna nota tuya a Nichols"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:stalker": {
+   "estado": "Imprescindible",
+   "resumen": "Tarkovsky en su cima: Letterboxd 4,38, Metacritic 85 y puesto 43 en el Sight & Sound. Ciencia ficción lenta y filosófica: ya has puntuado 29 del género. Exige paciencia (2h40) pero es cine de culto del que le gusta a tu perfil.",
+   "sensacine": null,
+   "consenso": {
+    "letterboxd": 4.38,
+    "critica": "Metacritic 85; Sight & Sound top 50 (puesto 43)",
+    "fuentes": [
+     "https://m.imdb.com/title/tt0079944/criticreviews",
+     "https://www.rnz.co.nz/programmes/widescreen/story/2018913188/fifty-best-films-stalker"
+    ],
+    "filmaffinity": 7.8,
+    "fa_votos": 16210,
+    "fa_titulo": "Stalker",
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film534365.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Ninguna nota a Tarkovsky; la ciencia ficción (29 películas) y el cine contemplativo de culto sí encajan.",
+    "a_favor": [
+     "Ciencia ficción: 29 películas vistas",
+     "Cine de culto y de autor"
+    ],
+    "en_contra": [
+     "Muy lenta; exige paciencia"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:sherlock-jr": {
+   "estado": "Imprescindible",
+   "resumen": "Keaton, 1924: FilmAffinity 8,2, Letterboxd 4,35 y Rotten Tomatoes 87%. Solo 45 minutos y muda, sin problema de idioma. SensaCine la llama «increíble»; el gag del cine dentro del cine es de lo mejor de la época muda.",
+   "sensacine": {
+    "linea": "La califica de increíble.",
+    "contexto": "Watchlist de cine clásico de la serie Sugar",
+    "tono": "entusiasta",
+    "video": "W7TLkDdwkKQ"
+   },
+   "consenso": {
+    "letterboxd": 4.35,
+    "critica": "Rotten Tomatoes 87% (45 reseñas); entre las Sight & Sound",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/sherlock_jr"
+    ],
+    "filmaffinity": 8.2,
+    "fa_votos": 7734,
+    "fa_titulo": "El moderno Sherlock Holmes",
+    "fa_anio": 1924,
+    "fa_url": "https://www.filmaffinity.com/es/film643373.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Comedia: 28 películas, media 3,71; ninguna nota a Keaton ni cine mudo.",
+    "a_favor": [
+     "Comedia: media 3,71",
+     "Muda: no hay barrera de idioma"
+    ],
+    "en_contra": [
+     "Sin notas tuyas a cine mudo"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:in-the-mood-for-love": {
+   "estado": "Probable",
+   "resumen": "Wong Kar-wai: Metacritic 87, 2.ª mejor película del siglo para la BBC (2016) y FilmAffinity 7,8. SensaCine la adora. Pero es romance y tu media ahí es 3,5, medio punto por debajo de Letterboxd: probable, no imprescindible.",
+   "sensacine": {
+    "linea": "Le parece una salvajada cinematográfica en términos dramáticos.",
+    "contexto": "Mencionada por la clara influencia visual y tonal de su estética en ciertos universos de la película",
+    "tono": "entusiasta",
+    "video": "-Z83ta51164"
+   },
+   "consenso": {
+    "letterboxd": 4.37,
+    "critica": "Metacritic 87; Rotten Tomatoes ~90%; BBC 2016: 2.ª del siglo XXI; Sight & Sound 2012: puesto 24",
+    "fuentes": [
+     "https://www.scmp.com/magazines/hk-magazine/article/2038211/mood-love-second-best-movie-century-says-bbc",
+     "https://www.imdb.com:443/title/tt0118694/criticreviews/"
+    ],
+    "filmaffinity": 7.8,
+    "fa_votos": 43578,
+    "fa_titulo": "Deseando amar",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film412209.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance: 11 películas, media 3,5 (−0,47 frente a Letterboxd). Ninguna nota a Wong Kar-wai.",
+    "a_favor": [
+     "Consenso casi unánime"
+    ],
+    "en_contra": [
+     "Romance: bajas 0,47 respecto a la media de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-spirit-of-the-beehive": {
+   "estado": "Imprescindible",
+   "resumen": "Erice, 1973: la mejor película española de la historia para el Sight & Sound (puesto 85, 1.639 votantes). FilmAffinity 7,6 y SensaCine: «obra maestra indiscutible». Cine español muy bueno, de autor y con aire de terror clásico; fantasía en tu perfil.",
+   "sensacine": {
+    "linea": "Obra maestra indiscutible del cine español.",
+    "contexto": "Contexto sobre la filmografía de Erice",
+    "tono": "entusiasta",
+    "video": "xPB2e4_6lq8"
+   },
+   "consenso": {
+    "letterboxd": 4.15,
+    "critica": "Sight & Sound puesto 85; Criterion: mejor película española de los 70",
+    "fuentes": [
+     "https://www.espinof.com/cine-clasico/mejores-peliculas-historia-cine-espanol-tienes-solo-unos-dias-para-verla-gratis-streaming-infancia-descubrimiento-joya-que-cumple-50-anos",
+     "https://rottentomatoes.com/m/spirit_of_the_beehive"
+    ],
+    "filmaffinity": 7.6,
+    "fa_votos": 21462,
+    "fa_titulo": "El espíritu de la colmena",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/es/film855997.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Fantasía (15 películas, media 3,57) y drama; ninguna nota a Erice.",
+    "a_favor": [
+     "Cine español de autor excepcional",
+     "Fantasía de tono oscuro"
+    ],
+    "en_contra": [
+     "Ritmo muy pausado"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:a-most-violent-year": {
+   "estado": "Probable",
+   "resumen": "Chandor, 2014: Rotten Tomatoes ~90% pero FilmAffinity discreto (6,5). SensaCine opina que tiene la mejor interpretación de Oscar Isaac, con aire al Pacino de El padrino. Has visto 3 de Isaac con media 3,33: encaje tibio.",
+   "sensacine": {
+    "linea": "Le flipa la película y opina que contiene la mejor interpretación de Oscar Isaac, remitiendo a Al Pacino en los setenta.",
+    "contexto": "recordando omisiones en su top de cine del siglo XXI",
+    "tono": "entusiasta",
+    "video": "QmhNLkFOWGk"
+   },
+   "consenso": {
+    "letterboxd": 3.55,
+    "critica": "Rotten Tomatoes ~90%; Metacritic no confirmado",
+    "fuentes": [
+     "https://rottentomatoes.com/m/a_most_violent_year",
+     "https://www.npr.org/2014/12/31/374173112/a-most-violent-year-but-a-film-with-restraint"
+    ],
+    "filmaffinity": 6.5,
+    "fa_votos": 14322,
+    "fa_titulo": "El año más violento",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film822202.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Oscar Isaac: 3 películas, media 3,33 (−0,66 frente a Letterboxd).",
+    "a_favor": [
+     "Crimen: 27 películas, media 3,91"
+    ],
+    "en_contra": [
+     "Oscar Isaac: media 3,33 en tres películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:master-and-commander-the-far-side-of-the-world": {
+   "estado": "Probable",
+   "resumen": "Peter Weir, 2003: Metacritic 81, 10 nominaciones al Oscar (ganó fotografía y sonido), FilmAffinity 7,0. Cine de aventuras artesanal con Crowe. Solo viste una de Weir (Dead Poets Society, 3,5★): ni a favor ni en contra.",
+   "sensacine": {
+    "linea": "Cine de bucaneros artesanal y honesto con el mejor Russell Crowe, entre la épica del combate y el dolor humano.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "letterboxd": 4.02,
+    "critica": "Metacritic 81; Rotten Tomatoes 85%; 10 nominaciones al Oscar, 2 ganados",
+    "fuentes": [
+     "https://rottentomatoes.com/m/master_and_commander_the_far_side_of_the_world",
+     "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Master_and_Commander:_The_Far_Side_of_the_World"
+    ],
+    "filmaffinity": 7.0,
+    "fa_votos": 61864,
+    "fa_titulo": "Master and Commander: Al otro lado del mundo",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film595319.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una de Weir (Dead Poets Society, 3,5★); aventuras: 18 películas, media 3,78.",
+    "a_favor": [
+     "Aventuras: media 3,78 en 18 películas"
+    ],
+    "en_contra": [
+     "Weir: una sola nota tuya, 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:carol-2015": {
+   "estado": "Probable",
+   "resumen": "Todd Haynes: Metacritic 94 y Rotten Tomatoes 94%; compitió por la Palma de Oro 2015 y Rooney Mara ganó mejor actriz. SensaCine la pone entre las historias de amor más emocionantes del siglo. Es romance, que sueles puntuar más bajo.",
+   "sensacine": {
+    "linea": "Mencionada como uno de los grandes y fabulosos melodramas de Todd Haynes.",
+    "contexto": "Repaso a la filmografía de Todd Haynes",
+    "tono": "entusiasta",
+    "video": "PAfYduQZSbo"
+   },
+   "consenso": {
+    "letterboxd": 4.03,
+    "critica": "Metacritic 94; Rotten Tomatoes 94% (323 reseñas); Cannes 2015: mejor actriz",
+    "fuentes": [
+     "https://m.imdb.com/title/tt2402927/criticreviews/",
+     "https://www.yahoo.com/movies/s/cannes-film-review-carol-221559628.html"
+    ],
+    "filmaffinity": 7.0,
+    "fa_votos": 23861,
+    "fa_titulo": "Carol",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film584711.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance: 11 películas, media 3,5; drama: 98, media 3,79.",
+    "a_favor": [
+     "Consenso excelente",
+     "Estilo muy cuidado"
+    ],
+    "en_contra": [
+     "Romance: bajas 0,47 respecto a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:hell-or-high-water": {
+   "estado": "Probable",
+   "resumen": "Metacritic 88 y 4 nominaciones al Oscar (incluida mejor película). SensaCine: uno de los mejores westerns modernos gracias al guion de Taylor Sheridan. Tu media en cine criminal es alta (3,91); thriller seco, sin pretensiones.",
+   "sensacine": {
+    "linea": "Uno de los mejores westerns modernos por obra y gracia de Taylor Sheridan, con grandes acciones y mejores personajes.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "letterboxd": 3.93,
+    "critica": "Metacritic 88; Rotten Tomatoes 97%; 4 nominaciones al Oscar",
+    "fuentes": [
+     "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Hell_or_High_Water",
+     "https://legacy.prod.metacritic.com/movie/hell-or-high-water/critic-reviews"
+    ],
+    "filmaffinity": 7.2,
+    "fa_votos": 34346,
+    "fa_titulo": "Comanchería",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film934874.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Crimen: 27 películas, media 3,91; ninguna nota a Mackenzie.",
+    "a_favor": [
+     "Crimen: media 3,91 en 27 películas"
+    ],
+    "en_contra": [
+     "Western clásico, poco riesgo formal"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:summer-1993": {
+   "estado": "Probable",
+   "resumen": "Carla Simón: premio a mejor ópera prima en Berlín 2017 y Goya a dirección novel; Metacritic 81 y FilmAffinity 6,8. SensaCine: «primera película maravillosa». Cine español pequeño y muy bien valorado, aunque drama íntimo.",
+   "sensacine": {
+    "linea": "La califica como una primera película maravillosa.",
+    "contexto": "Película previa de Carla Simón",
+    "tono": "entusiasta",
+    "video": "nUgUffdB0lI"
+   },
+   "consenso": {
+    "letterboxd": 3.96,
+    "critica": "Metacritic 81; Rotten Tomatoes 100%; Berlinale 2017 mejor ópera prima",
+    "fuentes": [
+     "https://www.berlinale.de/en/2017/programme/201715609.html",
+     "https://www.imdb.com:443/title/tt5897636/criticreviews/"
+    ],
+    "filmaffinity": 6.8,
+    "fa_votos": 20149,
+    "fa_titulo": "Verano 1993",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film382702.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Cine español: 16 películas, media 3,5; drama 3,79.",
+    "a_favor": [
+     "Muy buena crítica y premios"
+    ],
+    "en_contra": [
+     "Cine español: media 3,5 en 16 películas; drama íntimo"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:arrival-2016": {
+   "estado": "Imprescindible",
+   "resumen": "Villeneuve: Metacritic 81, Rotten Tomatoes 94% y Letterboxd 4,14. Tu media con él es 4,12 en 4 películas (Dune Part Two 5★, Prisoners e Incendies 4★). SensaCine dice que cambió la ciencia ficción. Encaje claro.",
+   "sensacine": {
+    "linea": "Considera que cambió el género de la ciencia ficción y supuso un salto de escala clave en la carrera de Villeneuve.",
+    "contexto": "Evolución profesional de Denis Villeneuve hacia las superproducciones",
+    "tono": "entusiasta",
+    "video": "ZaBRuz-V0lw"
+   },
+   "consenso": {
+    "letterboxd": 4.14,
+    "critica": "Metacritic 81; Rotten Tomatoes 94% (327 reseñas)",
+    "fuentes": [
+     "https://www.imdb.de/title/tt2543164/criticreviews/",
+     "https://www.rottentomatoes.com/m/arrival_2016"
+    ],
+    "filmaffinity": 7.4,
+    "fa_votos": 71981,
+    "fa_titulo": "La llegada",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film420650.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Villeneuve: 4 películas, media 4,12 (Dune: Part Two 5★).",
+    "a_favor": [
+     "Villeneuve: media 4,12 en 4 películas",
+     "Misterio: media 3,82"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-grand-budapest-hotel": {
+   "estado": "Probable",
+   "resumen": "Wes Anderson: Metacritic 88, 4 Oscar y Letterboxd 4,23; SensaCine: obra maestra absoluta de su carrera. Solo viste una suya (Henry Sugar, 3,5★), así que no sé si su estilo te va. Comedia con Ralph Fiennes (3 notas, media 3,67).",
+   "sensacine": {
+    "linea": "Obra maestra absoluta de la trayectoria de Wes Anderson.",
+    "contexto": "Top 5 obras maestras de Wes Anderson",
+    "tono": "entusiasta",
+    "video": "pBxvqNckrbs"
+   },
+   "consenso": {
+    "letterboxd": 4.23,
+    "critica": "Metacritic 88; Rotten Tomatoes 92%; 4 Oscar",
+    "fuentes": [
+     "https://www.imdb.de/title/tt2278388/criticreviews/",
+     "https://en.wikipedia.com/wiki/List_of_accolades_received_by_The_Grand_Budapest_Hotel"
+    ],
+    "filmaffinity": 7.2,
+    "fa_votos": 76309,
+    "fa_titulo": "El Gran Hotel Budapest",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film817968.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una de Anderson (Henry Sugar, 3,5★). Ralph Fiennes: 3 películas, media 3,67.",
+    "a_favor": [
+     "Comedia: media 3,71"
+    ],
+    "en_contra": [
+     "Anderson: una sola nota tuya, 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rec": {
+   "estado": "Probable",
+   "resumen": "Balagueró y Plaza: Rotten Tomatoes 90% y Metacritic 71; SensaCine la llama imbatible muestra de terror español. FilmAffinity 6,6. Found footage de culto con sátira de la fama; terror (34 películas, media 3,65).",
+   "sensacine": {
+    "linea": "La considera un megahit e historia del terror moderno.",
+    "contexto": "Repaso a la carrera de Jaume Balagueró",
+    "tono": "entusiasta",
+    "video": "fvjW_XL9fJw"
+   },
+   "consenso": {
+    "letterboxd": 3.68,
+    "critica": "Rotten Tomatoes 90%; Metacritic 71",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/10009132-rec",
+     "https://www.imdb.com:443/title/tt1038988/criticreviews"
+    ],
+    "filmaffinity": 6.6,
+    "fa_votos": 88744,
+    "fa_titulo": "[•REC]",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film575554.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 34 películas, media 3,65; ninguna nota a Balagueró ni Plaza.",
+    "a_favor": [
+     "Terror: media 3,65 en 34 películas"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,6: tibia entre el público"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:suspiria": {
+   "estado": "Probable",
+   "resumen": "Argento, 1977: Metacritic 79, Rotten Tomatoes ~94% y SensaCine: obra maestra absoluta del terror. FilmAffinity 6,6, y el diseño de color pesa más que el guion. Culto del terror de autor; tu media en terror es 3,65.",
+   "sensacine": {
+    "linea": "La califica como una obra maestra absoluta del cine de terror.",
+    "contexto": "mención del largometraje original de 1977",
+    "tono": "entusiasta",
+    "video": "bgW5iB8EECk"
+   },
+   "consenso": {
+    "letterboxd": 3.91,
+    "critica": "Metacritic 79 (11 reseñas); Rotten Tomatoes ~94%",
+    "fuentes": [
+     "https://s.media-imdb.com/title/tt0076786/criticreviews",
+     "https://www.tcm.com/articles/209686/yea-or-nay-suspiria-critic-reviews-of-suspiria"
+    ],
+    "filmaffinity": 6.6,
+    "fa_votos": 12356,
+    "fa_titulo": "Suspiria",
+    "fa_anio": 1977,
+    "fa_url": "https://www.filmaffinity.com/es/film414789.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 34 películas, media 3,65; ninguna nota a Argento.",
+    "a_favor": [
+     "Terror: media 3,65",
+     "Culto con puesta en escena extrema"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,6"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:goodnight-mommy": {
+   "estado": "Probable",
+   "resumen": "Fiala y Franz (Venecia Orizzonti 2014): Metacritic 81 y Rotten Tomatoes 85%. FilmAffinity 6,2. SensaCine: terror «janesquiano», subyugante. Thriller incómodo de autor; tu media en thriller es 3,85.",
+   "sensacine": {
+    "linea": "Una peli de terror janesquiano con niños malsanos, bastante subyugante.",
+    "contexto": "Largometraje anterior de los mismos directores presentado en Sitges",
+    "tono": "positivo",
+    "video": "ifD3uVdL8AY"
+   },
+   "consenso": {
+    "letterboxd": 3.35,
+    "critica": "Metacritic 81; Rotten Tomatoes 85%; Venecia Orizzonti 2014",
+    "fuentes": [
+     "https://s.media-imdb.com/title/tt3086442/criticreviews",
+     "https://cineuropa.org/en/newsdetail/262361"
+    ],
+    "filmaffinity": 6.2,
+    "fa_votos": 8761,
+    "fa_titulo": "Buenas noches, mamá",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film329094.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Thriller: 49 películas, media 3,85; misterio 25, media 3,82.",
+    "a_favor": [
+     "Thriller: media 3,85"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,2"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-conjuring": {
+   "estado": "Probable",
+   "resumen": "Terror comercial bien hecho: Rotten Tomatoes 86%, Metacritic 68 y FilmAffinity 6,8. SensaCine: «grandísima película de terror». Viste Conjuring 2 (4★) y Last Rites (2,5★), mezcla de reacciones. No es terror de autor.",
+   "sensacine": {
+    "linea": "Una grandísima película de terror, además de un bombazo en taquilla y crítica.",
+    "contexto": "",
+    "tono": "entusiasta",
+    "video": "Zgta9f26m8E"
+   },
+   "consenso": {
+    "letterboxd": 3.64,
+    "critica": "Rotten Tomatoes 86% (225 reseñas); Metacritic 68",
+    "fuentes": [
+     "https://rottentomatoes.com/m/the_conjuring_2013",
+     "https://m.imdb.com/title/tt1457767/criticreviews"
+    ],
+    "filmaffinity": 6.8,
+    "fa_votos": 53747,
+    "fa_titulo": "Expediente Warren: The Conjuring",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film233180.html"
+   },
+   "encaje": {
+    "texto": "James Wan: una sola nota (Conjuring 2, 4★); Vera Farmiga: 2 películas, media 3,25.",
+    "a_favor": [
+     "Conjuring 2: 4★"
+    ],
+    "en_contra": [
+     "Last Rites: 2,5★; es saga comercial"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:it-follows": {
+   "estado": "Probable",
+   "resumen": "Mitchell: Metacritic 83, Rotten Tomatoes 95% y debut en Semana de la Crítica de Cannes 2014. SensaCine: una de las grandes del terror elevado. FilmAffinity 6,3: divide a público. Viste otra suya (End of Oak Street, 3★).",
+   "sensacine": {
+    "linea": "Le apasiona la película y la utiliza como el estándar de calidad y puesta en escena para elogiar a 'Leviticus'.",
+    "contexto": "Referente comparativo para analizar Leviticus",
+    "tono": "entusiasta",
+    "video": "3lZifZU6vdY"
+   },
+   "consenso": {
+    "letterboxd": 3.37,
+    "critica": "Metacritic 83 (35 positivas, 2 mixtas); Rotten Tomatoes 95%; Cannes Semana de la Crítica 2014",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/it_follows",
+     "https://theplaylist.net/cannes-review-david-robert-mitchells-hotly-buzzed-horror-it-follows-20140518"
+    ],
+    "filmaffinity": 6.3,
+    "fa_votos": 28980,
+    "fa_titulo": "It Follows",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film811561.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Mitchell: una sola nota (The End of Oak Street, 3★); terror: 34 películas, media 3,65.",
+    "a_favor": [
+     "Terror elevado: media 3,65"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,3",
+     "Mitchell: una nota de 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-texas-chain-saw-massacre": {
+   "estado": "Imprescindible",
+   "resumen": "Hooper, 1974: Metacritic 91 y Rotten Tomatoes 88%; terror extremo de culto, tu terreno. FilmAffinity 6,7. SensaCine la cita con entusiasmo. Tu media en terror es 3,65, con 34 películas vistas.",
+   "sensacine": {
+    "linea": "Leatherface es un incomprendido que simplemente protege su hogar y practica el consumo responsable y sostenible.",
+    "contexto": "",
+    "tono": "entusiasta",
+    "video": "sOE9TZUEMaA"
+   },
+   "consenso": {
+    "letterboxd": 3.76,
+    "critica": "Metacritic 91 (17 reseñas); Rotten Tomatoes 88%",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt0072271/criticreviews",
+     "https://editorial.rottentomatoes.com/gallery/24-most-innovative-horror-movies-ever/texas-chainsaw-massacre-gunnar-hansen-1974/"
+    ],
+    "filmaffinity": 6.7,
+    "fa_votos": 48729,
+    "fa_titulo": "La matanza de Texas",
+    "fa_anio": 1974,
+    "fa_url": "https://www.filmaffinity.com/es/film106098.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 34 películas, media 3,65; ninguna nota a Hooper.",
+    "a_favor": [
+     "Terror extremo de culto",
+     "Metacritic 91"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,7"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-host": {
+   "estado": "Imprescindible",
+   "resumen": "Bong Joon Ho, 2006 (Quincena de Cannes): Metacritic 85. Tu media con Bong es 5,0 en 2 películas (Parasite y Memories of Murder) y con Song Kang-ho 4,67 en 3. FilmAffinity 6,0 es lo más bajo, pero tu encaje es clarísimo.",
+   "sensacine": {
+    "linea": "Establece un paralelismo con Hope, sugiriendo que la nueva película es una versión potenciada de este clásico.",
+    "contexto": "Comparación dentro del género de monstruos",
+    "tono": "positivo",
+    "video": "VjfhapV2ERc"
+   },
+   "consenso": {
+    "letterboxd": 3.76,
+    "critica": "Metacritic 85 (35 reseñas); Quincena de Realizadores Cannes 2006",
+    "fuentes": [
+     "https://www.imdb.de/title/tt0468492/criticreviews/",
+     "https://variety.com/2006/film/markets-festivals/the-host-1200516065"
+    ],
+    "filmaffinity": 6.0,
+    "fa_votos": 34261,
+    "fa_titulo": "The Host",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film991024.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Bong: 2 películas, media 5,0; Song Kang-ho: 3 películas, media 4,67.",
+    "a_favor": [
+     "Bong: Parasite 5★, Memories of Murder 5★",
+     "Song Kang-ho: media 4,67"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,0"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:300": {
+   "estado": "Pasa",
+   "resumen": "Zack Snyder: Metacritic 52 y Rotten Tomatoes ~60%; el público la quiere más que la crítica (FilmAffinity 7,2). SensaCine no la comenta. Acción comercial de estética exagerada, sin encaje claro con tu perfil de autor.",
+   "sensacine": {
+    "linea": "Destaca cómo los cambios de velocidad dan épica y espectacularidad a la imagen y acercan la acción al dibujo animado.",
+    "contexto": "Ejemplo del estilo visual de Snyder que Calvo compara con la fotografía más realista de Ejército de los muertos.",
+    "tono": "positivo",
+    "video": "I0Ot0BtQ01A"
+   },
+   "consenso": {
+    "letterboxd": 3.45,
+    "critica": "Metacritic 52 (42 reseñas); Rotten Tomatoes ~60%",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt0416449/criticreviews",
+     "https://editorial.rottentomatoes.com/article/Critical-Consensus-Mighty-Thrills-Spartan-Plot-In-300-Gift-Doesnt-Keep-On-Giving"
+    ],
+    "filmaffinity": 7.2,
+    "fa_votos": 148736,
+    "fa_titulo": "300",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film186830.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Acción: 14 películas, media 3,75; sin notas a Snyder.",
+    "a_favor": [],
+    "en_contra": [
+     "Metacritic 52: crítica dividida"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:zodiac": {
+   "estado": "Probable",
+   "resumen": "Fincher: Metacritic 79, Letterboxd 4,03. SensaCine la tiene como su favorita de Fincher. Pero tu media con él es 3,2 en 5 películas, 0,8 por debajo de Letterboxd: el consenso es fuerte, el encaje no.",
+   "sensacine": {
+    "linea": "Referencia clara al hablar de la dinámica de investigación y acertijos planteada por el villano Enigma.",
+    "contexto": "Comparación temática con la figura de Enigma",
+    "tono": "positivo",
+    "video": "9FjBS4ElSnU"
+   },
+   "consenso": {
+    "letterboxd": 4.03,
+    "critica": "Metacritic 79 (35 positivas); Rotten Tomatoes ~90%",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt0443706/criticreviews",
+     "https://legacy.prod.metacritic.com/movie/zodiac/critic-reviews"
+    ],
+    "filmaffinity": 6.8,
+    "fa_votos": 74261,
+    "fa_titulo": "Zodiac",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film300908.html",
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Fincher: 5 películas, media 3,2 (−0,8 frente a Letterboxd); Gyllenhaal: 2, media 3,5.",
+    "a_favor": [
+     "Crimen: media 3,91",
+     "SensaCine: su favorita de Fincher"
+    ],
+    "en_contra": [
+     "Fincher: media 3,2 en 5 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:55",
+ "actualizado": "2026-12-07 07:13",
  "cuenta": {
-  "Imprescindible": 294,
-  "Probable": 473,
-  "En observación": 216,
-  "Pasa": 298
+  "Imprescindible": 301,
+  "Probable": 487,
+  "En observación": 217,
+  "Pasa": 301
  }
 }
