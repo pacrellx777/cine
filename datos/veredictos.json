@@ -26539,13 +26539,702 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:godzilla king of the monsters:2019": {
+   "estado": "Pasa",
+   "resumen": "Espectáculo de monstruos gigantes con un guion muy secundario. Su 4,9 en FilmAffinity y la recepción crítica negativa no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Juego promocional sin valoración cinematográfica.",
+    "tono": "sin opinion",
+    "video": "pTSdQRJSyqQ"
+   },
+   "consenso": {
+    "filmaffinity": 4.9,
+    "fa_votos": 9944,
+    "fa_titulo": "Godzilla: Rey de los monstruos",
+    "fa_titulo_original": "Godzilla: King of the Monsters",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film133244.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica la pobreza de los diálogos y la construcción de los personajes humanos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film133244.html",
+     "https://www.theguardian.com/film/2019/jun/02/godzilla-king-of-the-monsters-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas que has visto con Vera Farmiga promedian 3,25★.",
+    "a_favor": [],
+    "en_contra": [
+     "Vera Farmiga: 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:aftersun:2022": {
+   "estado": "Imprescindible",
+   "resumen": "Un drama de autor que reconstruye la relación entre una hija y su padre mediante recuerdos y silencios. Ganó el BAFTA a mejor debut y Calvo la considera una obra maestra del cine independiente reciente.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra indie y destaca la capacidad de Charlotte Wells para transmitir el dolor del recuerdo.",
+    "tono": "entusiasta",
+    "video": "AoDPgAhEtxE"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 15681,
+    "fa_titulo": "Aftersun",
+    "fa_titulo_original": "Aftersun",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film801174.html",
+    "letterboxd": null,
+    "critica": "BAFTA a mejor debut; The Guardian elogia su audacia formal y profundidad emocional; Sergi Sánchez le concede 5/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film801174.html",
+     "https://www.theguardian.com/film/2022/nov/20/aftersun-review-charlotte-wells-luminous-father-daughter-drama-paul-mescal"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables. Por su exploración íntima de los vínculos familiares, podría conectar con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la llamada:2017": {
+   "estado": "Probable",
+   "resumen": "El debut de Los Javis combina comedia musical, religión e identidad adolescente. Su discreto 5,7 en FilmAffinity queda compensado por el entusiasmo de Calvo, su repercusión cultural y tus 5★ a La Bola Negra.",
+   "sensacine": {
+    "linea": "Calvo considera brillantísimo y divertidísimo el debut cinematográfico de Los Javis y defiende que mejora con los visionados.",
+    "tono": "entusiasta",
+    "video": "EKNqv8by9Vo"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 23982,
+    "fa_titulo": "La llamada",
+    "fa_titulo_original": "La llamada",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film592267.html",
+    "letterboxd": null,
+    "critica": "Fotogramas destaca la energía del reparto y su capacidad para reinventar cinematográficamente el musical teatral; Goya a mejor canción original.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film592267.html",
+     "https://www.fotogramas.es/peliculas-criticas/a18229507/la-llamada-2017/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Javier Calvo, La Bola Negra (5★), aunque aquí predomina la comedia musical.",
+    "a_favor": [
+     "La Bola Negra: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:smallfoot:2018": {
+   "estado": "Pasa",
+   "resumen": "Animación infantil sobre el cuestionamiento de las creencias colectivas. Su mensaje tiene interés, pero el 5,9 de FilmAffinity y su ejecución convencional no la convierten en una prioridad.",
+   "sensacine": {
+    "linea": "Álvaro Morte elogia su personaje y comenta las dificultades del doblaje durante una entrevista promocional.",
+    "tono": "entusiasta",
+    "video": "17PC5u0_JIo"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 2938,
+    "fa_titulo": "Smallfoot",
+    "fa_titulo_original": "Smallfoot",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film420284.html",
+    "letterboxd": null,
+    "critica": "Metacritic 59/100; The Guardian aprecia su mensaje de empatía, pero cuestiona la animación y las canciones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=420284",
+     "https://www.theguardian.com/film/2018/oct/11/smallfoot-review-animation-yeti-channing-tatum-james-corden",
+     "https://es.wikipedia.org/wiki/Smallfoot"
+    ]
+   },
+   "encaje": {
+    "texto": "Zendaya promedia 3,38★ en cuatro películas tuyas y aquí únicamente participa como actriz de doblaje.",
+    "a_favor": [],
+    "en_contra": [
+     "Zendaya: 3,38★ en 4 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:gifted:2017": {
+   "estado": "Pasa",
+   "resumen": "Drama familiar sobre la custodia de una niña superdotada. Su 6,5 en FilmAffinity es respetable, pero la construcción sentimental y convencional limita su interés como cine de autor.",
+   "sensacine": {
+    "linea": "Chris Evans y Mckenna Grace destacan el concepto de familia y la libertad del rodaje independiente en una entrevista promocional.",
+    "tono": "entusiasta",
+    "video": "9EksOjX5CkI"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 8941,
+    "fa_titulo": "Un don excepcional",
+    "fa_titulo_original": "Gifted",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film240191.html",
+    "letterboxd": null,
+    "critica": "Metacritic 60/100; The Guardian critica los artificios narrativos y el sentimentalismo de la resolución.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film240191.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=360543485",
+     "https://www.theguardian.com/film/2017/jun/16/gifted-review-real-issues-turned-into-gooey-fantasy",
+     "https://cineyseries.net/pelicula/Gifted-17192"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:miss peregrine s home for peculiar children:2016": {
+   "estado": "Pasa",
+   "resumen": "Tim Burton recupera su imaginario gótico dentro de una aventura fantástica juvenil. Su 6,0 en FilmAffinity y tu moderada valoración de Edward Scissorhands no ofrecen motivos suficientes para priorizarla.",
+   "sensacine": {
+    "linea": "Los actores elogian la creatividad visual de Burton y los desafíos técnicos del rodaje durante una entrevista promocional.",
+    "tono": "entusiasta",
+    "video": "LjqwfbLs1Bo"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 21612,
+    "fa_titulo": "El hogar de Miss Peregrine para niños peculiares",
+    "fa_titulo_original": "Miss Peregrine's Home for Peculiar Children",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film529484.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca el regreso de Burton a su universo visual característico; recepción general moderada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/fullcredits.php?movie_id=529484",
+     "https://www.theguardian.com/film/2016/oct/02/miss-peregrines-home-for-peculiar-children-review-tim-burton"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Tim Burton, Edward Scissorhands (3,5★), con un imaginario fantástico similar.",
+    "a_favor": [],
+    "en_contra": [
+     "Edward Scissorhands: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:deadpool 2:2018": {
+   "estado": "Probable",
+   "resumen": "Comedia de superhéroes que utiliza la violencia absurda y la ruptura de la cuarta pared para parodiar el género. Su 6,7 en FilmAffinity respalda una propuesta comercial con personalidad, aunque el humor constante puede resultar agotador.",
+   "sensacine": {
+    "linea": "Calvo considera excesiva la acumulación de chistes, pero destaca especialmente la secuencia de X-Force.",
+    "tono": "mixto",
+    "video": "1zNLG9uJOUI"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 34955,
+    "fa_titulo": "Deadpool 2",
+    "fa_titulo_original": "Deadpool 2",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film192757.html",
+    "letterboxd": null,
+    "critica": "The Guardian celebra su humor autorreferencial y la subversión puntual de las convenciones del género.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film192757.html",
+     "https://www.theguardian.com/film/2018/may/15/deadpool-2-review-ryan-reynolds-weapons-grade-gags-subversive"
+    ]
+   },
+   "encaje": {
+    "texto": "Josh Brolin y Zazie Beetz presentan medias ligeramente superiores a tu valoración habitual, aunque sin un vínculo estilístico determinante.",
+    "a_favor": [
+     "Josh Brolin: 3,88★ en 4 películas",
+     "Zazie Beetz: 4★ en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:me before you:2016": {
+   "estado": "Pasa",
+   "resumen": "Melodrama romántico sobre la discapacidad y la autonomía personal. Aunque alcanza un 6,3 en FilmAffinity, su tratamiento sentimental y previsible pertenece a un tipo de cine poco prioritario para ti.",
+   "sensacine": {
+    "linea": "Los protagonistas destacan su química y la exigencia emocional de sus interpretaciones durante una entrevista promocional.",
+    "tono": "entusiasta",
+    "video": "ToHFhcoi1nI"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 15691,
+    "fa_titulo": "Antes de ti",
+    "fa_titulo_original": "Me Before You",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film498304.html",
+    "letterboxd": null,
+    "critica": "Fotogramas 3/5; El Mundo 1/5; The Guardian cuestiona su tratamiento convencional de la discapacidad y el romance.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film498304.html",
+     "https://www.theguardian.com/film/2016/jun/02/me-before-you-review-emilia-clarke-sam-claflin-thea-sharrock"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the grinch:2018": {
+   "estado": "Pasa",
+   "resumen": "Adaptación navideña infantil de Dr. Seuss centrada en suavizar al personaje original. Su 5,6 en FilmAffinity y su planteamiento familiar convencional no justifican incluirla entre tus prioridades.",
+   "sensacine": {
+    "linea": "Vídeo promocional del doblaje de Ernesto Alterio sin valoración de la película.",
+    "tono": "sin opinion",
+    "video": "ZLXD5dmVosc"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 4250,
+    "fa_titulo": "El Grinch",
+    "fa_titulo_original": "The Grinch",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film147835.html",
+    "letterboxd": null,
+    "critica": "Nominada a tres premios Annie; The Guardian cuestiona la necesidad de esta nueva adaptación navideña.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film147835.html",
+     "https://www.theguardian.com/film/2018/nov/08/the-grinch-review-benedict-cumberbatch-dr-seuss"
+    ]
+   },
+   "encaje": {
+    "texto": "Benedict Cumberbatch promedia 3,5★ en tres películas tuyas y aquí solamente aporta su voz.",
+    "a_favor": [],
+    "en_contra": [
+     "Benedict Cumberbatch: 3,5★ en 3 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:there-will-be-blood": {
+   "estado": "Imprescindible",
+   "resumen": "Paul Thomas Anderson convierte la ambición capitalista, la religión y la obsesión por el poder en una tragedia monumental. Daniel Day-Lewis ganó el Óscar y su interpretación conecta con el tipo de protagonistas obsesivos que valoras especialmente.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra dentro de la extraordinaria filmografía de Paul Thomas Anderson.",
+    "tono": "entusiasta",
+    "video": "LZ9XjJGmFiE"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 47943,
+    "fa_titulo": "Pozos de ambición",
+    "fa_titulo_original": null,
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film531158.html",
+    "letterboxd": 4.46,
+    "critica": "Dos Óscar, a actor y fotografía; Roger Ebert la considera una gran película por su retrato de la ambición destructiva.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film531158.html",
+     "https://www.rogerebert.com/reviews/there-will-be-blood-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Anderson, One Battle After Another (4,5★). La obsesión autodestructiva de su protagonista también conecta con Marty Supreme (5★) y Taxi Driver (4,5★).",
+    "a_favor": [
+     "One Battle After Another: 4,5★",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:monster-2023": {
+   "estado": "Imprescindible",
+   "resumen": "Kore-eda construye un misterio moral mediante tres perspectivas que transforman progresivamente la percepción de los personajes. Ganó el premio al mejor guion en Cannes y combina tensión narrativa, sensibilidad social y ambigüedad moral.",
+   "sensacine": {
+    "linea": "Calvo admira la belleza del núcleo dramático y del desenlace, pero considera tramposa la estructura de tres perspectivas.",
+    "tono": "mixto",
+    "video": "wluwGTyWozo"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 7709,
+    "fa_titulo": "Monstruo",
+    "fa_titulo_original": "Kaibutsu",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film700716.html",
+    "letterboxd": 4.35,
+    "critica": "Mejor guion en Cannes 2023; The Guardian elogia la complejidad de su análisis familiar y social.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film700716.html",
+     "https://www.festival-cannes.com/en/f/kaibutsu/",
+     "https://www.theguardian.com/film/2023/may/17/monster-review-hydra-of-modern-morals-and-manners"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración del prejuicio, la infancia y los conflictos familiares conecta con Adolescence (5★) y 20,000 Species of Bees (4,5★).",
+    "a_favor": [
+     "Thriller: 3,85★ en 49 títulos",
+     "Misterio: 3,82★ en 25 títulos",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-tree-of-life-2011": {
+   "estado": "Probable",
+   "resumen": "Terrence Malick combina recuerdos familiares, reflexiones metafísicas y el origen del universo mediante un lenguaje sensorial. Su Palma de Oro y la defensa de Calvo compensan el polarizado 5,9 de FilmAffinity, aunque su abstracción supone un riesgo.",
+   "sensacine": {
+    "linea": "Calvo admira su dimensión experimental y sensorial, recuerda emocionado su estreno en Cannes y reconoce que algunos pasajes resultan caprichosos.",
+    "tono": "entusiasta",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 52981,
+    "fa_titulo": "El árbol de la vida",
+    "fa_titulo_original": null,
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film447606.html",
+    "letterboxd": 3.83,
+    "critica": "Palma de Oro en Cannes 2011 y tres nominaciones al Óscar; Roger Ebert elogia su extraordinaria dimensión visual y filosófica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film447606.html",
+     "https://www.rogerebert.com/reviews/the-tree-of-life-2011"
+    ]
+   },
+   "encaje": {
+    "texto": "Su dimensión cósmica y existencial recuerda a 2001: A Space Odyssey (5★) y The Seventh Seal (5★), aunque su abstracción narrativa podría provocar el rechazo que experimentaste con Holy Motors (2,5★).",
+    "a_favor": [
+     "The Seventh Seal: 5★",
+     "Resurrection: 4,5★"
+    ],
+    "en_contra": [
+     "Fantasía: 3,57★ en 15 títulos",
+     "Brad Pitt: 3,5★ en 4 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:casablanca": {
+   "estado": "Imprescindible",
+   "resumen": "Clásico fundamental del Hollywood de los años cuarenta que combina romance, guerra y decisiones morales. Su 8,4 en FilmAffinity y sus tres Óscar justifican verla incluso si el romance no es tu género predilecto.",
+   "sensacine": {
+    "linea": "SensaCine reivindica su condición de clásico, sus soluciones visuales y la interpretación de Humphrey Bogart.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 101889,
+    "fa_titulo": "Casablanca",
+    "fa_titulo_original": null,
+    "fa_anio": 1942,
+    "fa_url": "https://www.filmaffinity.com/es/film165208.html",
+    "letterboxd": 4.28,
+    "critica": "Tres Óscar, incluidos película, dirección y guion adaptado; Roger Ebert la incluye entre las grandes obras de la historia del cine.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film165208.html",
+     "https://www.rogerebert.com/reviews/great-movie-casablanca-1942"
+    ]
+   },
+   "encaje": {
+    "texto": "La dimensión moral y la vigencia histórica pueden compensar tu menor afinidad con el romance. Cinema Paradiso (4,5★) demuestra que un componente romántico no impide una valoración alta.",
+    "a_favor": [
+     "Cinema Paradiso: 4,5★",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": [
+     "Romance: 3,5★ en 11 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-conjuring-the-devil-made-me-do-it": {
+   "estado": "Pasa",
+   "resumen": "Michael Chaves sustituye parte del terror gótico de la saga por una investigación sobrenatural. El 5,6 de FilmAffinity y tus 2,5★ a The Conjuring: Last Rites desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Calvo encuentra disfrutable su transformación en thriller demoníaco y elogia el prólogo y las interpretaciones protagonistas.",
+    "tono": "positivo",
+    "video": "0G0Y5EgpviE"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 11896,
+    "fa_titulo": "Expediente Warren: Obligado por el demonio",
+    "fa_titulo_original": null,
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film179254.html",
+    "letterboxd": 2.83,
+    "critica": "Tomris Laffly, en RogerEbert.com, considera decepcionante su transformación en thriller policial con sustos poco eficaces.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film179254.html",
+     "https://www.rogerebert.com/reviews/the-conjuring-3-movie-review-2021"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Michael Chaves, The Conjuring: Last Rites (2,5★), aunque The Conjuring 2 obtuvo 4★. La dirección de Chaves es una señal negativa concreta.",
+    "a_favor": [
+     "The Conjuring 2: 4★",
+     "Thriller: 3,85★ en 49 títulos"
+    ],
+    "en_contra": [
+     "The Conjuring: Last Rites: 2,5★",
+     "Michael Chaves: 2,5★ en una película"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:mother-2017": {
+   "estado": "Imprescindible",
+   "resumen": "Aronofsky desarrolla una pesadilla psicológica y alegórica que escala hasta el extremo. Fue una de las películas más polarizantes de 2017 y su radicalidad encaja directamente con tus valoraciones de Black Swan y Midsommar.",
+   "sensacine": {
+    "linea": "Calvo la defiende como una obra maestra incomprendida y su película favorita de Aronofsky.",
+    "tono": "entusiasta",
+    "video": "G-T09uRlx5Y"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 30756,
+    "fa_titulo": "Madre!",
+    "fa_titulo_original": null,
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film594704.html",
+    "letterboxd": 3.49,
+    "critica": "Presentada en competición en Venecia; Mark Kermode reivindica su experiencia sensorial, sus alegorías y su radicalidad; recepción del público muy polarizada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film594704.html",
+     "https://www.theguardian.com/film/2017/sep/17/mother-review-a-full-house-of-horrors-darren-aronofsky-jennifer-lawrence"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Aronofsky, Black Swan (5★), que comparte la subjetividad psicológica y la escalada hacia el horror. También conecta con Midsommar (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Black Swan: 5★",
+     "Midsommar: 5★",
+     "The Lighthouse: 5★",
+     "Misterio: 3,82★ en 25 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:a-quiet-place-part-ii": {
+   "estado": "Probable",
+   "resumen": "Terror de supervivencia construido alrededor del silencio, el sonido y la tensión espacial. Su 6,4 en FilmAffinity y el reconocimiento de su puesta en escena respaldan una secuela eficaz, aunque menos novedosa.",
+   "sensacine": {
+    "linea": "Calvo elogia su diseño sonoro y eficacia como entretenimiento, pero considera que pierde la sorpresa de la primera entrega.",
+    "tono": "positivo",
+    "video": "w621PCUZ0hg"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 22145,
+    "fa_titulo": "Un lugar tranquilo 2",
+    "fa_titulo_original": null,
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film990795.html",
+    "letterboxd": 3.41,
+    "critica": "The Guardian reconoce la eficacia técnica y narrativa de la secuela; buena recepción crítica dentro del terror comercial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film990795.html",
+     "https://www.theguardian.com/film/2021/jun/05/a-quiet-place-part-ii-review-slick-horror-sequel"
+    ]
+   },
+   "encaje": {
+    "texto": "Su explotación del sonido como herramienta narrativa puede conectar parcialmente con Sound of Metal (4,5★), mientras que la tensión y la amenaza invisible recuerdan a Jaws (4,5★).",
+    "a_favor": [
+     "Thriller: 3,85★ en 49 títulos",
+     "Terror: 3,65★ en 34 títulos"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3,52★ en 29 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-mitchells-vs-the-machines": {
+   "estado": "Probable",
+   "resumen": "Animación familiar que destaca por su experimentación visual, montaje frenético y sátira tecnológica. Su 7,1 en FilmAffinity, reconocimiento en los Annie y entusiasmo de Calvo justifican hacer una excepción con el género.",
+   "sensacine": {
+    "linea": "Calvo la sitúa entre las mejores películas animadas recientes y destaca la creatividad visual impulsada por Lord y Miller.",
+    "tono": "entusiasta",
+    "video": "RkIPiWaDdVI"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 13962,
+    "fa_titulo": "Los Mitchell contra las máquinas",
+    "fa_titulo_original": null,
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film209397.html",
+    "letterboxd": 3.81,
+    "critica": "Ganadora de ocho premios Annie y nominada al Óscar de animación; The Guardian destaca su sátira de la dependencia tecnológica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film209397.html",
+     "https://www.theguardian.com/film/2021/may/01/the-mitchells-vs-the-machines-review-olivia-colman-netflix"
+    ]
+   },
+   "encaje": {
+    "texto": "Su maximalismo visual, caos cómico y conflicto familiar presentan afinidades con Everything Everywhere All at Once (5★).",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★",
+     "Aventuras: 3,78★ en 18 títulos"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3,52★ en 29 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:american-beauty": {
+   "estado": "Imprescindible",
+   "resumen": "Una sátira corrosiva de la familia suburbana estadounidense, la insatisfacción vital y las apariencias sociales. Ganó cinco Óscar y mantiene un sólido 7,9 en FilmAffinity; su mirada incómoda sobre la normalidad encaja con tus preferencias.",
+   "sensacine": {
+    "linea": "Calvo la menciona al repasar los Óscar de mejor película y el premio interpretativo de Kevin Spacey.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 174297,
+    "fa_titulo": "American Beauty",
+    "fa_titulo_original": null,
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film505307.html",
+    "letterboxd": 3.94,
+    "critica": "Cinco Óscar, incluidos película, dirección y guion original; Roger Ebert destaca su combinación de comedia absurda y tragedia personal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film505307.html",
+     "https://www.rogerebert.com/reviews/american-beauty-1999"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Sam Mendes, 1917 (4★). Su disección de las apariencias familiares y las convenciones sociales conecta temáticamente con Parasite (5★).",
+    "a_favor": [
+     "1917: 4★",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:death-proof": {
+   "estado": "Probable",
+   "resumen": "Tarantino homenajea el cine de explotación mediante conversaciones prolongadas, violencia estilizada y persecuciones automovilísticas. Su 6,6 en FilmAffinity resulta moderado, pero tu afinidad demostrada con el director y su dimensión de culto justifican verla.",
+   "sensacine": {
+    "linea": "Calvo destaca la naturalidad y melancolía de las conversaciones por mensajes en su selección de escenas de Tarantino.",
+    "tono": "positivo",
+    "video": "pfI3l45VHtg"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 61353,
+    "fa_titulo": "Death Proof",
+    "fa_titulo_original": null,
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film745914.html",
+    "letterboxd": 3.59,
+    "critica": "Seleccionada en competición en Cannes 2007; The Guardian reconoce momentos entretenidos, pero cuestiona su propósito y cohesión como película independiente.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film745914.html",
+     "https://www.theguardian.com/film/2008/jan/14/dvdreviews.quentintarantino"
+    ]
+   },
+   "encaje": {
+    "texto": "Tarantino promedia 4,17★ en tres películas tuyas. Sus conversaciones, violencia y juegos con el género conectan especialmente con Reservoir Dogs (4,5★).",
+    "a_favor": [
+     "Quentin Tarantino: 4,17★ en 3 películas",
+     "Reservoir Dogs: 4,5★",
+     "Thriller: 3,85★ en 49 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-hateful-eight": {
+   "estado": "Imprescindible",
+   "resumen": "Western claustrofóbico que convierte un espacio cerrado en un enfrentamiento de sospechas, engaños y violencia. La combinación de Tarantino, misterio y confrontación verbal encaja especialmente contigo; además, Ennio Morricone ganó el Óscar por su banda sonora.",
+   "sensacine": {
+    "linea": "Calvo manifiesta un entusiasmo especial por la película y considera que su construcción cinematográfica está incluso más lograda que la de Pulp Fiction.",
+    "tono": "entusiasta",
+    "video": "LEH6RxRmehQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 67460,
+    "fa_titulo": "Los odiosos ocho",
+    "fa_titulo_original": "The Hateful Eight",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film647932.html",
+    "letterboxd": 4.04,
+    "critica": "Óscar a mejor banda sonora; Mark Kermode reconoce sus logros teatrales e interpretativos, aunque cuestiona sus excesos de duración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=647932",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=712",
+     "https://www.theguardian.com/film/2016/jan/10/the-hateful-eight-review-quentin-tarantino-mark-kermode"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte el encierro, la desconfianza y la tensión verbal de Reservoir Dogs (4,5★) y 12 Angry Men (5★). Tarantino y Tim Roth presentan medias claramente superiores a tu valoración habitual.",
+    "a_favor": [
+     "Quentin Tarantino: 4,17★ en 3 películas",
+     "Tim Roth: 4,25★ en 2 películas",
+     "Reservoir Dogs: 4,5★",
+     "Misterio: 3,82★ en 25 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:42",
+ "actualizado": "2026-12-07 02:47",
  "cuenta": {
-  "Imprescindible": 218,
-  "Probable": 288,
+  "Imprescindible": 225,
+  "Probable": 294,
   "En observación": 182,
-  "Pasa": 144
+  "Pasa": 151
  }
 }
