@@ -22549,13 +22549,680 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": "Probable"
+  },
+  "sc:aquaman:2018": {
+   "estado": "Pasa",
+   "resumen": "James Wan convierte una aventura de superhéroes en un espectáculo visual delirante, pero su 5,6 en FilmAffinity y las críticas a sus excesos narrativos aconsejan dejarla pasar. Calvo disfruta de su desvergüenza, sin considerarla una buena película.",
+   "sensacine": {
+    "linea": "Calvo reconoce sus defectos, pero disfruta de su libertad visual y asegura que ganó enteros con los revisionados.",
+    "tono": "mixto",
+    "video": "dM2Ntrw9HSM"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 25886,
+    "fa_titulo": "Aquaman",
+    "fa_titulo_original": "Aquaman",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film324695.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida: 19 críticas positivas de 45 en FilmAffinity; El País y The Guardian cuestionaron sus excesos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film324695.html",
+     "https://www.theguardian.com/film/2018/dec/11/aquaman-review-a-complete-bellyflop-jason-momoa"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de James Wan, The Conjuring 2 (4★), aunque aquí trabaja un género muy diferente.",
+    "a_favor": [
+     "James Wan: 4★ en una película"
+    ],
+    "en_contra": [
+     "Patrick Wilson: media de 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:avengers endgame:2019": {
+   "estado": "Imprescindible",
+   "resumen": "Uno de los mayores acontecimientos cinematográficos del siglo XXI, con un 7,3 en FilmAffinity y una defensa entusiasta de Calvo. Su relevancia cultural y su ambiciosa resolución narrativa justifican verla, especialmente si conoces las entregas anteriores.",
+   "sensacine": {
+    "linea": "Calvo celebra su transformación del universo Marvel; Faty Martin destaca su condición de acontecimiento generacional.",
+    "tono": "entusiasta",
+    "video": "h1lD7SFjS3U"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 42931,
+    "fa_titulo": "Vengadores: Endgame",
+    "fa_titulo_original": "Avengers: Endgame",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film993884.html",
+    "letterboxd": null,
+    "critica": "The Guardian celebró su ambición y su capacidad para culminar más de una década de narración cinematográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film993884.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=126",
+     "https://www.theguardian.com/film/2019/apr/23/avengers-endgame-review-unconquerable-brilliance-takes-marvel-to-new-heights"
+    ]
+   },
+   "encaje": {
+    "texto": "El reparto ofrece señales moderadas: Josh Brolin promedia 3,88★ y Mark Ruffalo 3,5★. Su recomendación descansa principalmente en el consenso y su impacto cultural.",
+    "a_favor": [
+     "Josh Brolin: media de 3,88★ en 4 películas"
+    ],
+    "en_contra": [
+     "Mark Ruffalo: media de 3,5★ en 3 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bohemian rhapsody:2018": {
+   "estado": "Probable",
+   "resumen": "Su 7,2 en FilmAffinity, cuatro Óscar y la interpretación de Rami Malek justifican darle una oportunidad. Sin embargo, Calvo considera que su tratamiento de Freddie Mercury resulta demasiado convencional y complaciente.",
+   "sensacine": {
+    "linea": "Calvo critica los clichés del biopic y la idealización de Mercury, aunque reconoce el atractivo de las canciones y de Rami Malek.",
+    "tono": "mixto",
+    "video": "s3-tYrp_tUc"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 54304,
+    "fa_titulo": "Bohemian Rhapsody",
+    "fa_titulo_original": "Bohemian Rhapsody",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film486640.html",
+    "letterboxd": null,
+    "critica": "Cuatro Óscar y Globo de Oro a mejor drama; The Guardian cuestionó su tratamiento poco arriesgado de Mercury.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film486640.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.theguardian.com/film/2018/oct/23/bohemian-rhapsody-review-freddie-mercury-biopic-bites-the-dust"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:spider man into the spider verse:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Una revolución estética de la animación comercial, ganadora del Óscar y con un 7,6 en FilmAffinity. Calvo la considera una de las grandes películas de su década: su innovación visual trasciende ampliamente el cine infantil y de superhéroes.",
+   "sensacine": {
+    "linea": "Calvo la considera posiblemente la mejor película de animación de superhéroes de la historia y una de las mejores de su década.",
+    "tono": "entusiasta",
+    "video": "9996vPj6unA"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 32490,
+    "fa_titulo": "Spider-Man: Un nuevo universo",
+    "fa_titulo_original": "Spider-Man: Into the Spider-Verse",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film773389.html",
+    "letterboxd": null,
+    "critica": "Óscar y Globo de Oro a mejor animación; The Guardian elogió su inventiva formal y su adaptación del lenguaje del cómic.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film773389.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.theguardian.com/film/2018/dec/16/spider-man-into-the-spider-verse-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Su experimentación visual y el uso narrativo de universos paralelos guardan afinidad con Everything Everywhere All at Once (5★).",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:beoning:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Thriller psicológico surcoreano que convierte la desigualdad social, los celos y la incertidumbre en una atmósfera profundamente inquietante. Premio FIPRESCI en Cannes y una de las grandes películas de 2018 para Calvo, con un encaje especialmente claro en tu perfil.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra y destaca su ambigüedad moral, la interpretación de Steven Yeun y su extraordinaria puesta en escena.",
+    "tono": "entusiasta",
+    "video": "mDvBlRf4gcY"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 9199,
+    "fa_titulo": "Burning",
+    "fa_titulo_original": "Beoning",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film813325.html",
+    "letterboxd": null,
+    "critica": "Premio FIPRESCI en Cannes; The Guardian elogió su extraordinaria construcción del misterio y la adaptación de Murakami.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film813325.html",
+     "https://www.filmaffinity.com/es/topgen.php?country=KR&fromyear=2018&genre=&nodoc=1¬vse=1&orderby=rc&toyear=2018",
+     "https://www.theguardian.com/film/2018/may/17/burning-review-cannes-2018-lee-chang-dong"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de misterio criminal, tensión psicológica y crítica social surcoreana conecta con Memories of Murder (5★) y Parasite (5★).",
+    "a_favor": [
+     "Memories of Murder: 5★",
+     "Parasite: 5★"
+    ],
+    "en_contra": [
+     "Steven Yeun: media de 2,75★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the man who killed don quixote:2018": {
+   "estado": "Pasa",
+   "resumen": "El proyecto maldito de Terry Gilliam conserva su imaginación visual, pero terminó convertido en una aventura irregular y agotadora. Su 5,4 en FilmAffinity y la profunda decepción de Calvo pesan más que la singularidad de su producción.",
+   "sensacine": {
+    "linea": "Calvo salió decepcionado de la clausura de Cannes: reconoce la artesanía de Gilliam, pero considera que la película resulta cargante.",
+    "tono": "negativo",
+    "video": "pnZYoZ_d9vo"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 3823,
+    "fa_titulo": "El hombre que mató a Don Quijote",
+    "fa_titulo_original": "The Man Who Killed Don Quixote",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film806256.html",
+    "letterboxd": null,
+    "critica": "Dos Goya técnicos y recepción dividida; Mark Kermode cuestionó su metraje y sus excesos narrativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film806256.html",
+     "https://www.theguardian.com/film/2020/feb/02/the-man-who-killed-don-quixote-review-terry-gilliam-jonathan-pryce-adam-driver"
+    ]
+   },
+   "encaje": {
+    "texto": "Stellan Skarsgård promedia 3,83★ en tres películas, una señal insuficiente para compensar la recepción negativa.",
+    "a_favor": [
+     "Stellan Skarsgård: media de 3,83★ en 3 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the favourite:2018": {
+   "estado": "Imprescindible",
+   "resumen": "Lanthimos transforma el drama de época en una comedia negra sobre el poder, la manipulación y la crueldad. Gran Premio del Jurado en Venecia, Óscar para Olivia Colman y un encaje directo con tu valoración de Bugonia (5★).",
+   "sensacine": {
+    "linea": "Calvo celebra su clasicismo radical, la iluminación natural, la valentía formal y las interpretaciones de sus tres protagonistas.",
+    "tono": "entusiasta",
+    "video": "po0LBQlwjsY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 30552,
+    "fa_titulo": "La favorita",
+    "fa_titulo_original": "The Favourite",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film625500.html",
+    "letterboxd": null,
+    "critica": "Gran Premio del Jurado en Venecia, diez nominaciones al Óscar y ocho premios del Cine Europeo; Mark Kermode elogió a las tres actrices.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film625500.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.theguardian.com/film/2018/dec/30/the-favourite-review-olivia-colman-emma-stone-rachel-weisz-yorgos-lanthimos"
+    ]
+   },
+   "encaje": {
+    "texto": "Lanthimos promedia 4,25★ en dos películas y Emma Stone 4★ en tres. La combinación de humor perverso y relaciones de poder conecta directamente con Bugonia (5★).",
+    "a_favor": [
+     "Yorgos Lanthimos: media de 4,25★",
+     "Bugonia: 5★",
+     "Emma Stone: media de 4★"
+    ],
+    "en_contra": [
+     "Joe Alwyn: media de 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:vice:2018": {
+   "estado": "Probable",
+   "resumen": "Sátira política sobre el ascenso de Dick Cheney, construida mediante un montaje experimental y una transformación física extraordinaria de Christian Bale. Calvo la defiende con entusiasmo, aunque tu 3★ a Don't Look Up aconseja moderar las expectativas.",
+   "sensacine": {
+    "linea": "Calvo destaca su impresionante documentación, la interpretación de Bale y los recursos narrativos y de montaje de McKay.",
+    "tono": "entusiasta",
+    "video": "s3-tYrp_tUc"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 18060,
+    "fa_titulo": "El vicio del poder",
+    "fa_titulo_original": "Vice",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film170500.html",
+    "letterboxd": null,
+    "critica": "Ocho nominaciones al Óscar; la interpretación de Bale recibió elogios, pero Brian Tallerico cuestionó la eficacia de su discurso político.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=170500",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.rogerebert.com/reviews/vice-2018"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Adam McKay, Don't Look Up (3★), que comparte su estilo satírico, didáctico y políticamente combativo.",
+    "a_favor": [],
+    "en_contra": [
+     "Don't Look Up: 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the meg:2018": {
+   "estado": "Pasa",
+   "resumen": "Espectáculo comercial de tiburones que no consigue aprovechar plenamente su premisa de serie B. Su 4,6 en FilmAffinity y la falta de tensión señalada por la crítica la alejan de las virtudes que hicieron de Jaws una de tus favoritas.",
+   "sensacine": {
+    "linea": "Calvo considera que funciona mejor como concepto que como película y lamenta que no abrace suficientemente su naturaleza disparatada.",
+    "tono": "mixto",
+    "video": "sPLzOgsxtuM"
+   },
+   "consenso": {
+    "filmaffinity": 4.6,
+    "fa_votos": 18563,
+    "fa_titulo": "Megalodón",
+    "fa_titulo_original": "The Meg",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film558874.html",
+    "letterboxd": null,
+    "critica": "Recepción mediocre; RogerEbert.com señala su escasa originalidad y fue nominada al Razzie como derivación de Jaws.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film558874.html",
+     "https://www.rogerebert.com/reviews/the-meg-2018"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte la premisa de Jaws (4,5★), pero no su construcción del suspense ni su ambición cinematográfica.",
+    "a_favor": [
+     "Jaws: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fast furious presents hobbs shaw:2019": {
+   "estado": "Pasa",
+   "resumen": "David Leitch apuesta por la química entre Dwayne Johnson y Jason Statham y las peleas espectaculares, pero sin demasiado interés narrativo. Su 5,4 en FilmAffinity y la valoración tibia de Calvo no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo aprecia su ligereza, la química del reparto y algunas escenas de acción, pero critica su duración y repetición de peleas.",
+    "tono": "mixto",
+    "video": "ynbPLhcCTG4"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 9614,
+    "fa_titulo": "Fast & Furious: Hobbs & Shaw",
+    "fa_titulo_original": "Fast & Furious Presents: Hobbs & Shaw",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film437706.html",
+    "letterboxd": null,
+    "critica": "RogerEbert.com reconoce su eficacia como entretenimiento, pero critica la acción confusa y la debilidad narrativa del último tercio.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film437706.html",
+     "https://www.rogerebert.com/reviews/fast-and-furious-presents-hobbs-and-shaw-2019"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:pirates of the caribbean the curse of the black pearl:2003": {
+   "estado": "Imprescindible",
+   "resumen": "Un clásico moderno del cine de aventuras que recupera el género de piratas mezclándolo con terror gótico y comedia. Su 7,2 con más de 158.000 votos, la icónica interpretación de Johnny Depp y la defensa de SensaCine justifican su importancia.",
+   "sensacine": {
+    "linea": "Faty Martin la considera una de las mejores películas de aventuras del siglo XXI por su combinación de humor, terror y épica.",
+    "tono": "entusiasta",
+    "video": "2tGPyklhgg8"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 158493,
+    "fa_titulo": "Piratas del Caribe: La maldición de la Perla Negra",
+    "fa_titulo_original": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film516020.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar; Time celebró su revitalización del género y Roger Ebert destacó a Depp y Geoffrey Rush con 3/4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=516020",
+     "https://www.filmaffinity.com/es/moviegenre.php?chv=list&genre=AV&nodoc=¬vse=&orderby=ratcount",
+     "https://www.filmaffinity.com/us/film516020.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:strangers on a train:1951": {
+   "estado": "Imprescindible",
+   "resumen": "Hitchcock construye un thriller psicológico alrededor de una propuesta criminal aparentemente absurda que desemboca en una pesadilla. Su 7,8 en FilmAffinity y el dominio de la tensión y la ambigüedad moral encajan con tus preferencias cinematográficas.",
+   "sensacine": {
+    "linea": "Calvo celebra su extraordinaria puesta en escena, la tensión psicológica y la fuerza cinematográfica de su último tercio.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 23283,
+    "fa_titulo": "Extraños en un tren",
+    "fa_titulo_original": "Strangers on a Train",
+    "fa_anio": 1951,
+    "fa_url": "https://www.filmaffinity.com/es/film966902.html",
+    "letterboxd": null,
+    "critica": "Diez críticas profesionales positivas de once en FilmAffinity; Roger Ebert la incluyó en su colección Great Movies.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film966902.html",
+     "https://www.rogerebert.com/reviews/great-movie-strangers-on-a-train-1951"
+    ]
+   },
+   "encaje": {
+    "texto": "Su exploración de la culpa, la obsesión y la violencia psicológica conecta con el tipo de suspense de Black Swan (5★) y Oldboy (5★).",
+    "a_favor": [
+     "Black Swan: 5★",
+     "Oldboy: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the man who knew too much:1956": {
+   "estado": "Imprescindible",
+   "resumen": "Hitchcock perfecciona su propia película de 1934 mediante una historia de espionaje y angustia familiar. Su célebre secuencia del Royal Albert Hall ejemplifica el suspense construido exclusivamente mediante imagen, montaje y música.",
+   "sensacine": {
+    "linea": "Calvo considera que supera al original británico y destaca la secuencia del concierto como una demostración magistral de puesta en escena.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 19606,
+    "fa_titulo": "El hombre que sabía demasiado",
+    "fa_titulo_original": "The Man Who Knew Too Much",
+    "fa_anio": 1956,
+    "fa_url": "https://www.filmaffinity.com/es/film372705.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor canción original; el BFI le dedicó una monografía que analiza su complejidad formal y sus dimensiones psicológicas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=372705",
+     "https://shop.bfi.org.uk/the-man-who-knew-too-much-bfi-film-classics-paperback/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dial m for murder:1954": {
+   "estado": "Imprescindible",
+   "resumen": "Un ejercicio de precisión narrativa en el que Hitchcock transforma un apartamento en una maquinaria de suspense. Su 8,2 en FilmAffinity y el aprovechamiento de un espacio prácticamente único conectan especialmente con tu valoración de 12 Angry Men.",
+   "sensacine": {
+    "linea": "Calvo la considera una joya y una lección de puesta en escena que convierte las limitaciones teatrales en virtudes cinematográficas.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 30691,
+    "fa_titulo": "Crimen perfecto",
+    "fa_titulo_original": "Dial M for Murder",
+    "fa_anio": 1954,
+    "fa_url": "https://www.filmaffinity.com/es/film899445.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca su sofisticación narrativa y su experimentación con la cámara; National Board of Review premió a Grace Kelly y John Williams.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?em=1&stext=crimen+perfecto&stype=title",
+     "https://www.filmaffinity.com/en/film899445.html",
+     "https://www.theguardian.com/film/2013/jul/25/dial-m-for-murder-3d-review1"
+    ]
+   },
+   "encaje": {
+    "texto": "Su concentración espacial, precisión de los diálogos y construcción lógica del conflicto tienen una afinidad clara con 12 Angry Men (5★).",
+    "a_favor": [
+     "12 Angry Men: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:north by northwest:1959": {
+   "estado": "Imprescindible",
+   "resumen": "Una de las obras fundamentales de Hitchcock y del thriller de espionaje moderno. Su 8,2 en FilmAffinity, el dominio del ritmo y la construcción visual de sus secuencias de suspense la convierten en una referencia cinematográfica prioritaria.",
+   "sensacine": {
+    "linea": "Calvo la considera la expresión más pura del ritmo, el suspense y las confusiones de identidad característicos de Hitchcock.",
+    "tono": "entusiasta",
+    "video": "B7w1qJiPKaQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 72625,
+    "fa_titulo": "Con la muerte en los talones",
+    "fa_titulo_original": "North by Northwest",
+    "fa_anio": 1959,
+    "fa_url": "https://www.filmaffinity.com/es/film351704.html",
+    "letterboxd": null,
+    "critica": "Tres nominaciones al Óscar; Sight and Sound elogió desde su estreno la inventiva de Hitchcock y la interpretación de Cary Grant.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film351704.html?origen=app",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/north-northwest-archive-review-pure-entertainment-that-never-puts-foot-wrong",
+     "https://www.theguardian.com/film/2009/jun/19/north-by-northwest-hitchcock-cary-grant-film-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:superman:1978": {
+   "estado": "Imprescindible",
+   "resumen": "La película que consolidó el modelo moderno de superproducción de superhéroes, con Christopher Reeve como interpretación definitoria del personaje. Su importancia histórica, el entusiasmo de Calvo y el respaldo de críticos como Roger Ebert justifican verla.",
+   "sensacine": {
+    "linea": "Calvo considera a Christopher Reeve el mejor Superman cinematográfico; Faty Martin destaca su influencia decisiva sobre el género.",
+    "tono": "entusiasta",
+    "video": "DaRdGMKweXg"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 82043,
+    "fa_titulo": "Superman",
+    "fa_titulo_original": "Superman: The Movie",
+    "fa_anio": 1978,
+    "fa_url": "https://www.filmaffinity.com/es/film170179.html",
+    "letterboxd": null,
+    "critica": "Trece críticas positivas de quince en FilmAffinity; Roger Ebert le otorgó 4/4 y Vincent Canby celebró su encanto y sentido del entretenimiento.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film170179.html",
+     "https://www.rogerebert.com/reviews/superman"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:starting 5:2024": {
+   "estado": "En observación",
+   "resumen": "Serie documental que sigue la temporada de cinco estrellas de la NBA, combinando competición y vida privada. Calvo disfruta especialmente del acceso a Jimmy Butler, pero sus 278 votos en FilmAffinity todavía no permiten establecer un consenso suficientemente sólido.",
+   "sensacine": {
+    "linea": "Calvo la incluye entre las series destacadas de 2024 como una propuesta dirigida principalmente a aficionados de la NBA.",
+    "tono": "positivo",
+    "video": "LqVMjDi3PPg"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 278,
+    "fa_titulo": "El 5 inicial",
+    "fa_titulo_original": "Starting 5",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film440935.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes: 60% de críticas positivas; Variety cuestiona su superficialidad. La serie documental Starting 5 no es la película September 5: el candidato mezcla ambas fichas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film440935.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=440935",
+     "https://www.metacritic.com/tv/starting-5/",
+     "https://www.rottentomatoes.com/tv/starting_5"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:suicide squad:2016": {
+   "estado": "Pasa",
+   "resumen": "Una adaptación de DC perjudicada por su montaje caótico, la acumulación de personajes y el uso insistente de canciones comerciales. El 4,7 en FilmAffinity y el rechazo reiterado de Calvo ofrecen pocas razones para recuperarla.",
+   "sensacine": {
+    "linea": "Calvo la considera uno de los grandes tropiezos cinematográficos de DC; Lume critica su utilización indiscriminada de canciones.",
+    "tono": "negativo",
+    "video": "79q3UZSdcSI"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 39174,
+    "fa_titulo": "Escuadrón suicida",
+    "fa_titulo_original": "Suicide Squad",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film592391.html",
+    "letterboxd": null,
+    "critica": "Óscar técnico de maquillaje, pero fuerte rechazo crítico; Christy Lemire cuestionó su caos narrativo y su incapacidad para desarrollar personajes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film592391.html",
+     "https://www.rogerebert.com/reviews/suicide-squad-2016"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:deadpool:2016": {
+   "estado": "Probable",
+   "resumen": "Comedia negra de superhéroes que utiliza violencia explícita, irreverencia y rupturas de la cuarta pared para cuestionar las convenciones del género. Su 6,8 en FilmAffinity y su impacto industrial justifican verla, aunque conserva una estructura narrativa bastante convencional.",
+   "sensacine": {
+    "linea": "Sequio destaca su humor negro, su violencia y el riesgo comercial; Calvo reconoce su enorme aceptación popular.",
+    "tono": "entusiasta",
+    "video": "PLNGJ4D-EIk"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 57863,
+    "fa_titulo": "Deadpool",
+    "fa_titulo_original": "Deadpool",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film244059.html",
+    "letterboxd": null,
+    "critica": "Dos nominaciones a los Globos de Oro y notable impacto comercial del cine de superhéroes para adultos; RogerEbert.com cuestionó su rebeldía superficial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film244059.html",
+     "https://www.rogerebert.com/reviews/deadpool-2016",
+     "https://www.rottentomatoes.com/m/deadpool"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:who framed roger rabbit:1988": {
+   "estado": "Imprescindible",
+   "resumen": "Una rareza cinematográfica que combina animación, cine negro y sátira del poder mediante una innovación técnica extraordinaria. Ganó tres Óscar competitivos y uno especial, y Calvo la sitúa entre sus películas favoritas de toda la historia.",
+   "sensacine": {
+    "linea": "Calvo la considera una de sus películas favoritas; Dani Mangas destaca que su experimentación técnica está al servicio del discurso narrativo.",
+    "tono": "entusiasta",
+    "video": "IE3WPItdMT0"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 67593,
+    "fa_titulo": "¿Quién engañó a Roger Rabbit?",
+    "fa_titulo_original": "Who Framed Roger Rabbit",
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film416057.html",
+    "letterboxd": null,
+    "critica": "Tres Óscar competitivos y un premio especial por su animación; Roger Ebert le otorgó 4/4 por su inventiva cinematográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film416057.html",
+     "https://www.rogerebert.com/reviews/who-framed-roger-rabbit-1988"
+    ]
+   },
+   "encaje": {
+    "texto": "Su hibridación de géneros y experimentación formal conecta con Everything Everywhere All at Once (5★). Christopher Lloyd promedia 4,25★ en dos películas.",
+    "a_favor": [
+     "Everything Everywhere All at Once: 5★",
+     "Christopher Lloyd: media de 4,25★ en 2 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 00:10",
+ "actualizado": "2026-12-07 02:15",
  "cuenta": {
-  "Imprescindible": 166,
-  "Probable": 235,
-  "En observación": 180,
-  "Pasa": 131
+  "Imprescindible": 177,
+  "Probable": 238,
+  "En observación": 181,
+  "Pasa": 136
  }
 }
