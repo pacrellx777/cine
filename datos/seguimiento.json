@@ -28406,7 +28406,8 @@
    "poster_de": "tmdb",
    "alias_es": [
     "Cape Fear"
-   ]
+   ],
+   "serie_verificada_es": "https://www.themoviedb.org/tv/277439"
   },
   "sc:avatar fire and ash:2025": {
    "titulo": "Avatar: Fire and Ash",
@@ -30733,7 +30734,8 @@
    "poster_de": "tmdb",
    "alias_es": [
     "The Last of Us"
-   ]
+   ],
+   "serie_verificada_es": "https://www.themoviedb.org/tv/100088"
   },
   "sc:cry macho:2021": {
    "titulo": "Cry Macho",
@@ -47206,7 +47208,8 @@
    },
    "alias_es": [
     "Daredevil: Born Again (Temporada 2)"
-   ]
+   ],
+   "serie_verificada_es": "https://www.themoviedb.org/tv/202555"
   },
   "sc:deadpool:2016": {
    "titulo": "Deadpool",
