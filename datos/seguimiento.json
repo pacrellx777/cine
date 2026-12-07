@@ -17005,7 +17005,14 @@
    "titulo_es_verificado": "El entrante",
    "alias_es": [
     "The Incomer"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Incomer",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "SensaCine indica «próximamente en cines» sin día concreto.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-1000037197/"
+   }
   },
   "sc:leviticus:2024": {
    "titulo": "Leviticus",
@@ -17095,11 +17102,23 @@
    "imdb_votos": 283,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2026-10-08"
+    "preestreno": "2026-10-08",
+    "cines": "2027-01-29"
    },
    "alias_es": [
     "River"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "River",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "River · estreno en salas españolas.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-1000034882/",
+    "fecha_salas": "2027-01-29",
+    "titulo_es": "River"
+   },
+   "titulo_es_verificado": "River",
+   "fuente_estreno_es": "https://www.sensacine.com/peliculas/pelicula-1000034882/"
   },
   "sc:the social reckoning:2026": {
    "titulo": "The Social Reckoning",
@@ -17508,7 +17527,14 @@
    "peso_fuentes": 10,
    "alias_es": [
     "Bucking Bastard"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Bucking Bastard",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.dodmagazine.es/pelicula-bucking-fastard/"
+   }
   },
   "sc:primetime:2026": {
    "titulo": "Primetime",
@@ -17545,7 +17571,14 @@
    "titulo_es_verificado": "Primetime",
    "alias_es": [
     "Primetime"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Primetime",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-1000013908/"
+   }
   },
   "sc:wild horse nine:2026": {
    "titulo": "Wild Horse Nine",
@@ -18821,7 +18854,14 @@
    "peso_fuentes": 45,
    "alias_es": [
     "Possible Love"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Ganeunghan sarang",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/82106490"
+   }
   },
   "sc:basics of philosophy:2024": {
    "titulo": "Basics of Philosophy",
@@ -19740,7 +19780,14 @@
    "peso_fuentes": 10,
    "alias_es": [
     "Rosebush Pruning"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Rosebush Pruning",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "La ficha española anuncia un estreno en salas todavía sin día.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-316571/"
+   }
   },
   "sc:kabul jan:2025": {
    "titulo": "Kabul Jan",
@@ -19760,7 +19807,14 @@
    "titulo_es_verificado": "Kabul Jan",
    "alias_es": [
     "No Good Men"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Kabul Jan",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "No Good Men figura como próximo estreno en salas. El pase de Cinema Jove se celebró en junio.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-318151/"
+   }
   },
   "sc:black phone 2:2025": {
    "titulo": "Black Phone 2",
@@ -20778,7 +20832,14 @@
    },
    "alias_es": [
     "Highest 2 Lowest"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Highest 2 Lowest",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Apple TV. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://tv.apple.com/es/movie/del-cielo-al-infierno/umc.cmc.3rbg43tt2brl2cp5wwacfrmhx"
+   }
   },
   "sc:alpha:2025": {
    "titulo": "Alpha",
@@ -21108,10 +21169,23 @@
    "imdb_nota": 6.2,
    "imdb_votos": 1678,
    "mirado": "2026-12-07",
-   "fechas_es": {},
+   "fechas_es": {
+    "cines": "2026-03-20"
+   },
    "alias_es": [
     "Partir un jour"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Partir un jour",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Elegir mi vida · estreno en salas españolas.",
+    "fuente": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=31226",
+    "fecha_salas": "2026-03-20",
+    "titulo_es": "Elegir mi vida"
+   },
+   "titulo_es_verificado": "Elegir mi vida",
+   "fuente_estreno_es": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=31226"
   },
   "sc:mission impossible the final reckoning:2025": {
    "titulo": "Mission: Impossible - The Final Reckoning",
@@ -21531,7 +21605,17 @@
    "poster_de": "tmdb",
    "alias_es": [
     "Si es martes, es asesinato"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Si es martes, es asesinato",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://prensa.disney.es/noticias/ya-disponibles-el-p%C3%B3ster-oficial-y-la-cabecera-de-la-serie-original",
+    "titulo_es": "Si es martes, es asesinato"
+   },
+   "titulo_es_verificado": "Si es martes, es asesinato",
+   "serie_verificada_es": "https://prensa.disney.es/noticias/ya-disponibles-el-p%C3%B3ster-oficial-y-la-cabecera-de-la-serie-original"
   },
   "sc:good boy:2025": {
    "titulo": "Good Boy",
@@ -21959,7 +22043,16 @@
    "alias_es": [
     "Los sudarios",
     "The Shrouds"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Shrouds",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica Filmin como vía de estreno en España.",
+    "fuente": "https://www.ecartelera.com/peliculas/los-sudarios/",
+    "titulo_es": "Los sudarios"
+   },
+   "titulo_es_verificado": "Los sudarios"
   },
   "sc:the room next door:2024": {
    "titulo": "The Room Next Door",
@@ -22171,7 +22264,14 @@
    "fechas_es": {},
    "alias_es": [
     "The Surfer"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Surfer",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica alquiler digital como vía de estreno en España.",
+    "fuente": "https://www.sensacine.com/noticias/cine/noticia-1000213386/"
+   }
   },
   "sc:hit man:2023": {
    "titulo": "Hit Man",
@@ -28849,7 +28949,14 @@
    },
    "alias_es": [
     "Peaky Blinders: El hombre inmortal"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Peaky Blinders: The Immortal Man",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica Netflix como vía de estreno en España.",
+    "fuente": "https://www.hobbyconsolas.com/hobbycine/peaky-blinders-el-hombre-inmortal-2026"
+   }
   },
   "sc:torrente presidente:2026": {
    "titulo": "Torrente Presidente",
@@ -29073,7 +29180,17 @@
    "poster_tmdb_no": "2026-12-07",
    "alias_es": [
     "La maldición de Widow's Bay"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Curse of Widow's Bay",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://tv.apple.com/es/show/la-maldicion-de-widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2?at=1010lMs7&ct=playmax_apple_tv_plus&itscg=30200&itsct=tv_box_link",
+    "titulo_es": "La maldición de Widow's Bay"
+   },
+   "titulo_es_verificado": "La maldición de Widow's Bay",
+   "serie_verificada_es": "https://tv.apple.com/es/show/la-maldicion-de-widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2?at=1010lMs7&ct=playmax_apple_tv_plus&itscg=30200&itsct=tv_box_link"
   },
   "sc:28 years later the temple of bones:2026": {
    "titulo": "28 Years Later: The Temple of Bones",
@@ -29631,7 +29748,21 @@
    "poster_de": "tmdb",
    "alias_es": [
     "Zona 3"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "151",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Zona 3 · estreno en salas españolas.",
+    "fuente": "https://suriacomunicacion.es/portfolio/zona-tres/",
+    "fecha_salas": "2026-04-24",
+    "titulo_es": "Zona 3"
+   },
+   "titulo_es_verificado": "Zona 3",
+   "fuente_estreno_es": "https://suriacomunicacion.es/portfolio/zona-tres/",
+   "fechas_es": {
+    "cines": "2026-04-24"
+   }
   },
   "sc:something terrible is about to happen:2026": {
    "titulo": "Something Terrible Is About to Happen",
@@ -29647,7 +29778,17 @@
    "poster_tmdb_no": "2026-12-07",
    "alias_es": [
     "Algo terrible está a punto de suceder"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Something Terrible Is About to Happen",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://images.assettype.com/mimorelia/2026-01-07/x0fthp3c/archivosecretonetflix.pdf#page=9",
+    "titulo_es": "Algo terrible está a punto de suceder"
+   },
+   "titulo_es_verificado": "Algo terrible está a punto de suceder",
+   "serie_verificada_es": "https://images.assettype.com/mimorelia/2026-01-07/x0fthp3c/archivosecretonetflix.pdf#page=9"
   },
   "sc:toy story 5:2026": {
    "titulo": "Toy Story 5",
@@ -29757,7 +29898,14 @@
    },
    "alias_es": [
     "Nickel Boys"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Nickel Boys",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica Prime Video como vía de estreno en España.",
+    "fuente": "https://www.esquire.com/es/actualidad/cine/a63969069/nickel-boys-oscar-donde-ver-prime-video/"
+   }
   },
   "sc:thor love and thunder:2022": {
    "titulo": "Thor: Love and Thunder",
@@ -30168,7 +30316,16 @@
    },
    "alias_es": [
     "Predator: Asesino de asesinos"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Predator: Killer of Killers",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Disney+. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.disneyplus.com/es-es/browse/entity-5ded19e6-73f5-4c65-a4f8-759bce8d1114?msockid=3e246f59073861c117d579d006496076",
+    "titulo_es": "Predator: Asesino de asesinos"
+   },
+   "titulo_es_verificado": "Predator: Asesino de asesinos"
   },
   "sc:atlas:2024": {
    "titulo": "Atlas",
@@ -37819,7 +37976,16 @@
    },
    "alias_es": [
     "El abismo secreto"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Gorge",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Apple TV. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://tv.apple.com/es/movie/el-abismo-secreto/umc.cmc.26o403koqo2klixc0jtqy6tmc?ctx_brand=tvs.sbd.4000",
+    "titulo_es": "El abismo secreto"
+   },
+   "titulo_es_verificado": "El abismo secreto"
   },
   "sc:the iron claw:2023": {
    "titulo": "The Iron Claw",
@@ -39789,45 +39955,22 @@
    "origen": [
     "sensacine"
    ],
-   "jw_titulo": "Dragón",
-   "tmdb": "1273049",
-   "imdb": "tt32080876",
-   "jw": "https://www.justwatch.com/es/pelicula/dragon-2025",
-   "cines": [],
-   "mis_plataformas": [],
-   "otras_plataformas": [
-    "Netflix"
-   ],
-   "enlaces": {},
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/326967931/s332/dragon-2025.webp",
-   "fondo": "https://images.justwatch.com/backdrop/326967939/s1440/dragon-2025.webp",
-   "sinopsis": "Tras una desilusión amorosa, un estudiante destacado se abre paso en el mundo del fraude financiero. Pero las mentiras se acumulan..., y su fachada comienza a desmoronarse.",
-   "duracion": 157,
-   "generos_jw": [
-    "cmy",
-    "drm",
-    "rma"
-   ],
-   "reparto": [
-    "Pradeep Ranganathan",
-    "Anupama Parameswaran",
-    "Kayadu Lohar",
-    "Mysskin",
-    "Gautham Vasudev Menon",
-    "K. S. Ravikumar",
-    "George Mariyan",
-    "Indumathi Manikandan"
-   ],
-   "imdb_nota": 7.8,
-   "imdb_votos": 19800,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "digital": "2025-03-21"
-   },
    "alias_es": [
     "La casa del dragón (Temporada 2)"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "House of the Dragon (Season 2)",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://www.hbomax.com/es/es/show/c68e69d7-9317-428a-a615-cdf8fe5a2e06",
+    "titulo_es": "La casa del dragón (temporada 2)",
+    "descartar_jw": "Dragón"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "La casa del dragón (temporada 2)",
+   "serie_verificada_es": "https://www.hbomax.com/es/es/show/c68e69d7-9317-428a-a615-cdf8fe5a2e06"
   },
   "sc:no time to die:2021": {
    "titulo": "No Time to Die",
@@ -40000,7 +40143,16 @@
    },
    "alias_es": [
     "Electric State"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "The Electric State",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/81601562?clip=81992593&s=a&trg=cp&trkid=13747225&vlang=es",
+    "titulo_es": "Estado eléctrico"
+   },
+   "titulo_es_verificado": "Estado eléctrico"
   },
   "sc:blue beetle:2023": {
    "titulo": "Blue Beetle",
@@ -44601,41 +44753,21 @@
    "origen": [
     "sensacine"
    ],
-   "jw_titulo": "Leaving Neverland 2",
-   "tmdb": "1437701",
-   "imdb": "tt35856123",
-   "jw": "https://www.justwatch.com/es/pelicula/leaving-neverland-2-surviving-michael-jackson",
-   "cines": [],
-   "mis_plataformas": [
-    "Movistar Plus+"
-   ],
-   "otras_plataformas": [
-    "Movistar Plus+ Ficción Total "
-   ],
-   "enlaces": {
-    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=3405364&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-   },
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/345682108/s332/leaving-neverland-2-surviving-michael-jackson.webp",
-   "fondo": "https://images.justwatch.com/backdrop/327443886/s1440/leaving-neverland-2-surviving-michael-jackson.webp",
-   "sinopsis": "Una década después de romper su silencio, Wade Robson y James Safechuck siguen luchando en los tribunales por justicia. Esta entrega retoma sus denuncias contra las empresas de Michael Jackson, tras años de rechazos judiciales. Mientras esperan un nuevo juicio, reviven el coste personal y legal de enfrentarse al legado del artista.",
-   "duracion": 54,
-   "generos_jw": [
-    "doc"
-   ],
-   "reparto": [
-    "James Safechuck",
-    "Wade Robson",
-    "Michael Jackson",
-    "Dan Reed"
-   ],
-   "imdb_nota": 4.3,
-   "imdb_votos": 939,
    "mirado": "2026-12-07",
-   "fechas_es": {},
    "alias_es": [
     "Leaving Neverland"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Leaving Neverland",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "El vídeo guardado describe el documental de Dan Reed de 2019. El enlace anterior llevaba a la secuela de 2025.",
+    "fuente": "https://www.movistarplus.es/comunicacion/wp-content/uploads/2025/03/RESUMEN-DE-MEDIOS-18-3-2025.pdf#page=6",
+    "descartar_jw": "Leaving Neverland 2",
+    "titulo_es": "Leaving Neverland"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "Leaving Neverland"
   },
   "sc:dumbo:2019": {
    "titulo": "Dumbo",
@@ -47041,51 +47173,22 @@
    "origen": [
     "sensacine"
    ],
-   "jw_titulo": "Jefes de Estado",
-   "tmdb": "749170",
-   "imdb": "tt13357520",
-   "jw": "https://www.justwatch.com/es/pelicula/heads-of-state",
-   "cines": [],
-   "mis_plataformas": [
-    "Prime Video"
-   ],
-   "otras_plataformas": [],
-   "enlaces": {
-    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.587f6994-b7d2-4726-a7c9-f3e84d6a650d"
-   },
-   "digital": [
-    "Amazon Video",
-    "Apple TV Store",
-    "Rakuten TV"
-   ],
-   "poster": "https://images.justwatch.com/poster/330349956/s332/heads-of-state.webp",
-   "fondo": "https://images.justwatch.com/backdrop/330275314/s1440/heads-of-state.webp",
-   "sinopsis": "El primer ministro del Reino Unido y el presidente de EE. UU. tienen una rivalidad pública que pone en riesgo la alianza entre sus países. Pero cuando se convierten en el blanco de un poderoso enemigo, se ven obligados a confiar el uno en el otro. Aliados con Noel, una agente del MI6, intenta frustrar una conspiración que amenaza al mundo libre.",
-   "duracion": 117,
-   "generos_jw": [
-    "act",
-    "cmy",
-    "trl"
-   ],
-   "reparto": [
-    "John Cena",
-    "Idris Elba",
-    "Priyanka Chopra Jonas",
-    "Paddy Considine",
-    "Carla Gugino",
-    "Stephen Root",
-    "Jack Quaid",
-    "Sarah Niles"
-   ],
-   "imdb_nota": 6.4,
-   "imdb_votos": 74027,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "digital": "2025-07-02"
-   },
    "alias_es": [
     "Estado de Fuga"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Estado de Fuga",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://www.sensacine.com/series/serie-1000002246/temporada-1000003970/",
+    "titulo_es": "Estado de fuga 1986",
+    "descartar_jw": "Jefes de Estado"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "Estado de fuga 1986",
+   "serie_verificada_es": "https://www.sensacine.com/series/serie-1000002246/temporada-1000003970/"
   },
   "sc:anatomia de un instante:2024": {
    "titulo": "Anatomía de un instante",
@@ -47889,7 +47992,16 @@
    "poster_tmdb_no": "2026-12-07",
    "alias_es": [
     "Despelote"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Fixated",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/title/82038224",
+    "titulo_es": "Despelote"
+   },
+   "titulo_es_verificado": "Despelote"
   },
   "sc:caught by the tides:2024": {
    "titulo": "Caught by the Tides",
@@ -48490,7 +48602,14 @@
    },
    "alias_es": [
     "Friendship"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Friendship",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Movistar Plus+. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.movistarplus.es/cine/amigos/ficha?id=4078129&tipo=E"
+   }
   },
   "sc:tardes de soledad:2024": {
    "titulo": "Tardes de soledad",
@@ -48608,7 +48727,16 @@
    },
    "alias_es": [
     "Estragos"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "Havoc",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/81330790",
+    "titulo_es": "Estragos"
+   },
+   "titulo_es_verificado": "Estragos"
   },
   "sc:sentimental value:2025": {
    "titulo": "Sentimental Value",
@@ -68338,8 +68466,20 @@
    "imdb_votos": 958,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2026-09-23"
-   }
+    "preestreno": "2026-09-23",
+    "cines": "2027-01-29"
+   },
+   "revision_salas_es": {
+    "titulo": "The Debut",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "El debut · estreno en salas españolas.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-1000015811/",
+    "fecha_salas": "2027-01-29",
+    "titulo_es": "El debut"
+   },
+   "titulo_es_verificado": "El debut",
+   "fuente_estreno_es": "https://www.sensacine.com/peliculas/pelicula-1000015811/"
   },
   "os:i play rocky": {
    "titulo": "I Play Rocky",
@@ -68439,8 +68579,20 @@
    "imdb_votos": 1715,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2026-10-26"
-   }
+    "preestreno": "2026-10-26",
+    "cines": "2027-01-22"
+   },
+   "revision_salas_es": {
+    "titulo": "Elsinore",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Elsinor · estreno en salas españolas.",
+    "fuente": "https://animux.es/noticia/elsinor-andrew-scott-olivia-colman-22-enero",
+    "fecha_salas": "2027-01-22",
+    "titulo_es": "Elsinor"
+   },
+   "titulo_es_verificado": "Elsinor",
+   "fuente_estreno_es": "https://animux.es/noticia/elsinor-andrew-scott-olivia-colman-22-enero"
   },
   "os:artificial": {
    "titulo": "Artificial",
@@ -68718,6 +68870,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2026-11-13"
+   },
+   "revision_salas_es": {
+    "titulo": "Being Heumann",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Apple TV. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://tv.apple.com/es/movie/siendo-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55?ctx_agid=b5d63337&ctx_brand=tvs.sbd.4000"
    }
   },
   "os:behemoth": {
@@ -68761,7 +68920,14 @@
    "imdb_nota": 7.2,
    "imdb_votos": 2189,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Behemoth!",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "Disney España anuncia el 6 de enero de 2027 para la obra de Tony Gilroy. La ficha del catálogo atribuye la dirección a Bassam Tariq.",
+    "fuente": "https://prensa.disney.es/noticias/behemothyadisponibleelnuevotr%C3%A1ilerdelapel%C3%ADculaprotagonizadaporpedropascal.6deenerosoloencines"
+   }
   },
   "os:once upon a time in harlem": {
    "titulo": "Once Upon a Time in Harlem",
@@ -68797,6 +68963,13 @@
    "titulo_es_verificado": "Once Upon a Time in Harlem",
    "fechas_es": {
     "preestreno": "2026-10-25"
+   },
+   "revision_salas_es": {
+    "titulo": "Once Upon a Time in Harlem",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de SEMINCI acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://www.seminci.com/peliculas/once-upon-a-time-in-harlem/"
    }
   },
   "os:minotaur": {
@@ -68941,7 +69114,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/sOSrlaXvItVdwU1P5Qpttcl12sd.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/yzNoanH2Jfn5bj7d6reKeaAbd4S.jpg",
    "tmdb_poster_id": "movie/1596332",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "American Doctor",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.conic.film/films/americandoctor"
+   }
   },
   "os:nuisance bear": {
    "titulo": "Nuisance Bear",
@@ -68957,7 +69137,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/bo2HD9KNt9TggBYG23OsopGOjQK.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/hqDiQteXWMoyezEmbPy0nRYdUST.jpg",
    "tmdb_poster_id": "movie/1595210",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Nuisance Bear",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://filmsandfestivals.britishcouncil.org/projects/nuisance-bear"
+   }
   },
   "os:hoppers": {
    "titulo": "Hoppers",
@@ -69027,7 +69214,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
    "tmdb_poster_id": "movie/1316999",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Tangles",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por Matadero Madrid. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.mataderomadrid.org/programacion/tangles"
+   }
   },
   "os:ray gunn": {
    "titulo": "Ray Gunn",
@@ -69079,8 +69273,20 @@
    "imdb_votos": 680,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2026-12-18"
-   }
+    "digital": "2026-12-18",
+    "cines": "2026-12-04"
+   },
+   "revision_salas_es": {
+    "titulo": "Ray Gunn",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Ray Gunn · estreno en salas españolas.",
+    "fuente": "https://www.youtube.com/watch?v=oY_reum_Dys",
+    "fecha_salas": "2026-12-04",
+    "titulo_es": "Ray Gunn"
+   },
+   "titulo_es_verificado": "Ray Gunn",
+   "fuente_estreno_es": "https://www.youtube.com/watch?v=oY_reum_Dys"
   },
   "os:iron boy": {
    "titulo": "Iron Boy",
@@ -69205,7 +69411,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
    "tmdb_poster_id": "movie/1458099",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "The Only Living Pickpocket in New York",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de FICX acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://ficx.tv/eventos/the-only-living-pickpocket-in-new-york/"
+   }
   },
   "os:misty green": {
    "titulo": "Misty Green",
@@ -69846,7 +70059,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/3tQm0pi2gLYfP0strNg0K6PATBK.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/pSvZcHQtgwCmyUrR265AHbmi5x9.jpg",
    "tmdb_poster_id": "movie/1430386",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Woman and Child",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/477311/"
+   }
   },
   "fu:young mothers:2025": {
    "titulo": "Young Mothers",
@@ -69966,7 +70186,14 @@
    "imdb_nota": 6.6,
    "imdb_votos": 834,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "At Work",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica Filmin como vía de estreno en España.",
+    "fuente": "https://www.lacartelera.com/en/magazine/at-work-donzelli-filmin-august-21-venice-screenplay/"
+   }
   },
   "fu:below the clouds:2025": {
    "titulo": "Below the Clouds",
@@ -70015,6 +70242,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2026-03-27"
+   },
+   "revision_salas_es": {
+    "titulo": "Below the Clouds",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/below-the-clouds/"
    }
   },
   "fu:bravo bene:2025": {
@@ -70039,7 +70273,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/a4RCHWvhFVS3OxuPehTcAutlFZp.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/lYhpl0vilv0CwLH5rZypRSqxeZx.jpg",
    "tmdb_poster_id": "movie/1276271",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Bravo Bene!",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de ZINEBI acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://zinebi.eus/eu/programazioa/bariazioak/"
+   }
   },
   "fu:duse:2025": {
    "titulo": "Duse",
@@ -70121,7 +70362,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/s477jLei4X5iERXXtiH6pQDmDif.jpg",
    "tmdb_poster_id": "movie/1438959",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Elisa"
+   "titulo_es_verificado": "Elisa",
+   "revision_salas_es": {
+    "titulo": "Elisa",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por Atlàntida Mallorca Film Fest. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://atlantidafilmfest.com/festival/programacio/el-caso-elisa/"
+   }
   },
   "fu:girl:2025": {
    "titulo": "Girl",
@@ -70145,7 +70393,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/cCVhkI6FweXQUmcScyLZqdsAeXh.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/3r2CNASRlOvK2QqqpqVUsixN4aq.jpg",
    "tmdb_poster_id": "movie/1357759",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Girl",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/girl/"
+   }
   },
   "fu:jay kelly:2025": {
    "titulo": "Jay Kelly",
@@ -70234,7 +70489,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/jN4x0pgxKD0cWayIfySPhsopXIp.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/jkyjkLuKxKa2PXaTcPDfrBUHxi8.jpg",
    "tmdb_poster_id": "tv/207411",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Orphan",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/orphan/"
+   }
   },
   "fu:silent friend:2025": {
    "titulo": "Silent Friend",
@@ -70388,7 +70650,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/wUXFMv8ElNIIGjxrORF9SdLGiVk.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/kDRhvKxJ1lx7vmvfJ8D18MmItUb.jpg",
    "tmdb_poster_id": "movie/1329673",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "The Sun Rises on Us All",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/ri-gua-zhong-tian-sun-rises-us-all"
+   }
   },
   "fu:the testament of ann lee:2025": {
    "titulo": "The Testament of Ann Lee",
@@ -70541,7 +70810,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/yF9t1erLr7qZu17cTiXggyUcS3R.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/n493br0MLJHASsqEsUwG5PvxDkN.jpg",
    "tmdb_poster_id": "tv/237150",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Ari",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Gijón. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://63.ficx.tv/peliculas/ari/"
+   }
   },
   "fu:the blue trail:2025": {
    "titulo": "The Blue Trail",
@@ -70756,7 +71032,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/vL2VgxcmiQuYRkOnYc20Z34gbQs.jpg",
    "tmdb_poster_id": "movie/1275332",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "想飞的女孩"
+   "titulo_es_verificado": "想飞的女孩",
+   "revision_salas_es": {
+    "titulo": "Girls on Wire",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://claudiatomassini.com/films/detail/girls-on-wire"
+   }
   },
   "fu:hot milk:2025": {
    "titulo": "Hot Milk",
@@ -70804,7 +71087,14 @@
    "imdb_nota": 5.6,
    "imdb_votos": 4152,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Hot Milk",
+    "revisado": "2026-12-07",
+    "resultado": "Estreno directo en plataforma",
+    "detalle": "La fuente identifica HBO Max como vía de estreno en España.",
+    "fuente": "https://cinerama.es/peliculas/agua-salada/"
+   }
   },
   "fu:the ice tower:2025": {
    "titulo": "The Ice Tower",
@@ -71047,7 +71337,21 @@
    "poster": "https://image.tmdb.org/t/p/w342/vOQK93ALWtmVuiVSzvDHZCAfa0D.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/lFBWf5TgvWpoQivn8M6YuEl1xe1.jpg",
    "tmdb_poster_id": "movie/1421153",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Living the Land",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Vivir la tierra · estreno en salas españolas.",
+    "fuente": "https://avalon.me/peliculas/vivir-la-tierra/",
+    "fecha_salas": "2026-08-14",
+    "titulo_es": "Vivir la tierra"
+   },
+   "titulo_es_verificado": "Vivir la tierra",
+   "fuente_estreno_es": "https://avalon.me/peliculas/vivir-la-tierra/",
+   "fechas_es": {
+    "cines": "2026-08-14"
+   }
   },
   "fu:the message:2025": {
    "titulo": "The Message",
@@ -71212,6 +71516,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-11-14"
+   },
+   "revision_salas_es": {
+    "titulo": "Reflection in a Dead Diamond",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Movistar Plus+. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.movistarplus.es/cine/reflejo-en-un-diamante-muerto/ficha?id=4263595&tipo=E"
    }
   },
   "fu:the safe house:2025": {
@@ -71236,7 +71547,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/zcEKH98TM6ZGzWsinyiwZabH3pW.jpg",
    "tmdb_poster_id": "movie/1692939",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "The Safe House",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/472652/"
+   }
   },
   "fu:timestamp:2025": {
    "titulo": "Timestamp",
@@ -71260,7 +71578,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/dQjthlr9atzXLxE67toKRRYCBxF.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/f18FOP5wKaUbWfBkmAGD8RN9nGW.jpg",
    "tmdb_poster_id": "tv/278551",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Timestamp",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Ayuntamiento de Madrid. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Fuencarral-El-Pardo/Publicaciones-y-convocatorias/Timestamp/?vgnextchannel=c8b3d47ffee28010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=a8220552cd011a10VgnVCM200000f921e388RCRD"
+   }
   },
   "fu:what marielle knows:2025": {
    "titulo": "What Marielle Knows",
@@ -71481,6 +71806,13 @@
    "fechas_es": {
     "preestreno": "2025-09-19",
     "digital": "2025-10-17"
+   },
+   "revision_salas_es": {
+    "titulo": "27 Nights",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/81594315"
    }
   },
   "fu:ballad of a small player:2025": {
@@ -71738,7 +72070,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/sNUbNpGlUjGw9vfIHPwPZK5eHZc.jpg",
    "tmdb_poster_id": "movie/1517994",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "The Fence",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/seccion_oficial/7/731593/es"
+   }
   },
   "fu:franz:2025": {
    "titulo": "Franz",
@@ -71874,7 +72213,14 @@
    "peso_fuentes": 28,
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "Her Heart Beats in Its Cage [ zh ]",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2025/secciones_y_peliculas/seccion_oficial/7/735066/es"
+   }
   },
   "fu:nuremberg:2025": {
    "titulo": "Nuremberg",
@@ -71963,7 +72309,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/pKzKYSNhjDvf2C0AsYhco8nCVtw.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/kq2Lym2qKZcbTAt4KjJYeYwVxGH.jpg",
    "tmdb_poster_id": "movie/1521352",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "SAI: disaster",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/seccion_oficial/7/734551/es"
+   }
   },
   "fu:six days in spring:2025": {
    "titulo": "Six Days in Spring",
@@ -72022,6 +72375,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-09-19"
+   },
+   "revision_salas_es": {
+    "titulo": "Six Days in Spring",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://decine21.com/peliculas/six-days-in-spring-50903"
    }
   },
   "fu:los tigres:2025": {
@@ -72109,7 +72469,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/qXAWFfsfAIONtGQMIC0Qlk6l2ch.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/e0fvn0vSAz8nFV8Ty0vMuTJVql5.jpg",
    "tmdb_poster_id": "movie/1331349",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Two Pianos",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/secciones_y_peliculas/7/730309/es"
+   }
   },
   "fu:ungrateful beings eu:2025": {
    "titulo": "Ungrateful Beings [ eu ]",
@@ -72130,7 +72497,14 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "Ungrateful Beings [ eu ]",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2025/secciones_y_peliculas/7/731922/es"
+   }
   },
   "fu:to the victory:2025": {
    "titulo": "To the Victory!",
@@ -72240,7 +72614,14 @@
    "imdb_nota": 5.6,
    "imdb_votos": 1461,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Atropia",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Movistar Plus+. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.movistarplus.es/cine/atropia/ficha?id=4264639&mdrm=true&mediaType=FOTOV&mode=VODRU7D&network=movistarplus&profile=OTT&tlsStream=true&version=7.1"
+   }
   },
   "fu:cactus pears:2025": {
    "titulo": "Cactus Pears",
@@ -72282,7 +72663,14 @@
    "imdb_nota": 7.4,
    "imdb_votos": 1083,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Cactus Pears",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/amar-bajo-las-espinas"
+   }
   },
   "fu:twinless:2025": {
    "titulo": "Twinless",
@@ -72349,7 +72737,14 @@
    "imdb_nota": 7.3,
    "imdb_votos": 17565,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Twinless",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Movistar Plus+. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.movistarplus.es/cine/mi-mitad-perdida/ficha?id=4157306&tipo=E"
+   }
   },
   "fu:dj ahmet:2025": {
    "titulo": "DJ Ahmet",
@@ -72399,7 +72794,20 @@
    "imdb_nota": 7.2,
    "imdb_votos": 2730,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2025-12-22"
+   },
+   "revision_salas_es": {
+    "titulo": "DJ Ahmet",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "DJ Ahmet · estreno en salas españolas.",
+    "fuente": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=259025",
+    "fecha_salas": "2025-12-22",
+    "titulo_es": "DJ Ahmet"
+   },
+   "titulo_es_verificado": "DJ Ahmet",
+   "fuente_estreno_es": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=259025"
   },
   "fu:another day:2026": {
    "titulo": "Another Day",
@@ -72423,7 +72831,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/kS7INJW1sMoWA5SqGHatpJ5pyks.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/5a8KDGTF7rvKeddC2qiiS4wjZuY.jpg",
    "tmdb_poster_id": "tv/282224",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Another Day",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de FICX acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://ficx.tv/itinerario/fuera-del-guion/"
+   }
   },
   "fu:the birthday party:2026": {
    "titulo": "The Birthday Party",
@@ -72512,7 +72927,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/kMbqAzTpK9nhII9nbDyl2WzRzg8.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/pyyLuwfGtpO3Ki0KOBx44nK538n.jpg",
    "tmdb_poster_id": "movie/1013822",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "The Dreamed Adventure",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Gijón. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://ficx.tv/peliculas/the-dreamed-adventure/"
+   }
   },
   "fu:gentle monster:2026": {
    "titulo": "Gentle Monster",
@@ -72757,7 +73179,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/i5BgsFxypyz3ml3oiMUxODI5Agc.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/sGO8XaTYMNuTVcKhAKA9dIgKV3v.jpg",
    "tmdb_poster_id": "movie/1448971",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Nagi Notes",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.festival-cannes.com/f/nagi-notes/"
+   }
   },
   "fu:parallel tales:2026": {
    "titulo": "Parallel Tales",
@@ -72893,7 +73322,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/9pmd8Tu9drnpMNPeMFhZPCqbCbE.jpg",
    "tmdb_poster_id": "tv/74891",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "The Unknown",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://en.unifrance.org/movie/61900/the-unknown"
+   }
   },
   "fu:a woman s life:2026": {
    "titulo": "A Woman's Life",
@@ -72968,7 +73404,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/42yQnX3vuZkxSo44KmL051xCTKN.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/dvmsh2jUR1SkyLNWCaoQOI2y6uG.jpg",
    "tmdb_poster_id": "movie/1597199",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Back to Buenos Aires",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://theworldscreen.com/fandango-sales-boards-venice-competition-title-back-to-buenos-aires-for-international-sales/"
+   }
   },
   "fu:a bit of light:2026": {
    "titulo": "A Bit of Light",
@@ -72992,7 +73435,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/8kb96ECYdM6u02BuVDMNJxMY2sK.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/kpXBFnbHvEe99vQfhn0TDZW47LU.jpg",
    "tmdb_poster_id": "movie/1736490",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "A Bit of Light",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/a-bit-of-light/?sf_pelicula-115608_page=2"
+   }
   },
   "fu:company:2026": {
    "titulo": "Company",
@@ -73020,6 +73470,13 @@
    "titulo_es_verificado": "Company",
    "fechas_es": {
     "preestreno": "2026-10-13"
+   },
+   "revision_salas_es": {
+    "titulo": "Company",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Sitges. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sitgesfilmfestival.com/es/film/2026/company"
    }
   },
   "fu:dau:2026": {
@@ -73125,6 +73582,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2026-10-23"
+   },
+   "revision_salas_es": {
+    "titulo": "The Echo Chamber",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "La distribución en España está anunciada. No encontré una fecha comercial verificable.",
+    "fuente": "https://guslok.com/the-echo-chamber-distribucion-espana-venecia/"
    }
   },
   "fu:the fire within you:2026": {
@@ -73149,7 +73613,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/kCfIZpqRsBe39Y1lUCxOAjgQ5VR.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/ArRgIhvBRwHjVNYUh7acGpAaf1z.jpg",
    "tmdb_poster_id": "movie/1632188",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "The Fire Within You",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.labiennale.org/en/cinema/2026/venezia-83-competition/il-fuoco-che-ti-porti-dentro-fire-within-you"
+   }
   },
   "fu:a good little soldier:2026": {
    "titulo": "A Good Little Soldier",
@@ -73178,7 +73649,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/qB2CQasxpBJsooKTG0bDm3EjZ18.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/4NNWt9lFG3VY6SnsttrT9Cph9Fm.jpg",
    "tmdb_poster_id": "movie/1430815",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "A Good Little Soldier",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/a-good-little-soldier/"
+   }
   },
   "fu:it will happen tonight:2026": {
    "titulo": "It Will Happen Tonight",
@@ -73257,7 +73735,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
    "tmdb_poster_id": "movie/1591675",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Look Back",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.dodmagazine.es/pelicula-look-back/"
+   }
   },
   "fu:mr nelson did you kill people:2026": {
    "titulo": "Mr. Nelson, Did You Kill People?",
@@ -73281,7 +73766,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/9CKA9mGKUxFFuShat0aZnOS2QMd.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/w7xFie8wZtt6Wvib4B35ZYo9CJL.jpg",
    "tmdb_poster_id": "movie/1497946",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Mr. Nelson, Did You Kill People?",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de SEMINCI acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://www.seminci.com/peliculas/mr-nelson-did-you-kill-people/"
+   }
   },
   "fu:one minute to midnight:2026": {
    "titulo": "One Minute to Midnight",
@@ -73305,7 +73797,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/focIzK3CnbgAe6SmpQxH0Gj68Nn.jpg",
    "tmdb_poster_id": "movie/1480672",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "One Minute to Midnight",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/specials/"
+   }
   },
   "fu:a place to heal:2026": {
    "titulo": "A Place to Heal",
@@ -73334,7 +73833,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/nlqZ62tEobENzeLxNUXANgz8XJa.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/GWr6kRbEGppdbGH1huSl0HfV83.jpg",
    "tmdb_poster_id": "movie/1429602",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "A Place to Heal",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Gijón. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://ficx.tv/peliculas/15-18-a-place-to-heal/"
+   }
   },
   "fu:the spiral:2026": {
    "titulo": "The Spiral",
@@ -73358,7 +73864,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/qnvVGdpMkzWNJErEEbgoCbw25IC.jpg",
    "tmdb_poster_id": "tv/52761",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "The Spiral",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Sitges. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sitgesfilmfestival.com/es/film/2026/spiral"
+   }
   },
   "fu:woman unknown:2026": {
    "titulo": "Woman Unknown",
@@ -73410,7 +73923,21 @@
    "imdb_nota": 6.9,
    "imdb_votos": 95,
    "mirado": "2026-12-07",
-   "fondo_de": "tmdb"
+   "fondo_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Woman Unknown",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Mujer desconocida · estreno en salas españolas.",
+    "fuente": "https://karmafilms.es/catalogo-mujer-desconocida",
+    "fecha_salas": "2027-02-26",
+    "titulo_es": "Mujer desconocida"
+   },
+   "titulo_es_verificado": "Mujer desconocida",
+   "fuente_estreno_es": "https://karmafilms.es/catalogo-mujer-desconocida",
+   "fechas_es": {
+    "cines": "2027-02-26"
+   }
   },
   "fu:at the sea:2026": {
    "titulo": "At the Sea",
@@ -73434,7 +73961,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/43VCQIP5AilUaJ0pF1q8VeAhZDP.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/mj8RqQfLPSGxXb8fUXzjFPXJXCK.jpg",
    "tmdb_poster_id": "movie/1279548",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "At the Sea",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/en/film/488385/"
+   }
   },
   "fu:dao:2026": {
    "titulo": "Dao",
@@ -73462,6 +73996,13 @@
    "titulo_es_verificado": "Dao",
    "fechas_es": {
     "preestreno": "2026-10-27"
+   },
+   "revision_salas_es": {
+    "titulo": "Dao",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "Flamingo Films incluye Dao en sus próximos estrenos.",
+    "fuente": "https://flamingofilms.es/film/dao/"
    }
   },
   "fu:dust:2026": {
@@ -73486,7 +74027,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/6pqmO3velcP5OGZUERzSCmLQfsF.jpg",
    "tmdb_poster_id": "tv/229116",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "Dust",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://filmsandfestivals.britishcouncil.org/projects/dust3"
+   }
   },
   "fu:everybody digs bill evans:2026": {
    "titulo": "Everybody Digs Bill Evans",
@@ -73569,7 +74117,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/yInkf546G1I63g4Im3XvFCnmxsf.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/flLTAmi73guCfIDMktThnEv11fF.jpg",
    "tmdb_poster_id": "movie/1299061",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Home Stories",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/488414/"
+   }
   },
   "fu:in a whisper:2026": {
    "titulo": "In a Whisper",
@@ -73708,7 +74263,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
    "tmdb_poster_id": "movie/1426957",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "The Loneliest Man in Town"
+   "titulo_es_verificado": "The Loneliest Man in Town",
+   "revision_salas_es": {
+    "titulo": "The Loneliest Man in Town",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "Avalon figura como distribuidora en España. La ficha de estreno sigue sin día.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-327299/"
+   }
   },
   "fu:flies:2026": {
    "titulo": "Flies",
@@ -73782,7 +74344,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/tAdDuoV8XTCuIWRa3G7cBQHVwYy.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/qMnrNOUr7NeBKqRAwKrheKcBY8A.jpg",
    "tmdb_poster_id": "movie/1152312",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "My Wife Cries",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de FICX acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://ficx.tv/direccion/angela-schanelec/"
+   }
   },
   "fu:a new dawn:2026": {
    "titulo": "A New Dawn",
@@ -73831,7 +74400,14 @@
    "imdb_nota": 6.2,
    "imdb_votos": 423,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "A New Dawn",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Ciclo Anime Day en los Verdi de Madrid y Barcelona del 13 al 15 de noviembre de 2026. Son sesiones concretas.",
+    "fuente": "https://ramenparados.com/a-new-dawn-llega-a-los-cines-verdi/"
+   }
   },
   "fu:nightborn:2026": {
    "titulo": "Nightborn",
@@ -73919,7 +74495,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/555I3IcZg3uBPIW7l2NQoGyhPKB.jpg",
    "tmdb_poster_id": "movie/1527449",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Nina Roza"
+   "titulo_es_verificado": "Nina Roza",
+   "revision_salas_es": {
+    "titulo": "Nina Roza",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el REC de Tarragona. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.festivalrec.com/es/pellicules/nina-roza-2/"
+   }
   },
   "fu:queen at sea:2026": {
    "titulo": "Queen at Sea",
@@ -73952,6 +74535,13 @@
    "titulo_es_verificado": "La Reina en el Mar",
    "fechas_es": {
     "preestreno": "2026-10-23"
+   },
+   "revision_salas_es": {
+    "titulo": "Queen at Sea",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/queen-at-sea/"
    }
   },
   "fu:soumsoum the night of the stars:2026": {
@@ -73976,7 +74566,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/vHSXd1UZIRoTV3OKMb4XObcgymU.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/5u2rcM3QRlRYP6caBN6vZabvxEj.jpg",
    "tmdb_poster_id": "movie/1376457",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Soumsoum, the Night of the Stars",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/488380/"
+   }
   },
   "fu:salvation:2026": {
    "titulo": "Salvation",
@@ -74005,7 +74602,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/hXCd9FUT7ZjoB390cGioVhEiXOB.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/jCMhSzE3V2cerUaSlJPyjLBqrNS.jpg",
    "tmdb_poster_id": "tv/70513",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Salvation",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "Salvación figura como próximo estreno en salas españolas.",
+    "fuente": "https://www.sensacine.com/peliculas/pelicula-1000022260/"
+   }
   },
   "fu:yellow letters:2026": {
    "titulo": "Yellow Letters",
@@ -74085,7 +74689,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/ipZXLn5CMiyAS1kJjRP94lqNNI2.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/9xGnS3dtcSUm5YTbxXAqqeLMcp2.jpg",
    "tmdb_poster_id": "movie/884692",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "We Are All Strangers",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/we-are-all-strangers/"
+   }
   },
   "fu:wolfram:2026": {
    "titulo": "Wolfram",
@@ -74110,7 +74721,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/tSHlpi7JfzzVScMy0AQ4lziN7lO.jpg",
    "tmdb_poster_id": "movie/1476362",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Wolfram"
+   "titulo_es_verificado": "Wolfram",
+   "revision_salas_es": {
+    "titulo": "Wolfram",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.berlinale.de/de/2026/programm/202606004.html"
+   }
   },
   "fu:yo love is a rebellious bird:2026": {
    "titulo": "Yo (Love Is a Rebellious Bird)",
@@ -74141,7 +74759,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/uimWQlMmUEz7sjZLnJySDocvUSC.jpg",
    "tmdb_poster_id": "movie/1619820",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Yo (Love Is a Rebellious Bird)"
+   "titulo_es_verificado": "Yo (Love Is a Rebellious Bird)",
+   "revision_salas_es": {
+    "titulo": "Yo (Love Is a Rebellious Bird)",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.berlinale.de/media/download/presse/pr-agent-innen/76-ifb/76_th_berlinale_pr-agents_competition.pdf#page=13"
+   }
   },
   "fu:5 more minutes:2026": {
    "titulo": "5 More Minutes",
@@ -74170,7 +74795,21 @@
    "poster": "https://image.tmdb.org/t/p/w342/upckcK7TF3YUNPToaijHquxGYC5.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
    "tmdb_poster_id": "movie/1422441",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "5 More Minutes",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "5 minutos más · estreno en salas españolas.",
+    "fuente": "https://www.filmax.com/distribucion/cinco-minutos-mas/334",
+    "fecha_salas": "2027-01-22",
+    "titulo_es": "5 minutos más"
+   },
+   "titulo_es_verificado": "5 minutos más",
+   "fuente_estreno_es": "https://www.filmax.com/distribucion/cinco-minutos-mas/334",
+   "fechas_es": {
+    "cines": "2027-01-22"
+   }
   },
   "fu:the bad father:2026": {
    "titulo": "The Bad Father",
@@ -74191,7 +74830,21 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "The Bad Father",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "El mal padre · estreno en salas españolas.",
+    "fuente": "https://www.caramelfilms.es/peliculas/el-mal-padre/",
+    "fecha_salas": "2026-11-20",
+    "titulo_es": "El mal padre"
+   },
+   "titulo_es_verificado": "El mal padre",
+   "fuente_estreno_es": "https://www.caramelfilms.es/peliculas/el-mal-padre/",
+   "fechas_es": {
+    "cines": "2026-11-20"
+   }
   },
   "fu:border:2026": {
    "titulo": "Border",
@@ -74220,7 +74873,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/nObgV3L6W1kf9va8SYVePBWU1JP.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/1kz1M6pTI9XI54vIOL81fxPPH8l.jpg",
    "tmdb_poster_id": "tv/64031",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Border",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2026/secciones_y_peliculas/seccion_oficial/7/742231/es"
+   }
   },
   "fu:brace your heart:2026": {
    "titulo": "Brace Your Heart",
@@ -74249,7 +74909,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/jRd3jRaSN34aSVZL051thpXVyB8.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/cDwX753Ui2ZOxH9IGFAFld6Qs0F.jpg",
    "tmdb_poster_id": "movie/1432701",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Brace Your Heart",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/zabaltegi_tabakalera/7/740343/es"
+   }
   },
   "fu:ghost song:2026": {
    "titulo": "Ghost Song",
@@ -74273,7 +74940,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/yMt59KZr0OewyRs31Vd3zWuneeW.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/heV7FqcSbz9zWerL0Uj8dAoyIXP.jpg",
    "tmdb_poster_id": "tv/303796",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Ghost Song",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2026/secciones_y_peliculas/seccion_oficial/7/741866/es"
+   }
   },
   "fu:glaxo:2026": {
    "titulo": "Glaxo",
@@ -74301,6 +74975,13 @@
    "titulo_es_verificado": "Glaxo",
    "fechas_es": {
     "preestreno": "2026-09-20"
+   },
+   "revision_salas_es": {
+    "titulo": "Glaxo",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/7/740152/es"
    }
   },
   "fu:growth of the soil:2026": {
@@ -74335,7 +75016,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/4iZossygd9JgVPqXlYfTlxsJdtZ.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/myyJfC0nnisAAlYiR2j7KWbLaPM.jpg",
    "tmdb_poster_id": "movie/1729732",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Growth of the Soil",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "A Contracorriente anunció la adquisición para España.",
+    "fuente": "https://www.rosebudblogcine.com/2026/09/a-contracorriente-films-adquiere-los.html"
+   }
   },
   "fu:in my father s room:2026": {
    "titulo": "In My Father's Room",
@@ -74359,7 +75047,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/bgapSeASBoacEvypu6lp7yIqubP.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/1GesAIS8yJh8ind31plRcJY5Bfk.jpg",
    "tmdb_poster_id": "movie/1739413",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "In My Father's Room",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/otras_actividades/7/741731/es"
+   }
   },
   "fu:krux:2026": {
    "titulo": "Krux",
@@ -74383,7 +75078,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/xtvXm2vX3VIW8u3j8bImZJOp4ir.jpg",
    "tmdb_poster_id": "movie/1653830",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "Krux",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el REC de Tarragona. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.festivalrec.com/es/pellicules/krux-2/"
+   }
   },
   "fu:milo:2026": {
    "titulo": "Milo",
@@ -74407,7 +75109,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/x5B0Y2yvMmLFNcj08V724oMu9am.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/xavHGCzcYrAsrevxLnwDKUnJhzd.jpg",
    "tmdb_poster_id": "tv/228272",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Milo",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el festival Ohlalà! de Barcelona. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.ohlalafilmfestival.com/es/pelicula/milo/"
+   }
   },
   "fu:les miserables:2026": {
    "titulo": "Les Misérables",
@@ -74484,7 +75193,14 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "My Sad Dead [ es ]",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/zinemira/7/740087/es"
+   }
   },
   "fu:on behalf of my son:2026": {
    "titulo": "On Behalf of My Son",
@@ -74537,6 +75253,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2026-09-24"
+   },
+   "revision_salas_es": {
+    "titulo": "On Behalf of My Son",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2026/secciones_y_peliculas/7/746883/es"
    }
   },
   "fu:saints:2026": {
@@ -74558,7 +75281,14 @@
    "peso_fuentes": 10,
    "no_encontrada": true,
    "mirado": "2026-12-07",
-   "poster_tmdb_no": "2026-12-07"
+   "poster_tmdb_no": "2026-12-07",
+   "revision_salas_es": {
+    "titulo": "Saints",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2026/secciones_y_peliculas/7/740081/es"
+   }
   },
   "fu:what remains:2026": {
    "titulo": "What Remains",
@@ -74582,7 +75312,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/bzrZ4X7KX0IntJko33JkxfdVoKd.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/cUKCD3LlqLBSw2ORPwl0O1b7P9C.jpg",
    "tmdb_poster_id": "tv/57857",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "What Remains",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2026/secciones_y_peliculas/7/742042/es"
+   }
   },
   "fu:angh:2026": {
    "titulo": "Angh",
@@ -74599,35 +75336,16 @@
     }
    ],
    "peso_fuentes": 18,
-   "jw_titulo": "El choque",
-   "tmdb": "1662317",
-   "imdb": "tt40792117",
-   "jw": "https://www.justwatch.com/es/pelicula/the-crash",
-   "cines": [],
-   "mis_plataformas": [],
-   "otras_plataformas": [
-    "Netflix",
-    "Netflix Standard with Ads"
-   ],
-   "enlaces": {},
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/344752069/s332/the-crash.webp",
-   "fondo": "https://images.justwatch.com/backdrop/345561506/s1440/the-crash.webp",
-   "sinopsis": "Una joven se estrella con su coche contra un edificio y mata a su novio y a un amigo. En este documental, lo que parece un trágico accidente acaba en un caso de asesinato.",
-   "duracion": 95,
-   "generos_jw": [
-    "crm",
-    "doc"
-   ],
-   "reparto": [
-    "Mackenzie Shirilla"
-   ],
-   "imdb_nota": 6.5,
-   "imdb_votos": 14750,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "digital": "2026-05-15"
-   }
+   "revision_salas_es": {
+    "titulo": "Angh",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "La película de Theja Rio se titula Angh. El catálogo la emparejó con «El choque».",
+    "fuente": "https://nagalandprofiles.com/profiles/theja-rio/",
+    "descartar_jw": "El choque"
+   },
+   "no_encontrada": true
   },
   "fu:hold onto me:2026": {
    "titulo": "Hold onto Me",
@@ -74644,43 +75362,18 @@
     }
    ],
    "peso_fuentes": 10,
-   "jw_titulo": "Love Me, Love Me",
-   "tmdb": "1317672",
-   "imdb": "tt36331860",
-   "jw": "https://www.justwatch.com/es/pelicula/love-me-love-me",
-   "cines": [],
-   "mis_plataformas": [
-    "Prime Video"
-   ],
-   "otras_plataformas": [],
-   "enlaces": {
-    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ba6ac8d-025f-4c54-8337-551787d3b8b1"
-   },
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/341532421/s332/love-me-love-me.webp",
-   "fondo": "https://images.justwatch.com/backdrop/341753442/s1440/love-me-love-me.webp",
-   "sinopsis": "Tras la muerte de su hermano, June se muda a Milán para empezar de nuevo. Allí encuentra refugio en Will, el alumno perfecto de su instituto internacional. Pero James, el problemático mejor amigo de Will, que oculta una peligrosa vida en peleas clandestinas de MMA, convierte la rivalidad en una atracción irresistible que obliga a June a elegir entre una vida segura y un amor que lo cambia todo.",
-   "duracion": 99,
-   "generos_jw": [
-    "drm",
-    "rma"
-   ],
-   "reparto": [
-    "Pepe Barroso",
-    "Mia Jenkins",
-    "Andrea Guo",
-    "Michelangelo Vizzini",
-    "Madior Fall",
-    "Elizabeth Kinnear",
-    "Tommaso Caporali",
-    "Ángel de Miguel"
-   ],
-   "imdb_nota": 4.3,
-   "imdb_votos": 6602,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "digital": "2026-02-13"
-   }
+   "revision_salas_es": {
+    "titulo": "Hold onto Me",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "La película de Myrsini Aristidou es Hold Onto Me. La ficha la emparejó con «Love Me, Love Me».",
+    "fuente": "https://cineuropa.org/es/film/487429/",
+    "descartar_jw": "Love Me, Love Me",
+    "titulo_es": "Hold Onto Me"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "Hold Onto Me"
   },
   "fu:sorry baby:2025": {
    "titulo": "Sorry, Baby",
@@ -75075,7 +75768,14 @@
    "imdb_nota": 6.2,
    "imdb_votos": 4415,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Rose of Nevada",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/rose-of-nevada"
+   }
   },
   "fu:april:2024": {
    "titulo": "April",
@@ -75512,7 +76212,14 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/7Q2NBPXyK0hKnE7o58sPhQ0eTQ5.jpg",
    "tmdb_poster_id": "movie/1329909",
    "poster_de": "tmdb",
-   "titulo_es_verificado": "Remake"
+   "titulo_es_verificado": "Remake",
+   "revision_salas_es": {
+    "titulo": "Remake",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por DocumentaMadrid. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.documentamadrid.com/peliculas/remake"
+   }
   },
   "fu:souleymane s story:2024": {
    "titulo": "Souleymane's Story",
@@ -75645,6 +76352,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-12-26"
+   },
+   "revision_salas_es": {
+    "titulo": "Cover-Up",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/82145211"
    }
   },
   "fu:hard truths:2024": {
@@ -75746,6 +76460,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-09-22"
+   },
+   "revision_salas_es": {
+    "titulo": "Our Land",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Documental de Lucrecia Martel. Se encontró una fecha argentina, pero sigue abierta la fecha comercial española.",
+    "fuente": "https://www.louverturefilms.com/press-nuestra-tierra"
    }
   },
   "fu:miroirs no 3:2025": {
@@ -75921,6 +76642,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-10-31"
+   },
+   "revision_salas_es": {
+    "titulo": "Yes",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de SEMINCI acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://www.seminci.com/en/peliculas/yes/"
    }
   },
   "fu:l aventura:2025": {
@@ -75964,7 +76692,14 @@
    "imdb_nota": 5.6,
    "imdb_votos": 282,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "L'Aventura",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/477132/"
+   }
   },
   "fu:7 walks with mark brown:2024": {
    "titulo": "7 Walks with Mark Brown",
@@ -76007,6 +76742,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2024-11-29"
+   },
+   "revision_salas_es": {
+    "titulo": "7 Walks with Mark Brown",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/en/newsdetail/471023/"
    }
   },
   "fu:drifting laurent:2025": {
@@ -76054,7 +76796,14 @@
    "imdb_nota": 6.2,
    "imdb_votos": 276,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Drifting Laurent",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://cineuropa.org/es/film/477136/en/newsdetail/"
+   }
   },
   "fu:blknws terms conditions:2025": {
    "titulo": "BLKNWS: Terms & Conditions",
@@ -76071,32 +76820,18 @@
     }
    ],
    "peso_fuentes": 12,
-   "jw_titulo": "Post Malone: On His Terms",
-   "tmdb": "1410762",
-   "imdb": "tt34740886",
-   "jw": "https://www.justwatch.com/es/pelicula/post-malone-on-his-terms",
-   "cines": [],
-   "mis_plataformas": [],
-   "otras_plataformas": [
-    "Plex"
-   ],
-   "enlaces": {},
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/322394100/s332/post-malone-on-his-terms.webp",
-   "fondo": "https://images.justwatch.com/backdrop/323906296/s1440/post-malone-on-his-terms.webp",
-   "sinopsis": "Post Malone is indeed a colorful character who created a melting pot of hip-hop, pop, R&B, and country music styles. Despite being rejected at his first audition, he went on to sell 80 million records and win 10 Billboard Music Awards.",
-   "duracion": 60,
-   "generos_jw": [
-    "doc",
-    "msc"
-   ],
-   "reparto": [
-    "Post Malone"
-   ],
-   "imdb_nota": 2.8,
-   "imdb_votos": 53,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "revision_salas_es": {
+    "titulo": "BLKNWS: Terms & Conditions",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "La obra de Kahlil Joseph se mezcló con un documental de Post Malone.",
+    "fuente": "https://www.berlinale.de/en/2025/programme/202511400.html",
+    "descartar_jw": "Post Malone: On His Terms",
+    "titulo_es": "BLKNWS: Terms & Conditions"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "BLKNWS: Terms & Conditions"
   },
   "fu:who by fire:2024": {
    "titulo": "Who by Fire",
@@ -76211,7 +76946,14 @@
    "imdb_nota": 6.7,
    "imdb_votos": 2898,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Eephus",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/en/peliculas/eephus/"
+   }
   },
   "fu:magellan:2025": {
    "titulo": "Magellan",
@@ -76341,7 +77083,14 @@
    "imdb_nota": 7.1,
    "imdb_votos": 1683,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Familiar Touch",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/familiar-touch"
+   }
   },
   "fu:my undesirable friends part i last air in moscow:2024": {
    "titulo": "My Undesirable Friends: Part I - Last Air in Moscow",
@@ -76398,7 +77147,14 @@
    "imdb_nota": 7.9,
    "imdb_votos": 463,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "My Undesirable Friends: Part I - Last Air in Moscow",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.catapultfilmfund.org/films/MyUndesirableFriendsPartILastAirinMoscow/"
+   }
   },
   "fu:the perfect neighbor:2025": {
    "titulo": "The Perfect Neighbor",
@@ -76455,6 +77211,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-10-17"
+   },
+   "revision_salas_es": {
+    "titulo": "The Perfect Neighbor",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Netflix. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.netflix.com/es/title/82018736"
    }
   },
   "fu:videoheaven:2025": {
@@ -76477,7 +77240,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/n5CziKEE050jWJF2OsF8v9IDYuh.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rCZIFf7CsGqS4TPyEmdLgp5jp3F.jpg",
    "tmdb_poster_id": "movie/1387976",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Videoheaven",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://embed.letterboxd.com/film/videoheaven/releases/"
+   }
   },
   "fu:mr scorsese:2025": {
    "titulo": "Mr. Scorsese",
@@ -76494,43 +77264,19 @@
     }
    ],
    "peso_fuentes": 7,
-   "jw_titulo": "Mr. Nobody contra Putin",
-   "tmdb": "1393151",
-   "imdb": "tt34965515",
-   "jw": "https://www.justwatch.com/es/pelicula/mr-nobody-contra-putin",
-   "cines": [],
-   "mis_plataformas": [
-    "Movistar Plus+"
-   ],
-   "otras_plataformas": [
-    "Filmin",
-    "Movistar Plus+ Ficción Total "
-   ],
-   "enlaces": {
-    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4229331&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-   },
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/341896544/s332/mr-nobody-contra-putin.webp",
-   "fondo": "https://images.justwatch.com/backdrop/355005636/s1440/mr-nobody-contra-putin.webp",
-   "sinopsis": "Un profesor ruso documenta en secreto la transformación de la escuela de su pequeña ciudad en un centro de reclutamiento de guerra durante la invasión de Ucrania, revelando los dilemas éticos a los que se enfrentan los educadores en medio de la propaganda y la militarización.",
-   "duracion": 90,
-   "generos_jw": [
-    "doc"
-   ],
-   "reparto": [
-    "Vladimir Putin",
-    "Lavrentiy Beria",
-    "Viktor Abakumov",
-    "Leon Trotsky",
-    "Dmitry Medvedev",
-    "Vladimir Kara-Murza"
-   ],
-   "imdb_nota": 7.4,
-   "imdb_votos": 13957,
    "mirado": "2026-12-07",
-   "fechas_es": {
-    "preestreno": "2025-05-11"
-   }
+   "revision_salas_es": {
+    "titulo": "Mr. Scorsese",
+    "revisado": "2026-12-07",
+    "resultado": "Serie verificada",
+    "detalle": "Serie de televisión. La fecha de estreno comercial en salas no corresponde a esta ficha.",
+    "fuente": "https://tv.apple.com/es/show/mr-scorsese/umc.cmc.4a06j5lm5pxny9nx505zo5g0y",
+    "titulo_es": "Mr. Scorsese",
+    "descartar_jw": "Mr. Nobody contra Putin"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "Mr. Scorsese",
+   "serie_verificada_es": "https://tv.apple.com/es/show/mr-scorsese/umc.cmc.4a06j5lm5pxny9nx505zo5g0y"
   },
   "fu:predators:2025": {
    "titulo": "Predators",
@@ -76591,7 +77337,14 @@
    "imdb_nota": 6.7,
    "imdb_votos": 4367,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Predators",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://www.paramountpressexpress.com/paramount-plus/shows/predators/releases/?view=112021-paramount-sets-premiere-of-doc-feature-predators-for-monday-december-8"
+   }
   },
   "fu:pin de fartie:2025": {
    "titulo": "Pin de Fartie",
@@ -76701,7 +77454,14 @@
    "imdb_nota": 6.1,
    "imdb_votos": 1076,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Vulcanizadora",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de Gijón. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://62.ficx.tv/language/es/peliculas/vulcanizadora/"
+   }
   },
   "fu:henry fonda for president:2024": {
    "titulo": "Henry Fonda for President",
@@ -76774,7 +77534,14 @@
    "imdb_nota": 7,
    "imdb_votos": 1349,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Pavements",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por La Casa Encendida. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://cdn.lacasaencendida.es/cine/pavements-de-alex-ross-perry"
+   }
   },
   "fu:apocalypse in the tropics:2024": {
    "titulo": "Apocalypse in the Tropics",
@@ -77043,7 +77810,14 @@
    "imdb_nota": 6.7,
    "imdb_votos": 1749,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "The Encampments",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/los-manifestantes"
+   }
   },
   "fu:rebuilding:2025": {
    "titulo": "Rebuilding",
@@ -77503,6 +78277,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2024-10-07"
+   },
+   "revision_salas_es": {
+    "titulo": "Sister Midnight",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de Sitges acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://sitgesfilmfestival.com/en/film/2024/sister-midnight"
    }
   },
   "fu:lurker:2025": {
@@ -77559,6 +78340,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-09-20"
+   },
+   "revision_salas_es": {
+    "titulo": "Lurker",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://sansebastianfestival.com/2025/zinemaldiaren_egunkaria/1/22723/es"
    }
   },
   "fu:hedda:2025": {
@@ -77618,6 +78406,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "digital": "2025-10-29"
+   },
+   "revision_salas_es": {
+    "titulo": "Hedda",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Prime Video. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.primevideo.com/-/es/detail/0MXITRHIK96I50W29KZJEXU4MV?tr=fm"
    }
   },
   "fu:peter hujar s day:2025": {
@@ -77668,7 +78463,20 @@
    "imdb_nota": 6.3,
    "imdb_votos": 2055,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2025-12-08"
+   },
+   "revision_salas_es": {
+    "titulo": "Peter Hujar's Day",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "Un día con Peter Hujar · estreno en salas españolas.",
+    "fuente": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=256525",
+    "fecha_salas": "2025-12-08",
+    "titulo_es": "Un día con Peter Hujar"
+   },
+   "titulo_es_verificado": "Un día con Peter Hujar",
+   "fuente_estreno_es": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=256525"
   },
   "fu:on becoming a guinea fowl:2024": {
    "titulo": "On Becoming a Guinea Fowl",
@@ -77793,7 +78601,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/bOEoQxzC74eGMGbSq6xW7eLZjWn.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/bRkk5HjNLQMWB3LlZdxySSzxVLi.jpg",
    "tmdb_poster_id": "movie/1655419",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Everytime",
+    "revisado": "2026-12-07",
+    "resultado": "Distribución española sin día verificado",
+    "detalle": "Caramel distribuirá la película de Sandra Wollner en España.",
+    "fuente": "https://www.cinemaldito.com/culpa-y-perdon-trailer-para-everytime-de-sandra-wollner/"
+   }
   },
   "fu:la gradiva:2026": {
    "titulo": "La Gradiva",
@@ -77895,7 +78710,14 @@
    "imdb_nota": 7.6,
    "imdb_votos": 15543,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Nirvanna the Band the Show the Movie",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/nirvanna-the-band-the-show-the-movie"
+   }
   },
   "fu:cameron winter at carnegie hall:2026": {
    "titulo": "Cameron Winter at Carnegie Hall",
@@ -77928,6 +78750,13 @@
    "titulo_es_verificado": "Cameron Winter at Carnegie Hall",
    "fechas_es": {
     "preestreno": "2026-10-25"
+   },
+   "revision_salas_es": {
+    "titulo": "Cameron Winter at Carnegie Hall",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por la SEMINCI. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.seminci.com/peliculas/cameron-winter-at-carnegie-hall/"
    }
   },
   "fu:two seasons two strangers:2025": {
@@ -77976,6 +78805,13 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-09-25"
+   },
+   "revision_salas_es": {
+    "titulo": "Two Seasons, Two Strangers",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Festival de San Sebastián. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.sansebastianfestival.com/2025/secciones_y_peliculas/zabaltegi_tabakalera/7/734587/es"
    }
   },
   "fu:the samurai and the prisoner:2026": {
@@ -78057,7 +78893,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/fpv7UeON9GgkOIjCHQV2LdY3J99.jpg",
    "tmdb_poster_id": "movie/1599181",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Chronovisor",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por NUMAX. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.numax.org/cine/ficha/chronovisor?locale=es"
+   }
   },
   "fu:epic elvis presley in concert:2025": {
    "titulo": "EPiC: Elvis Presley in Concert",
@@ -78144,7 +78987,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/cvj1d5avMYRxK8FVpq07UqLrcbZ.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/dcJFy0rtVZp4LqPw1aqyxa046VP.jpg",
    "tmdb_poster_id": "movie/1596260",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Night Nurse",
+    "revisado": "2026-12-07",
+    "resultado": "Sin estreno español localizado",
+    "detalle": "Obra localizada. No encontré una fecha contrastable de estreno comercial en España.",
+    "fuente": "https://letterboxd.com/film/night-nurse-2026/releases/"
+   }
   },
   "fu:clarissa:2026": {
    "titulo": "Clarissa",
@@ -78246,7 +79096,14 @@
    "imdb_nota": 6.7,
    "imdb_votos": 1681,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Blue Film",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/blue-film?trailer=1"
+   }
   },
   "fu:mouse:2026": {
    "titulo": "Mouse",
@@ -78275,7 +79132,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/Agwx9Ob4vhgZwTSiDg9HQurfhtn.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/ikU9een11dr6UFy0XzQMJv3YJQq.jpg",
    "tmdb_poster_id": "tv/117378",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Mouse",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de FICX acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://ficx.tv/peliculas/mouse/"
+   }
   },
   "fu:serpent s path:2024": {
    "titulo": "Serpent's Path",
@@ -78292,42 +79156,18 @@
     }
    ],
    "peso_fuentes": 7,
-   "jw_titulo": "El sendero de la sal",
-   "tmdb": "1127625",
-   "imdb": "tt27766440",
-   "jw": "https://www.justwatch.com/es/pelicula/the-salt-path",
-   "cines": [],
-   "mis_plataformas": [
-    "Movistar Plus+"
-   ],
-   "otras_plataformas": [
-    "Movistar Plus+ Ficción Total "
-   ],
-   "enlaces": {
-    "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4222578&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-   },
-   "digital": [],
-   "poster": "https://images.justwatch.com/poster/340868297/s332/the-salt-path.webp",
-   "fondo": "https://images.justwatch.com/backdrop/333222220/s1440/the-salt-path.webp",
-   "sinopsis": "Tras perder su hogar y su medio de vida, una pareja de mediana edad emprende impulsivamente una caminata de 630 millas a lo largo de la costa suroeste inglesa, una caminata complicada en no poca medida por el reciente diagnóstico al marido de una enfermedad neurodegenerativa terminal.",
-   "duracion": 115,
-   "generos_jw": [
-    "drm"
-   ],
-   "reparto": [
-    "Gillian Anderson",
-    "Jason Isaacs",
-    "Denis Lill",
-    "James Lance",
-    "Hermione Norris",
-    "Rebecca Ineson",
-    "Angus Wright",
-    "Georgia Henshaw"
-   ],
-   "imdb_nota": 6.6,
-   "imdb_votos": 8078,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "revision_salas_es": {
+    "titulo": "Serpent's Path",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "El Círculo de Bellas Artes acredita un pase de la obra de Kiyoshi Kurosawa. «El sendero de la sal» corresponde a otra película.",
+    "fuente": "https://www.circulobellasartes.com/ciclos-cine/peliculas/serpents-path-hebi-no-michi-%E8%9B%87%E3%81%AE%E9%81%93/",
+    "descartar_jw": "El sendero de la sal",
+    "titulo_es": "Serpent's Path"
+   },
+   "no_encontrada": true,
+   "titulo_es_verificado": "Serpent's Path"
   },
   "fu:making marie antoinette:2026": {
    "titulo": "Making Marie Antoinette",
@@ -78379,7 +79219,14 @@
    "imdb_nota": 7.1,
    "imdb_votos": 359,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Making Marie Antoinette",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en MUBI. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://mubi.com/es-es/us/films/making-marie-antoinette"
+   }
   },
   "fu:your mother your mother your mother:2026": {
    "titulo": "Your Mother Your Mother Your Mother",
@@ -78428,7 +79275,14 @@
    "imdb_nota": 6.6,
    "imdb_votos": 11327,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "Your Mother Your Mother Your Mother",
+    "revisado": "2026-12-07",
+    "resultado": "Identidad o fecha en conflicto",
+    "detalle": "Las fuentes dan fechas españolas incompatibles en octubre. Sin confirmación de la distribuidora.",
+    "fuente": "https://canalrgz.com/pelicula/tu-madre-tu-madre-tu-madre-14861"
+   }
   },
   "fu:union town:2026": {
    "titulo": "Union Town",
@@ -78450,7 +79304,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/5idXp17Fm16c2jDaDQjyXy4XaJm.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/ek5mEOjuAOxJJd3FCeXnp9pLChM.jpg",
    "tmdb_poster_id": "movie/1736513",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Union Town",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "La programación de ZINEBI acredita su exhibición en España. Sin fecha comercial localizada.",
+    "fuente": "https://zinebi.eus/programacion/union-town-2/"
+   }
   },
   "fu:the last one for the road:2025": {
    "titulo": "The Last One for the Road",
@@ -78524,7 +79385,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/5uUZ8BT7XhuQDFO5cvnBb56DaUH.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/cJUsVs5TYPdfxUjGZmdy9wOCNEn.jpg",
    "tmdb_poster_id": "movie/1462889",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "Drunken Noodles",
+    "revisado": "2026-12-07",
+    "resultado": "Pase en España verificado",
+    "detalle": "Programada por el Círculo de Bellas Artes. El pase acredita exhibición en España. Sigue sin localizarse el día de estreno comercial.",
+    "fuente": "https://www.circulobellasartes.com/ciclos-cine/peliculas/drunken-noodles/"
+   }
   },
   "fu:double freedom:2026": {
    "titulo": "Double Freedom",
@@ -78615,7 +79483,14 @@
    "imdb_nota": 8.4,
    "imdb_votos": 5350,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {},
+   "revision_salas_es": {
+    "titulo": "2000 Meters to Andriivka",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/2000-metros-hasta-andriivka"
+   }
   },
   "fu:a little prayer:2025": {
    "titulo": "A Little Prayer",
@@ -78687,7 +79562,14 @@
    "poster": "https://image.tmdb.org/t/p/w342/jWbXAUR74zkLkJeg61i489iWrpr.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/49CjA88b278yvTswsJs1jUJTAbx.jpg",
    "tmdb_poster_id": "movie/1214052",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "revision_salas_es": {
+    "titulo": "To a Land Unknown",
+    "revisado": "2026-12-07",
+    "resultado": "Plataforma en España verificada",
+    "detalle": "Localizada en Filmin. Sigue sin verificarse un estreno comercial en salas españolas.",
+    "fuente": "https://www.filmin.es/pelicula/destino-desconocido"
+   }
   },
   "fu:universal language:2025": {
    "titulo": "Universal Language",
@@ -79815,11 +80697,23 @@
    "imdb_votos": 10414,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2025-10-25"
+    "preestreno": "2025-10-25",
+    "cines": "2026-01-30"
    },
    "alias_es": [
     "La chica zurda"
-   ]
+   ],
+   "revision_salas_es": {
+    "titulo": "La chica zurda",
+    "revisado": "2026-12-07",
+    "resultado": "Fecha de salas verificada",
+    "detalle": "La chica zurda · estreno en salas españolas.",
+    "fuente": "https://avalon.me/peliculas/la-chica-zurda/",
+    "fecha_salas": "2026-01-30",
+    "titulo_es": "La chica zurda"
+   },
+   "titulo_es_verificado": "La chica zurda",
+   "fuente_estreno_es": "https://avalon.me/peliculas/la-chica-zurda/"
   },
   "fu:el 47:2024": {
    "titulo": "El 47",
@@ -80066,6 +80960,51 @@
    "campo": "fecha_cines_es",
    "nuevo": [
     "2027-02-12"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "sc:river:2024",
+   "titulo": "River",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-01-29"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "os:the debut",
+   "titulo": "The Debut",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-01-29"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "os:elsinore",
+   "titulo": "Elsinore",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-01-22"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "fu:woman unknown:2026",
+   "titulo": "Woman Unknown",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-02-26"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "fu:5 more minutes:2026",
+   "titulo": "5 More Minutes",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-01-22"
    ],
    "fecha": "2026-12-07"
   }
