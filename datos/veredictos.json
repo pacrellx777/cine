@@ -32519,13 +32519,693 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:wildlife:2018": {
+   "estado": "Probable",
+   "resumen": "Wildlife es un drama familiar contenido que destaca por Carey Mulligan y la composición visual de Paul Dano. Su recepción en Sundance y Cannes justifica verla, aunque Calvo fue especialmente crítico con su dirección.",
+   "sensacine": {
+    "linea": "Considera muy pobre su puesta en escena y poco justificada la evolución de la madre; vista en Cannes 2018.",
+    "tono": "negativo",
+    "video": "hGhqZ94Hww0"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 3405,
+    "fa_titulo": "Wildlife",
+    "fa_titulo_original": "Wildlife",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film948705.html",
+    "letterboxd": 3.6,
+    "critica": "Metacritic 80/100; The Guardian elogia las interpretaciones y la cuidada reconstrucción de época. Nota de FilmAffinity procedente de su galería indexada en inglés.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=975517534",
+     "https://data.marefa.org/wiki/Q3923842",
+     "https://watchlist.gen8bits.com/pelicula/946",
+     "https://www.theguardian.com/film/2018/may/09/wildlife-review-paul-dano-carey-mulligan-jake-gyllenhaal",
+     "https://www.rottentomatoes.com/m/wildlife_2018"
+    ]
+   },
+   "encaje": {
+    "texto": "Gyllenhaal promedia 3,5★ y Mulligan 3,25★ en tus valoraciones, ambos por debajo de tu media.",
+    "a_favor": [],
+    "en_contra": [
+     "Jake Gyllenhaal: 3,5★ en 2 títulos",
+     "Carey Mulligan: 3,25★ en 2 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:juror 2:2024": {
+   "estado": "Imprescindible",
+   "resumen": "Juror #2 plantea un dilema moral judicial mediante el clasicismo de Clint Eastwood. Su debate sobre la culpabilidad y la responsabilidad individual conecta directamente con lo que funciona en 12 Angry Men.",
+   "sensacine": {
+    "linea": "Elogia su extraordinaria sencillez narrativa, su pulso clásico y su reflexión sobre la culpa; lamenta su ausencia en los premios.",
+    "tono": "positivo",
+    "video": "NzupPwrpw8c"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 27220,
+    "fa_titulo": "Jurado Nº 2",
+    "fa_titulo_original": "Juror #2",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film775563.html",
+    "letterboxd": 3.4,
+    "critica": "Excelente recepción crítica; The Guardian establece paralelismos con 12 Angry Men, aunque cuestiona la verosimilitud de su premisa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film775563.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.theguardian.com/film/2024/nov/03/juror-2-review-clint-eastwood-nicholas-hoult-12-angry-men-remake",
+     "https://letterboxd.com/film/juror-2/",
+     "https://iff.day/film/juror-2-2024",
+     "https://www.rottentomatoes.com/m/juror_2"
+    ]
+   },
+   "encaje": {
+    "texto": "Su conflicto judicial recuerda a 12 Angry Men (5★). Toni Collette promedia 4,12★ en cuatro títulos vistos.",
+    "a_favor": [
+     "12 Angry Men: 5★",
+     "Toni Collette: 4,12★ en 4 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bloodshot:2020": {
+   "estado": "Pasa",
+   "resumen": "Bloodshot explota la resurrección tecnológica de un soldado como vehículo de acción para Vin Diesel. Su escaso desarrollo dramático y su dependencia de los efectos digitales ofrecen poco interés cinematográfico.",
+   "sensacine": {
+    "linea": "Considera funcional la acción, pero critica la debilidad dramática y los efectos visuales.",
+    "tono": "mixto",
+    "video": "Cao7r6iFhFQ"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 6045,
+    "fa_titulo": "Bloodshot",
+    "fa_titulo_original": "Bloodshot",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film858910.html",
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 31%; The Guardian e IndieWire cuestionan su falta de originalidad dentro del cine de acción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=858910",
+     "https://www.rottentomatoes.com/m/bloodshot_2020",
+     "https://www.theguardian.com/film/2020/mar/11/bloodshot-review-vin-diesel"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:women talking:2022": {
+   "estado": "Probable",
+   "resumen": "Women Talking convierte una deliberación colectiva sobre la violencia, la justicia y la libertad en un drama moral sostenido por sus interpretaciones. Ganó el Óscar a mejor guion adaptado.",
+   "sensacine": {
+    "linea": "La considera valiente, necesaria y emocionante, con excelentes interpretaciones pese a ciertos subrayados innecesarios.",
+    "tono": "positivo",
+    "video": "Qsr1J5dbzkw"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4027,
+    "fa_titulo": "Ellas hablan",
+    "fa_titulo_original": "Women Talking",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film227602.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor guion adaptado; The Guardian destaca la adaptación de Sarah Polley y la fuerza de su reparto coral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=227602",
+     "https://www.theguardian.com/film/2023/feb/12/women-talking-review-sarah-polley-timeless-parable-sexual-abuse-mennonites-rooney-mara-claire-foy-jessie-buckley-frances-mcdormand",
+     "https://www.theguardian.com/film/2023/feb/09/women-talking-review-ensemble-drama-forefronts-female-experience-of-violence"
+    ]
+   },
+   "encaje": {
+    "texto": "Su deliberación moral colectiva recuerda a 12 Angry Men (5★). Jessie Buckley promedia 3,5★ en dos títulos.",
+    "a_favor": [
+     "12 Angry Men: 5★"
+    ],
+    "en_contra": [
+     "Jessie Buckley: 3,5★ en 2 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the apprentice:2024": {
+   "estado": "Probable",
+   "resumen": "The Apprentice retrata el aprendizaje de la ambición y el poder mediante la relación entre Donald Trump y Roy Cohn. Las interpretaciones de Sebastian Stan y Jeremy Strong, ambas nominadas al Óscar, justifican el visionado pese a las reservas de Calvo.",
+   "sensacine": {
+    "linea": "Encuentra interesante la relación con Roy Cohn, pero considera fallido el retrato político y demasiado evidente su discurso.",
+    "tono": "negativo",
+    "video": "SkkePaB80PA"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 6505,
+    "fa_titulo": "The Apprentice. La historia de Trump",
+    "fa_titulo_original": "The Apprentice",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film806584.html",
+    "letterboxd": 3.63,
+    "critica": "Competición oficial de Cannes y dos nominaciones al Óscar; The Guardian destaca a Jeremy Strong, mientras El País cuestiona la profundidad del retrato.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film806584.html",
+     "https://www.theguardian.com/film/2024/oct/20/the-apprentice-review-ali-abbasi-donald-trump-roy-cohn-biopic-jeremy-strong-sebastian-stan",
+     "https://letterboxd.com/film/the-apprentice-2024/",
+     "https://filmdraft.co/movies/the-apprentice-2024"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:scream:2022": {
+   "estado": "Probable",
+   "resumen": "Scream utiliza el slasher para satirizar la nostalgia cinematográfica, las secuelas y el comportamiento de los aficionados. El entusiasmo reiterado de Calvo por su inteligencia metacinematográfica justifica la excepción a su 5,5 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Muy divertida y audazmente autorreferencial; elogia especialmente su sátira de la toxicidad de los fans y las recuelas.",
+    "tono": "entusiasta",
+    "video": "XETTs-tdZ-s"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 11532,
+    "fa_titulo": "Scream",
+    "fa_titulo_original": "Scream",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film738775.html",
+    "letterboxd": null,
+    "critica": "Recepción profesional favorable por su combinación de humor, violencia y comentario sobre las franquicias; Variety destaca la recuperación del espíritu original.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=738775&state=ES-M",
+     "https://www.rottentomatoes.com/m/scream_2022",
+     "https://www.imdb.com/title/tt11245972/criticreviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:motherless brooklyn:2019": {
+   "estado": "Probable",
+   "resumen": "Motherless Brooklyn recupera el cine negro clásico mediante una investigación sobre la corrupción urbanística del Nueva York de los cincuenta. Su ambientación y reparto aportan interés, aunque sus 144 minutos y el desarrollo del misterio generan reservas.",
+   "sensacine": {
+    "linea": "Valora su clasicismo y reparto, pero considera que la investigación y el suspense no terminan de funcionar.",
+    "tono": "mixto",
+    "video": "JvXASH1b924"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 5185,
+    "fa_titulo": "Huérfanos de Brooklyn",
+    "fa_titulo_original": "Motherless Brooklyn",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film436655.html",
+    "letterboxd": null,
+    "critica": "The Guardian 3/5; Variety destaca su ambición narrativa, mientras The Hollywood Reporter cuestiona su duración.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film436655.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Bruce Willis promedia 4,5★ y Willem Dafoe 3,83★; Edward Norton queda por debajo de tu media con 3,38★.",
+    "a_favor": [
+     "Bruce Willis: 4,5★ en 2 títulos",
+     "Willem Dafoe: 3,83★ en 3 títulos"
+    ],
+    "en_contra": [
+     "Edward Norton: 3,38★ en 4 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el inocente:2021": {
+   "estado": "En observación",
+   "resumen": "El inocente, de Oriol Paulo, propone un thriller de ocho episodios construido alrededor de secretos, perspectivas cruzadas y continuos giros argumentales.",
+   "sensacine": {
+    "linea": "Elogia su ritmo y estructura de rompecabezas, aunque exige aceptar numerosas concesiones a la credibilidad.",
+    "tono": "positivo",
+    "video": "Nf6ilaIuvFw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_titulo_original": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "letterboxd": null,
+    "critica": "Identidad contradictoria: Calvo comenta la miniserie española de 2021, con 6,7 y 15.131 votos en FilmAffinity, pero el reparto corresponde a L'Innocent (2022), de Louis Garrel. Debe corregirse la asociación antes de incorporar la nota.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film974382.html",
+     "https://www.espinof.com/criticas/inocente-miniserie-netflix-mario-casas-enigmatico-rompecabezas-que-entretiene-llegar-a-ser-adictivo"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the flash:2023": {
+   "estado": "Pasa",
+   "resumen": "The Flash combina viajes temporales, nostalgia superheroica y comedia, pero depende excesivamente de los cameos y los efectos digitales. Calvo encuentra momentos disfrutables sin defender su concepción del multiverso.",
+   "sensacine": {
+    "linea": "Disfruta su humor y algunos momentos dramáticos, pero critica los efectos digitales y la explotación del multiverso.",
+    "tono": "mixto",
+    "video": "YZzA7bquexU"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 14811,
+    "fa_titulo": "Flash",
+    "fa_titulo_original": "The Flash",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film325218.html",
+    "letterboxd": null,
+    "critica": "The Guardian y Time Out cuestionan sus efectos digitales y la acumulación de elementos propios de las franquicias superheroicas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film325218.html",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=885063225",
+     "https://www.theguardian.com/film/2023/jun/18/the-flash-review-ezra-miller-michael-keaton-dc-comics",
+     "https://www.timeout.com/movies/the-flash-2023"
+    ]
+   },
+   "encaje": {
+    "texto": "Michael Keaton promedia 3,5★ entre Spotlight y Birdman.",
+    "a_favor": [],
+    "en_contra": [
+     "Michael Keaton: 3,5★ en 2 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:black panther wakanda forever:2022": {
+   "estado": "Pasa",
+   "resumen": "Black Panther: Wakanda Forever encuentra su principal valor en el tratamiento del duelo por Chadwick Boseman y la interpretación de Angela Bassett. Sus 161 minutos y las obligaciones narrativas de Marvel diluyen ese núcleo emocional.",
+   "sensacine": {
+    "linea": "Elogia el homenaje a Boseman y varias secuencias de acción, pero señala importantes problemas de duración y ritmo.",
+    "tono": "mixto",
+    "video": "YoDCOymSSww"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 14263,
+    "fa_titulo": "Black Panther: Wakanda Forever",
+    "fa_titulo_original": "Black Panther: Wakanda Forever",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film299904.html",
+    "letterboxd": null,
+    "critica": "Cinco nominaciones al Óscar y premio de vestuario; The Guardian destaca su dimensión emocional y las interpretaciones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film299904.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
+     "https://www.theguardian.com/film/2022/nov/12/black-panther-wakanda-forever-review-raw-credible-and-affecting-chadwick-boseman-angela-bassett-letitia-wright",
+     "https://www.rottentomatoes.com/m/black_panther_wakanda_forever"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:fast x:2023": {
+   "estado": "Pasa",
+   "resumen": "Fast X apuesta por el espectáculo desmesurado, la física imposible y un Jason Momoa deliberadamente histriónico. Su acción proporciona entretenimiento, pero apenas ofrece interés narrativo o autoral.",
+   "sensacine": {
+    "linea": "Disfruta sus espectaculares secuencias de acción y el villano de Momoa, pese a la saturación de personajes.",
+    "tono": "mixto",
+    "video": "a4FCxwCwsiU"
+   },
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": 6419,
+    "fa_titulo": "Fast & Furious X",
+    "fa_titulo_original": "Fast X",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film192831.html",
+    "letterboxd": null,
+    "critica": "The Guardian reconoce su capacidad de entretenimiento, pero cuestiona la repetición de la fórmula de la franquicia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=232255510",
+     "https://www.filmaffinity.com/bo/film192831.html/",
+     "https://www.theguardian.com/film/2023/may/17/fast-10-movie-review-fast-and-furious-sequel-vin-diesel"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:scream vi:2023": {
+   "estado": "Pasa",
+   "resumen": "Scream VI traslada su fórmula de terror a Nueva York y contiene secuencias eficaces, especialmente la del metro. La pérdida de humor metacinematográfico y las reservas de Calvo reducen su atractivo.",
+   "sensacine": {
+    "linea": "La considera la entrega más floja, excesivamente seria y con interpretaciones débiles, aunque salva algunas secuencias.",
+    "tono": "mixto",
+    "video": "aoc0MTaXfBo"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 9243,
+    "fa_titulo": "Scream VI",
+    "fa_titulo_original": "Scream VI",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film842093.html",
+    "letterboxd": null,
+    "critica": "Recepción profesional dividida: The Guardian publicó tanto una defensa de su eficacia como una crítica a su carácter formularizado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=675341179",
+     "https://www.filmaffinity.com/co/film842093.html",
+     "https://www.theguardian.com/film/2023/mar/12/scream-vi-review-thuddingly-formulaic-sequel",
+     "https://www.theguardian.com/film/2023/mar/08/scream-6-review-ghostface-manhattan-horror-sequel"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:them:2021": {
+   "estado": "En observación",
+   "resumen": "Them: Covenant, de Little Marvin, combina el terror sobrenatural con la violencia racista de los Estados Unidos de los cincuenta. Sus episodios más extremos exploran el horror psicológico y social mediante una atmósfera opresiva.",
+   "sensacine": {
+    "linea": "Destaca su atmósfera terrorífica y la intensidad de los episodios quinto y noveno, aunque cuestiona algunos excesos.",
+    "tono": "mixto",
+    "video": "Tw82JnUP6EQ"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "fa_titulo": null,
+    "fa_titulo_original": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "letterboxd": null,
+    "critica": "Identidad contradictoria: la serie comentada por Calvo tiene 6,5 y 3.599 votos en FilmAffinity, pero el título español, reparto e IMDb pertenecen a otra producción. La crítica de la serie está dividida por su representación extrema de la violencia racial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film150340.html",
+     "https://www.metacritic.com/tv/them-2021/",
+     "https://www.rottentomatoes.com/tv/them/s01"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror doméstico y psicológico presenta afinidades con The Haunting of Hill House (5★), aunque su discurso racial también recuerda a Get Out (4,5★).",
+    "a_favor": [
+     "The Haunting of Hill House: 5★",
+     "Get Out: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:eternals:2021": {
+   "estado": "Pasa",
+   "resumen": "Eternals intenta incorporar la sensibilidad contemplativa de Chloé Zhao al espectáculo superheroico. La acumulación de personajes, mitología y exposición narrativa termina debilitando su propuesta de autor.",
+   "sensacine": {
+    "linea": "La considera una de las propuestas más extrañas y ambiciosas de Marvel, pero excesiva y poco cohesionada.",
+    "tono": "mixto",
+    "video": "dlo8TDY84iI"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 19123,
+    "fa_titulo": "Eternals",
+    "fa_titulo_original": "Eternals",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film185733.html",
+    "letterboxd": null,
+    "critica": "The Guardian cuestiona la integración de la sensibilidad independiente de Zhao dentro de la maquinaria narrativa de Marvel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film185733.html",
+     "https://www.theguardian.com/film/2021/nov/04/eternals-review-chloe-zhaos-indie-nuance-cant-power-the-marvel-machine",
+     "https://www.rottentomatoes.com/m/eternals"
+    ]
+   },
+   "encaje": {
+    "texto": "Chloé Zhao promedia 3,25★ en tus dos películas vistas: Hamnet (3,5★) y Nomadland (3★).",
+    "a_favor": [],
+    "en_contra": [
+     "Chloé Zhao: 3,25★ en 2 títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:alien romulus:2024": {
+   "estado": "Probable",
+   "resumen": "Alien: Romulus recupera el terror corporal, la claustrofobia y la materialidad de los efectos prácticos del cine de ciencia ficción setentero. Fede Álvarez demuestra eficacia construyendo suspense, aunque abusa de las referencias a la franquicia.",
+   "sensacine": {
+    "linea": "Elogia reiteradamente su dirección del suspense, el terror y los efectos analógicos, con reservas por el fan service.",
+    "tono": "positivo",
+    "video": "fB_KTg5uACQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 22625,
+    "fa_titulo": "Alien: Romulus",
+    "fa_titulo_original": "Alien: Romulus",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film621967.html",
+    "letterboxd": 3.59,
+    "critica": "Nominación al Óscar de efectos visuales; The Guardian destaca su violencia y eficacia sensorial, aunque cuestiona su originalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film621967.html",
+     "https://letterboxd.com/film/alien-romulus/",
+     "https://www.filmdraft.co/movies/alien-romulus-2024",
+     "https://www.theguardian.com/film/article/2024/aug/18/alien-romulus-review-thrillingly-gruesome-new-instalment-gets-a-shot-of-young-blood"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción de suspense mediante una amenaza física y espacios cerrados presenta afinidades con Jaws (4,5★).",
+    "a_favor": [
+     "Jaws: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:nightmare alley:2021": {
+   "estado": "Probable",
+   "resumen": "Nightmare Alley explora la manipulación, la ambición y la degradación moral mediante un cine negro de estética grotesca. Sus cuatro nominaciones al Óscar y su dirección artística justifican verla, aunque Calvo cuestiona su duración y profundidad emocional.",
+   "sensacine": {
+    "linea": "Valora especialmente la ambientación de la feria y su estética clásica, pero considera ambivalente y demasiado largo el resultado.",
+    "tono": "mixto",
+    "video": "gjCc66i88Fw"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 17288,
+    "fa_titulo": "El callejón de las almas perdidas",
+    "fa_titulo_original": "Nightmare Alley",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film880572.html",
+    "letterboxd": null,
+    "critica": "Cuatro nominaciones al Óscar, incluida mejor película; The Guardian destaca su desenlace sombrío, pero critica la lentitud del conjunto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film880572.html",
+     "https://www.theguardian.com/film/2021/dec/06/nightmare-alley-review-guillermo-del-toro-thriller",
+     "https://www.rottentomatoes.com/m/nightmare_alley_2021"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Guillermo del Toro, Frankenstein (2,5★). Toni Collette aporta una señal favorable con 4,12★ de media en cuatro títulos.",
+    "a_favor": [
+     "Toni Collette: 4,12★ en 4 títulos",
+     "Willem Dafoe: 3,83★ en 3 títulos"
+    ],
+    "en_contra": [
+     "Única película vista de Guillermo del Toro: Frankenstein (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:napoleon:2023": {
+   "estado": "Probable",
+   "resumen": "Napoleon presenta al emperador desde una perspectiva violenta, grotesca y desmitificadora, apoyándose en Joaquin Phoenix y grandes secuencias bélicas. La defensa de Calvo, su inclusión en su selección anual y el debate crítico justifican superar su 5,7 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Defiende su brutal espectáculo bélico y su aproximación caótica al personaje; incluida en su Top 50 de 2023.",
+    "tono": "positivo",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 20273,
+    "fa_titulo": "Napoleón",
+    "fa_titulo_original": "Napoleon",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film188322.html",
+    "letterboxd": null,
+    "critica": "Peter Bradshaw le otorgó 5/5 en The Guardian; generó un intenso debate sobre su interpretación histórica y obtuvo tres nominaciones al Óscar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film188322.html",
+     "https://www.theguardian.com/film/2023/nov/15/napoleon-review-joaquin-phoenix-emperor-ridley-scott",
+     "https://www.theguardian.com/film/2023/nov/30/napoleon-dynamite-or-bonaparte-bomb-balanced-views-of-ridley-scotts-biopic"
+    ]
+   },
+   "encaje": {
+    "texto": "Joaquin Phoenix promedia 3,83★ en tres títulos, destacando Joker (4,5★).",
+    "a_favor": [
+     "Joaquin Phoenix: 3,83★ en 3 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:elemental:2023": {
+   "estado": "Pasa",
+   "resumen": "Elemental construye un universo visual imaginativo alrededor de una historia romántica y familiar convencional. Su atractivo técnico no compensa una propuesta narrativa orientada principalmente al público infantil y familiar.",
+   "sensacine": {
+    "linea": "Reconoce la creatividad visual, pero considera previsible el romance y poco profundo su desarrollo dramático.",
+    "tono": "mixto",
+    "video": "i2oITNDgz2o"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 17193,
+    "fa_titulo": "Elemental",
+    "fa_titulo_original": "Elemental",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film313208.html",
+    "letterboxd": null,
+    "critica": "Nominada al Óscar de animación; The Guardian considera que su romance no alcanza la creatividad de su diseño visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film313208.html/",
+     "https://www.theguardian.com/film/2023/jul/09/elemental-review-pixar-fire-and-water-romance-struggles-to-ignite",
+     "https://www.rottentomatoes.com/m/elemental_2023"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mortal kombat:2021": {
+   "estado": "Pasa",
+   "resumen": "Mortal Kombat ofrece combates de artes marciales y violencia gráfica deliberadamente cercana a la serie B. Su interés se concentra en reproducir los atractivos del videojuego sin desarrollar una propuesta cinematográfica especialmente singular.",
+   "sensacine": {
+    "linea": "Disfruta su ultraviolencia, sus coreografías y la decisión de no complicar innecesariamente la trama.",
+    "tono": "positivo",
+    "video": "buvpns4hANg"
+   },
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 9285,
+    "fa_titulo": "Mortal Kombat",
+    "fa_titulo_original": "Mortal Kombat",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film646839.html",
+    "letterboxd": null,
+    "critica": "The Guardian reconoce cierta eficacia en los combates, pero considera limitada su adaptación cinematográfica del videojuego.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film646839.html",
+     "https://www.theguardian.com/film/2021/apr/22/mortal-kombat-review",
+     "https://www.rottentomatoes.com/m/mortal_kombat_2021"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:shazam fury of the gods:2023": {
+   "estado": "Pasa",
+   "resumen": "Shazam! Fury of the Gods combina comedia adolescente, aventuras familiares y espectáculo superheroico. Su 5 en FilmAffinity y el rechazo contundente de Calvo por el guion y el humor desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "La considera espantosa y aburrida, con un guion muy deficiente, humor fallido e interpretaciones poco inspiradas.",
+    "tono": "negativo",
+    "video": "liudnAN5S9c"
+   },
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 7466,
+    "fa_titulo": "¡Shazam! La furia de los dioses",
+    "fa_titulo_original": "Shazam! Fury of the Gods",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film452281.html",
+    "letterboxd": null,
+    "critica": "Recepción profesional irregular; The Guardian salva su entretenimiento familiar, sin identificar una aportación cinematográfica destacable.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=345502020",
+     "https://www.plazoleta.es/liga/gestor.php",
+     "https://www.theguardian.com/film/2023/mar/19/shazam-fury-of-the-gods-review-corny-but-fun-teen-superhero-dc-sequel",
+     "https://www.rottentomatoes.com/m/shazam_fury_of_the_gods"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:44",
+ "actualizado": "2026-12-07 03:49",
  "cuenta": {
-  "Imprescindible": 267,
-  "Probable": 362,
-  "En observación": 188,
-  "Pasa": 192
+  "Imprescindible": 268,
+  "Probable": 370,
+  "En observación": 190,
+  "Pasa": 201
  }
 }
