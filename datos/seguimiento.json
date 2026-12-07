@@ -15782,13 +15782,16 @@
    "imdb_votos": 6876,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2026-12-23"
+    "digital": "2026-12-23",
+    "cines": "2026-11-25"
    },
    "oscars": 14,
    "vista_segun_cerebro": false,
    "alias_es": [
     "Las nuevas desventuras de Cliff Booth"
-   ]
+   ],
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/las-nuevas-desventuras-de-cliff-booth-29409.html",
+   "titulo_es_verificado": "Las nuevas desventuras de Cliff Booth"
   },
   "sc:you can see everything:2026": {
    "titulo": "You Can See Everything",
@@ -20153,11 +20156,14 @@
    "imdb_votos": 126168,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2025-10-24"
+    "digital": "2025-10-24",
+    "cines": "2025-10-10"
    },
    "alias_es": [
     "Una casa llena de dinamita"
-   ]
+   ],
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/una-casa-llena-de-dinamita-28433.html",
+   "titulo_es_verificado": "Una casa llena de dinamita"
   },
   "sc:after the hunt:2025": {
    "titulo": "After the Hunt",
@@ -48184,11 +48190,14 @@
    "imdb_votos": 14881,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "digital": "2025-12-12"
+    "digital": "2025-12-12",
+    "cines": "2025-10-31"
    },
    "alias_es": [
     "The Mastermind"
-   ]
+   ],
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/la-mente-maestra-28385.html",
+   "titulo_es_verificado": "The Mastermind"
   },
   "sc:a son giu:2024": {
    "titulo": "A son giu",
@@ -70194,8 +70203,11 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2025-09-26",
-    "digital": "2025-12-05"
-   }
+    "digital": "2025-12-05",
+    "cines": "2025-11-21"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/jay-kelly-28373.html",
+   "titulo_es_verificado": "Jay Kelly"
   },
   "fu:orphan:2025": {
    "titulo": "Orphan",
@@ -71407,7 +71419,11 @@
    "imdb_nota": 6.7,
    "imdb_votos": 1114,
    "mirado": "2026-12-07",
-   "fechas_es": {}
+   "fechas_es": {
+    "cines": "2026-01-30"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/yunan-28836.html",
+   "titulo_es_verificado": "Yunan"
   },
   "fu:27 nights:2025": {
    "titulo": "27 Nights",
@@ -71771,8 +71787,11 @@
    "imdb_votos": 2220,
    "mirado": "2026-12-07",
    "fechas_es": {
-    "preestreno": "2025-09-22"
-   }
+    "preestreno": "2025-09-22",
+    "cines": "2026-01-30"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/franz-kafka-28703.html",
+   "titulo_es_verificado": "Franz Kafka"
   },
   "fu:good valley stories:2025": {
    "titulo": "Good Valley Stories",
@@ -75451,8 +75470,11 @@
    "mirado": "2026-12-07",
    "fechas_es": {
     "preestreno": "2024-09-23",
-    "digital": "2025-09-19"
-   }
+    "digital": "2025-09-19",
+    "cines": "2025-09-19"
+   },
+   "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/on-falling-28435.html",
+   "titulo_es_verificado": "On Falling"
   },
   "fu:remake:2025": {
    "titulo": "Remake",
