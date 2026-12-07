@@ -33199,13 +33199,690 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:deadpool wolverine:2024": {
+   "titulo": "Deadpool & Wolverine",
+   "estado": "Probable",
+   "resumen": "Su humor metacinematográfico y la química entre Reynolds y Jackman revitalizan una fórmula comercial desgastada. Tiene un 6,6 en FilmAffinity y bastante relevancia dentro del fenómeno Marvel, aunque su nostalgia limita su originalidad.",
+   "sensacine": {
+    "linea": "Calvo celebra la dinámica entre los protagonistas, aunque cuestiona su falsa transgresión y el abuso de CGI.",
+    "tono": "mixto",
+    "video": "m0FsNd9YGYc"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 25595,
+    "fa_titulo": "Deadpool y Lobezno",
+    "fa_titulo_original": "Deadpool & Wolverine",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film202500.html",
+    "letterboxd": null,
+    "critica": "The Guardian celebra su humor autorreferencial y su capacidad para revitalizar Marvel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film202500.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
+     "https://www.theguardian.com/film/article/2024/jul/23/deadpool-wolverine-review-ryan-reynolds-and-hugh-jackman-mcu",
+     "https://letterboxd.com/film/deadpool-wolverine/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Shawn Levy, Free Guy (3,5★), ligeramente por debajo de tu media.",
+    "a_favor": [],
+    "en_contra": [
+     "Free Guy: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:morbius:2022": {
+   "titulo": "Morbius",
+   "estado": "Pasa",
+   "resumen": "Superhéroes con elementos de terror, pero escasa personalidad cinematográfica. Su 4,5 en FilmAffinity y los dos premios Razzie reflejan una recepción muy negativa.",
+   "sensacine": {
+    "linea": "Calvo la considera floja y anticuada, aunque rescata la entrega de Jared Leto y Matt Smith.",
+    "tono": "negativo",
+    "video": "p6YsBVqweaw"
+   },
+   "consenso": {
+    "filmaffinity": 4.5,
+    "fa_votos": 9840,
+    "fa_titulo": "Morbius",
+    "fa_titulo_original": "Morbius",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film432575.html",
+    "letterboxd": null,
+    "critica": "The Guardian la considera un fracaso creativo de Marvel; ganó dos premios Razzie.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film432575.html",
+     "https://www.theguardian.com/film/2022/apr/03/morbius-review-insipid-marvel-misfire"
+    ]
+   },
+   "encaje": {
+    "texto": "Las dos películas que has visto con Michael Keaton tienen una media de 3,5★.",
+    "a_favor": [],
+    "en_contra": [
+     "Michael Keaton: 3,5★ en dos películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:renfield:2023": {
+   "titulo": "Renfield",
+   "estado": "Probable",
+   "resumen": "Comedia vampírica extremadamente sangrienta con Nicolas Cage entregado a una interpretación extravagante. Su 5,6 en FilmAffinity invita a moderar expectativas, pero el entusiasmo de Calvo justifica darle una oportunidad.",
+   "sensacine": {
+    "linea": "Calvo la considera divertidísima, dinámica y sangrienta, especialmente cuando aparece Nicolas Cage.",
+    "tono": "positivo",
+    "video": "pg8Urp-WbpI"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 7406,
+    "fa_titulo": "Renfield",
+    "fa_titulo_original": "Renfield",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film586691.html",
+    "letterboxd": null,
+    "critica": "Metacritic 53/100; recepción mixta, con especial reconocimiento a Nicolas Cage como Drácula.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film586691.html",
+     "https://es.wikipedia.org/wiki/Renfield_(pel%C3%ADcula)",
+     "https://www.theguardian.com/film/2023/apr/15/renfield-review-nicolas-cage-channels-the-spirit-of-bela-lugosi-nicholas-hoult-dracula-film"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:guardians of the galaxy vol 3:2023": {
+   "titulo": "Guardians of the Galaxy Vol. 3",
+   "estado": "Imprescindible",
+   "resumen": "James Gunn combina humor, crueldad y un relato emocional sobre el maltrato y la identidad de Rocket. Su 7,0 en FilmAffinity y el entusiasmo de Calvo respaldan una película comercial con personalidad autoral.",
+   "sensacine": {
+    "linea": "Calvo quedó muy gratamente sorprendido por su humor y por la potencia emocional de la historia de Rocket.",
+    "tono": "positivo",
+    "video": "szOMrW23Ri4"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 24485,
+    "fa_titulo": "Guardianes de la galaxia Vol. 3",
+    "fa_titulo_original": "Guardians of the Galaxy Vol. 3",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film144980.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca su energía y sentido del humor; nominada al Óscar de efectos visuales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film144980.html",
+     "https://www.theguardian.com/film/2023/apr/28/guardians-of-the-galaxy-vol-3-review-james-gunns-fun-and-energetic-threequel"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:blue beetle:2023": {
+   "titulo": "Blue Beetle",
+   "estado": "Pasa",
+   "resumen": "Su retrato de una familia mexicana aporta cierta personalidad, pero la estructura superheroica es convencional. El 4,8 en FilmAffinity y las reservas de Calvo reducen considerablemente su interés.",
+   "sensacine": {
+    "linea": "Calvo disfruta mucho de la comedia familiar, pero considera aburrida la parte superheroica.",
+    "tono": "mixto",
+    "video": "wG-Ciu8cnX4"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 6366,
+    "fa_titulo": "Blue Beetle",
+    "fa_titulo_original": "Blue Beetle",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film339341.html",
+    "letterboxd": null,
+    "critica": "Fotogramas 3/5 y La Razón 1,5/5; división crítica entre su identidad cultural y su convencionalismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film339341.html",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=339341",
+     "https://www.theguardian.com/film/2023/aug/20/blue-beetle-review-superhero-fun-with-immigrant-survival-subtext"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the creator:2023": {
+   "titulo": "The Creator",
+   "estado": "Probable",
+   "resumen": "Ciencia ficción original sobre inteligencia artificial, con una construcción visual extraordinaria y dos nominaciones al Óscar. Su 5,9 en FilmAffinity refleja problemas narrativos, pero su ambición estética merece atención.",
+   "sensacine": {
+    "linea": "Calvo defiende su originalidad y pasión artesanal, aunque cuestiona el equilibrio entre intimidad y espectáculo.",
+    "tono": "mixto",
+    "video": "yZzJvcrBAZs"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 16939,
+    "fa_titulo": "The Creator",
+    "fa_titulo_original": "The Creator",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film397878.html",
+    "letterboxd": null,
+    "critica": "Peter Bradshaw defiende su ambición visual y temática; nominada a los Óscar de sonido y efectos visuales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film397878.html",
+     "https://www.theguardian.com/film/2023/sep/26/the-creator-review-sci-fi-actioner-ai-gareth-edwards"
+    ]
+   },
+   "encaje": {
+    "texto": "Su construcción de mundos y ambición visual guardan cierta afinidad con Dune: Part Two (5★), aunque su desarrollo dramático es menos complejo.",
+    "a_favor": [
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:birds of prey:2020": {
+   "titulo": "Birds of Prey",
+   "estado": "Pasa",
+   "resumen": "Cathy Yan imprime una estética pop y una narrativa fragmentada a las aventuras de Harley Quinn. Pese a sus defensores, el 4,7 en FilmAffinity y su dependencia del espectáculo superheroico aconsejan no priorizarla.",
+   "sensacine": {
+    "linea": "Calvo celebra su libertad estilística, sus diálogos y su acción gamberra, aunque considera demasiado largo el desenlace.",
+    "tono": "positivo",
+    "video": "1lGhAIyH8Dc"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 14065,
+    "fa_titulo": "Aves de presa (y la fantabulosa emancipación de Harley Quinn)",
+    "fa_titulo_original": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film595226.html",
+    "letterboxd": null,
+    "critica": "The Guardian defiende la dirección de Cathy Yan y la interpretación de Margot Robbie; recepción popular española claramente negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film595226.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=130",
+     "https://www.theguardian.com/film/2020/feb/08/birds-of-prey-and-the-fantabulous-emancipation-of-harley-quinn-review-margot-robbie"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:yesterday:2019": {
+   "titulo": "Yesterday",
+   "estado": "Probable",
+   "resumen": "Una premisa fantástica muy atractiva: un mundo que ha olvidado a los Beatles. Aunque su 5,9 en FilmAffinity y su componente romántico generan reservas, Danny Boyle y la defensa entusiasta de Calvo justifican verla.",
+   "sensacine": {
+    "linea": "Calvo la considera un éxito absoluto, muy divertida y romántica, con un excelente guion de Richard Curtis.",
+    "tono": "positivo",
+    "video": "5t7Tem3-Pzc"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 21746,
+    "fa_titulo": "Yesterday",
+    "fa_titulo_original": "Yesterday",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film358100.html",
+    "letterboxd": null,
+    "critica": "Nominada al Goya a mejor película europea; The Guardian cuestiona la previsibilidad de su romance.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film358100.html",
+     "https://www.theguardian.com/film/2019/jun/29/yesterday-review-danny-boyle-richard-curtis-the-beatles-himesh-patel"
+    ]
+   },
+   "encaje": {
+    "texto": "Danny Boyle tiene una media de 4★ en tus dos películas vistas, aunque aquí adopta un registro de comedia romántica.",
+    "a_favor": [
+     "28 Years Later: 4★",
+     "Slumdog Millionaire: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:gemini man:2019": {
+   "titulo": "Gemini Man",
+   "estado": "Pasa",
+   "resumen": "Ang Lee experimenta con el rejuvenecimiento digital y el rodaje a 120 fotogramas por segundo. Sin embargo, su 4,8 en FilmAffinity y las críticas al guion hacen que su innovación tecnológica resulte insuficiente.",
+   "sensacine": {
+    "linea": "Calvo destaca la acción en Colombia, pero considera que el hiperrealismo digital y el guion perjudican la película.",
+    "tono": "negativo",
+    "video": "FsNzjbVM16k"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 9387,
+    "fa_titulo": "Géminis",
+    "fa_titulo_original": "Gemini Man",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film212888.html",
+    "letterboxd": null,
+    "critica": "Variety y The Guardian cuestionan la eficacia dramática de sus innovaciones digitales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=212888",
+     "https://www.filmaffinity.com/en/film212888.html",
+     "https://www.theguardian.com/film/2019/oct/13/gemini-man-review-will-smith-unconvincing"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste una película de Ang Lee, Life of Pi (4★), pero esta propuesta tecnológica tiene escasa relación con su dimensión poética.",
+    "a_favor": [
+     "Life of Pi: 4★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:black panther:2018": {
+   "titulo": "Black Panther",
+   "estado": "Probable",
+   "resumen": "Su importancia cultural, la construcción de Wakanda y el conflicto político de Killmonger justifican conocerla. Pese al 5,9 en FilmAffinity y las reservas de Calvo, sus siete nominaciones al Óscar y tres premios constituyen un respaldo excepcional.",
+   "sensacine": {
+    "linea": "Calvo destaca el trasfondo afroamericano y a Michael B. Jordan, pero cuestiona su solemnidad, ritmo y nominación a mejor película.",
+    "tono": "mixto",
+    "video": "HFPOxW8OzTE"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 34252,
+    "fa_titulo": "Black Panther",
+    "fa_titulo_original": "Black Panther",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film805562.html",
+    "letterboxd": null,
+    "critica": "IndieWire la defendió como un logro excepcional de Marvel; tres Óscar y siete nominaciones, incluida mejor película.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film805562.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=125",
+     "https://www.filmaffinity.com/es/movieimage.php?imageId=856809968"
+    ]
+   },
+   "encaje": {
+    "texto": "Daniel Kaluuya presenta resultados dispares en tus valoraciones: Get Out (4,5★) y Nope (2★).",
+    "a_favor": [
+     "Get Out: 4,5★"
+    ],
+    "en_contra": [
+     "Nope: 2★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:captain marvel:2019": {
+   "titulo": "Captain Marvel",
+   "estado": "Pasa",
+   "resumen": "Una historia de origen superheroico con ambientación noventera y una interpretación destacada de Brie Larson. Su 5,8 en FilmAffinity y su estructura convencional no aportan suficientes razones para priorizarla.",
+   "sensacine": {
+    "linea": "Calvo disfruta de su planteamiento clásico y de Brie Larson, aunque echa en falta secuencias de acción memorables.",
+    "tono": "positivo",
+    "video": "IfoMyn3oFk8"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 28772,
+    "fa_titulo": "Capitana Marvel",
+    "fa_titulo_original": "Captain Marvel",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film347261.html",
+    "letterboxd": null,
+    "critica": "The Guardian destaca la energía de Brie Larson, pero considera moderado el resultado cinematográfico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film347261.html",
+     "https://www.theguardian.com/film/2019/mar/10/captain-marvel-brie-larson-middling-marvel"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the emoji movie:2017": {
+   "titulo": "The Emoji Movie",
+   "estado": "Pasa",
+   "resumen": "Animación infantil construida alrededor de aplicaciones comerciales, con escasa inventiva narrativa. Su 3,5 en FilmAffinity y sus cuatro premios Razzie ofrecen motivos suficientes para descartarla por ahora.",
+   "sensacine": {
+    "linea": "Calvo la considera una decepción simplona y publicitaria, incapaz de construir una sátira inteligente.",
+    "tono": "negativo",
+    "video": "Mr8Qey_GDKU"
+   },
+   "consenso": {
+    "filmaffinity": 3.5,
+    "fa_votos": 4239,
+    "fa_titulo": "Emoji: La película",
+    "fa_titulo_original": "The Emoji Movie",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film434990.html",
+    "letterboxd": null,
+    "critica": "Cuatro Razzie, incluidos peor película, dirección y guion; crítica especializada abrumadoramente negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=434990",
+     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=434990",
+     "https://www.theguardian.com/film/2017/aug/06/the-emoji-movie-observer-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mary magdalene:2018": {
+   "titulo": "Mary Magdalene",
+   "estado": "Pasa",
+   "resumen": "Relectura bíblica desde una perspectiva femenina, con Rooney Mara y Joaquin Phoenix y una cuidada fotografía de Greig Fraser. Su 5,7 en FilmAffinity y la falta de profundidad señalada por Calvo limitan su interés.",
+   "sensacine": {
+    "linea": "Calvo aprecia su belleza visual y las interpretaciones, pero considera superficial su revisión del relato cristiano.",
+    "tono": "mixto",
+    "video": "QQ8HPDHGh08"
+   },
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 2511,
+    "fa_titulo": "María Magdalena",
+    "fa_titulo_original": "Mary Magdalene",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film163870.html",
+    "letterboxd": null,
+    "critica": "Tres nominaciones a los premios del cine australiano; The Guardian aprecia su estética, pero cuestiona su intensidad dramática.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film163870.html",
+     "https://www.theguardian.com/film/2018/mar/18/mary-magdalene-rooney-mara-joaquin-phoenix-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Joaquin Phoenix tiene una media de 3,83★ en tus tres películas vistas, especialmente gracias a Joker (4,5★).",
+    "a_favor": [
+     "Joaquin Phoenix: 3,83★ en tres películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:alien covenant:2017": {
+   "titulo": "Alien: Covenant",
+   "estado": "Probable",
+   "resumen": "Ridley Scott combina terror corporal, inteligencia artificial y reflexiones sobre la creación. Aunque su 5,6 en FilmAffinity refleja una recepción dividida, su dimensión filosófica y la interpretación de Michael Fassbender tienen atractivo autoral.",
+   "sensacine": {
+    "linea": "Calvo celebra la expansión filosófica de la mitología de Alien y su terror vírico, aunque reconoce su previsibilidad.",
+    "tono": "positivo",
+    "video": "QUPq3GSaLDc"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 28873,
+    "fa_titulo": "Alien: Covenant",
+    "fa_titulo_original": "Alien: Covenant",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film977728.html",
+    "letterboxd": null,
+    "critica": "Recepción dividida entre quienes defienden sus inquietudes filosóficas y quienes cuestionan su repetición de fórmulas narrativas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film977728.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=122",
+     "https://www.gamespot.com/articles/alien-covenant-review-roundup/1100-6449923/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sus preguntas sobre la creación y la inteligencia artificial conectan temáticamente con 2001: A Space Odyssey (5★), aunque dentro de un terror más comercial.",
+    "a_favor": [
+     "2001: A Space Odyssey: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:justice league:2017": {
+   "titulo": "Justice League",
+   "estado": "Pasa",
+   "resumen": "El montaje estrenado en 2017 evidencia las dificultades de combinar las visiones de Zack Snyder y Joss Whedon. Su 5,3 en FilmAffinity y el escaso desarrollo de personajes desaconsejan priorizarlo.",
+   "sensacine": {
+    "linea": "Calvo considera que cumple como entretenimiento rápido, pero detecta personajes poco desarrollados y recortes narrativos.",
+    "tono": "mixto",
+    "video": "TeSr_g_sx6Q"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 25140,
+    "fa_titulo": "Liga de la Justicia",
+    "fa_titulo_original": "Justice League",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film175599.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica la rigidez dramática del montaje cinematográfico de 2017, distinto de la versión de Snyder de 2021.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=175599",
+     "https://www.theguardian.com/film/2017/nov/19/justice-league-review-wacky-dour-wooden-gal-gadot-ben-affleck"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bad times at the el royale:2018": {
+   "titulo": "Bad Times at the El Royale",
+   "estado": "Probable",
+   "resumen": "Thriller coral de secretos, violencia y personajes moralmente ambiguos, ambientado en un hotel aislado. Clausuró San Sebastián y tiene un 6,5 en FilmAffinity; su estructura fragmentada puede encajarte especialmente bien.",
+   "sensacine": {
+    "linea": "Calvo destaca el misterio y el reparto, pero considera excesivos los flashbacks y la duración; clausuró San Sebastián.",
+    "tono": "mixto",
+    "video": "VUA3M_R5MVo"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 14640,
+    "fa_titulo": "Malos tiempos en El Royale",
+    "fa_titulo_original": "Bad Times at the El Royale",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film903138.html",
+    "letterboxd": null,
+    "critica": "Clausura de San Sebastián 2018; The Guardian cuestiona su duración y sus excesos narrativos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=903138",
+     "https://www.theguardian.com/film/2018/oct/14/bad-times-at-the-el-royale-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Su relato coral criminal, los secretos y la tensión en espacios cerrados recuerdan a Reservoir Dogs (4,5★).",
+    "a_favor": [
+     "Reservoir Dogs: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:x men dark phoenix:2019": {
+   "titulo": "X-Men: Dark Phoenix",
+   "estado": "Pasa",
+   "resumen": "Un cierre de franquicia que desaprovecha el potencial psicológico de Jean Grey. Su 5,0 en FilmAffinity y las críticas generalizadas al agotamiento creativo desaconsejan verla.",
+   "sensacine": {
+    "linea": "Calvo lamenta su agotamiento creativo y excesiva solemnidad, aunque mantiene su aprecio por Fassbender y McAvoy.",
+    "tono": "mixto",
+    "video": "Z5WnNTTUTPI"
+   },
+   "consenso": {
+    "filmaffinity": 5.0,
+    "fa_votos": 15523,
+    "fa_titulo": "X-Men: Fénix Oscura",
+    "fa_titulo_original": "X-Men: Dark Phoenix",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film994718.html",
+    "letterboxd": null,
+    "critica": "El Mundo 1/5 y El Periódico 2/5; la crítica coincide en su falta de inspiración y profundidad dramática.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film994718.html",
+     "https://www.filmaffinity.com/cl/film994718.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the nun:2018": {
+   "titulo": "The Nun",
+   "estado": "Pasa",
+   "resumen": "Terror sobrenatural de ambientación gótica que depende demasiado de sustos previsibles. Su 4,3 en FilmAffinity y su escasa profundidad psicológica la alejan del terror de autor que mejor valoras.",
+   "sensacine": {
+    "linea": "Calvo considera que funciona como terror físico de serie B, pero abusa de recursos previsibles y manidos.",
+    "tono": "mixto",
+    "video": "Zgta9f26m8E"
+   },
+   "consenso": {
+    "filmaffinity": 4.3,
+    "fa_votos": 14448,
+    "fa_titulo": "La monja",
+    "fa_titulo_original": "The Nun",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film211433.html",
+    "letterboxd": null,
+    "critica": "Fotogramas 4/5 y Cinemanía 2,5/5; El País critica su dependencia de sobresaltos elementales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film211433.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu recepción de esta franquicia es desigual: The Conjuring 2 (4★) y The Conjuring: Last Rites (2,5★).",
+    "a_favor": [
+     "The Conjuring 2: 4★"
+    ],
+    "en_contra": [
+     "The Conjuring: Last Rites: 2,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:star wars the rise of skywalker:2019": {
+   "titulo": "Star Wars: The Rise of Skywalker",
+   "estado": "Pasa",
+   "resumen": "Cierre espectacular de la saga Skywalker que apuesta por la nostalgia y la recuperación de personajes conocidos. Pese al intenso debate que generó, su 5,6 en FilmAffinity y su orientación hacia el servicio al fan reducen su interés cinematográfico.",
+   "sensacine": {
+    "linea": "Calvo reconoce su espectacularidad, pero considera que el esfuerzo por satisfacer a los seguidores y la nostalgia lastran el resultado.",
+    "tono": "mixto",
+    "video": "d4rFrg7bKPI"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 33331,
+    "fa_titulo": "Star Wars: El ascenso de Skywalker",
+    "fa_titulo_original": "Star Wars: The Rise of Skywalker",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film738787.html",
+    "letterboxd": null,
+    "critica": "Tres nominaciones al Óscar y fuerte división crítica; Peter Bradshaw defendió su espectacularidad y energía.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film738787.html",
+     "https://www.theguardian.com/film/2019/dec/19/star-wars-the-rise-of-skywalker-review-jj-abrams-daisy-ridley-adam-driver"
+    ]
+   },
+   "encaje": {
+    "texto": "Oscar Isaac tiene una media de 3,33★ en tus tres títulos vistos, por debajo de tu media general.",
+    "a_favor": [],
+    "en_contra": [
+     "Oscar Isaac: 3,33★ en tres títulos"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the happytime murders:2018": {
+   "titulo": "The Happytime Murders",
+   "estado": "Pasa",
+   "resumen": "Una premisa insólita que mezcla cine negro, marionetas y humor adulto, pero cuya ejecución depende demasiado de la provocación escatológica. Su 4,7 en FilmAffinity y las críticas negativas de Calvo desaconsejan priorizarla.",
+   "sensacine": {
+    "linea": "Calvo considera que la película agota rápidamente su premisa de marionetas obscenas y carece de auténtica inventiva humorística.",
+    "tono": "negativo",
+    "video": "dEB6iUsHb1I"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 2991,
+    "fa_titulo": "¿Quién está matando a los moñecos?",
+    "fa_titulo_original": "The Happytime Murders",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film901247.html",
+    "letterboxd": null,
+    "critica": "The Guardian critica su falta de gracia y su incapacidad para desarrollar el potencial transgresor de la premisa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/movie-awards.php?movie-id=901247",
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=745624429",
+     "https://www.wikidata.org/wiki/Q9086870",
+     "https://www.theguardian.com/film/2018/aug/22/happytime-murders-review-puppet-comedy-melissa-mccarthy"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:49",
+ "actualizado": "2026-12-07 03:54",
  "cuenta": {
-  "Imprescindible": 268,
-  "Probable": 370,
+  "Imprescindible": 269,
+  "Probable": 377,
   "En observación": 190,
-  "Pasa": 201
+  "Pasa": 213
  }
 }
