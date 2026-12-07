@@ -322,3 +322,10 @@ input { font: 500 16px var(--sans); }
 .boton.plat svg.logo { width: 24px; height: 24px; }
 .boton.plat svg.logo.marca { width: 72px; height: 22px; margin-top: 3px; }
 .veredicto .bloque-v { font: 700 13px var(--sans); color: var(--texto2); }
+
+.pase .canal { position:absolute; z-index:1; top:12px; right:12px; display:inline-flex; align-items:center; gap:7px; padding:4px 9px 4px 4px; background:#10151bf2; border:1px solid #ffffff44; border-radius:8px; color:white; font:650 13px var(--sans); }
+.canal > span { display:grid; place-items:center; width:24px; height:23px; border-radius:4px; color:#14171a; background:#ffcd79; }
+.canal[data-canal="Movistar Plus+"] > span { background:#91e680; }
+.canal[data-canal="Prime Video"] > span { background:#8bdcff; }
+.canal[data-canal="stremio"] > span { background:#c5abff; }
+.canal .logo { width:17px; height:17px; fill:currentColor; }
