@@ -2248,7 +2248,12 @@
    "poster": "https://image.tmdb.org/t/p/w342/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
    "tmdb_poster_id": "movie/1476614",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "De repente",
+   "fuente_estreno_es": "https://www.caramelfilms.es/peliculas/all-of-a-sudden/",
+   "fechas_es": {
+    "cines": "2027-02-19"
+   }
   },
   "lb:fatherland-2026": {
    "titulo": "Fatherland",
@@ -7404,7 +7409,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/ii0SE3sd333lAd0FalOZFJUoGnz.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/i9iDQ3lrW2mZHnSWWCLeefwurXo.jpg",
    "tmdb_poster_id": "movie/380620",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Creepy"
   },
   "lb:the-lords-of-salem": {
    "titulo": "The Lords of Salem",
@@ -15902,7 +15908,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/fYsrWZrLZMH9duwXPtaoheunUz4.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/iru06HSbB0IxGJHrhjI7vnChhw5.jpg",
    "tmdb_poster_id": "movie/40047",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Elvis"
   },
   "sc:barbie:2023": {
    "titulo": "Barbie",
@@ -15976,7 +15983,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/eeaLshpofGyoHixX6YbTMG5ZaIh.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rcvClvL4bYtwWVbBMQXNxnAq6z2.jpg",
    "tmdb_poster_id": "movie/45941",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Esto no puede ocurrir aquí"
   },
   "sc:skidoo:1968": {
    "titulo": "Skidoo",
@@ -16979,7 +16987,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
    "tmdb_poster_id": "movie/1554956",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "El entrante"
   },
   "sc:leviticus:2024": {
    "titulo": "Leviticus",
@@ -17509,7 +17518,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "tmdb_poster_id": "movie/1375441",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Primetime"
   },
   "sc:wild horse nine:2026": {
    "titulo": "Wild Horse Nine",
@@ -19706,7 +19716,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/l08yVCNk1IrdyXZb1xhdvsJkbO0.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
    "tmdb_poster_id": "movie/1241574",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Kabul Jan"
   },
   "sc:black phone 2:2025": {
    "titulo": "Black Phone 2",
@@ -52460,7 +52471,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/cD4SUHUBDpJgFc63UjANsy1cPhl.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/wXZ1B8eCiEWeQ8nlGnKgc2NwvrW.jpg",
    "tmdb_poster_id": "movie/68692",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Siete mujeres"
   },
   "sc:the grapes of wrath:1940": {
    "titulo": "The Grapes of Wrath",
@@ -54942,7 +54954,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/465enl87Nirx1LvpVsALgaHzzR.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/lAhQmZJkcL3CjIyfzA3cDQeOLo.jpg",
    "tmdb_poster_id": "movie/84274",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Disraeli"
   },
   "sc:a free soul:1931": {
    "titulo": "A Free Soul",
@@ -56767,7 +56780,12 @@
    "poster": "https://image.tmdb.org/t/p/w342/uxGt80D4hxEEwGwdOJ5tdVvjXEC.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/sURKVV4auOpRWaS6lRIdcTPtlee.jpg",
    "tmdb_poster_id": "movie/29146",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Charly",
+   "fuente_estreno_es": "https://www.themoviedb.org/movie/29146/releases",
+   "fechas_es": {
+    "cines": "1969-04-22"
+   }
   },
   "sc:true grit:1969": {
    "titulo": "True Grit",
@@ -56975,7 +56993,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/2JIy2g5UoHBnmNnFpSU7oq5xdTG.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/eAPj43jprYqhQvqzaP7B1LL7B0N.jpg",
    "tmdb_poster_id": "movie/42448",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Harry y Tonto"
   },
   "sc:one flew over the cuckoo s nest:1975": {
    "titulo": "One Flew Over the Cuckoo's Nest",
@@ -58690,7 +58709,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/bFrIT24b6ObZJPryprSQXIegcRS.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/j8Kyi1hRdWWgeVuorJZhVHIDXmv.jpg",
    "tmdb_poster_id": "movie/60225",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "María Candelaria"
   },
   "sc:velikiy perelom:1945": {
    "titulo": "Velikiy perelom",
@@ -58722,7 +58742,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/wsbIQxI69MNBFzzEmA7QLysHQQ9.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/2EU2Y4Usnpa95A0YqkCYwreaWbq.jpg",
    "tmdb_poster_id": "movie/117500",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Sinfonía pastoral"
   },
   "sc:die letzte chance:1945": {
    "titulo": "Die letzte Chance",
@@ -58738,7 +58759,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/2N5dIMGJyuY8Xd6dA72S3GyKBis.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/zRaBf9RzocBEj50OmWYiSJKUvtq.jpg",
    "tmdb_poster_id": "movie/101772",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "La última oportunidad"
   },
   "sc:muzi bez kridel:1946": {
    "titulo": "Muži bez křídel",
@@ -58754,7 +58776,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/iS4yFIxFwnZAh8iW4VEBzsoWEEe.jpg",
    "tmdb_poster_id": "movie/154623",
    "poster_de": "tmdb",
-   "fondo_tmdb_no": "2026-12-07"
+   "fondo_tmdb_no": "2026-12-07",
+   "titulo_es_verificado": "Los hombres sin alas"
   },
   "sc:roma citta aperta:1945": {
    "titulo": "Roma città aperta",
@@ -58838,7 +58861,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/lqxsbBoCkTsIwxovkSQVtpE4335.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/dV0LX2CiLDem4CZRZFO0N6fxlK7.jpg",
    "tmdb_poster_id": "movie/44532",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Se escapó la suerte"
   },
   "sc:crossfire:1947": {
    "titulo": "Crossfire",
@@ -58947,7 +58971,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/lJXWL8JsEZQtMsLPRavgx9G3BCt.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/5pNUnJ70DRhC3xI5VSaueeFnhUB.jpg",
    "tmdb_poster_id": "movie/18650",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "La señorita Julie"
   },
   "sc:miracolo a milano:1951": {
    "titulo": "Miracolo a Milano",
@@ -59061,7 +59086,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/mNc5vYniHUbpCWddBLRnWQn9LIv.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/9OmNuUBftwDJ6AbmQOU6iT2H2WK.jpg",
    "tmdb_poster_id": "movie/117478",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Dos centavos de esperanza"
   },
   "sc:jigokumon:1953": {
    "titulo": "Jigokumon",
@@ -59344,7 +59370,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/wdarAOFLB9GUJP6UsvHbNYCmh2x.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/4RjyPqzXvfmH6fnVQ44Zr2IBQlY.jpg",
    "tmdb_poster_id": "movie/131836",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Una larga ausencia"
   },
   "sc:o pagador de promessas:1962": {
    "titulo": "O Pagador de Promessas",
@@ -59360,7 +59387,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/3lOrYyD6N4cNY9WcXGYiOqWtVLt.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/k13mFZr51lcOxvLrHHCk9Llevcf.jpg",
    "tmdb_poster_id": "movie/59990",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "El pagador de promesas"
   },
   "sc:il gattopardo:1963": {
    "titulo": "Il gattopardo",
@@ -59830,7 +59858,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/84O6fkW6lNU31llgVb9TzknOGUf.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/wl6kXCMdmFIHYyzTgAoB8LsaduB.jpg",
    "tmdb_poster_id": "movie/62382",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "El caso Mattei"
   },
   "sc:the hireling:1973": {
    "titulo": "The Hireling",
@@ -61789,7 +61818,13 @@
    "poster": "https://image.tmdb.org/t/p/w342/7f8nFFOoifqHRbtCzgYVjOZ9XBl.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/dVRkhmtDn3EiyhX6c9SfL7klCoU.jpg",
    "tmdb_poster_id": "movie/505192",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Un asunto de familia",
+   "fuente_estreno_es": "https://www.themoviedb.org/movie/505192/releases",
+   "fechas_es": {
+    "preestreno": "2018-09-22",
+    "cines": "2018-12-21"
+   }
   },
   "sc:sky rojo:2021": {
    "titulo": "Sky Rojo",
@@ -68409,7 +68444,9 @@
    "fechas_es": {
     "preestreno": "2026-09-26",
     "cines": "2027-01-15"
-   }
+   },
+   "titulo_es_verificado": "Fjord",
+   "fuente_estreno_es": "https://www.caramelfilms.es/peliculas/fjord/"
   },
   "os:naza": {
    "titulo": "NAZA",
@@ -68597,7 +68634,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/ghtVQdCwRJCJzP9Q2AeapDJcdcm.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/A8ek1gywNmshNlwgqxLwPuZdDXn.jpg",
    "tmdb_poster_id": "movie/1596300",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Once Upon a Time in Harlem",
+   "fechas_es": {
+    "preestreno": "2026-10-25"
+   }
   },
   "os:minotaur": {
    "titulo": "Minotaur",
@@ -69920,7 +69961,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/41Q4IqWoyEzEv6BVHN3F9XgfoWE.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/s477jLei4X5iERXXtiH6pQDmDif.jpg",
    "tmdb_poster_id": "movie/1438959",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Elisa"
   },
   "fu:girl:2025": {
    "titulo": "Girl",
@@ -70547,7 +70589,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/eo7ZIw5yeiAlDoBHCB5T4e10JJ7.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/vL2VgxcmiQuYRkOnYc20Z34gbQs.jpg",
    "tmdb_poster_id": "movie/1275332",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "想飞的女孩"
   },
   "fu:hot milk:2025": {
    "titulo": "Hot Milk",
@@ -72793,7 +72836,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/kWRbJ7OuAlaJsJOF5B10gCmqk8k.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/fSe1NT7FnASgT5et0HUDJXsudmO.jpg",
    "tmdb_poster_id": "movie/1733908",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Company",
+   "fechas_es": {
+    "preestreno": "2026-10-13"
+   }
   },
   "fu:dau:2026": {
    "titulo": "DAU",
@@ -73231,7 +73278,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/4wiscRFdQwiWhdOEK9mwCbccdgc.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/1bcX2146IaCIMwfrBUUymaUo1Km.jpg",
    "tmdb_poster_id": "movie/1135582",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Dao",
+   "fechas_es": {
+    "preestreno": "2026-10-27"
+   }
   },
   "fu:dust:2026": {
    "titulo": "Dust",
@@ -73476,7 +73527,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/dm8HprLOd4uKCuik8gpXhpc8LwB.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
    "tmdb_poster_id": "movie/1426957",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "The Loneliest Man in Town"
   },
   "fu:flies:2026": {
    "titulo": "Flies",
@@ -73686,7 +73738,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/wnQXp1CJhBDhY2ZyNQdswls3FMD.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/555I3IcZg3uBPIW7l2NQoGyhPKB.jpg",
    "tmdb_poster_id": "movie/1527449",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Nina Roza"
   },
   "fu:queen at sea:2026": {
    "titulo": "Queen at Sea",
@@ -73715,7 +73768,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/308iVAhH5ByQb0wvaJmY3o79apn.jpg",
    "tmdb_poster_id": "movie/1021848",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "La Reina en el Mar",
+   "fechas_es": {
+    "preestreno": "2026-10-23"
+   }
   },
   "fu:soumsoum the night of the stars:2026": {
    "titulo": "Soumsoum, the Night of the Stars",
@@ -73872,7 +73929,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/gKOZseuIomJsAYSfPmld9BrVV3V.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/tSHlpi7JfzzVScMy0AQ4lziN7lO.jpg",
    "tmdb_poster_id": "movie/1476362",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Wolfram"
   },
   "fu:yo love is a rebellious bird:2026": {
    "titulo": "Yo (Love Is a Rebellious Bird)",
@@ -73902,7 +73960,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/cgOMG0geLkgDDtBY2LOq8bRPCy5.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/uimWQlMmUEz7sjZLnJySDocvUSC.jpg",
    "tmdb_poster_id": "movie/1619820",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Yo (Love Is a Rebellious Bird)"
   },
   "fu:5 more minutes:2026": {
    "titulo": "5 More Minutes",
@@ -74058,7 +74117,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/8FsMsoD9RN33SjVmImj2cWgnZfS.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/gHdHgBB1sLHKytcSwN4jqxYQtnA.jpg",
    "tmdb_poster_id": "movie/1551179",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Glaxo",
+   "fechas_es": {
+    "preestreno": "2026-09-20"
+   }
   },
   "fu:growth of the soil:2026": {
    "titulo": "Growth of the Soil",
@@ -75262,7 +75325,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/7Q2NBPXyK0hKnE7o58sPhQ0eTQ5.jpg",
    "tmdb_poster_id": "movie/1329909",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Remake"
   },
   "fu:souleymane s story:2024": {
    "titulo": "Souleymane's Story",
@@ -77670,7 +77734,11 @@
    "poster": "https://image.tmdb.org/t/p/w342/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
    "tmdb_poster_id": "movie/1597242",
-   "poster_de": "tmdb"
+   "poster_de": "tmdb",
+   "titulo_es_verificado": "Cameron Winter at Carnegie Hall",
+   "fechas_es": {
+    "preestreno": "2026-10-25"
+   }
   },
   "fu:two seasons two strangers:2025": {
    "titulo": "Two Seasons, Two Strangers",
@@ -79775,6 +79843,15 @@
    "campo": "mis_plataformas",
    "nuevo": [
     "Movistar Plus+"
+   ],
+   "fecha": "2026-12-07"
+  },
+  {
+   "pelicula": "lb:all-of-a-sudden-2026",
+   "titulo": "All of a Sudden",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2027-02-19"
    ],
    "fecha": "2026-12-07"
   }
