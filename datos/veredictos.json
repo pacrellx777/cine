@@ -30549,13 +30549,696 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:this sporting life:1963": {
+   "estado": "Probable",
+   "resumen": "Un referente del Free Cinema británico que convierte el rugby en un retrato de la violencia, la frustración y la marginalidad. Richard Harris ganó el premio al mejor actor en Cannes.",
+   "sensacine": {
+    "linea": "Calvo destaca su poderoso retrato de la rabia y la exclusión social en su top 10 de películas deportivas.",
+    "tono": "positivo",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 1268,
+    "fa_titulo": "El ingenuo salvaje",
+    "fa_titulo_original": "This Sporting Life",
+    "fa_anio": 1963,
+    "fa_url": "https://www.filmaffinity.com/es/film854947.html",
+    "letterboxd": null,
+    "critica": "The Guardian: 5/5; dos nominaciones al Óscar y premio de interpretación en Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film854947.html",
+     "https://www.criterion.com/current/posts/626-this-sporting-life-the-lonely-heart"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Raging Bull el planteamiento del deporte como expresión de la violencia personal, y con Marty Supreme (5★) la ambición y autodestrucción de su protagonista.",
+    "a_favor": [
+     "Marty Supreme (5★): ambición y obsesión competitiva"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:yankee doodle dandy:1942": {
+   "estado": "Probable",
+   "resumen": "Musical clásico construido alrededor de la extraordinaria interpretación de James Cagney, premiada con el Óscar. Su componente de propaganda patriótica resulta menos atractivo que su importancia histórica.",
+   "sensacine": {
+    "linea": "Calvo la menciona por el Óscar conseguido por James Cagney.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 1124,
+    "fa_titulo": "Yanqui Dandy",
+    "fa_titulo_original": "Yankee Doodle Dandy",
+    "fa_anio": 1942,
+    "fa_url": "https://www.filmaffinity.com/es/film538797.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert la incluyó entre sus grandes películas, destacando especialmente la energía interpretativa de Cagney.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film538797.html",
+     "https://www.rogerebert.com/reviews/great-movie-yankee-doodle-dandy-1942"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:wolfwalkers:2020": {
+   "estado": "Imprescindible",
+   "resumen": "Animación artesanal de Cartoon Saloon que utiliza el folclore irlandés para abordar la colonización y la relación con la naturaleza. Su excepcional recepción crítica y los cinco premios Annie justifican la recomendación.",
+   "sensacine": {
+    "linea": "Puesto 12 de su top anual; Calvo celebra su dibujo artesanal y su aventura ecologista de dimensiones íntimas y épicas.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 6314,
+    "fa_titulo": "Wolfwalkers",
+    "fa_titulo_original": "Wolfwalkers",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film764468.html",
+    "letterboxd": null,
+    "critica": "The Guardian la considera una obra maestra de la animación; cinco premios Annie y nominación al Óscar.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film764468.html",
+     "https://www.filmaffinity.com/es/movie-rankings.php?movie-id=764468",
+     "https://www.theguardian.com/film/2020/oct/31/wolfwalkers-review-cartoon-salon-tomm-moore"
+    ]
+   },
+   "encaje": {
+    "texto": "El rechazo a The Boy and the Heron (2,5★) aconseja cierta cautela ante su componente fantástico, aunque aquí la aventura tiene una estructura narrativa más directa.",
+    "a_favor": [],
+    "en_contra": [
+     "The Boy and the Heron (2,5★): precedente de animación fantástica"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:martin eden:2019": {
+   "estado": "Imprescindible",
+   "resumen": "Pietro Marcello transforma la novela de Jack London en una reflexión sobre la lucha de clases, la ambición intelectual y el individualismo. Combina imágenes de archivo con ficción y cuenta con una interpretación premiada en Venecia.",
+   "sensacine": {
+    "linea": "Puesto 7 de su top anual; Calvo destaca a Luca Marinelli y considera su puesta en escena especialmente digna de estudio.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 3937,
+    "fa_titulo": "Martin Eden",
+    "fa_titulo_original": "Martin Eden",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film656062.html",
+    "letterboxd": null,
+    "critica": "Copa Volpi en Venecia y Giraldillo de Oro en Sevilla; Cinemanía: 4,5/5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film656062.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La ambición individual y la degradación personal de su protagonista conectan temáticamente con Marty Supreme (5★). Su dimensión romántica es secundaria frente al conflicto social.",
+    "a_favor": [
+     "Marty Supreme (5★): ambición y ascenso social"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el ano del descubrimiento:2020": {
+   "estado": "Imprescindible",
+   "resumen": "Documental de 200 minutos que desmonta el relato triunfal de la España de 1992 mediante conversaciones de trabajadores y una pantalla partida. Una propuesta formal y política excepcional dentro del cine español contemporáneo.",
+   "sensacine": {
+    "linea": "Puesto 4 de su top anual; Calvo admira su reconstrucción de treinta años de historia social a partir de conversaciones de bar.",
+    "tono": "entusiasta",
+    "video": "RrZZq-LxxnI"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 2573,
+    "fa_titulo": "El año del descubrimiento",
+    "fa_titulo_original": "El año del descubrimiento",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film635861.html",
+    "letterboxd": null,
+    "critica": "Ganadora de dos Goya, al mejor documental y montaje, y del premio principal del Festival de Mar del Plata.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/film635861.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:after we fell:2021": {
+   "estado": "Pasa",
+   "resumen": "Tercera entrega de una saga romántica juvenil centrada en los celos y las relaciones conflictivas. Su 3,3 en FilmAffinity y las críticas negativas no ofrecen razones para priorizarla.",
+   "sensacine": {
+    "linea": "Entrevista promocional en la que el reparto y la directora defienden la evolución emocional de los personajes.",
+    "tono": "positivo",
+    "video": "c-j9XczWp6g"
+   },
+   "consenso": {
+    "filmaffinity": 3.3,
+    "fa_votos": 1019,
+    "fa_titulo": "After. Almas perdidas",
+    "fa_titulo_original": "After We Fell",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film330214.html",
+    "letterboxd": null,
+    "critica": "Recepción negativa por su escasa intensidad dramática y la repetición de los conflictos románticos de la saga.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film330214.html",
+     "https://www.rottentomatoes.com/m/after_we_fell"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:spencer:2021": {
+   "estado": "Probable",
+   "resumen": "Pablo Larraín convierte la vida de Diana de Gales en una pesadilla psicológica sobre el aislamiento y la presión institucional. Kristen Stewart consiguió una nominación al Óscar por su interpretación.",
+   "sensacine": {
+    "linea": "Incluida en su top 30 de 2021; Calvo la interpreta como una alegoría terrorífica con ecos de The Shining.",
+    "tono": "positivo",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 8524,
+    "fa_titulo": "Spencer",
+    "fa_titulo_original": "Spencer",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film936699.html",
+    "letterboxd": null,
+    "critica": "The Guardian elogia su combinación de relato fantasmal, sátira institucional y drama psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/mx/film936699.html",
+     "https://www.theguardian.com/film/2021/nov/07/spencer-review-portrait-of-a-princess-on-the-edge"
+    ]
+   },
+   "encaje": {
+    "texto": "Su aislamiento opresivo recuerda a The Shining (5★), mientras que la desintegración psicológica femenina tiene puntos de contacto con Black Swan (5★).",
+    "a_favor": [
+     "The Shining (5★)",
+     "Black Swan (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:espiritu sagrado:2021": {
+   "estado": "Imprescindible",
+   "resumen": "Una rareza del cine español que combina ufología, comedia costumbrista, actores no profesionales y un trasfondo profundamente perturbador. Chema García Ibarra construye el horror desde lo cotidiano.",
+   "sensacine": {
+    "linea": "Calvo la considera una genialidad por esconder una tristeza y un horror insondables bajo una apariencia cómica.",
+    "tono": "entusiasta",
+    "video": "hOj4A-gFjXE"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 4548,
+    "fa_titulo": "Espíritu sagrado",
+    "fa_titulo_original": "Espíritu sagrado",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film101617.html",
+    "letterboxd": null,
+    "critica": "Presentada en Locarno; Cineuropa y Cinemanía destacan su singularidad formal y su inquietante tratamiento de lo cotidiano.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=101617",
+     "https://cineuropa.org/es/newsdetail/408892/es/watch/"
+    ]
+   },
+   "encaje": {
+    "texto": "El absurdo cotidiano, las creencias delirantes y la incomodidad recuerdan al universo de Bugonia (5★) y a la perturbación progresiva de Midsommar (5★).",
+    "a_favor": [
+     "Bugonia (5★)",
+     "Midsommar (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la planete sauvage:1973": {
+   "estado": "Imprescindible",
+   "resumen": "Animación psicodélica de ciencia ficción que convierte una sociedad alienígena en una alegoría de la dominación y la deshumanización. Clásico de culto premiado en Cannes por su radical identidad visual.",
+   "sensacine": {
+    "linea": "Calvo celebra su parábola ecológica, las figuras recortadas y unos fondos surrealistas de belleza irrepetible.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 6237,
+    "fa_titulo": "El planeta salvaje",
+    "fa_titulo_original": "La Planète sauvage",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/es/film209506.html",
+    "letterboxd": null,
+    "critica": "Premio Especial del Jurado en Cannes 1973; Criterion destaca su imaginación visual y su dimensión contracultural.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film209506.html",
+     "https://www.criterion.com/films/28636"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ciencia ficción filosófica y sus imágenes alienantes conectan con 2001: A Space Odyssey (5★) y A Clockwork Orange (5★).",
+    "a_favor": [
+     "2001: A Space Odyssey (5★)",
+     "A Clockwork Orange (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:die abenteuer des prinzen achmed:1926": {
+   "estado": "Imprescindible",
+   "resumen": "El largometraje de animación más antiguo que se conserva, realizado mediante siluetas recortadas y complejas composiciones visuales. Una pieza fundamental para entender las posibilidades artísticas del cine de animación.",
+   "sensacine": {
+    "linea": "Calvo elogia su extraordinaria sucesión de imágenes y el dominio artístico de las sombras chinescas.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 1863,
+    "fa_titulo": "Las aventuras del príncipe Achmed",
+    "fa_titulo_original": "Die Abenteuer des Prinzen Achmed",
+    "fa_anio": 1926,
+    "fa_url": "https://www.filmaffinity.com/es/film365539.html",
+    "letterboxd": null,
+    "critica": "Time Out destaca su extraordinaria fluidez visual y recuerda la admiración que despertó entre las vanguardias cinematográficas francesas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/topgen.php?country=DE&fromyear=&genre=&nodoc=1¬vse=1&toyear=",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=365539",
+     "https://www.timeout.com/movies/the-adventures-of-prince-achmed"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hotaru no haka:1988": {
+   "estado": "Imprescindible",
+   "resumen": "Isao Takahata utiliza la animación para construir una devastadora tragedia antibelicista sobre dos hermanos abandonados durante la Segunda Guerra Mundial. Su realismo emocional y su prestigio histórico trascienden por completo el género infantil.",
+   "sensacine": {
+    "linea": "Calvo la considera un modelo de melodrama sin sentimentalismo fácil, trasladando el neorrealismo a la animación.",
+    "tono": "entusiasta",
+    "video": "kJKrKWOXe-k"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 44121,
+    "fa_titulo": "La tumba de las luciérnagas",
+    "fa_titulo_original": "Hotaru no Haka",
+    "fa_anio": 1988,
+    "fa_url": "https://www.filmaffinity.com/es/film582716.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert la incluyó entre sus grandes películas y destacó su excepcional realismo emocional.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film582716.html",
+     "https://www.filmaffinity.com/en/similar-movies.php?movie-id=129047",
+     "https://www.rogerebert.com/reviews/great-movie-grave-of-the-fireflies-1988"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tragedia familiar y su capacidad para emocionar mediante situaciones cotidianas conectan con How to Make Millions Before Grandma Dies (5★).",
+    "a_favor": [
+     "How to Make Millions Before Grandma Dies (5★)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:el crack cero:2019": {
+   "estado": "Probable",
+   "resumen": "Garci recupera el cine negro clásico mediante una investigación criminal ambientada en el Madrid de los años setenta. Su fotografía en blanco y negro y su fidelidad al género justifican verla, aunque su ritmo sea deliberadamente pausado.",
+   "sensacine": {
+    "linea": "Calvo la considera una de las mejores películas españolas del siglo y destaca su devoción por el cine negro clásico.",
+    "tono": "entusiasta",
+    "video": "1SQ8Aa7pTAI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 5017,
+    "fa_titulo": "El crack Cero",
+    "fa_titulo_original": "El crack cero",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film941197.html",
+    "letterboxd": null,
+    "critica": "Recepción favorable pero dividida ante su nostalgia cinematográfica; El País destaca su construcción meticulosa y su deliberado clasicismo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=941197",
+     "https://elpais.com/cultura/2019/10/02/actualidad/1570049522_131768.html",
+     "https://www.sensacine.com/peliculas/pelicula-255472/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Memories of Murder (5★) el uso de una investigación criminal para retratar una sociedad y una época, aunque su lenguaje cinematográfico es mucho más clásico.",
+    "a_favor": [
+     "Memories of Murder (5★): investigación y retrato social"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ventajas de viajar en tren:2019": {
+   "estado": "Probable",
+   "resumen": "Una propuesta española de humor negro extremo, narradores poco fiables y relatos que se encajan unos dentro de otros. Su perversidad y su estructura narrativa la convierten en una apuesta especialmente afín, pese a su moderada nota popular.",
+   "sensacine": {
+    "linea": "En Sitges, Calvo destaca el impacto de su estructura de historias entrelazadas y sus provocaciones extremas.",
+    "tono": "mixto",
+    "video": "s6h1aiM6KSg"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 12953,
+    "fa_titulo": "Ventajas de viajar en tren",
+    "fa_titulo_original": "Ventajas de viajar en tren",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film795401.html",
+    "letterboxd": null,
+    "critica": "Javier Ocaña, en El País, celebra su atrevimiento; El Confidencial destaca su perversidad y originalidad.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=795401",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=795401"
+    ]
+   },
+   "encaje": {
+    "texto": "El humor perverso y la provocación moral conectan con A Clockwork Orange (5★) y Bugonia (5★). Su fragmentación narrativa también introduce cierto riesgo.",
+    "a_favor": [
+     "A Clockwork Orange (5★)",
+     "Bugonia (5★)"
+    ],
+    "en_contra": [
+     "Holy Motors (2,5★): precedente de narrativa fragmentaria, aunque formalmente diferente"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:to the bone:2017": {
+   "estado": "Pasa",
+   "resumen": "Drama sobre los trastornos alimentarios protagonizado por Lily Collins. Su tratamiento relativamente convencional de un tema complejo y el 5,8 en FilmAffinity reducen su prioridad.",
+   "sensacine": {
+    "linea": "Lily Collins defiende en una entrevista promocional la necesidad de abrir una conversación sobre los trastornos alimentarios.",
+    "tono": "entusiasta",
+    "video": "iE-dUxnz8fc"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 5331,
+    "fa_titulo": "Hasta los huesos",
+    "fa_titulo_original": "To the Bone",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film301219.html",
+    "letterboxd": null,
+    "critica": "Presentada en Sundance; The Guardian cuestiona duramente la superficialidad de su aproximación a la anorexia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film301219.html",
+     "https://www.theguardian.com/film/2017/jul/13/to-the-bone-review-netflix-anorexia-keanu-reeves-film"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:all-that-jazz": {
+   "estado": "Imprescindible",
+   "resumen": "Bob Fosse convierte su propia autodestrucción en un musical autobiográfico sobre la obsesión creativa, el espectáculo y la muerte. Palma de Oro, cuatro Óscar y un montaje que revolucionó las posibilidades expresivas del musical.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra y un referente esencial para comprender el musical moderno.",
+    "tono": "entusiasta",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 11484,
+    "fa_titulo": "All That Jazz (Empieza el espectáculo)",
+    "fa_titulo_original": null,
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film305371.html",
+    "letterboxd": 4.34,
+    "critica": "Palma de Oro compartida en Cannes 1980 y cuatro Óscar; Criterion destaca su montaje innovador y su dimensión autobiográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film305371.html",
+     "https://www.criterion.com/current/posts/3275-all-that-jazz-stardust",
+     "https://www.criterion.com/current/posts/3304-fosse-time"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión artística y la autodestrucción conectan directamente con Black Swan (5★) y Whiplash (4,5★); su reflexión sobre el espectáculo recuerda a Inside (5★).",
+    "a_favor": [
+     "Black Swan (5★)",
+     "Whiplash (4,5★)",
+     "Bo Burnham: Inside (5★)",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:waltz-with-bashir": {
+   "estado": "Imprescindible",
+   "resumen": "Ari Folman emplea la animación documental y las imágenes oníricas para investigar la memoria, la culpa y los traumas de la guerra del Líbano. Una de las propuestas formalmente más influyentes del documental contemporáneo.",
+   "sensacine": {
+    "linea": "Calvo la considera una obra maestra absoluta que marcó su primer año como crítico acreditado en Cannes.",
+    "tono": "entusiasta",
+    "video": "o5eVGjSPgQI"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 23815,
+    "fa_titulo": "Vals con Bashir",
+    "fa_titulo_original": null,
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film677305.html",
+    "letterboxd": 3.98,
+    "critica": "Globo de Oro a la mejor película extranjera y nominación al Óscar; Roger Ebert destaca su devastadora reconstrucción de la memoria.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film677305.html",
+     "https://www.rogerebert.com/reviews/waltz-with-bashir-2009",
+     "https://www.theguardian.com/film/2008/nov/23/waltz-with-bashir-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu media en cine bélico es de 3,93★ en siete títulos. La reconstrucción del pasado traumático también presenta afinidades temáticas con Incendies (4★).",
+    "a_favor": [
+     "Cine bélico: 3,93★ en 7 títulos",
+     "Incendies (4★)",
+     "Drama: 3,79★ en 98 títulos"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-devil-all-the-time": {
+   "estado": "Probable",
+   "resumen": "Thriller coral de violencia, fanatismo religioso y fatalismo en la América rural. Su sordidez y sus interpretaciones encajan con tu perfil, aunque la acumulación de personajes diluye parte de su intensidad.",
+   "sensacine": {
+    "linea": "Calvo destaca las interpretaciones de Tom Holland y Robert Pattinson y su atmósfera gótica, con reservas sobre la adaptación literaria.",
+    "tono": "positivo",
+    "video": "AlaafvnlKd8"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 15649,
+    "fa_titulo": "El diablo a todas horas",
+    "fa_titulo_original": null,
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film267933.html",
+    "letterboxd": 3.34,
+    "critica": "The Guardian valora su atmósfera gótica; RogerEbert.com considera que su amplitud narrativa habría funcionado mejor en una miniserie.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film267933.html",
+     "https://www.theguardian.com/film/2020/sep/13/the-devil-all-the-time-review-antonio-campos-netflix-tom-holland-riley-keough-robert-pattinson-bill-skarsgard",
+     "https://www.rogerebert.com/reviews/the-devil-all-the-time-movie-review-2020"
+    ]
+   },
+   "encaje": {
+    "texto": "El cine criminal es uno de tus géneros mejor valorados, con 3,91★ en 27 títulos. El fanatismo y la violencia moral recuerdan temáticamente a Midsommar (5★).",
+    "a_favor": [
+     "Cine criminal: 3,91★ en 27 títulos",
+     "Thriller: 3,85★ en 49 títulos",
+     "Midsommar (5★)"
+    ],
+    "en_contra": [
+     "Tom Holland: 3,17★ en 3 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-woman-in-the-window-2021": {
+   "estado": "Pasa",
+   "resumen": "Thriller psicológico que recupera el voyeurismo hitchcockiano mediante una protagonista agorafóbica. Joe Wright aporta interés visual, pero el guion y sus giros no sostienen la propuesta, como refleja su 4,8 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo defiende su estética giallo y sus referencias cinéfilas, aunque reconoce las irregularidades del guion.",
+    "tono": "positivo",
+    "video": "15mwLPwWdcg"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 7560,
+    "fa_titulo": "La mujer en la ventana",
+    "fa_titulo_original": null,
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film789036.html",
+    "letterboxd": 2.45,
+    "critica": "The Guardian cuestiona su construcción narrativa; Richard Brody, en The New Yorker, rescata su personalidad visual pese a sus defectos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film789036.html",
+     "https://www.theguardian.com/film/2021/may/13/the-woman-in-the-window-review-amy-adams",
+     "https://www.newyorker.com/culture/the-front-row/review-the-woman-in-the-window-is-junk-with-visual-verve"
+    ]
+   },
+   "encaje": {
+    "texto": "El thriller y el misterio encajan estadísticamente con tus notas, pero su dependencia de giros efectistas recuerda al tipo de propuesta de Companion (2★) e It's What's Inside (2,5★).",
+    "a_favor": [
+     "Thriller: 3,85★ en 49 títulos",
+     "Misterio: 3,82★ en 25 títulos"
+    ],
+    "en_contra": [
+     "Companion (2★)",
+     "It's What's Inside (2,5★)"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-fifth-element": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción de culto que combina cómic europeo, diseño extravagante y aventuras espaciales. Su personalidad estética ha envejecido mejor que algunos elementos de su guion y su humor.",
+   "sensacine": {
+    "linea": "SensaCine destaca su extravagancia visual y la influencia del imaginario desarrollado alrededor del proyecto de Dune de Jodorowsky.",
+    "tono": "positivo",
+    "video": "EjQct6joDBQ"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 97929,
+    "fa_titulo": "El quinto elemento",
+    "fa_titulo_original": null,
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film217833.html",
+    "letterboxd": 3.77,
+    "critica": "Roger Ebert valoró su combinación de estética pop y mitología del cómic; su diseño visual ha consolidado su condición de película de culto.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film217833.html",
+     "https://www.rogerebert.com/reviews/the-fifth-element-1997",
+     "https://www.metacritic.com/movie/the-fifth-element/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "La extravagancia visual y la ciencia ficción aventurera conectan con Everything Everywhere All at Once (5★). Has puntuado con una media de 4,5★ las dos películas vistas de Bruce Willis.",
+    "a_favor": [
+     "Bruce Willis: 4,5★ en 2 películas",
+     "Everything Everywhere All at Once (5★)"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3,52★ en 29 títulos, por debajo de tu media general"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:army-of-the-dead-2021": {
+   "estado": "Pasa",
+   "resumen": "Zack Snyder combina un atraco a un casino con una invasión zombi y abundante violencia explícita. Sus excesos visuales y narrativos no compensan el 4,9 en FilmAffinity ni la falta de profundidad dramática.",
+   "sensacine": {
+    "linea": "Calvo disfruta de su violencia festiva, la reinvención de los zombis y los créditos iniciales, aunque señala problemas de duración y equilibrio dramático.",
+    "tono": "positivo",
+    "video": "0__87GZwQF0"
+   },
+   "consenso": {
+    "filmaffinity": 4.9,
+    "fa_votos": 13215,
+    "fa_titulo": "Ejército de los muertos",
+    "fa_titulo_original": "Army of the Dead",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film600118.html",
+    "letterboxd": 2.52,
+    "critica": "The Guardian y Time Out critican su falta de ingenio y sus excesos narrativos, pese a la espectacularidad visual.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/similar-movies.php?movie-id=600118",
+     "https://www.theguardian.com/film/2021/may/11/army-of-the-dead-review-zack-snyder-netflix",
+     "https://www.timeout.com/movies/army-of-the-dead-2021"
+    ]
+   },
+   "encaje": {
+    "texto": "Aunque el terror extremo puede encajar contigo, su orientación hacia el espectáculo comercial se aleja del terror psicológico y autoral de Midsommar (5★) y The Lighthouse (5★).",
+    "a_favor": [
+     "Terror: 3,65★ en 34 títulos",
+     "Cine criminal: 3,91★ en 27 títulos"
+    ],
+    "en_contra": [
+     "Predominio de la acción comercial frente al terror de autor"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:26",
+ "actualizado": "2026-12-07 03:32",
  "cuenta": {
-  "Imprescindible": 255,
-  "Probable": 332,
+  "Imprescindible": 264,
+  "Probable": 339,
   "En observación": 188,
-  "Pasa": 175
+  "Pasa": 179
  }
 }
