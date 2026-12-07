@@ -34539,13 +34539,687 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:cobweb:2023": {
+   "titulo": "Cobweb",
+   "estado": "Pasa",
+   "resumen": "Cuento de terror doméstico con una primera mitad inquietante, pero sin suficiente respaldo crítico para compensar su 5,6 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo destaca su primera mitad como un cuento oscuro modélico en su Top 50 de 2023.",
+    "tono": "positivo",
+    "video": "PdjtOnDssec"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 6093,
+    "fa_titulo": "No tengas miedo (Cobweb)",
+    "fa_titulo_original": "Cobweb",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film984443.html",
+    "letterboxd": null,
+    "critica": "8 críticas positivas, 8 mixtas y 7 negativas en FilmAffinity; división sobre su ejecución.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film984443.html",
+     "https://letterboxd.com/film/cobweb-2023/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su terror infantil y sobrenatural presenta semejanzas con The Black Phone (2★).",
+    "a_favor": [],
+    "en_contra": [
+     "The Black Phone: 2★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:dodgeball a true underdog story:2004": {
+   "titulo": "Dodgeball: A True Underdog Story",
+   "estado": "Pasa",
+   "resumen": "Comedia deportiva de culto sustentada en el humor absurdo de Ben Stiller. El 4,8 de FilmAffinity y su propuesta de entretenimiento ligero reducen su prioridad.",
+   "sensacine": {
+    "linea": "Calvo la considera una comedia desternillante y la incluye en su Top 10 de cine deportivo.",
+    "tono": "entusiasta",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 16316,
+    "fa_titulo": "Cuestión de pelotas",
+    "fa_titulo_original": "Dodgeball: A True Underdog Story",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film888985.html",
+    "letterboxd": null,
+    "critica": "BBC y Empire defienden su humor irreverente; El País critica la superficialidad de su sátira.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film888985.html",
+     "https://www.filmaffinity.com/en/film888985.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:any given sunday:1999": {
+   "titulo": "Any Given Sunday",
+   "estado": "Probable",
+   "resumen": "Oliver Stone convierte el fútbol americano en un retrato frenético del poder empresarial, la competitividad y la ambición. Especialmente atractiva por su energía visual y Al Pacino.",
+   "sensacine": {
+    "linea": "Calvo destaca su espectáculo visual y cinismo empresarial en su Top 10 deportivo; Tomás Andrés elogia el discurso de Pacino.",
+    "tono": "positivo",
+    "video": "RZj2M0s3qnM"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 18994,
+    "fa_titulo": "Un domingo cualquiera",
+    "fa_titulo_original": "Any Given Sunday",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film281323.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert reconoce la inteligencia de su mirada deportiva, aunque cuestiona sus excesos formales.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/movieimage.php?imageId=476855311",
+     "https://www.wikidata.org/wiki/Q482662",
+     "https://www.rogerebert.com/reviews/any-given-sunday-1999",
+     "https://www.sensacine.com/peliculas/pelicula-26282/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su intensidad competitiva recuerda a Whiplash (4,5★), aunque tu media con Jamie Foxx es de 3,25★ en dos películas.",
+    "a_favor": [
+     "Whiplash: 4,5★"
+    ],
+    "en_contra": [
+     "Jamie Foxx: 3,25★ en 2 películas"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mission impossible ii:2000": {
+   "titulo": "Mission: Impossible II",
+   "estado": "Pasa",
+   "resumen": "John Woo imprime su personalidad al espectáculo de acción mediante coreografías y una estética desmesurada. Su 4,8 en FilmAffinity pesa más que su singularidad dentro del género.",
+   "sensacine": {
+    "linea": "Calvo reivindica la dirección disparatada de John Woo y sus espectaculares secuencias de acción.",
+    "tono": "positivo",
+    "video": "_d-a8Zxyyi0"
+   },
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 79409,
+    "fa_titulo": "Misión imposible 2",
+    "fa_titulo_original": "Mission: Impossible II",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film250881.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert analiza su apuesta por la acción como motor narrativo; recepción popular española claramente desfavorable.",
+    "fuentes": [
+     "https://www.filmaffinity.com/bo/listtopmovies.php?list_id=502",
+     "https://www.wikidata.org/wiki/Q505790",
+     "https://www.rogerebert.com/reviews/mission-impossible-ii-2000"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mission impossible iii:2006": {
+   "titulo": "Mission: Impossible III",
+   "estado": "Pasa",
+   "resumen": "Thriller de espionaje eficaz, con Philip Seymour Hoffman como principal atractivo. Su 5,6 en FilmAffinity y su carácter comercial no justifican priorizarla.",
+   "sensacine": {
+    "linea": "Calvo celebra sus dos horas de acción prácticamente ininterrumpida.",
+    "tono": "positivo",
+    "video": "_d-a8Zxyyi0"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 43276,
+    "fa_titulo": "Misión imposible 3",
+    "fa_titulo_original": "Mission: Impossible III (M:I:III)",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film767331.html",
+    "letterboxd": null,
+    "critica": "Variety elogia la energía de Abrams; Roger Ebert le concede 2,5/4 y The New York Times destaca a Hoffman.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film767331.html",
+     "https://www.rogerebert.com/reviews/mission-impossible-iii-2006"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:grave encounters:2011": {
+   "titulo": "Grave Encounters",
+   "estado": "Pasa",
+   "resumen": "Falso documental ambientado en un psiquiátrico abandonado, con una premisa eficaz pero recursos de terror bastante convencionales. FilmAffinity se queda en 5,3.",
+   "sensacine": {
+    "linea": "Una colaboradora recomienda su parodia de los programas de investigación paranormal en un especial de Halloween.",
+    "tono": "positivo",
+    "video": "hTHfpPFAg3Q"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 4668,
+    "fa_titulo": "Encuentros paranormales",
+    "fa_titulo_original": "Grave Encounters",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film165289.html",
+    "letterboxd": null,
+    "critica": "Recepción crítica desfavorable por la acumulación de tópicos y sustos reciclados del metraje encontrado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film165289.html",
+     "https://www.metacritic.com/movie/grave-encounters/",
+     "https://www.rottentomatoes.com/m/grave_encounters"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte el componente paranormal con The Haunting of Hill House (5★), pero su enfoque de sustos convencionales se aleja de su profundidad dramática.",
+    "a_favor": [
+     "The Haunting of Hill House: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:as above so below:2014": {
+   "titulo": "As Above, So Below",
+   "estado": "Pasa",
+   "resumen": "La ambientación en las catacumbas de París y su descenso al infierno ofrecen una premisa claustrofóbica. Sin embargo, registra un 5,2 en FilmAffinity y críticas mayoritariamente negativas.",
+   "sensacine": {
+    "linea": "Recomendada en un especial de Halloween por su atmósfera perturbadora y claustrofóbica.",
+    "tono": "positivo",
+    "video": "hTHfpPFAg3Q"
+   },
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": 6991,
+    "fa_titulo": "Así en la Tierra como en el Infierno",
+    "fa_titulo_original": "As Above, So Below",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film394633.html",
+    "letterboxd": null,
+    "critica": "The Guardian: 2/5; destaca algunos momentos surrealistas, pero critica su guion. FilmAffinity recoge 11 reseñas negativas de 12.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film394633.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:bodies bodies bodies:2022": {
+   "titulo": "Bodies Bodies Bodies",
+   "estado": "Probable",
+   "resumen": "Slasher de A24 que utiliza una investigación criminal para satirizar las relaciones y contradicciones de la generación Z. Su 5,4 en FilmAffinity queda parcialmente compensado por una crítica especializada favorable.",
+   "sensacine": {
+    "linea": "Calvo encuentra divertida su sátira de jóvenes privilegiados, aunque considera limitado su componente terrorífico.",
+    "tono": "mixto",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 4184,
+    "fa_titulo": "Muerte, muerte, muerte",
+    "fa_titulo_original": "Bodies Bodies Bodies",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film447118.html",
+    "letterboxd": null,
+    "critica": "Variety e IndieWire reivindican su sátira generacional; nominada a dirección y guion novel en los Independent Spirit Awards.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film447118.html",
+     "https://letterboxd.com/film/bodies-bodies-bodies/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de fiesta, desconfianza colectiva y juego mortal recuerda a It's What's Inside (2,5★), lo que reduce su atractivo.",
+    "a_favor": [],
+    "en_contra": [
+     "It's What's Inside: 2,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cerdita:2022": {
+   "titulo": "Cerdita",
+   "estado": "Probable",
+   "resumen": "Terror rural español que combina violencia, acoso y ambigüedad moral. Su paso por Sundance y Sitges y el respaldo de 29 críticas positivas justifican superar su discreto 5,8 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo destaca el debut de Carlota Pereda por combinar psicokiller, crítica al acoso y humor negro.",
+    "tono": "positivo",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 11597,
+    "fa_titulo": "Cerdita",
+    "fa_titulo_original": "Cerdita",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film817802.html",
+    "letterboxd": null,
+    "critica": "29 críticas positivas de 32 en FilmAffinity; Cineuropa y OtrosCines reivindican su violencia y complejidad moral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film817802.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=817802",
+     "https://letterboxd.com/film/piggy-2022/"
+    ]
+   },
+   "encaje": {
+    "texto": "Su combinación de violencia extrema y crítica social conecta parcialmente con Get Out (4,5★).",
+    "a_favor": [
+     "Get Out: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:hellraiser:2022": {
+   "titulo": "Hellraiser",
+   "estado": "Pasa",
+   "resumen": "Reinterpretación del universo de Clive Barker con elaborados diseños monstruosos y abundante horror corporal. Su 5,3 en FilmAffinity y la pérdida de transgresión respecto al original limitan su prioridad.",
+   "sensacine": {
+    "linea": "Calvo aprecia sus efectos prácticos y el gore, aunque la considera menos impúdica que la original.",
+    "tono": "positivo",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 2969,
+    "fa_titulo": "Hellraiser",
+    "fa_titulo_original": "Hellraiser",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film783834.html",
+    "letterboxd": null,
+    "critica": "IndieWire celebra la revitalización de la saga; Austin Chronicle cuestiona su pérdida de radicalidad. 12 críticas positivas de 22.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film783834.html",
+     "https://letterboxd.com/film/hellraiser-2022/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the munsters:2022": {
+   "titulo": "The Munsters",
+   "estado": "Pasa",
+   "resumen": "Rob Zombie abandona el terror extremo para realizar una comedia familiar de estética kitsch. Su 4,0 en FilmAffinity y su humor deliberadamente anticuado aconsejan descartarla por ahora.",
+   "sensacine": {
+    "linea": "Calvo aprecia sus decorados y su condición de homenaje afectuoso a la serie clásica.",
+    "tono": "positivo",
+    "video": "ocnZpECUG9c"
+   },
+   "consenso": {
+    "filmaffinity": 4.0,
+    "fa_votos": 808,
+    "fa_titulo": "La familia Monster",
+    "fa_titulo_original": "Rob Zombie’s The Munsters",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film634210.html",
+    "letterboxd": null,
+    "critica": "IGN reconoce su condición de proyecto personal para aficionados a la serie; The Film Stage aprecia su estética, pero cuestiona el ritmo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=634210",
+     "https://letterboxd.com/film/the-munsters/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:captains courageous:1937": {
+   "titulo": "Captains Courageous",
+   "estado": "Probable",
+   "resumen": "Clásico de aventuras marítimas y crecimiento personal con un 8,1 en FilmAffinity. Su principal atractivo es la relación emocional entre Spencer Tracy y Freddie Bartholomew.",
+   "sensacine": {
+    "linea": "Calvo la recuerda por el primero de los dos Óscar consecutivos de Spencer Tracy.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 9133,
+    "fa_titulo": "Capitanes intrépidos",
+    "fa_titulo_original": "Captains Courageous",
+    "fa_anio": 1937,
+    "fa_url": "https://www.filmaffinity.com/es/film833624.html",
+    "letterboxd": null,
+    "critica": "Óscar a Spencer Tracy; 8 críticas positivas de 9 en FilmAffinity. Variety destaca sus interpretaciones y fotografía marítima.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film833624.html",
+     "https://www.metacritic.com/movie/captains-courageous/critic-reviews/",
+     "https://film.one/film/captains-courageous"
+    ]
+   },
+   "encaje": {
+    "texto": "Su relato de aprendizaje y vínculo intergeneracional presenta afinidad temática con Cinema Paradiso (4,5★).",
+    "a_favor": [
+     "Cinema Paradiso: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:goodbye mr chips:1939": {
+   "titulo": "Goodbye, Mr. Chips",
+   "estado": "Probable",
+   "resumen": "Drama clásico sobre el paso del tiempo y la huella de un profesor en varias generaciones. Su 7,1 en FilmAffinity y la interpretación premiada de Robert Donat sostienen su recomendación.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Robert Donat frente a James Stewart y Clark Gable.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 1470,
+    "fa_titulo": "Adiós, Mr. Chips",
+    "fa_titulo_original": "Goodbye Mr. Chips",
+    "fa_anio": 1939,
+    "fa_url": "https://www.filmaffinity.com/es/film385035.html",
+    "letterboxd": null,
+    "critica": "Óscar al mejor actor; la crítica contemporánea destacó la interpretación de Donat y su capacidad para representar el envejecimiento.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=385035",
+     "https://www.bfi.org.uk/film/0ea98af7-c2a3-5d03-9720-d615d35158a4/goodbye-mr-chips",
+     "https://film.one/film/goodbye-mr-chips"
+    ]
+   },
+   "encaje": {
+    "texto": "La nostalgia, el paso del tiempo y los vínculos educativos recuerdan a Cinema Paradiso (4,5★).",
+    "a_favor": [
+     "Cinema Paradiso: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the lost weekend:1945": {
+   "titulo": "The Lost Weekend",
+   "estado": "Imprescindible",
+   "resumen": "Billy Wilder construye un estudio psicológico devastador sobre la adicción y la autodestrucción. Ganadora de cuatro Óscar y del Gran Premio de Cannes, con un 7,9 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo recuerda su triunfo en los Óscar y el Gran Premio compartido de Cannes de 1946.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 11234,
+    "fa_titulo": "Días sin huella",
+    "fa_titulo_original": "The Lost Weekend",
+    "fa_anio": 1945,
+    "fa_url": "https://www.filmaffinity.com/es/film325753.html",
+    "letterboxd": null,
+    "critica": "Empire: 5/5; The Guardian y The New York Times reivindican su representación implacable del alcoholismo. Cuatro Óscar y Gran Premio de Cannes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film325753.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de la adicción y la pérdida de control conecta con Uncut Gems (4,5★) y Taxi Driver (4,5★).",
+    "a_favor": [
+     "Uncut Gems: 4,5★",
+     "Taxi Driver: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:a double life:1947": {
+   "titulo": "A Double Life",
+   "estado": "Probable",
+   "resumen": "George Cukor explora la disolución de la identidad de un actor obsesionado con Otelo. Su mezcla de cine negro, teatro y deterioro psicológico resulta especialmente compatible con tu perfil.",
+   "sensacine": {
+    "linea": "Calvo califica de magnífica la interpretación de Ronald Colman al recordar su Óscar.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 919,
+    "fa_titulo": "Doble vida",
+    "fa_titulo_original": "A Double Life",
+    "fa_anio": 1947,
+    "fa_url": "https://www.filmaffinity.com/es/film667627.html",
+    "letterboxd": null,
+    "critica": "Dos Óscar; Slant reivindica su singular combinación de cine negro y reflexión teatral, mientras Time Out la considera irregular pero fascinante.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film667627.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión artística y la confusión entre identidad y personaje tienen un paralelismo directo con Black Swan (5★).",
+    "a_favor": [
+     "Black Swan: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:stalag 17:1953": {
+   "titulo": "Stalag 17",
+   "estado": "Imprescindible",
+   "resumen": "Billy Wilder combina misterio, humor negro y paranoia colectiva en un campo de prisioneros. Su construcción dramática alrededor de la sospecha y la convivencia forzada encaja especialmente bien contigo.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de William Holden y reivindica a Billy Wilder como maestro.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 7063,
+    "fa_titulo": "Traidor en el infierno",
+    "fa_titulo_original": "Stalag 17",
+    "fa_anio": 1953,
+    "fa_url": "https://www.filmaffinity.com/es/film620366.html",
+    "letterboxd": null,
+    "critica": "Óscar a William Holden; la crítica reivindica la combinación de comedia mordaz, misterio y drama bélico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film620366.html",
+     "https://www.rottentomatoes.com/m/stalag_17"
+    ]
+   },
+   "encaje": {
+    "texto": "Su tensión grupal en espacios cerrados, la sospecha y el conflicto moral recuerdan a 12 Angry Men (5★) y Reservoir Dogs (4,5★).",
+    "a_favor": [
+     "12 Angry Men: 5★",
+     "Reservoir Dogs: 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:on the waterfront:1954": {
+   "titulo": "On the Waterfront",
+   "estado": "Imprescindible",
+   "resumen": "Elia Kazan retrata la corrupción, la violencia y el conflicto entre conciencia individual y lealtad colectiva. Ocho Óscar, un 8,0 en FilmAffinity y una interpretación fundamental de Marlon Brando.",
+   "sensacine": {
+    "linea": "Calvo destaca la extraordinaria banda sonora de Leonard Bernstein y recuerda el primer Óscar de Marlon Brando.",
+    "tono": "positivo",
+    "video": "Z_LLUskJ0fU"
+   },
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 31369,
+    "fa_titulo": "La ley del silencio",
+    "fa_titulo_original": "On the Waterfront",
+    "fa_anio": 1954,
+    "fa_url": "https://www.filmaffinity.com/es/film479598.html",
+    "letterboxd": null,
+    "critica": "Ocho Óscar y cuatro Globos de Oro; clásico fundamental del realismo estadounidense y de la interpretación naturalista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film479598.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su retrato de la criminalidad organizada y los dilemas morales conecta con GoodFellas (5★) y 12 Angry Men (5★).",
+    "a_favor": [
+     "GoodFellas: 5★",
+     "12 Angry Men: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the bridge on the river kwai:1957": {
+   "titulo": "The Bridge on the River Kwai",
+   "estado": "Imprescindible",
+   "resumen": "David Lean convierte una epopeya bélica en una reflexión sobre la obsesión, el orgullo y lo absurdo de la disciplina militar. Siete Óscar y un 7,8 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo reivindica a Alec Guinness y David Lean al repasar sus victorias en los Óscar.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 51402,
+    "fa_titulo": "El puente sobre el río Kwai",
+    "fa_titulo_original": "The Bridge on the River Kwai",
+    "fa_anio": 1957,
+    "fa_url": "https://www.filmaffinity.com/es/film344734.html",
+    "letterboxd": null,
+    "critica": "Siete Óscar, cuatro BAFTA y 12 críticas positivas de 14 en FilmAffinity; Roger Ebert destaca su complejidad moral.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film344734.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La obsesión por la excelencia y sus consecuencias destructivas recuerdan a Whiplash (4,5★), dentro de una puesta en escena monumental cercana a Dune: Part Two (5★).",
+    "a_favor": [
+     "Whiplash: 4,5★",
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ben hur:1959": {
+   "titulo": "Ben-Hur",
+   "estado": "Probable",
+   "resumen": "Superproducción histórica de William Wyler que obtuvo once Óscar. Su 7,9 en FilmAffinity y la magnitud de su puesta en escena justifican verla por su importancia cinematográfica.",
+   "sensacine": {
+    "linea": "Calvo reconoce su dimensión espectacular, aunque no muestra especial entusiasmo por ella.",
+    "tono": "mixto",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 69668,
+    "fa_titulo": "Ben-Hur",
+    "fa_titulo_original": "Ben-Hur",
+    "fa_anio": 1959,
+    "fa_url": "https://www.filmaffinity.com/es/film800123.html",
+    "letterboxd": null,
+    "critica": "Once Óscar y 13 críticas positivas de 14 en FilmAffinity; referencia histórica del espectáculo cinematográfico clásico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film800123.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Su escala épica y ambición visual presentan afinidad con Dune: Part Two (5★).",
+    "a_favor": [
+     "Dune: Part Two: 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:my fair lady:1964": {
+   "titulo": "My Fair Lady",
+   "estado": "Probable",
+   "resumen": "Musical de George Cukor que combina espectáculo, humor y crítica a las jerarquías sociales mediante la transformación de Eliza Doolittle. Ocho Óscar y un 7,6 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo considera maravillosa la interpretación de Rex Harrison al recordar su Óscar.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 29293,
+    "fa_titulo": "My Fair Lady (Mi bella dama)",
+    "fa_titulo_original": "My Fair Lady",
+    "fa_anio": 1964,
+    "fa_url": "https://www.filmaffinity.com/es/film317417.html",
+    "letterboxd": null,
+    "critica": "Ocho Óscar; Roger Ebert reivindica la inteligencia de los diálogos de Bernard Shaw y su reflexión sobre clase social y género.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=317417",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=825",
+     "https://www.rogerebert.com/reviews/great-movie-my-fair-lady-1964"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 03:59",
+ "actualizado": "2026-12-07 04:03",
  "cuenta": {
-  "Imprescindible": 272,
-  "Probable": 387,
+  "Imprescindible": 276,
+  "Probable": 395,
   "En observación": 190,
-  "Pasa": 220
+  "Pasa": 228
  }
 }
