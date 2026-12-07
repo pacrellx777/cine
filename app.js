@@ -110,7 +110,7 @@ const platUrl = (p, n) => (p.enlaces?.[n] || p.jw || "").replace(/^http:\/\//, "
 const estadoDe = p => p.v?.estado || null;
 const claseEstado = e => e ? "e-" + ESTADOS[e] : "e-sin";
 const reciente = p => (p.anio || 0) >= AÑO - 1;
-function fechaCines(p) { const f = p.fechas_es || {}; return fecha(f.cines || f.cines_limitado || f.preestreno); }
+function fechaCines(p) { const f = p.fechas_es || {}; return fecha(f.cines || f.cines_limitado); }
 
 /* Dónde se puede ver HOY: cines (si es estreno), sus plataformas o Stremio (ya hay copia digital) */
 function donde(p, dia = HOY) {
@@ -457,7 +457,7 @@ function abrirFicha(k) {
       ${sc ? `<p class="critica"><b>SensaCine:</b> ${esc(String(sc.linea || "").replace(/[.\s]+$/, ""))}.${sc.contexto ? ` <span class="tenue">${esc(String(sc.contexto).replace(/[.s]+$/, ""))}.</span>` : ""}</p>` : ""}</section>
     ${e.texto ? `<section class="encaje"><h3>Por qué a ti</h3><p>${esc(e.texto)}</p><ul>
       ${(e.a_favor || []).map(x => `<li class="si">${esc(x)}</li>`).join("")}${(e.en_contra || []).map(x => `<li class="no">${esc(x)}</li>`).join("")}</ul></section>` : ""}
-    ${filasF || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || (p.tmdb || p.titulo_es_verificado ? "Sin fecha de salas confirmada en las fuentes consultadas." : "Fecha de salas pendiente de verificar.")}</div></section>` : ""}
+    ${filasF || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || (p.serie_verificada_es ? "Serie de televisión." : p.cines?.length ? "En cartelera. Fecha de estreno en salas pendiente de confirmar." : "Sin fecha de salas confirmada en las fuentes consultadas.")}</div></section>` : ""}
     ${p.sinopsis ? `<section><h3>De qué va</h3><p class="sinopsis">${esc(p.sinopsis)}</p></section>` : ""}
     <section><h3>Enlaces</h3><div class="enlaces">${enl.join("")}</div></section>
 `;
