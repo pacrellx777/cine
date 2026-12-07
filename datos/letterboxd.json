@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -1798,12 +1798,6 @@
   {
    "slug": "the-conjuring-the-devil-made-me-do-it",
    "nombre": "The Conjuring: The Devil Made Me Do It (2021)",
-   "nota": null,
-   "like": false
-  },
-  {
-   "slug": "the-thing",
-   "nombre": "The Thing (1982)",
    "nota": null,
    "like": false
   },
@@ -11033,35 +11027,6 @@
    ],
    "media_lb": 2.83,
    "votos_lb": 816374,
-   "v": 2
-  },
-  {
-   "slug": "the-thing",
-   "titulo": "The Thing",
-   "anio": 1982,
-   "directores": [
-    "John Carpenter"
-   ],
-   "reparto": [
-    "Kurt Russell",
-    "Wilford Brimley",
-    "T.K. Carter",
-    "David Clennon",
-    "Keith David",
-    "Richard Dysart",
-    "Charles Hallahan",
-    "Peter Maloney"
-   ],
-   "generos": [
-    "Mystery",
-    "Science Fiction",
-    "Horror"
-   ],
-   "paises": [
-    "USA"
-   ],
-   "media_lb": 4.35,
-   "votos_lb": 1558162,
    "v": 2
   },
   {
