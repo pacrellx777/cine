@@ -27228,13 +27228,595 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:the-departed": {
+   "estado": "Imprescindible",
+   "resumen": "Scorsese en plena forma con un thriller criminal de identidades enfrentadas, corrupción y tensión constante. Ganadora de cuatro Óscar y especialmente recomendable por tus 5★ a GoodFellas.",
+   "sensacine": {
+    "linea": "Calvo la destaca dentro de la etapa de madurez de Scorsese junto a DiCaprio.",
+    "tono": "entusiasta",
+    "video": "7a16i0XiRjY"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 141438,
+    "fa_titulo": "Infiltrados",
+    "fa_titulo_original": "The Departed",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film518309.html",
+    "letterboxd": 4.35,
+    "critica": "Cuatro Óscar; Ebert le otorgó 4/4 y The Guardian la situó entre los mejores trabajos de Scorsese desde GoodFellas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=308",
+     "https://www.rogerebert.com/reviews/the-departed-2007",
+     "https://www.filmaffinity.com/en/pro-reviews.php?movie-id=518309"
+    ]
+   },
+   "encaje": {
+    "texto": "Scorsese promedia 4,25★ en cuatro películas tuyas y Jack Nicholson 4,75★ en dos.",
+    "a_favor": [
+     "Martin Scorsese",
+     "GoodFellas 5★",
+     "Taxi Driver 4,5★",
+     "Jack Nicholson"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spider-man-far-from-home": {
+   "estado": "Pasa",
+   "resumen": "Entretenimiento superheroico centrado en la comedia adolescente y el romance. Tus valoraciones de las otras entregas protagonizadas por Tom Holland indican un encaje limitado.",
+   "sensacine": {
+    "linea": "Calvo la encuentra fresca y divertida, aunque demasiado blanda y alejada de las mejores entregas.",
+    "tono": "positivo",
+    "video": "XgbSMloA5_M"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 30104,
+    "fa_titulo": "Spider-Man: Lejos de casa",
+    "fa_titulo_original": "Spider-Man: Far From Home",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film978970.html",
+    "letterboxd": 3.43,
+    "critica": "The Guardian destaca su funcionamiento como comedia juvenil y alternativa al tono solemne de Avengers: Endgame.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film978970.html",
+     "https://www.theguardian.com/film/2019/jul/05/spider-man-far-from-home-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No Way Home y Brand New Day recibieron 3★; Tom Holland promedia 3,17★ en tres películas.",
+    "a_favor": [],
+    "en_contra": [
+     "Tom Holland 3,17★",
+     "No Way Home 3★",
+     "Brand New Day 3★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:a-beautiful-mind": {
+   "estado": "Probable",
+   "resumen": "Biopic sobre el matemático John Nash que convierte la percepción de la realidad en un elemento narrativo central. Sus cuatro Óscar respaldan un drama emocional de estructura bastante clásica.",
+   "sensacine": {
+    "linea": "Mencionada en el repaso de ganadoras del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 123603,
+    "fa_titulo": "Una mente maravillosa",
+    "fa_titulo_original": "A Beautiful Mind",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film326587.html",
+    "letterboxd": 3.89,
+    "critica": "Cuatro Óscar, incluidos película y dirección; Ebert elogió su tratamiento emocional de la esquizofrenia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film326587.html",
+     "https://www.rogerebert.com/reviews/a-beautiful-mind-2001"
+    ]
+   },
+   "encaje": {
+    "texto": "El drama promedia 3,79★ en 98 películas tuyas, mientras que el romance baja a 3,5★.",
+    "a_favor": [
+     "Drama"
+    ],
+    "en_contra": [
+     "Romance 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:forrest-gump": {
+   "estado": "Probable",
+   "resumen": "Clásico popular que recorre décadas de historia estadounidense mediante una fábula sentimental protagonizada por Tom Hanks. Sus seis Óscar y el 8,2 de FilmAffinity justifican verla, aunque su sentimentalismo no garantiza el encaje.",
+   "sensacine": {
+    "linea": "Calvo reconoce que es una buena película, aunque le pesa que derrotara a Pulp Fiction en los Óscar.",
+    "tono": "mixto",
+    "video": "LEH6RxRmehQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 206865,
+    "fa_titulo": "Forrest Gump",
+    "fa_titulo_original": "Forrest Gump",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film444796.html",
+    "letterboxd": 4.19,
+    "critica": "Seis Óscar; Ebert destacó la combinación de historia estadounidense, fantasía y efectos visuales.",
+    "fuentes": [
+     "https://m.filmaffinity.com/es/topgen?orderby=rc",
+     "https://www.filmaffinity.com/es/film444796.html",
+     "https://www.rogerebert.com/reviews/forrest-gump-1994"
+    ]
+   },
+   "encaje": {
+    "texto": "Cinema Paradiso recibió 4,5★ y comparte su componente nostálgico, aunque tu media en romance es de 3,5★.",
+    "a_favor": [
+     "Cinema Paradiso 4,5★"
+    ],
+    "en_contra": [
+     "Romance 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:life-is-beautiful": {
+   "estado": "Imprescindible",
+   "resumen": "La vita è bella utiliza la comedia como contraste frente al horror del Holocausto. Su arriesgada combinación de tragedia y humor, tres Óscar y extraordinario respaldo popular justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Calvo recuerda el enorme cariño popular hacia Benigni y la sorpresa que supuso su Óscar interpretativo.",
+    "tono": "mixto",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 8.5,
+    "fa_votos": 195653,
+    "fa_titulo": "La vida es bella",
+    "fa_titulo_original": "La vita è bella",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/es/film594480.html",
+    "letterboxd": 4.42,
+    "critica": "Gran Premio del Jurado en Cannes y tres Óscar; Ebert reivindicó la interpretación de Benigni.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.filmaffinity.com/es/film594480.html",
+     "https://www.rogerebert.com/reviews/life-is-beautiful-1998"
+    ]
+   },
+   "encaje": {
+    "texto": "Cinema Paradiso recibió 4,5★ y A Brighter Tomorrow 4★; ambas respaldan el componente emocional y humanista del cine italiano.",
+    "a_favor": [
+     "Cinema Paradiso 4,5★",
+     "A Brighter Tomorrow 4★",
+     "Cine italiano 4,33★ en tres películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:raya-and-the-last-dragon": {
+   "estado": "Pasa",
+   "resumen": "Aventura de Disney con destacable animación y coreografías de combate, pero construida alrededor de una moraleja infantil sobre la confianza. Su 6,6 en FilmAffinity no constituye un consenso suficientemente excepcional para tu perfil.",
+   "sensacine": {
+    "linea": "Calvo disfruta de las artes marciales y el diseño visual, aunque señala su optimismo melodramático infantil.",
+    "tono": "positivo",
+    "video": "hl8dHqIqqkk"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 14241,
+    "fa_titulo": "Raya y el último dragón",
+    "fa_titulo_original": "Raya and the Last Dragon",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film145565.html",
+    "letterboxd": 3.19,
+    "critica": "Nominada al Óscar de animación; The Guardian elogió su acabado visual y The Independent señaló sus clichés.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film145565.html",
+     "https://www.sensacine.com/peliculas/pelicula-265028/criticas-prensa/"
+    ]
+   },
+   "encaje": {
+    "texto": "La fantasía promedia 3,57★ en 15 películas tuyas y tus ejemplos mejor valorados pertenecen a registros más adultos.",
+    "a_favor": [
+     "Aventura 3,78★"
+    ],
+    "en_contra": [
+     "Fantasía 3,57★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-theory-of-everything-2014": {
+   "estado": "Probable",
+   "resumen": "Biografía de Stephen Hawking centrada en su deterioro físico y su relación con Jane. Eddie Redmayne ganó el Óscar, aunque su enfoque romántico resulta menos afín a tus preferencias cinematográficas.",
+   "sensacine": {
+    "linea": "Calvo recuerda el Óscar de Redmayne como una sorpresa frente al favorito Michael Keaton.",
+    "tono": "sin opinion",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 49056,
+    "fa_titulo": "La teoría del todo",
+    "fa_titulo_original": "The Theory of Everything",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film636539.html",
+    "letterboxd": 3.64,
+    "critica": "Óscar a Redmayne y tres BAFTA; The Guardian destacó la credibilidad de la relación matrimonial.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=103",
+     "https://www.filmaffinity.com/es/film636539.html",
+     "https://www.theguardian.com/film/2014/sep/07/theory-of-everything-review-hawking-eddie-redmayne"
+    ]
+   },
+   "encaje": {
+    "texto": "El romance promedia 3,5★ en 11 películas tuyas, por debajo de tu media general de 3,75★.",
+    "a_favor": [
+     "Drama"
+    ],
+    "en_contra": [
+     "Romance 3,5★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:ad-astra-2019": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción contemplativa y existencial de James Gray, más preocupada por la soledad que por la aventura espacial. Su 5,8 en FilmAffinity queda compensado por la defensa de Calvo y la crítica especializada.",
+   "sensacine": {
+    "linea": "Calvo la incluyó entre sus 15 mejores películas de 2019 por su dimensión metafísica y potencia audiovisual.",
+    "tono": "positivo",
+    "video": "oMly7pb0r04"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 30437,
+    "fa_titulo": "Ad Astra",
+    "fa_titulo_original": "Ad Astra",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film307333.html",
+    "letterboxd": 3.36,
+    "critica": "Competición oficial en Venecia; Peter Bradshaw y Brian Tallerico reivindicaron su ambición cinematográfica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film307333.html",
+     "https://www.theguardian.com/film/2019/aug/29/ad-astra-review-brad-pitt-reaches-the-stars-in-superb-space-opera-with-serious-daddy-issues",
+     "https://www.rogerebert.com/reviews/ad-astra-movie-review-2019"
+    ]
+   },
+   "encaje": {
+    "texto": "Su ciencia ficción metafísica conecta con 2001: A Space Odyssey (5★), aunque el género promedia 3,52★ en tus 29 películas.",
+    "a_favor": [
+     "2001: A Space Odyssey 5★",
+     "Ciencia ficción contemplativa"
+    ],
+    "en_contra": [
+     "Brad Pitt 3,5★",
+     "Ciencia ficción 3,52★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:escape from new york:1981": {
+   "estado": "Probable",
+   "resumen": "Distopía de culto de John Carpenter que convierte una Manhattan carcelaria en escenario de acción y sátira política. Su influencia en el cine fantástico y el entusiasmo de Calvo compensan una nota popular moderada.",
+   "sensacine": {
+    "linea": "Calvo la considera extraordinaria y destaca su iluminación, atmósfera e influencia sobre Army of the Dead.",
+    "tono": "entusiasta",
+    "video": "0__87GZwQF0"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 31252,
+    "fa_titulo": "1997: Rescate en Nueva York",
+    "fa_titulo_original": "Escape from New York",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film409098.html",
+    "letterboxd": null,
+    "critica": "Clásico de culto de la ciencia ficción distópica; Richard Corliss destacó su atmósfera paranoica, mientras Ebert fue más reservado.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film409098.html",
+     "https://en.wikipedia.org/wiki/Escape_from_New_York"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:elvis:1979": {
+   "estado": "En observación",
+   "resumen": "Biopic televisivo de Elvis Presley dirigido por John Carpenter y protagonizado por Kurt Russell. Su interés cinematográfico está en descubrir una faceta poco habitual del director, respaldada por la defensa de SensaCine.",
+   "sensacine": {
+    "linea": "Alberto Corona lo reivindica como uno de los mejores acercamientos a Elvis; Calvo también expresa su cariño por la película.",
+    "tono": "entusiasta",
+    "video": "eKpAb4teEgc"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 301,
+    "fa_titulo": "Elvis (TV)",
+    "fa_titulo_original": "Elvis",
+    "fa_anio": 1979,
+    "fa_url": "https://www.filmaffinity.com/es/film314469.html",
+    "letterboxd": null,
+    "critica": "Nominada al Globo de Oro a mejor telefilme; Time Out destaca las recreaciones musicales, aunque cuestiona parte de su tratamiento psicológico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film314469.html",
+     "https://www.timeout.com/movies/elvis-1"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:chapter 27:2007": {
+   "estado": "Pasa",
+   "resumen": "Drama psicológico sobre Mark David Chapman cuyo principal atractivo es la transformación interpretativa de Jared Leto. Su 5,4 en FilmAffinity y las críticas negativas no respaldan suficientemente la propuesta.",
+   "sensacine": {
+    "linea": "El colaborador destaca la transformación física de Jared Leto, pero considera mediocre la película.",
+    "tono": "mixto",
+    "video": "wuEK3iSyO7k"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 2594,
+    "fa_titulo": "El asesinato de John Lennon",
+    "fa_titulo_original": "Chapter 27",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film950120.html",
+    "letterboxd": null,
+    "critica": "Roger Ebert criticó duramente su falta de profundidad y capacidad explicativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=950120",
+     "https://www.rogerebert.com/reviews/chapter-27-2008"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:monster:2003": {
+   "estado": "Probable",
+   "resumen": "Drama criminal que aborda la marginación social y la violencia mediante una interpretación extraordinaria de Charlize Theron. Su Óscar y la defensa de Roger Ebert justifican verla más allá de la transformación física.",
+   "sensacine": {
+    "linea": "SensaCine destaca la caracterización de Theron como una de las transformaciones interpretativas más memorables.",
+    "tono": "entusiasta",
+    "video": "wuEK3iSyO7k"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 30985,
+    "fa_titulo": "Monster",
+    "fa_titulo_original": "Monster",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film977091.html",
+    "letterboxd": null,
+    "critica": "Óscar a Charlize Theron; Ebert reivindicó su capacidad para humanizar al personaje sin justificar sus crímenes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/4/977091.html",
+     "https://www.rogerebert.com/reviews/monster-2003"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:when the wind blows:1986": {
+   "estado": "Imprescindible",
+   "resumen": "Animación adulta y devastadora que contrapone la inocencia de una pareja de ancianos con las consecuencias de una guerra nuclear. Su 7,6 en FilmAffinity y la defensa de Calvo respaldan una propuesta radicalmente alejada del entretenimiento infantil.",
+   "sensacine": {
+    "linea": "Calvo destaca el contraste demoledor entre la estética de cuento y el horror nuclear.",
+    "tono": "entusiasta",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 8203,
+    "fa_titulo": "Cuando el viento sopla",
+    "fa_titulo_original": "When the Wind Blows",
+    "fa_anio": 1986,
+    "fa_url": "https://www.filmaffinity.com/es/film920396.html",
+    "letterboxd": null,
+    "critica": "El BFI la reivindica como una obra antibelicista imprescindible por su representación íntima y devastadora de la catástrofe nuclear.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film920396.html",
+     "https://www.bfi.org.uk/features/when-wind-blows-raymond-briggs-jimmy-murakami",
+     "https://www.timeout.com/movies/when-the-wind-blows"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:happiness:1998": {
+   "estado": "Imprescindible",
+   "resumen": "Comedia negra de Todd Solondz que utiliza la vida suburbana estadounidense para explorar comportamientos profundamente perturbadores. Una obra de culto incómoda, provocadora y respaldada por un sólido 7,4 en FilmAffinity.",
+   "sensacine": {
+    "linea": "Calvo la considera brillante y destaca hasta qué punto consigue incomodar al espectador.",
+    "tono": "entusiasta",
+    "video": "3XB2vu8lVsk"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 20469,
+    "fa_titulo": "Happiness",
+    "fa_titulo_original": "Happiness",
+    "fa_anio": 1998,
+    "fa_url": "https://www.filmaffinity.com/es/film398445.html",
+    "letterboxd": null,
+    "critica": "Premio FIPRESCI en Cannes y mejor película en Toronto; Criterion reivindica su audacia al abordar personajes moralmente incómodos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film398445.html",
+     "https://www.criterion.com/films/30465"
+    ]
+   },
+   "encaje": {
+    "texto": "Su humor negro y provocación moral presentan afinidades estilísticas con Dogville (4,5★) y A Clockwork Orange (5★).",
+    "a_favor": [
+     "Dogville 4,5★",
+     "A Clockwork Orange 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:cuckoo:2024": {
+   "estado": "Pasa",
+   "resumen": "Terror grotesco ambientado en los Alpes, con ideas visuales singulares y una destacada Hunter Schafer. El 4,7 en FilmAffinity y las críticas sobre su incoherencia narrativa pesan más que el entusiasmo de algunos críticos.",
+   "sensacine": {
+    "linea": "Tomás Andrés Guerrero quedó conquistado por su magnetismo y diseño grotesco en Sitges, pese a reconocer su irregularidad.",
+    "tono": "entusiasta",
+    "video": "720RAtNk7hI"
+   },
+   "consenso": {
+    "filmaffinity": 4.7,
+    "fa_votos": 2117,
+    "fa_titulo": "Cuckoo",
+    "fa_titulo_original": "Cuckoo",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film888733.html",
+    "letterboxd": 2.86,
+    "critica": "Variety celebra su extravagancia, pero IndieWire, Cadena SER y The Telegraph cuestionan su coherencia y eficacia terrorífica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=888733",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=888733",
+     "https://popcorngap.com/movie/cuckoo_2024"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte con Midsommar (5★) el aislamiento y la amenaza comunitaria, pero su recepción narrativa recuerda los problemas de otras propuestas fantásticas peor valoradas por ti.",
+    "a_favor": [
+     "Midsommar 5★"
+    ],
+    "en_contra": [
+     "Nope 2★"
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la sociedad de la nieve:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Bayona convierte la tragedia de los Andes en una experiencia física de supervivencia, sufrimiento y solidaridad. Su contundencia cinematográfica, los doce Goya y el entusiasmo de Calvo justifican darle prioridad.",
+   "sensacine": {
+    "linea": "Calvo quedó impresionado en Venecia por su realización, fisicidad y tratamiento hiperrealista del horror.",
+    "tono": "entusiasta",
+    "video": "I9b4SBsAYnk"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 43739,
+    "fa_titulo": "La sociedad de la nieve",
+    "fa_titulo_original": "La sociedad de la nieve",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film484144.html",
+    "letterboxd": null,
+    "critica": "Doce Goya, dos nominaciones al Óscar y clausura de Venecia; The Guardian destacó la potencia de su reconstrucción.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/movie-showtimes.php?id=484144",
+     "https://www.filmaffinity.com/es/film484144.html",
+     "https://www.theguardian.com/film/2023/dec/19/society-of-the-snow-review-cannibalism-in-the-ice-in-incredible-real-life-survival-tale",
+     "https://letterboxd.com/film/society-of-the-snow/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:late night with the devil:2023": {
+   "estado": "Imprescindible",
+   "resumen": "Terror de posesiones construido como la grabación de un programa televisivo de los años setenta. Su formato experimental, la interpretación de David Dastmalchian y su capacidad para transformar la comedia en horror constituyen sus principales atractivos.",
+   "sensacine": {
+    "linea": "SensaCine la destacó entre las mejores de Sitges y Calvo elogió su transición de la comedia al terror.",
+    "tono": "entusiasta",
+    "video": "gMy0BIpWCCU"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 14322,
+    "fa_titulo": "El último late night",
+    "fa_titulo_original": "Late Night with the Devil",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film897658.html",
+    "letterboxd": 3.37,
+    "critica": "Premio al mejor guion en Sitges; The Guardian destaca su recreación televisiva y la interpretación protagonista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=897658",
+     "https://www.theguardian.com/film/2024/mar/18/late-night-with-the-devil-review-demonic-talkshow-channels-horror-of-1970s-tv",
+     "https://popcorngap.com/movie/late_night_with_the_devil"
+    ]
+   },
+   "encaje": {
+    "texto": "Su utilización de un formato audiovisual reconocible para construir una experiencia perturbadora tiene afinidades formales con Bo Burnham: Inside (5★), aunque pertenece al terror sobrenatural.",
+    "a_favor": [
+     "Bo Burnham: Inside 5★",
+     "Experimentación audiovisual"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 02:47",
+ "actualizado": "2026-12-07 02:52",
  "cuenta": {
-  "Imprescindible": 225,
-  "Probable": 294,
-  "En observación": 182,
-  "Pasa": 151
+  "Imprescindible": 231,
+  "Probable": 300,
+  "En observación": 183,
+  "Pasa": 155
  }
 }
