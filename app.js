@@ -457,7 +457,7 @@ function abrirFicha(k) {
       ${sc ? `<p class="critica"><b>SensaCine:</b> ${esc(String(sc.linea || "").replace(/[.\s]+$/, ""))}.${sc.contexto ? ` <span class="tenue">${esc(String(sc.contexto).replace(/[.s]+$/, ""))}.</span>` : ""}</p>` : ""}</section>
     ${e.texto ? `<section class="encaje"><h3>Por qué a ti</h3><p>${esc(e.texto)}</p><ul>
       ${(e.a_favor || []).map(x => `<li class="si">${esc(x)}</li>`).join("")}${(e.en_contra || []).map(x => `<li class="no">${esc(x)}</li>`).join("")}</ul></section>` : ""}
-    ${filasF || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || (p.serie_verificada_es ? "Serie de televisión." : p.cines?.length ? "En cartelera. Fecha de estreno en salas pendiente de confirmar." : "Sin fecha de salas confirmada en las fuentes consultadas.")}</div></section>` : ""}
+    ${filasF || p.revision_salas_es || reciente(p) ? `<section><h3>Fechas en España</h3><div class="fechas">${filasF || (p.revision_salas_es ? "" : p.serie_verificada_es ? "Serie de televisión." : p.cines?.length ? "En cartelera. Fecha de estreno en salas pendiente de confirmar." : "Sin fecha de salas confirmada en las fuentes consultadas.")}</div>${p.revision_salas_es && (!f.cines || f.cines === p.revision_salas_es.fecha_salas) ? `<p>${esc(p.revision_salas_es.detalle)} <a href="${esc(p.revision_salas_es.fuente)}" target="_blank" rel="noopener">Ver fuente</a></p>` : ""}</section>` : ""}
     ${p.sinopsis ? `<section><h3>De qué va</h3><p class="sinopsis">${esc(p.sinopsis)}</p></section>` : ""}
     <section><h3>Enlaces</h3><div class="enlaces">${enl.join("")}</div></section>
 `;
