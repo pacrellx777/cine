@@ -35878,13 +35878,673 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:blow up:1966": {
+   "estado": "Probable",
+   "resumen": "Antonioni convierte la investigación de un posible asesinato en un misterio existencial sobre la percepción de la realidad. Palma de Oro y un referente del cine de autor moderno, aunque su ambigüedad narrativa exige paciencia.",
+   "sensacine": {
+    "linea": "Calvo interpreta su triunfo en Cannes 1967 como una reivindicación de Antonioni frente a los abucheos que recibió L'avventura.",
+    "tono": "positivo",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 15280,
+    "fa_titulo": "Blow-Up (Deseo de una mañana de verano)",
+    "fa_titulo_original": "Blow-Up (Blowup)",
+    "fa_anio": 1966,
+    "fa_url": "https://www.filmaffinity.com/es/film488376.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de 1967; Criterion destaca su exploración de la percepción y la creación de imágenes.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film488376.html",
+     "https://www.criterion.com/films/28694-blow-up",
+     "https://www.theguardian.com/film/2017/mar/16/blow-up-film-michelangelo-antonioni-review-1967"
+    ]
+   },
+   "encaje": {
+    "texto": "La experimentación visual y la incertidumbre narrativa pueden conectar con The Lighthouse (5★), aunque el hermetismo de Holy Motors (2,5★) aconseja prudencia.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:if:1968": {
+   "estado": "Imprescindible",
+   "resumen": "Sátira antisistema sobre una institución educativa autoritaria que desemboca en una rebelión surrealista. Malcolm McDowell anticipa el espíritu provocador de A Clockwork Orange.",
+   "sensacine": {
+    "linea": "Calvo identifica en la ganadora de Cannes 1969 el reflejo de las juventudes revolucionarias de 1968.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 4346,
+    "fa_titulo": "If....",
+    "fa_titulo_original": "If....",
+    "fa_anio": 1968,
+    "fa_url": "https://www.filmaffinity.com/en/film924055.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro de 1969; Criterion reivindica su intensidad intelectual y su humor negro como expresión del espíritu de los sesenta.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film924055.html",
+     "https://www.criterion.com/current/posts/488-if-school-days"
+    ]
+   },
+   "encaje": {
+    "texto": "Comparte protagonista, provocación, violencia y crítica institucional con A Clockwork Orange (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:scarecrow:1973": {
+   "estado": "Probable",
+   "resumen": "Road movie del Nuevo Hollywood protagonizada por Al Pacino y Gene Hackman. Su retrato de dos marginados combina ternura, fracaso y crudeza social.",
+   "sensacine": {
+    "linea": "Calvo discrepa de su Palma de Oro compartida de 1973 y habría preferido premiar a Saura, Laloux o Eustache.",
+    "tono": "mixto",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 3619,
+    "fa_titulo": "Espantapájaros",
+    "fa_titulo_original": "Scarecrow",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/ar/film407464.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro compartida; Philip French, en The Guardian, la considera la mejor película de Schatzberg y elogia la fotografía de Vilmos Zsigmond.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film407464.html",
+     "https://www.theguardian.com/film/2013/apr/28/scarecrow-review-hackman-pacino-1973"
+    ]
+   },
+   "encaje": {
+    "texto": "Su sensibilidad hacia personajes marginales y el realismo del Nuevo Hollywood tienen puntos de contacto con Taxi Driver (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:padre padrone:1977": {
+   "estado": "Probable",
+   "resumen": "Los hermanos Taviani retratan la emancipación de un joven sometido a la tiranía paterna mediante la educación. Cine rural italiano de gran dureza y ambición formal.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro de 1977, concedida por un jurado presidido por Roberto Rossellini.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 3026,
+    "fa_titulo": "Padre patrón (Padre padrone)",
+    "fa_titulo_original": "Padre padrone",
+    "fa_anio": 1977,
+    "fa_url": "https://www.filmaffinity.com/es/film325122.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio FIPRESCI en Cannes; Pauline Kael elogió la intensidad de su representación de la ira.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film325122.html"
+    ]
+   },
+   "encaje": {
+    "texto": "La opresión familiar y la violencia ejercida mediante estructuras de poder guardan afinidad temática con Dogville (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:missing:1982": {
+   "estado": "Probable",
+   "resumen": "Thriller político de Costa-Gavras sobre la búsqueda de un desaparecido durante el golpe de Estado chileno. Jack Lemmon y Sissy Spacek sostienen una investigación marcada por la impotencia ante las instituciones.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro compartida con Yol en Cannes 1982.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 16591,
+    "fa_titulo": "Missing (Desaparecido)",
+    "fa_titulo_original": "Missing",
+    "fa_anio": 1982,
+    "fa_url": "https://www.filmaffinity.com/es/film414124.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y Óscar al guion adaptado; Roger Ebert elogió las interpretaciones y las secuencias de investigación, pero cuestionó su montaje.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=414124",
+     "https://www.rogerebert.com/reviews/missing-1982"
+    ]
+   },
+   "encaje": {
+    "texto": "La investigación frustrante y la denuncia de la corrupción institucional conectan temáticamente con Memories of Murder (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:otac na sluzbenom putu:1985": {
+   "estado": "Probable",
+   "resumen": "Kusturica retrata la represión política de la Yugoslavia de Tito desde la perspectiva de un niño. Combina tragedia familiar, humor absurdo y sátira política.",
+   "sensacine": {
+    "linea": "Recuerda la primera Palma de Oro de Kusturica, concedida en 1985 por el jurado presidido por Miloš Forman.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 3122,
+    "fa_titulo": "When Father Was Away on Business",
+    "fa_titulo_original": "Otac na sluzbenom putu",
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/us/film843652.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y nominación al Óscar internacional; Janet Maslin elogió en The New York Times su equilibrio entre humanidad y humor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film843652.html",
+     "https://www.filmaffinity.com/es/topgen.php?country=YU&fromyear=&genre=¬vse=&toyear="
+    ]
+   },
+   "encaje": {
+    "texto": "La mirada infantil y la dimensión política del drama familiar podrían conectar con 20,000 Species of Bees (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the mission:1986": {
+   "estado": "Probable",
+   "resumen": "Drama histórico sobre el colonialismo, la religión y la resistencia indígena, con Robert De Niro y Jeremy Irons. Destaca por su fotografía de Chris Menges y la música de Ennio Morricone.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro de 1986, concedida por el jurado presidido por Sydney Pollack.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 57648,
+    "fa_titulo": "La misión",
+    "fa_titulo_original": "The Mission",
+    "fa_anio": 1986,
+    "fa_url": "https://www.filmaffinity.com/es/film791884.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y Óscar a la fotografía; The Washington Post defendió su dimensión política, mientras Ebert criticó la falta de cohesión narrativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film791884.html",
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=791884",
+     "https://www.rogerebert.com/reviews/the-mission-1986"
+    ]
+   },
+   "encaje": {
+    "texto": "Robert De Niro promedia 4,38★ en tus cuatro películas vistas, incluyendo GoodFellas (5★) y Taxi Driver (4,5★).",
+    "a_favor": [
+     "Robert De Niro: 4,38★ de media en 4 películas."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:sex lies and videotape:1989": {
+   "estado": "Probable",
+   "resumen": "Debut de Soderbergh que revolucionó el cine independiente estadounidense mediante un drama íntimo sobre deseo, infidelidad y confesiones grabadas. Su relevancia histórica es indiscutible, aunque Calvo cuestiona cómo ha envejecido.",
+   "sensacine": {
+    "linea": "Calvo considera que ha envejecido bastante mal y recuerda la sorpresa que supuso su victoria en Cannes 1989.",
+    "tono": "negativo",
+    "video": "PZBfylDsjA8",
+    "videos": [
+     "T_FB8BE8nbk",
+     "PZBfylDsjA8",
+     "E_3WdtFdDWw"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 30111,
+    "fa_titulo": "Sexo, mentiras y cintas de video",
+    "fa_titulo_original": "Sex, Lies and Videotape",
+    "fa_anio": 1989,
+    "fa_url": "https://www.filmaffinity.com/es/film167614.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio al mejor actor en Cannes; Roger Ebert defendió su exploración de la intimidad mediante la conversación.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/search.php?stext=sexo&stype=title",
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=167614",
+     "https://www.rogerebert.com/reviews/sex-lies-and-videotape-1989"
+    ]
+   },
+   "encaje": {
+    "texto": "Su disección de las relaciones sentimentales tiene una afinidad temática parcial con The Drama (2,5★), aunque su enfoque es diferente.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:barton fink:1991": {
+   "estado": "Imprescindible",
+   "resumen": "Los Coen transforman el bloqueo creativo de un guionista en una pesadilla surrealista, claustrofóbica y de humor negro. Ganó simultáneamente los premios principales de película, dirección e interpretación masculina en Cannes.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro de 1991, con Roman Polanski como presidente del jurado.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 27085,
+    "fa_titulo": "Barton Fink",
+    "fa_titulo_original": "Barton Fink",
+    "fa_anio": 1991,
+    "fa_url": "https://www.filmaffinity.com/ec/film422943.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro, mejor director y mejor actor en Cannes; Ebert la sitúa en la tradición de la comedia negra de Lynch y Buñuel.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ec/film422943.html",
+     "https://www.rogerebert.com/reviews/barton-fink-1991"
+    ]
+   },
+   "encaje": {
+    "texto": "Su atmósfera asfixiante y deterioro psicológico recuerdan a The Lighthouse (5★). Viste una película de Joel Coen, No Country for Old Men (3,5★).",
+    "a_favor": [],
+    "en_contra": [
+     "No Country for Old Men: 3,5★; única película valorada de Joel Coen."
+    ]
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:den goda viljan:1992": {
+   "estado": "Probable",
+   "resumen": "Bille August dirige un drama familiar escrito por Ingmar Bergman e inspirado en la relación de sus padres. Tres horas de conflictos religiosos, diferencias de clase y tensiones matrimoniales.",
+   "sensacine": {
+    "linea": "Recuerda la segunda Palma de Oro de Bille August, conseguida en Cannes 1992.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 3269,
+    "fa_titulo": "Con las mejores intenciones",
+    "fa_titulo_original": "Den goda viljan",
+    "fa_anio": 1992,
+    "fa_url": "https://www.filmaffinity.com/ar/film463577.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y premio a Pernilla August en Cannes; Roger Ebert destacó su tratamiento de la religión y los conflictos humanos.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film463577.html",
+     "https://www.rogerebert.com/festivals/two-styles-of-movie-making-hollywood-plays-it-safe-sorry"
+    ]
+   },
+   "encaje": {
+    "texto": "Max von Sydow promedia 4,5★ en dos películas vistas. El guion de Bergman ofrece una conexión adicional con The Seventh Seal (5★).",
+    "a_favor": [
+     "Max von Sydow: 4,5★ de media en 2 películas."
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:secrets lies:1996": {
+   "estado": "Imprescindible",
+   "resumen": "Mike Leigh convierte el reencuentro entre una madre y su hija biológica en una disección devastadora de los secretos familiares y las diferencias sociales. Calvo destaca precisamente el extraordinario realismo de sus personajes.",
+   "sensacine": {
+    "linea": "Calvo y Melguizo elogian su retrato de la clase trabajadora y el realismo de las relaciones familiares; Palma de Oro de 1996.",
+    "tono": "positivo",
+    "video": "T4qYCj1bYHA",
+    "videos": [
+     "T4qYCj1bYHA",
+     "E_3WdtFdDWw"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 16239,
+    "fa_titulo": "Secretos y mentiras",
+    "fa_titulo_original": "Secrets and Lies",
+    "fa_anio": 1996,
+    "fa_url": "https://www.filmaffinity.com/es/film487247.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro, premio a Brenda Blethyn en Cannes y cinco nominaciones al Óscar; Roger Ebert alabó la precisión emocional de Mike Leigh.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/filmimages.php?movie_id=487247",
+     "https://www.rogerebert.com/reviews/secrets-and-lies-1996",
+     "https://www.rogerebert.com/reviews/secrets-and-lies-1996-1"
+    ]
+   },
+   "encaje": {
+    "texto": "El naturalismo interpretativo y los conflictos familiares reprimidos conectan directamente con Querer (4,5★) y 20,000 Species of Bees (4,5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:unagi:1997": {
+   "estado": "Probable",
+   "resumen": "Imamura explora la culpa y la reinserción de un asesino mediante una mezcla de violencia, humor extraño y humanidad. Kōji Yakusho protagoniza una de las películas premiadas en la madurez del cineasta japonés.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro compartida de Cannes 1997.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 2544,
+    "fa_titulo": "The Eel",
+    "fa_titulo_original": "Unagi",
+    "fa_anio": 1997,
+    "fa_url": "https://www.filmaffinity.com/us/film560677.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro compartida y 86% en Rotten Tomatoes; Variety elogió su riqueza humana y la crítica estadounidense destacó a Yakusho.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film560677.html",
+     "https://www.rottentomatoes.com/m/eel",
+     "https://kinemaclub.org/posts/1997-05-24-the-eel"
+    ]
+   },
+   "encaje": {
+    "texto": "La culpa, la violencia y la ambigüedad moral recuerdan parcialmente al cine de Oldboy (5★), aunque su ritmo y propósito son más contemplativos.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:entre les murs:2008": {
+   "estado": "Probable",
+   "resumen": "Laurent Cantet convierte un aula multicultural parisina en un laboratorio de conflictos sociales, educativos y lingüísticos. Su naturalismo y sus interpretaciones transmiten una autenticidad cercana al documental.",
+   "sensacine": {
+    "linea": "Recuerda su Palma de Oro de 2008, correspondiente a la primera edición de Cannes que cubrió personalmente.",
+    "tono": "sin opinion",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 21694,
+    "fa_titulo": "La clase",
+    "fa_titulo_original": "Entre les murs",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film107060.html",
+    "letterboxd": null,
+    "critica": "Palma de Oro y nominación al Óscar internacional; Roger Ebert elogió el método de trabajo de Cantet y su realismo interpretativo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film107060.html",
+     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=912",
+     "https://www.rogerebert.com/reviews/the-class-2009"
+    ]
+   },
+   "encaje": {
+    "texto": "El naturalismo y la exploración de los conflictos adolescentes e institucionales conectan con Adolescence (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:all quiet on the western front:1930": {
+   "estado": "Probable",
+   "resumen": "Una de las obras fundacionales del cine antibelicista, realizada apenas doce años después de la Primera Guerra Mundial. Su representación del sufrimiento de los soldados alemanes conserva una notable fuerza cinematográfica.",
+   "sensacine": {
+    "linea": "Identifica la adaptación de Lewis Milestone de 1930 como la ganadora del Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 7710,
+    "fa_titulo": "Sin novedad en el frente",
+    "fa_titulo_original": "All Quiet on the Western Front",
+    "fa_anio": 1930,
+    "fa_url": "https://www.filmaffinity.com/es/film541905.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor película y dirección; el BFI la considera un hito del género bélico por su puesta en escena y sensibilidad humana.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film541905.html/",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1930",
+     "https://www.bfi.org.uk/film/7ab3328c-e4b7-5b0c-bdd8-2e8fc7c3c413/all-quiet-on-the-western-front",
+     "https://www.tcm.com/articles/critics-corner/357368/critics-corner-all-quiet-on-the-western-front-1930"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:grand hotel:1932": {
+   "estado": "Probable",
+   "resumen": "Clásico coral del Hollywood anterior al código Hays, con Greta Garbo y Joan Crawford. Su interés reside en las historias entrecruzadas, el reparto y su influencia sobre el cine de conjunto.",
+   "sensacine": {
+    "linea": "Recuerda su victoria en el Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 3363,
+    "fa_titulo": "Gran Hotel",
+    "fa_titulo_original": "Grand Hotel",
+    "fa_anio": 1932,
+    "fa_url": "https://www.filmaffinity.com/es/film747523.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor película; Empire le concede 4/5, mientras Pauline Kael destaca su valor como ejemplo del antiguo sistema de estrellas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=747523",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1930",
+     "https://filmforum.org/film/grand-hotel-screen-deco"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mutiny on the bounty:1935": {
+   "estado": "Probable",
+   "resumen": "Aventura marítima clásica sobre la rebelión contra un capitán tiránico, con Charles Laughton y Clark Gable. Su enfrentamiento moral y sus interpretaciones sostienen un relato de abuso de poder.",
+   "sensacine": {
+    "linea": "Recuerda su Óscar a mejor película y las nominaciones de sus tres protagonistas en la categoría de mejor actor.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk",
+    "videos": [
+     "9UdWEB6czXY",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 4334,
+    "fa_titulo": "Mutiny on the Bounty",
+    "fa_titulo_original": "Mutiny on the Bounty",
+    "fa_anio": 1935,
+    "fa_url": "https://www.filmaffinity.com/en/film780223.html",
+    "letterboxd": null,
+    "critica": "Óscar a mejor película y ocho nominaciones; Variety celebró la combinación de espectáculo, escritura e interpretaciones.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film780223.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1930"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the great ziegfeld:1936": {
+   "estado": "Pasa",
+   "resumen": "Musical biográfico de gran presupuesto centrado en el empresario teatral Florenz Ziegfeld. Su principal atractivo es el espectáculo de las grandes producciones musicales del Hollywood clásico, sin un encaje personal especialmente claro.",
+   "sensacine": {
+    "linea": "Calvo elogia la interpretación de Luise Rainer y observa cómo su personaje femenino queda subordinado al protagonista masculino.",
+    "tono": "positivo",
+    "video": "BnAOITLrOlI",
+    "videos": [
+     "BnAOITLrOlI",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 894,
+    "fa_titulo": "El gran Ziegfeld",
+    "fa_titulo_original": "The Great Ziegfeld",
+    "fa_anio": 1936,
+    "fa_url": "https://www.filmaffinity.com/es/film975857.html",
+    "letterboxd": null,
+    "critica": "Tres premios Óscar, incluyendo mejor película y actriz; Metacritic 69/100. Variety elogió la interpretación de William Powell.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film975857.html",
+     "https://www.metacritic.com/movie/the-great-ziegfeld/critic-reviews/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:the life of emile zola:1937": {
+   "estado": "Probable",
+   "resumen": "Biografía de Émile Zola centrada en su intervención en el caso Dreyfus. Su dimensión judicial y su denuncia de la injusticia institucional aportan interés más allá del formato biográfico clásico.",
+   "sensacine": {
+    "linea": "Recuerda su victoria en el Óscar a mejor película.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 1263,
+    "fa_titulo": "La vida de Émile Zola",
+    "fa_titulo_original": "The Life of Emile Zola",
+    "fa_anio": 1937,
+    "fa_url": "https://www.filmaffinity.com/es/film198579.html",
+    "letterboxd": null,
+    "critica": "Tres premios Óscar y diez nominaciones; Variety y The New York Times defendieron su calidad artística y relevancia como denuncia histórica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film198579.html",
+     "https://watch.plex.tv/movie/the-life-of-emile-zola-1937"
+    ]
+   },
+   "encaje": {
+    "texto": "Su cuestionamiento de una condena injusta y de los prejuicios institucionales comparte intereses temáticos con 12 Angry Men (5★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:gone with the wind:1939": {
+   "estado": "Probable",
+   "resumen": "Monumento del Hollywood clásico cuya escala visual y relevancia histórica justifican conocerlo. Su duración de casi cuatro horas y su marcado componente romántico pueden dificultar el encaje.",
+   "sensacine": {
+    "linea": "Calvo la considera una película mítica y recuerda los históricos premios de Vivien Leigh y Hattie McDaniel.",
+    "tono": "positivo",
+    "video": "J_BmOXX8bNk",
+    "videos": [
+     "9UdWEB6czXY",
+     "BnAOITLrOlI",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 61208,
+    "fa_titulo": "Lo que el viento se llevó",
+    "fa_titulo_original": "Gone with the Wind",
+    "fa_anio": 1939,
+    "fa_url": "https://www.filmaffinity.com/es/film470268.html",
+    "letterboxd": null,
+    "critica": "Ocho Óscar competitivos y dos honoríficos; clásico de enorme influencia cultural, también objeto de debate por su idealización del sur esclavista.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film470268.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1940"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:mrs miniver:1942": {
+   "estado": "Probable",
+   "resumen": "William Wyler retrata el impacto de la Segunda Guerra Mundial sobre una familia británica. Su relevancia histórica como cine de movilización social es notable, aunque su sentimentalismo y propósito propagandístico pueden haber envejecido.",
+   "sensacine": {
+    "linea": "Recuerda el Óscar de Greer Garson y contextualiza el triunfo de William Wyler en su rivalidad con John Ford.",
+    "tono": "sin opinion",
+    "video": "J_BmOXX8bNk",
+    "videos": [
+     "BnAOITLrOlI",
+     "J_BmOXX8bNk"
+    ]
+   },
+   "consenso": {
+    "filmaffinity": 7.1,
+    "fa_votos": 3343,
+    "fa_titulo": "La señora Miniver",
+    "fa_titulo_original": "Mrs. Miniver",
+    "fa_anio": 1942,
+    "fa_url": "https://www.filmaffinity.com/es/film725262.html",
+    "letterboxd": null,
+    "critica": "Seis premios Óscar; The New York Times la elogió en su estreno, mientras Dave Kehr cuestiona su envejecimiento como obra propagandística.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film725262.html",
+     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=1940"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-07",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 04:08",
+ "actualizado": "2026-12-07 04:13",
  "cuenta": {
-  "Imprescindible": 279,
-  "Probable": 410,
+  "Imprescindible": 282,
+  "Probable": 426,
   "En observación": 191,
-  "Pasa": 229
+  "Pasa": 230
  }
 }
