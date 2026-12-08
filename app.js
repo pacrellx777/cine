@@ -15,6 +15,7 @@ const dias = d => Math.round((d - HOY) / 864e5);
 const fmt = (d, o) => d.toLocaleDateString("es-ES", o || { day: "numeric", month: "short" });
 const num = (x, dec = 1) => x == null ? "—" : Number(x).toLocaleString("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec });
 
+const clavesUnidas = new Map();
 const local = {
   get vistas() { try { return JSON.parse(localStorage.getItem("cine:vistas") || "{}"); } catch { return {}; } },
   marcar(k, si) { const v = this.vistas; si ? v[k] = ISO(new Date()) : delete v[k]; localStorage.setItem("cine:vistas", JSON.stringify(v)); },
@@ -49,14 +50,41 @@ function construir(seg, ver, lb, sc, fa, tit) {
   }));
   const V = ver?.peliculas || {};
   const out = [];
-  for (const [k, p] of Object.entries(seg?.peliculas || {})) {
-    const cv = claveVista(p.titulo, p.anio) || (p.jw_titulo && claveVista(p.jw_titulo, p.anio));
+  const grupos = new Map();
+  clavesUnidas.clear();
+  for (const [clave, peli] of Object.entries(seg?.peliculas || {})) {
+    const fuente = peli.fuente_estreno_es || "";
+    const director = (peli.directores || []).map(norm).sort().join("|");
+    const id = /^https:\/\/www\.caramelfilms\.es\/peliculas\/[^/?#]+\/?$/.test(fuente) && director && peli.anio
+      ? [fuente.replace(/\/$/, ""), director, peli.anio].join("|") : clave;
+    if (!grupos.has(id)) grupos.set(id, []);
+    grupos.get(id).push([clave, peli]);
+  }
+  const vistasGuardadas = local.vistas;
+  let migradas = false;
+  for (const grupo of grupos.values()) {
+    grupo.sort(([a], [b]) => Number(b.startsWith("lb:")) - Number(a.startsWith("lb:")));
+    const [k] = grupo[0];
+    const p = Object.assign({}, ...grupo.slice().reverse().map(([, peli]) => peli));
+    const alias = grupo.map(([, peli]) => peli.titulo);
+    const claves = grupo.map(([clave]) => clave);
+    p.origen = [...new Set(grupo.flatMap(([, peli]) => peli.origen || []))];
+    for (const otra of claves.slice(1)) {
+      clavesUnidas.set(otra, k);
+      if (vistasGuardadas[otra]) {
+        vistasGuardadas[k] ||= vistasGuardadas[otra];
+        delete vistasGuardadas[otra];
+        migradas = true;
+      }
+    }
+    const cv = alias.map(t => claveVista(t, p.anio)).find(Boolean) || (p.jw_titulo && claveVista(p.jw_titulo, p.anio));
     const slug = k.startsWith("lb:") ? k.slice(3) : null;
     const f = slug ? fich[slug] || {} : {};
-    const ops = scPor[norm(p.titulo)] || scPor[norm(p.jw_titulo)] || [];
-    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: notaLB[cv] } : null, k, ...p, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: V[k] || null,
+    const ops = [...alias, p.jw_titulo].flatMap(t => t ? scPor[norm(t)] || [] : []);
+    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: notaLB[cv] } : null, k, ...p, alias, claves, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: claves.map(clave => V[clave]).find(Boolean) || null,
       sc: ops.find(o => o.papel === "principal") || ops[0] || null });
   }
+  if (migradas) localStorage.setItem("cine:vistas", JSON.stringify(vistasGuardadas));
   for (const [k, v] of Object.entries(V)) if (k.startsWith("x:")) {
     if (yaVista(v.titulo, v.anio)) continue;
     out.push({ k, titulo: v.titulo, titulo_es: v.titulo_es || v.titulo, anio: v.anio, directores: v.directores || [],
@@ -66,7 +94,7 @@ function construir(seg, ver, lb, sc, fa, tit) {
   // si no hay, la que encontró la rutina de veredictos.
   const FA = fa?.peliculas || {};
   for (const p of out.concat(YA_VISTAS)) {
-    const d = FA[p.k], c = p.v?.consenso || {};
+    const d = (p.claves || [p.k]).map(k => FA[k]).find(x => x?.nota && !x.dudosa) || FA[p.k], c = p.v?.consenso || {};
     // Seguimiento usa el estreno español de Silencio (2017); su ficha de FA es de 2016.
     if (p.imdb === "tt0490215" && !d?.dudosa && d?.anio_fa === 2016) p.anio = d.anio_fa;
     p.fa = d?.dudosa ? null : d?.nota ? { nota: d.nota, votos: d.votos, url: d.url }
@@ -91,7 +119,7 @@ function construir(seg, ver, lb, sc, fa, tit) {
     if (nuevo && nuevo !== p.titulo) { p.titulo_orig = p.titulo; p.titulo = nuevo; }
   }
   for (const p of out.concat(YA_VISTAS)) {
-    p.busca = norm([p.titulo, p.titulo_orig, p.titulo_es, ...(titulosVerificados[p.imdb] ? [p.jw_titulo, T[p.imdb]?.en] : []), ...(p.directores || [])].filter(Boolean).join(" "));
+    p.busca = norm([p.titulo, p.titulo_orig, p.titulo_es, ...(p.alias || []), ...(titulosVerificados[p.imdb] ? [p.jw_titulo, T[p.imdb]?.en] : []), ...(p.directores || [])].filter(Boolean).join(" "));
   }
   return out;
 }
@@ -242,7 +270,7 @@ function novedades() {
   if (!ULTIMA) return "";
   const items = [];
   (DATOS.seg?.cambios || []).filter(c => ["cines","digital","mis_plataformas"].includes(c.campo) && fecha(c.fecha) > ULTIMA).slice(-6).forEach(c => {
-    const p = PELIS.find(x => x.k === c.pelicula); if (!p) return;
+    const p = PELIS.find(x => x.k === (clavesUnidas.get(c.pelicula) || c.pelicula)); if (!p) return;
     const que = { cines: "ya está en cines", mis_plataformas: "ya está en " + c.nuevo[0], digital: "ya salió en digital" }[c.campo];
     items.push(`<li><button data-k="${esc(p.k)}"><b>${esc(p.titulo)}</b> ${esc(que)}</button></li>`);
   });
@@ -265,7 +293,7 @@ function radar() {
       avisos.set(p.k, { p, f, texto, orden });
   }
   for (const c of DATOS.seg?.cambios || []) {
-    const p = catalogo.get(c.pelicula);
+    const p = catalogo.get(clavesUnidas.get(c.pelicula) || c.pelicula);
     if (!p || !c.nuevo?.length) continue;
     const estrenoSeguido = c.campo === "fecha_cines_es" && p.origen?.includes("watchlist");
     if (!estrenoSeguido && !(PESO[estadoDe(p)] >= 20)) continue;
