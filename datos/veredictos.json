@@ -6606,26 +6606,26 @@
   },
   "fu:our land:2025": {
    "estado": "En observación",
-   "resumen": "Nuestra tierra combina imágenes del juicio por el asesinato de Javier Chocobar con testimonios y fotografías de su comunidad indígena. El documental de Lucrecia Martel tiene 86 en Metacritic y 7,3 en FilmAffinity.",
+   "resumen": "Our Land (Lucrecia Martel): Metacritic 86, RT 98%. FilmAffinity 7,3 con solo 257 votos. Documental; aún pocos votos.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.3,
-    "fa_votos": 279,
+    "fa_votos": 257,
     "letterboxd": 3.89,
-    "critica": "Metacritic 86 y Rotten Tomatoes 98%. RogerEbert.com destaca cómo Martel devuelve espacio a las voces de la comunidad.",
+    "fa_titulo": "Nuestra tierra",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film111829.html",
+    "critica": "Metacritic 86 y RT 98%; Sight and Sound la pone #44 de 2025.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film111829.html",
-     "https://www.metacritic.com/movie/our-land-nuestra-tierra/critic-reviews/",
-     "https://www.rogerebert.com/reviews/our-land-nuestra-tierra-lucrecia-martel-documentary-film-review-2026",
-     "https://www.filmdraft.co/movies/landmarks"
+     "https://www.filmaffinity.com/us/film111829.html"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas sobre Lucrecia Martel.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-08",
    "historial": [],
    "estado_antes": null
   },
@@ -8233,26 +8233,29 @@
   },
   "fu:cactus pears:2025": {
    "estado": "En observación",
-   "resumen": "Sabar Bonda sigue a dos amigos de infancia que se reencuentran en la India rural durante un duelo familiar. El Gran Premio del Jurado de Sundance y el 95% de Rotten Tomatoes respaldan este romance contenido. FilmAffinity marca 6,6 con 206 votos.",
+   "resumen": "Cactus Pears: Gran Premio del Jurado en Sundance 2025 y RT 95%. Romance queer de ritmo lento; sin ficha de FilmAffinity verificada.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 206,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 95%. Ganó el Gran Premio del Jurado de World Cinema Dramatic en Sundance 2025.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT 95%; Bradshaw (Guardian) 4/5; Cineuropa lo ve algo plácido.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/movieimage.php?imageId=631494327",
      "https://www.rottentomatoes.com/m/cactus_pears",
-     "https://www.independentcinemaoffice.org.uk/films/cactus-pears/",
-     "https://letterboxd.com/film/cactus-pears/"
+     "https://www.rogerebert.com/reviews/cactus-pears-marathi-film-review-2025"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "Romance: 3,5★; sin más datos.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Romance lento"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-08",
    "historial": [],
    "estado_antes": null
   },
@@ -42695,13 +42698,741 @@
    "fecha": "2026-12-07",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:full-metal-jacket": {
+   "estado": "Imprescindible",
+   "resumen": "Full Metal Jacket: Kubrick en la guerra de Vietnam; FilmAffinity 8,2 con 126.000 votos y Letterboxd 4,19. Viste tres Kubrick y las tres con 5★; es la que te falta.",
+   "sensacine": {
+    "linea": "Solo la recuerda al hablar de Vincent D'Onofrio",
+    "contexto": "Mención de Calvo",
+    "tono": "sin opinion",
+    "video": "lqBza4UpKDs"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 126487,
+    "letterboxd": 4.19,
+    "fa_titulo": "La chaqueta metálica",
+    "fa_anio": 1987,
+    "fa_url": "https://www.filmaffinity.com/us/film462892.html",
+    "critica": "Nominada al Oscar al guion adaptado; #4 bélica en FilmAffinity.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film462892.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Kubrick: tres películas tuyas, media 5,0★ (+0,82 sobre Letterboxd).",
+    "a_favor": [
+     "Kubrick: The Shining, A Clockwork Orange y 2001, las tres 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:once-upon-a-time-in-america": {
+   "estado": "Imprescindible",
+   "resumen": "Once Upon a Time in America: Leone, 229 min en versión larga; FilmAffinity 8,3 y Letterboxd 4,22. De Niro tiene media 4,4★ en tus notas (4 películas) y encaja con tu gusto por el crimen.",
+   "sensacine": {
+    "linea": "Calvo la cita al hablar de la obra de Leone",
+    "contexto": "Mención sobre derivados de Leone",
+    "tono": "sin opinion",
+    "video": "kuG9OCHsssE"
+   },
+   "consenso": {
+    "filmaffinity": 8.3,
+    "fa_votos": 60690,
+    "letterboxd": 4.22,
+    "fa_titulo": "Érase una vez en América",
+    "fa_anio": 1984,
+    "fa_url": "https://www.filmaffinity.com/us/film421564.html",
+    "critica": "Referencia del cine de gángsters; muy alta en FilmAffinity y Letterboxd.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film421564.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Robert De Niro: 4 películas tuyas, media 4,38★; crimen: 27 películas, media 3,91★.",
+    "a_favor": [
+     "De Niro: GoodFellas 5★, Joker 4,5★, Taxi Driver 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:django-unchained": {
+   "estado": "Probable",
+   "resumen": "Django Unchained: FilmAffinity 7,9 con 122.000 votos, Letterboxd 4,35. Tarantino te da 4,17★ de media en tres películas.",
+   "sensacine": {
+    "linea": "Tarantino reivindicó el spaghetti western",
+    "contexto": "Ejemplo de géneros 'pobres'",
+    "tono": "positivo",
+    "video": "qbFtToK0knw"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 121869,
+    "letterboxd": 4.35,
+    "fa_titulo": "Django Unchained",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/us/film929558.html",
+    "critica": "Gran taquilla y aplauso de crítica.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film929558.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Tarantino: tres películas tuyas, media 4,17★.",
+    "a_favor": [
+     "Reservoir Dogs 4,5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:man-of-steel": {
+   "estado": "Pasa",
+   "resumen": "Man of Steel: FilmAffinity 5,8 y Metacritic 55; Lume critica el tono oscuro impuesto a Superman. Bajas a Nolan, que está detrás.",
+   "sensacine": {
+    "linea": "Critica el tono oscuro de Nolan aplicado a Superman",
+    "contexto": "Fórmula Nolan en DC",
+    "tono": "negativo",
+    "video": "_4HHMlvR_zE"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 55040,
+    "letterboxd": 3.08,
+    "fa_titulo": "El hombre de acero",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/us/film730631.html",
+    "critica": "Metacritic 55; Letterboxd 3,08.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film730631.html",
+     "https://screenrant.com/every-dceu-movie-ranked-by-metascore/"
+    ]
+   },
+   "encaje": {
+    "texto": "Acción: 14 películas tuyas, 3,75★; sin notas de Snyder.",
+    "a_favor": [],
+    "en_contra": [
+     "Poco encaje: superhéroes sin autor"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:creed": {
+   "estado": "Pasa",
+   "resumen": "Creed: FilmAffinity 6,6 y Letterboxd 3,83. Drama deportivo correcto de franquicia; no hay notas tuyas de Coogler ni de boxeo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 25700,
+    "letterboxd": 3.83,
+    "fa_titulo": "Creed. La leyenda de Rocky",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/us/film943315.html",
+    "critica": "Stallone ganó el Globo de Oro; Michael B. Jordan, mejor actor para los críticos de EE. UU.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film943315.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin datos de Coogler; solo género drama (3,79★).",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-curious-case-of-benjamin-button": {
+   "estado": "Pasa",
+   "resumen": "Benjamin Button: FilmAffinity 7,2 con 127.000 votos y 13 nominaciones al Oscar. Pero Fincher te da 3,2★ de media en cinco películas, −0,8 sobre Letterboxd.",
+   "sensacine": {
+    "linea": "En la edición, se pone de parte de Fincher",
+    "contexto": "Rival de Slumdog Millionaire",
+    "tono": "positivo",
+    "video": "J_BmOXX8bNk"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 126981,
+    "letterboxd": 3.71,
+    "fa_titulo": "El curioso caso de Benjamin Button",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film360471.html",
+    "critica": "Gran premio de la Academia (13 nominaciones).",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film360471.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Fincher: cinco películas, media 3,2★.",
+    "a_favor": [
+     "Brad Pitt: media 3,5★"
+    ],
+    "en_contra": [
+     "Fincher: 3,2★ (Gone Girl 4★, Se7en 3,5★, Fight Club 3★, The Killer 2,5★)"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:two-lovers": {
+   "estado": "Probable",
+   "resumen": "Two Lovers: Metacritic 74 y Calvo, entusiasta, dice que es la mejor de Gray y de Phoenix. FilmAffinity 6,6 es tibio. Phoenix te da 3,83★ en tres.",
+   "sensacine": {
+    "linea": "La llama obra maestra absoluta y su mejor recuerdo de Cannes",
+    "contexto": "Comparación con el nuevo cine de Gray",
+    "tono": "entusiasta",
+    "video": "dQsJVX9LdS8"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 16804,
+    "letterboxd": 3.74,
+    "fa_titulo": "Two Lovers",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film125285.html",
+    "critica": "Metacritic 74: 27 reseñas positivas, 5 mixtas, 1 negativa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film125285.html",
+     "https://legacy.prod.metacritic.com/movie/two-lovers/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Joaquin Phoenix: 3 películas, media 3,83★; romance 3,5★, algo bajo.",
+    "a_favor": [
+     "Phoenix: Joker 4,5★"
+    ],
+    "en_contra": [
+     "Romance: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:femme-fatale": {
+   "estado": "En observación",
+   "resumen": "Femme Fatale: Calvo y otros tres la llaman «obra maestra», pero FilmAffinity da 5,5 y Metacritic ronda 59. Señales mezcladas; mejor verla con cautela.",
+   "sensacine": {
+    "linea": "Obra maestra, deleite y barbaridad visual",
+    "contexto": "Debate sobre De Palma",
+    "tono": "entusiasta",
+    "video": "CY11kLbbIVc"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 6339,
+    "letterboxd": 3.43,
+    "fa_titulo": "Femme fatale",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film601677.html",
+    "critica": "Estreno dividido; Metacritic ~59 y RT con «sobrecargada y tonta».",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film601677.html",
+     "https://legacy.prod.metacritic.com/movie/femme-fatale/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Thriller 3,85★ (49); misterio 3,82★ (25); sin notas de De Palma.",
+    "a_favor": [
+     "Thriller y misterio"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-red-shoes": {
+   "estado": "Probable",
+   "resumen": "The Red Shoes: Powell y Pressburger; FilmAffinity 7,7 y Letterboxd 4,41; RT 96%. Tu romance baja (3,5★), pero es cine de culto.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 5723,
+    "letterboxd": 4.41,
+    "fa_titulo": "Las zapatillas rojas",
+    "fa_anio": 1948,
+    "fa_url": "https://www.filmaffinity.com/es/film843502.html",
+    "critica": "RT 96%; clásico del Technicolor.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film843502.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance: 11 películas, 3,5★ (−0,47); drama 3,79★.",
+    "a_favor": [
+     "Cine de culto"
+    ],
+    "en_contra": [
+     "Romance baja"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:citizen-kane": {
+   "estado": "Probable",
+   "resumen": "Citizen Kane: FilmAffinity 8,2 con 82.000 votos, Letterboxd 4,19; Metacritic 100 según un ranking. Lume elogia sus contrapicados.",
+   "sensacine": {
+    "linea": "Elogia los contrapicados para mostrar el poder",
+    "contexto": "Encuadre y caracterización",
+    "tono": "positivo",
+    "video": "os_M_SClapw"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 82244,
+    "letterboxd": 4.19,
+    "fa_titulo": "Ciudadano Kane",
+    "fa_anio": 1941,
+    "fa_url": "https://www.filmaffinity.com/es/film615891.html",
+    "critica": "Metacritic 100/100; la más citada de la historia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film615891.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Welles; drama 3,79★ y misterio 3,82★.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:fermats-room": {
+   "estado": "Pasa",
+   "resumen": "Fermat's Room: FilmAffinity 6,2 y Letterboxd 3,2. Thriller español de encierro, sin interés de autor ni gran consenso.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 28796,
+    "letterboxd": 3.2,
+    "fa_titulo": "La habitación de Fermat",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film615789.html",
+    "critica": "Nota media; sin elogios destacados.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film615789.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Misterio 3,82★; thriller 3,85★; poco más.",
+    "a_favor": [],
+    "en_contra": [
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:our land nuestra tierra:2026": {
+   "estado": "En observación",
+   "resumen": "Our Land (Lucrecia Martel): Metacritic 86, RT 98%. FilmAffinity 7,3 con solo 257 votos. Documental; aún pocos votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 257,
+    "letterboxd": 3.89,
+    "fa_titulo": "Nuestra tierra",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film111829.html",
+    "critica": "Metacritic 86 y RT 98%; Sight and Sound la pone #44 de 2025.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film111829.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:shame and money:2026": {
+   "estado": "En observación",
+   "resumen": "Shame and Money (Visar Morina): Gran Premio del Jurado en World Cinema de Sundance 2026. Drama sobre precariedad en Kosovo; Far Out 3,5/5. Sin nota de FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Premio mayor de World Cinema en Sundance 2026; reseñas de 3,5 a 4/5.",
+    "fuentes": [
+     "https://www.rogerebert.com/festivals/sundance-2026-shame-and-money-lady-everybody-to-kenmure-street",
+     "https://faroutmagazine.co.uk/shame-and-money-review-an-upsetting-indictment-of-capitalism/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:my undesirable friends part ii exile:2026": {
+   "estado": "En observación",
+   "resumen": "My Undesirable Friends: Part II – Exile: documental de unas 6 horas de Julia Loktev, estrenado en Venecia 2026; Sight and Sound lo ve tan intenso como la primera parte. Sin nota de FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Venecia 2026; Film Stage #20 de 2026.",
+    "fuentes": [
+     "https://www.bfi.org.uk/sight-and-sound/reviews/my-undesirable-friends-part-ii-exile-documentary-sequel-exposing-russian-media-censorship-every-bit-gripping-its-first-instalment"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": [
+     "Seis horas de documental"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:maddie s secret:2025": {
+   "estado": "En observación",
+   "resumen": "Maddie's Secret (John Early): comedia presentada en el TIFF 2025 con RT 85% en 89 reseñas. Sin nota de FilmAffinity y poco encaje claro contigo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT 85% (89 críticas); gags visuales, pero tensión entre tono y ambición.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/maddies_secret",
+     "https://www.eyeforfilm.co.uk/review/maddies-secret-2025-film-review-by-alex-petrescu"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:life of jorge luis borges:2026": {
+   "estado": "En observación",
+   "resumen": "Life of Jorge Luis Borges (Mariano Llinás): cinco horas; IndieWire la llama «juguetona» pero Digg la resume como fascinante y a ratos aburrida. Reseñas mezcladas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "IndieWire: juguetona; Reverse Shot: adorable y a veces frustrante.",
+    "fuentes": [
+     "https://www.indiewire.com/criticism/movies/the-life-of-jorge-luis-borges-movie-review-1235217498/",
+     "https://reverseshot.org/reviews/entry/3520/life_of_borges"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": [
+     "Cinco horas"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "fu:dreams in nightmares:2024": {
+   "estado": "En observación",
+   "resumen": "Dreams in Nightmares (Shatara Michelle Ford): road movie queer; Roger Ebert 3,5/5, NPR cálida y público dividido. Sin nota de FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Ebert 3,5 estrellas; NPR favorable.",
+    "fuentes": [
+     "https://www.rogerebert.com/reviews/dreams-in-nightmares-movie-review-2026",
+     "https://www.npr.org/2026/08/21/nx-s1-5939871/dreams-in-nightmares-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:river:2024": {
+   "estado": "En observación",
+   "resumen": "River (Joshua Giuliano): slasher; Fangoria lo ve «de verdad aterrador» y IMDb da 6,8 con 285 votos. Poca información y sin FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Fangoria: slasher sobrio que asusta de verdad.",
+    "fuentes": [
+     "https://www.fangoria.com/review-river-slasher/"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror 3,65★ (34 películas); sin notas de Giuliano.",
+    "a_favor": [
+     "Terror"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "x:lejos de los arboles:2026": {
+   "estado": "En observación",
+   "resumen": "Far from the Trees (Meritxell Colell): ganó FIPRESCI y Boccalino d'Oro en Locarno 2026. Cine ensayístico entre documental y ficción; se estrena en cines el 11 de diciembre.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Locarno 2026: premio FIPRESCI y Boccalino d'Oro.",
+    "fuentes": [
+     "https://www.3cat.cat/3catinfo/doble-premi-a-locarno-per-a-la-pellicula-catalana-lejos-de-los-arboles/noticia/3424851/",
+     "https://www.micropsiacine.com/2026/08/locarno-2026-critica-de-lejos-de-los-arboles-de-meritxel-colell-aparicio-competicion-internacional/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "titulo": "Far from the Trees",
+   "titulo_es": "Lejos de los árboles",
+   "anio": 2026,
+   "directores": [
+    "Meritxell Colell"
+   ],
+   "fecha_cines_es": "2026-12-11",
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:city-of-god": {
+   "estado": "Imprescindible",
+   "resumen": "City of God: FilmAffinity 8,4 con 132.000 votos, la nº1 del siglo XXI allí; Letterboxd 4,58. Crimen y drama duro, con la media de tus notas por encima de 3,8★.",
+   "sensacine": {
+    "linea": "Megahit de su época con una estética que hizo escuela",
+    "contexto": "Filmografía de Meirelles",
+    "tono": "positivo",
+    "video": "W7TLkDdwkKQ"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 132000,
+    "letterboxd": 4.58,
+    "fa_titulo": "Ciudad de Dios",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film412004.html",
+    "critica": "Letterboxd 4,58 e IMDb 8,6; referente del cine criminal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/50/412004.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Meirelles; encaje por género (crimen 3,91★, drama 3,79★) y por Memories of Murder 5★.",
+    "a_favor": [
+     "Crimen: Memories of Murder 5★"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:batman-v-superman-dawn-of-justice": {
+   "estado": "Pasa",
+   "resumen": "Batman v Superman: FilmAffinity 5,5, Metacritic 44 y Letterboxd 2,51. Calvo la ve «muy loca y muy mala» y solo defiende que arriesga.",
+   "sensacine": {
+    "linea": "Cosas muy locas y muy malas, pero arriesga",
+    "contexto": "Defensa de Snyder",
+    "tono": "mixto",
+    "video": "TeSr_g_sx6Q"
+   },
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 38610,
+    "letterboxd": 2.51,
+    "fa_titulo": "Batman v. Superman: El amanecer de la Justicia",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film300113.html",
+    "critica": "Metacritic 44, RT ~29%.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/300113.html",
+     "https://screenrant.com/every-dceu-movie-ranked-by-metascore/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas de Snyder; consenso flojo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:promising-young-woman": {
+   "estado": "Probable",
+   "resumen": "Promising Young Woman: FilmAffinity 6,9, Metacritic 72 y RT 90%. Calvo la valora como cine indie de género sobre el MeToo; tienes poca base (Carey Mulligan, 2 películas, 3,25★).",
+   "sensacine": {
+    "linea": "Ejercicio de cine indie muy interesante sobre el MeToo",
+    "contexto": "Puesta en escena de género",
+    "tono": "positivo",
+    "video": "vxBSNpBFcOc"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 23000,
+    "letterboxd": 3.67,
+    "fa_titulo": "Una joven prometedora",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film552637.html",
+    "critica": "Metacritic 72; RT 90% (427 críticas).",
+    "fuentes": [
+     "https://m.filmaffinity.com/es/movieuserreviews2.php?movie_id=552637&orderby=6&page=5",
+     "https://rottentomatoes.com/m/promising_young_woman"
+    ]
+   },
+   "encaje": {
+    "texto": "Carey Mulligan: 2 películas, media 3,25★; crimen 3,91★.",
+    "a_favor": [
+     "Crimen: media 3,91★"
+    ],
+    "en_contra": [
+     "Mulligan: 3,25★, bajo tu media"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:fury-2014": {
+   "estado": "Pasa",
+   "resumen": "Fury: FilmAffinity 6,6 y Letterboxd 3,84. Calvo dice que «tiene todo para funcionar» y le «carga muchísimo». Bélica comercial sin interés de autor.",
+   "sensacine": {
+    "linea": "Tiene todo para funcionar y le carga muchísimo",
+    "contexto": "Crítica al cine bélico de Ayer",
+    "tono": "negativo",
+    "video": "vNu2-Rh3Rr0"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 41700,
+    "letterboxd": 3.84,
+    "fa_titulo": "Corazones de acero",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film391687.html",
+    "critica": "Aceptada por crítica; sin alta nota.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews2/1/391687.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Brad Pitt: 4 películas, media 3,5★ (−0,52 sobre Letterboxd).",
+    "a_favor": [],
+    "en_contra": [
+     "Pitt: 3,5★, por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:train-to-busan": {
+   "estado": "Probable",
+   "resumen": "Train to Busan: terror coreano en tren; FilmAffinity 6,8 y Letterboxd 4,0. Calvo dice que el concepto «funcionaba muy muy bien». Tu terror tiene media 3,65★ y tu cine coreano sube.",
+   "sensacine": {
+    "linea": "Gran concepto de terror en espacio cerrado, impecable",
+    "contexto": "Comparación con Península",
+    "tono": "entusiasta",
+    "video": "2jGQ3w7i15c"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 31300,
+    "letterboxd": 4.0,
+    "fa_titulo": "Estación Zombie",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film312662.html",
+    "critica": "Letterboxd 4,0 con 1,38 M votos; Cannes (Midnight Screenings).",
+    "fuentes": [
+     "https://www.filmaffinity.com/cl/reviews2/1/312662.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror 3,65★ (34); thriller 3,85★ (49). Sin notas de Yeon.",
+    "a_favor": [
+     "Terror de autor y cine coreano"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-08",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-07 07:13",
+ "actualizado": "2026-12-08 07:13",
  "cuenta": {
-  "Imprescindible": 301,
-  "Probable": 487,
-  "En observación": 217,
-  "Pasa": 301
+  "Imprescindible": 304,
+  "Probable": 493,
+  "En observación": 226,
+  "Pasa": 307
  }
 }
