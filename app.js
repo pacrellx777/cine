@@ -251,12 +251,16 @@ const orden = (a, b) => (PESO[estadoDe(b)] ?? -1) - (PESO[estadoDe(a)] ?? -1) ||
 function vistaHoy() {
   const ses = sesionDeHoy();
   const vistas = local.vistas;
-  const libres = PELIS.filter(p => !vistas[p.k] && !ses.includes(p));
+  const fechaFilas = ISO(new Date());
+  const libres = PELIS.filter(p => !vistas[p.k] && !ses.includes(p))
+    .map(p => ({ p, posicion: semilla(fechaFilas + "|" + p.k)() }))
+    .sort((a, b) => a.posicion - b.posicion || a.p.k.localeCompare(b.p.k))
+    .map(item => item.p);
   const buena = p => PESO[estadoDe(p)] >= 20;
-  const alCine = libres.filter(p => donde(p)?.tipo === "cine" && buena(p)).sort(orden);
-  const enCasa = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && reciente(p)).sort(orden);
-  const clasicos = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && !reciente(p)).sort(orden);
-  const obs = libres.filter(p => estadoDe(p) === "En observación").sort((a, b) => (b.anio || 0) - (a.anio || 0));
+  const alCine = libres.filter(p => donde(p)?.tipo === "cine" && buena(p));
+  const enCasa = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && reciente(p));
+  const clasicos = libres.filter(p => ["casa", "stremio"].includes(donde(p)?.tipo) && buena(p) && !reciente(p));
+  const obs = libres.filter(p => estadoDe(p) === "En observación");
   let h = "";
   if (ses.length) {
     h += `<div class="sesion encendido" id="sesion">${ses.map((p, i) => pase(p, i, ses.length)).join("")}</div>
