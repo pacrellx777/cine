@@ -19,6 +19,16 @@
 "es_pais": false,
 "pais_principal": "FR"
 },
+"fu:another day:2026": {
+"en": "Another Day",
+"es_pais": false,
+"pais_principal": "FR"
+},
+"fu:ari:2025": {
+"en": "Ari",
+"es_pais": false,
+"pais_principal": "BE"
+},
 "fu:at the sea:2026": {
 "en": "At the Sea",
 "es_pais": false,
@@ -58,6 +68,11 @@
 "en": "Elisa",
 "es_pais": false,
 "pais_principal": "CH"
+},
+"fu:ghost song:2026": {
+"en": "Ghost Song",
+"es_pais": false,
+"pais_principal": "DE"
 },
 "fu:girl:2025": {
 "en": "Girl",
@@ -102,6 +117,11 @@
 "es_pais": false,
 "pais_principal": "JP"
 },
+"fu:milo:2026": {
+"en": "Milo",
+"es_pais": false,
+"pais_principal": "FR"
+},
 "fu:mr nelson did you kill people:2026": {
 "en": "Mr. Nelson, Did You Kill People?",
 "es": "Sr. Nelson, ¿mató usted a personas?",
@@ -129,6 +149,11 @@
 "es_pais": false,
 "pais_principal": "FR"
 },
+"fu:orphan:2025": {
+"en": "Orphan",
+"es_pais": false,
+"pais_principal": "DE"
+},
 "fu:queen at sea:2026": {
 "en": "Queen at Sea",
 "es": "La Reina en el Mar",
@@ -145,6 +170,11 @@
 "es_pais": false,
 "pais_principal": "JP"
 },
+"fu:salvation:2026": {
+"en": "Salvation",
+"es_pais": false,
+"pais_principal": "TR"
+},
 "fu:soumsoum the night of the stars:2026": {
 "en": "Soumsoum, the Night of the Stars",
 "es_pais": false,
@@ -154,6 +184,11 @@
 "en": "The Dreamed Adventure",
 "es_pais": false,
 "pais_principal": "DE"
+},
+"fu:the fence:2025": {
+"en": "The Fence",
+"es_pais": false,
+"pais_principal": "FR"
 },
 "fu:the fire within you:2026": {
 "en": "The Fire Within You",
@@ -165,11 +200,26 @@
 "es_pais": false,
 "pais_principal": "AT"
 },
+"fu:the safe house:2025": {
+"en": "The Safe House",
+"es_pais": false,
+"pais_principal": "FR"
+},
+"fu:the spiral:2026": {
+"en": "The Spiral",
+"es_pais": false,
+"pais_principal": "IT"
+},
 "fu:the sun rises on us all:2025": {
 "en": "The Sun Rises on Us All",
 "es": "El sol nace para todos",
 "es_pais": false,
 "pais_principal": "CN"
+},
+"fu:timestamp:2025": {
+"en": "Timestamp",
+"es_pais": false,
+"pais_principal": "FR"
 },
 "fu:to a land unknown:2025": {
 "en": "To a Land Unknown",
@@ -186,6 +236,11 @@
 "en": "We Are All Strangers",
 "es_pais": false,
 "pais_principal": "SG"
+},
+"fu:what remains:2026": {
+"en": "What Remains",
+"es_pais": false,
+"pais_principal": "BG"
 },
 "fu:wolfram:2026": {
 "en": "Wolfram",
@@ -2952,7 +3007,10 @@
 "pais_principal": "ES"
 },
 "tt0363226": {
-"en": "Zatōichi"
+"en": "Zatōichi",
+"es": "Zatoichi",
+"es_pais": false,
+"pais_principal": "JP"
 },
 "tt0363547": {
 "en": "Dawn of the Dead",
@@ -6629,7 +6687,9 @@
 "pais_principal": "IT"
 },
 "tt34888026": {
-"en": "Woman Unknown"
+"en": "Woman Unknown",
+"es_pais": false,
+"pais_principal": "DK"
 },
 "tt34890576": {
 "en": "Clayface",
@@ -7040,7 +7100,9 @@
 "pais_principal": "US"
 },
 "tt37304295": {
-"en": "Fatherland"
+"en": "Fatherland",
+"es_pais": false,
+"pais_principal": "PL"
 },
 "tt37341481": {
 "en": "It Will Happen Tonight",
@@ -8048,7 +8110,11 @@
 "es_pais": false,
 "pais_principal": "US"
 },
-"tt7087516": {},
+"tt7087516": {
+"en": "Petra",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt7095482": {
 "en": "The Realm",
 "es_pais": true,
