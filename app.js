@@ -33,15 +33,16 @@ async function cargar(n) {
 
 /* Une seguimiento + veredictos + Letterboxd en una lista de películas */
 function construir(seg, ver, lb, sc, fa, tit) {
-  const vistasLB = new Set(), notaLB = {};
+  const vistasLB = new Map(), porSlug = new Map(), incluidas = new Set();
   const fich = {};
   (lb?.fichas || []).forEach(f => fich[f.slug] = f);
   (lb?.vistas || []).forEach(v => {
     const f = fich[v.slug] || {};
-    const c = norm(f.titulo || v.nombre.replace(/\s*\(\d{4}\)$/, "")) + "|" + (f.anio || "");
-    vistasLB.add(c); notaLB[c] = v.nota;
+    const c = norm(f.titulo || v.nombre.replace(/\s*\(\d{4}\)$/, "")) + "|" + (f.anio || v.nombre?.match(/\((\d{4})\)$/)?.[1] || "");
+    porSlug.set(v.slug, v);
+    vistasLB.set(c, vistasLB.has(c) ? null : v);
   });
-  const claveVista = (t, a) => [0, -1, 1].map(d => norm(t) + "|" + (a ? a + d : "")).concat(norm(t) + "|").find(c => vistasLB.has(c));
+  const claveVista = (t, a) => [0, -1, 1].map(d => norm(t) + "|" + (a ? a + d : "")).concat(norm(t) + "|").map(c => vistasLB.get(c)).find(Boolean);
   const yaVista = (t, a) => !!claveVista(t, a);
   YA_VISTAS = [];
   const scPor = {};
@@ -77,11 +78,15 @@ function construir(seg, ver, lb, sc, fa, tit) {
         migradas = true;
       }
     }
-    const cv = alias.map(t => claveVista(t, p.anio)).find(Boolean) || (p.jw_titulo && claveVista(p.jw_titulo, p.anio));
-    const slug = k.startsWith("lb:") ? k.slice(3) : null;
-    const f = slug ? fich[slug] || {} : {};
+    const propio = k.startsWith("lb:") ? k.slice(3) : null;
+    const nombres = [...alias, p.jw_titulo, p.titulo_es_verificado, tit?.[p.imdb]?.en].filter(Boolean);
+    const cv = porSlug.get(propio) || nombres.map(t => claveVista(t, p.anio)).find(Boolean);
+    if (cv) incluidas.add(cv.slug);
+    const slug = cv?.slug || propio;
+    const f = fich[slug] || {};
+    if (f.titulo && !alias.includes(f.titulo)) alias.push(f.titulo);
     const ops = [...alias, p.jw_titulo].flatMap(t => t ? scPor[norm(t)] || [] : []);
-    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: notaLB[cv] } : null, k, ...p, alias, claves, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: claves.map(clave => V[clave]).find(Boolean) || null,
+    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: cv.nota } : null, k, ...p, alias, claves, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: claves.map(clave => V[clave]).find(Boolean) || null,
       sc: ops.find(o => o.papel === "principal") || ops[0] || null });
   }
   if (migradas) localStorage.setItem("cine:vistas", JSON.stringify(vistasGuardadas));
@@ -89,6 +94,14 @@ function construir(seg, ver, lb, sc, fa, tit) {
     if (yaVista(v.titulo, v.anio)) continue;
     out.push({ k, titulo: v.titulo, titulo_es: v.titulo_es || v.titulo, anio: v.anio, directores: v.directores || [],
       cines: [], mis_plataformas: [], digital: [], fechas_es: v.fecha_cines_es ? { cines: v.fecha_cines_es } : {}, v, lb: {}, sc: null });
+  }
+  for (const [slug, vista] of porSlug) {
+    if (vista.nota == null || incluidas.has(slug)) continue;
+    const f = fich[slug] || {};
+    const titulo = f.titulo || vista.nombre.replace(/\s*\(\d{4}\)$/, "");
+    const anio = f.anio || Number(vista.nombre.match(/\((\d{4})\)$/)?.[1]) || null;
+    YA_VISTAS.push({ k: "lb:" + slug, slug, titulo, titulo_es: titulo, anio, directores: f.directores || [],
+      reparto: f.reparto || [], lb: f, vistaLB: { nota: vista.nota }, origen: ["historial"] });
   }
   // Nota de FilmAffinity: la leída directamente de FilmAffinity (datos/filmaffinity.json, desde el PC) manda;
   // si no hay, la que encontró la rutina de veredictos.
@@ -471,11 +484,11 @@ function abrirFicha(k) {
       ${p.titulo_es && norm(p.titulo_es) !== norm(p.titulo) ? `<p class="es">En España: ${esc(p.titulo_es)}</p>` : ""}
       <div class="datos">${chipEstado(p)}${[p.anio, p.duracion ? p.duracion + " min" : ""].filter(Boolean).map(x => `<span class="dato">${esc(x)}</span>`).join("")}${p.fa?.nota ? `<span class="dato"><small>FA</small> ${num(p.fa.nota)}</span>` : ""}</div></div>
     <div class="acciones">${principal}
-      <button class="boton vista-btn ${ya ? "hecha" : ""}" data-vista-k="${esc(p.k)}">${ya ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto"}</button></div>
-    <div class="veredicto"><h3 class="bloque-v">Veredicto</h3>
+      ${p.vistaLB ? `<span class="chip">Ya la has visto · Tu nota en Letterboxd: ${num(p.vistaLB.nota)} ★</span>` : `<button class="boton vista-btn ${ya ? "hecha" : ""}" data-vista-k="${esc(p.k)}">${ya ? "Vista ✓ (tócala para deshacer)" : "Ya la he visto"}</button>`}</div>
+    ${!p.vistaLB || p.v ? `<div class="veredicto"><h3 class="bloque-v">Veredicto</h3>
       <p>${esc(v.resumen || "Todavía sin veredicto: la rutina de cada mañana lo escribirá pronto.")}</p>
       ${v.estado_antes && v.estado_antes !== v.estado ? `<p class="antes">Antes: ${esc(v.estado_antes)}</p>` : ""}
-      ${v.fecha ? `<p class="antes">Revisado el ${esc(fmt(fecha(v.fecha), { day: "numeric", month: "long" }))}</p>` : ""}</div>
+      ${v.fecha ? `<p class="antes">Revisado el ${esc(fmt(fecha(v.fecha), { day: "numeric", month: "long" }))}</p>` : ""}</div>` : ""}
     <section><h3>Dónde verla</h3><div class="donde">${casas.join("")}</div></section>
     ${fuentesDe(p).length ? `<section><h3>Por qué está en la lista</h3><div class="etiquetas">${fuentesDe(p).map(f => f.url ? `<a class="chip" href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.texto)}</a>` : `<span class="chip">${esc(f.texto)}</span>`).join("")}</div></section>` : ""}
     <section><h3>Qué dicen</h3><div class="etiquetas notas">
