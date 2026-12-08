@@ -272,11 +272,6 @@ function vistaHoy() {
   h += novedades();
   h += fila("Al cine", "Estrenos en cartelera que te encajan", alCine);
   h += fila("En casa", "Estrenos ya en tus plataformas o en digital", enCasa);
-  const cortas = libres.filter(p => buena(p) && p.duracion > 0 && p.duracion <= 90
-    && !p.serie_verificada_es && !p.tmdb_poster_id?.startsWith("tv/")
-    && (p.mis_plataformas?.length || enStremio(p)));
-  h += fila("Cortas para ver en casa", "Hasta 90 minutos", cortas.slice(0, 20),
-    p => p.duracion + " min · " + (p.mis_plataformas?.join(" · ") || "Buscar en Stremio"));
   h += fila("Clásicos pendientes", "De tu watchlist, listos para ver", clasicos.slice(0, 20));
   h += fila("En observación", "Aún hay poca información: se siguen de cerca", obs.slice(0, 20));
   h += pie();
@@ -399,41 +394,106 @@ function vistaAgenda() {
 
 /* Todas (5-dic-2026): rejilla de carteles por páginas, filtro por veredicto y por género, y un buscador que no
    repinta la página al escribir (iba lento con el teclado) y tiene X para borrar. */
-let canal = "";
-function coincideCanal(p) {
-  if (!canal) return true;
-  if (canal === "Cine") return donde(p)?.tipo === "cine";
-  if (canal === "Stremio") return !!enStremio(p);
-  return p.mis_plataformas?.includes(canal);
-}
-let filtro = "todas", genero = "", busca = "", cuantas = 60;
 const GENEROS = { drm: "Drama", trl: "Thriller", cmy: "Comedia", act: "Acción", hrr: "Terror", scf: "Ciencia ficción", crm: "Crimen",
   rma: "Romance", fnt: "Fantasía", ani: "Animación", doc: "Documental", hst: "Historia", war: "Bélica", msc: "Música", wsn: "Western", fml: "Familia" };
-const FILTROS = { todas: () => true, Imprescindible: p => estadoDe(p) === "Imprescindible", Probable: p => estadoDe(p) === "Probable",
-  "En observación": p => estadoDe(p) === "En observación", Pasa: p => estadoDe(p) === "Pasa", sin: p => !p.v, vistas: p => local.vistas[p.k] };
-function vistaTodas() {
-  const vistas = local.vistas;
-  const deGen = p => !genero || (p.generos_jw || []).includes(genero);
-  const n = k => PELIS.filter(p => FILTROS[k](p) && deGen(p) && coincideCanal(p) && (k === "vistas" || !vistas[p.k])).length;
-  const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} <small>${n(k)}</small></button>`;
-  const gchip = (k, t) => `<button class="gen" data-genero="${esc(k)}" aria-pressed="${genero === k}">${esc(t)}</button>`;
-  $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false">
-      <button class="borrar" id="borrar" aria-label="Borrar la búsqueda" ${busca ? "" : "hidden"}><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
-    <div class="filtros">${chip("todas", "Todas")}${chip("Imprescindible", "Imprescindibles")}${chip("Probable", "Probables")}${chip("En observación", "En observación")}${chip("Pasa", "Pasa")}${chip("sin", "Sin veredicto")}${chip("vistas", "Vistas aquí")}</div>
-    <div class="filtros canales" role="group" aria-label="Dónde verla">${["", "Cine", "Movistar Plus+", "Prime Video", "Stremio"].map(c => `<button class="chip" data-canal="${esc(c)}" aria-pressed="${canal === c}">${esc(c || "Cualquier sitio")}</button>`).join("")}</div>
-    <div class="generos">${gchip("", "Todos los géneros")}${Object.entries(GENEROS).map(([k, t]) => gchip(k, t)).join("")}</div>
-    <div id="lista"></div>` + pie();
-  pintarLista();
-  const i = $("#busca"), x = $("#borrar");
-  let t = null;
-  i.addEventListener("input", () => { x.hidden = !i.value; clearTimeout(t); t = setTimeout(() => { busca = i.value; cuantas = 60; pintarLista(); }, 180); });
-  i.addEventListener("keydown", ev => { if (ev.key === "Enter") i.blur(); });
-  x.addEventListener("click", () => { i.value = ""; busca = ""; x.hidden = true; cuantas = 60; pintarLista(); i.focus(); });
+let busca = "", cuantas = 60;
+const opciones = {
+  sitios: ["Cine","Movistar Plus+","Prime Video","Stremio"],
+  estados: ["Imprescindible","Probable","En observación","Pasa","Sin veredicto"]
+};
+function sinFiltros() { return { sitios: [], estados: [], generos: [], vistas: false, min: null, max: null }; }
+let seleccion = sinFiltros();
+function resultados(f) {
+  const q = norm(busca), locales = local.vistas;
+  const catalogo = f.vistas || q ? PELIS.concat(YA_VISTAS) : PELIS;
+  return catalogo.filter(p => {
+    const vista = !!(locales[p.k] || p.vistaLB);
+    if (f.vistas ? !vista : locales[p.k] && !p.vistaLB) return false;
+    if (q && !p.busca.includes(q)) return false;
+    if (f.min != null || f.max != null) {
+      if (!(p.duracion > 0) || (f.min != null && p.duracion < f.min) || (f.max != null && p.duracion > f.max)) return false;
+    }
+    return (!f.estados.length || f.estados.includes(p.v ? estadoDe(p) : "Sin veredicto")) &&
+      (!f.generos.length || f.generos.some(g => (p.generos_jw || []).includes(g))) &&
+      (!f.sitios.length || f.sitios.some(c => c === "Cine" ? donde(p)?.tipo === "cine" : c === "Stremio" ? enStremio(p) : p.mis_plataformas?.includes(c)));
+  });
 }
+function filtrosActivos(f) {
+  const filas = ["sitios","estados","generos"].flatMap(k => f[k].map(v => [k,v,k === "generos" ? GENEROS[v] : v]));
+  if (f.vistas) filas.push(["vistas","","Ya vistas"]);
+  if (f.min != null) filas.push(["min","","Desde " + f.min + " min"]);
+  if (f.max != null) filas.push(["max","","Hasta " + f.max + " min"]);
+  return filas;
+}
+function vistaTodas() {
+  const activos = filtrosActivos(seleccion);
+  $("#vista").innerHTML = `<div class="barra-todas"><div class="buscador"><input id="busca" type="search" aria-label="Buscar película o director" placeholder="Película o director" value="${esc(busca)}" enterkeyhint="search"><button id="borrar" class="borrar" aria-label="Borrar búsqueda" ${busca ? "" : "hidden"}>×</button></div><button id="abrir-filtros" class="chip" aria-haspopup="dialog">Filtros${activos.length ? " · "+activos.length : ""}</button></div>
+    <div class="aplicados">${activos.map(([k,v,t]) => `<button class="chip" data-quitar="${esc(k)}" data-valor="${esc(v)}" aria-label="Quitar ${esc(t)}">${esc(t)} ×</button>`).join("")}</div><div id="lista"></div><dialog id="panel" aria-labelledby="nombre-panel"></dialog>` + pie();
+  const i=$("#busca"), x=$("#borrar");
+  i.oninput=()=>{busca=i.value; x.hidden=!busca; cuantas=60; pintarLista();};
+  i.onkeydown=e=>{if(e.key==="Enter") i.blur();};
+  x.onclick=()=>{i.value="";i.oninput();i.focus();};
+  $("#abrir-filtros").onclick=abrirFiltros;
+  $(".aplicados").onclick=e=>{
+    const b=e.target.closest("[data-quitar]"); if (!b) return;
+    const k=b.dataset.quitar;
+    if (Array.isArray(seleccion[k])) seleccion[k]=seleccion[k].filter(v=>v!==b.dataset.valor);
+    else seleccion[k]=k==="vistas" ? false : null;
+    cuantas=60;vistaTodas();
+  };
+  pintarLista();
+}
+function abrirFiltros() {
+  let f=structuredClone(seleccion);
+  const panel=$("#panel"), limite=Math.max(180,...PELIS.concat(YA_VISTAS).map(p=>Number(p.duracion)||0))+1;
+  function opcionesGrupo(k,pares) {
+    return pares.map(([v,t])=>`<button type="button" class="chip" data-grupo="${k}" data-opcion="${esc(v)}" aria-pressed="${f[k].includes(v)}">${esc(t)}</button>`).join("");
+  }
+  function minutos(k,t) {
+    return `<label>${t}<input type="number" inputmode="numeric" min="0" step="1" data-num="${k}" placeholder="Sin límite"></label>`;
+  }
+  panel.innerHTML=`<header><h2 id="nombre-panel">Filtros</h2><button aria-label="Cerrar filtros" id="cerrar-panel">×</button></header>
+    <div class="interior-panel"><fieldset><legend>Duración <small>minutos</small></legend><div class="minutos">${minutos("min","Desde")}${minutos("max","Hasta")}</div>
+    <div class="rango"><input type="range" min="0" max="${limite}" data-rango="min" aria-label="Duración mínima"><input type="range" min="0" max="${limite}" data-rango="max" aria-label="Duración máxima"></div></fieldset>
+    ${[["sitios","Dónde verla"],["estados","Veredicto"]].map(([k,t])=>`<fieldset><legend>${t}</legend><div class="opciones">${opcionesGrupo(k,opciones[k].map(v=>[v,v]))}</div></fieldset>`).join("")}
+    <details><summary>Géneros</summary><div class="opciones">${opcionesGrupo("generos",Object.entries(GENEROS))}</div></details>
+    <label class="solo-vistas"><input type="checkbox" id="solo-vistas"> Solo películas ya vistas</label></div>
+    <footer><button id="limpiar">Limpiar filtros</button><button id="aplicar" class="boton principal"></button></footer>`;
+  function actualizar() {
+    for(const k of ["min","max"]) {
+      const n=panel.querySelector('[data-num="'+k+'"]');
+      if(document.activeElement!==n) n.value=f[k]??"";
+      panel.querySelector('[data-rango="'+k+'"]').value=f[k]??(k==="min"?0:limite);
+    }
+    const mal=f.min!=null && f.max!=null && f.min>f.max;
+    const total=mal?0:resultados(f).length;
+    $("#aplicar").disabled=mal;
+    $("#aplicar").textContent=mal?"Revisa los minutos":"Ver "+total.toLocaleString("es-ES")+(total===1?" película":" películas");
+  }
+  $("#solo-vistas").checked=f.vistas;
+  panel.oninput=e=>{
+    const el=e.target,k=el.dataset.num||el.dataset.rango;
+    if(k){
+      let v=el.value===""?null:Math.max(0,Math.round(Number(el.value)));
+      if(el.type==="range") v=k==="min"?(v===0?null:Math.min(v,f.max??limite)):(v===limite?null:Math.max(v,f.min??0));
+      f[k]=v;
+    }else if(el.id==="solo-vistas") f.vistas=el.checked;
+    actualizar();
+  };
+  panel.onclick=e=>{
+    const b=e.target.closest("button");
+    if(!b){if(e.target===panel)panel.close();return;}
+    if(b.id==="cerrar-panel")return panel.close();
+    if(b.id==="aplicar"){seleccion=f;cuantas=60;panel.close();vistaTodas();return;}
+    if(b.id==="limpiar"){f=sinFiltros();panel.querySelectorAll("[data-grupo]").forEach(x=>x.setAttribute("aria-pressed","false"));$("#solo-vistas").checked=false;}
+    if(b.dataset.grupo){const k=b.dataset.grupo,v=b.dataset.opcion;f[k]=f[k].includes(v)?f[k].filter(x=>x!==v):[...f[k],v];b.setAttribute("aria-pressed",String(f[k].includes(v)));}
+    actualizar();
+  };
+  actualizar();panel.showModal();
+}
+
 function pintarLista() {
-  const vistas = local.vistas, q = norm(busca);
-  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && FILTROS[filtro](p) && coincideCanal(p) && (!genero || (p.generos_jw || []).includes(genero)) && (!q || p.busca.includes(q))).sort(orden);
-  if (q && filtro === "todas") YA_VISTAS.filter(p => coincideCanal(p) && (!genero || (p.generos_jw || []).includes(genero)) && p.busca.includes(q)).forEach(p => lista.push(p));  // al buscar, también las ya vistas
+  const q=norm(busca), lista=resultados(seleccion).sort(orden);
   const meta = p => p.vistaLB ? "Ya vista" + (p.vistaLB.nota ? ` (${String(p.vistaLB.nota).replace(".", ",")}★)` : "")
     : [p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).join(", ");
   const celda = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
@@ -556,7 +616,7 @@ function pintar() {
   ({ hoy: vistaHoy, agenda: vistaAgenda, todo: vistaTodas })[VISTA]();
 }
 document.addEventListener("click", ev => {
-  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-genero], [data-canal], [data-mas], [data-agdia], [data-agmes], [data-agmodo], [data-vista-k], .cerrar, #velo");
+  const t = ev.target.closest("[data-k], [data-vista], [data-mas], [data-agdia], [data-agmes], [data-agmodo], [data-vista-k], .cerrar, #velo");
   if (!t) return;
   if (t.matches(".cerrar, #velo")) return cerrarFicha();
   if (t.dataset.vistaK) {
@@ -565,9 +625,6 @@ document.addEventListener("click", ev => {
     return pintar();
   }
   if (t.dataset.k) return abrirFicha(t.dataset.k);
-  if (t.dataset.filtro) { filtro = t.dataset.filtro; cuantas = 60; return vistaTodas(); }
-  if (t.dataset.canal != null) { canal = t.dataset.canal; cuantas = 60; const y = scrollY; vistaTodas(); return scrollTo(0, y); }
-  if (t.dataset.genero != null) { genero = t.dataset.genero; cuantas = 60; const y = scrollY; vistaTodas(); return scrollTo(0, y); }
   if (t.dataset.mas) { cuantas += 60; const y = scrollY; pintarLista(); return scrollTo(0, y); }
   if (t.dataset.agdia) { agDia = t.dataset.agdia; const y = scrollY; vistaAgenda(); scrollTo(0, y); return $(".dia-elegido")?.scrollIntoView({ behavior: "smooth", block: "start" }); }
   if (t.dataset.agmes) { agMes = new Date(agMes.getFullYear(), agMes.getMonth() + Number(t.dataset.agmes), 1);
