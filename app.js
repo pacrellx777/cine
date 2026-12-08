@@ -110,12 +110,12 @@ function construir(seg, ver, lb, sc, fa, tit) {
   };
   const T = tit || {};
   for (const p of out.concat(YA_VISTAS)) {
-    const t = T[p.imdb];
+    const t = T[p.imdb || p.k];
     const verificado = titulosVerificados[p.imdb];
     if (!t && !verificado) continue;
-    if (verificado) p.titulo_es = verificado[1];
+    p.titulo_es = verificado?.[1] || p.titulo_es_verificado || t?.es || p.titulo_es;
     if (p.imdb === "tt11891850" && !p.directores?.length) p.directores = ["Mike Leigh"];
-    const nuevo = verificado ? verificado[0] : (t.es_pais ? p.titulo_es : t.en);
+    const nuevo = t?.pais_principal && t.es_pais ? p.titulo_es : (verificado?.[0] || t?.en);
     if (nuevo && nuevo !== p.titulo) { p.titulo_orig = p.titulo; p.titulo = nuevo; }
   }
   for (const p of out.concat(YA_VISTAS)) {
