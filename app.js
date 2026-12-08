@@ -86,7 +86,7 @@ function construir(seg, ver, lb, sc, fa, tit) {
     const f = fich[slug] || {};
     if (f.titulo && !alias.includes(f.titulo)) alias.push(f.titulo);
     const ops = [...alias, p.jw_titulo].flatMap(t => t ? scPor[norm(t)] || [] : []);
-    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: cv.nota } : null, k, ...p, alias, claves, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: claves.map(clave => V[clave]).find(Boolean) || null,
+    (cv ? YA_VISTAS : out).push({ vistaLB: cv ? { nota: cv.nota } : null, k, ...p, poster: p.poster || f.poster, alias, claves, titulo_es: p.titulo_es_verificado || p.jw_titulo || p.titulo, slug, lb: f, v: claves.map(clave => V[clave]).find(Boolean) || null,
       sc: ops.find(o => o.papel === "principal") || ops[0] || null });
   }
   if (migradas) localStorage.setItem("cine:vistas", JSON.stringify(vistasGuardadas));
@@ -101,7 +101,7 @@ function construir(seg, ver, lb, sc, fa, tit) {
     const titulo = f.titulo || vista.nombre.replace(/\s*\(\d{4}\)$/, "");
     const anio = f.anio || Number(vista.nombre.match(/\((\d{4})\)$/)?.[1]) || null;
     YA_VISTAS.push({ k: "lb:" + slug, slug, titulo, titulo_es: titulo, anio, directores: f.directores || [],
-      reparto: f.reparto || [], lb: f, vistaLB: { nota: vista.nota }, origen: ["historial"] });
+      reparto: f.reparto || [], poster: f.poster, lb: f, vistaLB: { nota: vista.nota }, origen: ["historial"] });
   }
   // Nota de FilmAffinity: la leída directamente de FilmAffinity (datos/filmaffinity.json, desde el PC) manda;
   // si no hay, la que encontró la rutina de veredictos.
