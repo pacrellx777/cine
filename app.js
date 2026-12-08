@@ -231,12 +231,12 @@ function pase(p, i, n) {
     </div></button>`;
 }
 // La etiqueta del veredicto va sobre el póster (solo las que importan); debajo, título y año con la nota de FilmAffinity
-const cartel = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
-  <div class="t">${esc(p.titulo)}</div><div class="m">${[p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).map(esc).join(", ")}</div></button>`;
-function fila(titulo, sub, lista) {
+const cartel = (p, detalle) => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
+  <div class="t">${esc(p.titulo)}</div><div class="m">${detalle ? esc(detalle) : [p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).map(esc).join(", ")}</div></button>`;
+function fila(titulo, sub, lista, detalle) {
   if (!lista.length) return "";
   return `<section class="bloque"><h3>${esc(titulo)}</h3>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}
-    <div class="fila">${lista.map(cartel).join("")}</div></section>`;
+    <div class="fila">${lista.map(p => cartel(p, detalle?.(p))).join("")}</div></section>`;
 }
 function falta(d) { const n = dias(d); return n === 0 ? "hoy" : n === 1 ? "mañana" : n < 0 ? `hace ${-n} días` : `en ${n} días`; }
 function filaEstreno(p, d, extra = "") {
@@ -272,6 +272,11 @@ function vistaHoy() {
   h += novedades();
   h += fila("Al cine", "Estrenos en cartelera que te encajan", alCine);
   h += fila("En casa", "Estrenos ya en tus plataformas o en digital", enCasa);
+  const cortas = libres.filter(p => buena(p) && p.duracion > 0 && p.duracion <= 90
+    && !p.serie_verificada_es && !p.tmdb_poster_id?.startsWith("tv/")
+    && (p.mis_plataformas?.length || enStremio(p)));
+  h += fila("Cortas para ver en casa", "Hasta 90 minutos", cortas.slice(0, 20),
+    p => p.duracion + " min · " + (p.mis_plataformas?.join(" · ") || "Buscar en Stremio"));
   h += fila("Clásicos pendientes", "De tu watchlist, listos para ver", clasicos.slice(0, 20));
   h += fila("En observación", "Aún hay poca información: se siguen de cerca", obs.slice(0, 20));
   h += pie();
@@ -394,6 +399,13 @@ function vistaAgenda() {
 
 /* Todas (5-dic-2026): rejilla de carteles por páginas, filtro por veredicto y por género, y un buscador que no
    repinta la página al escribir (iba lento con el teclado) y tiene X para borrar. */
+let canal = "";
+function coincideCanal(p) {
+  if (!canal) return true;
+  if (canal === "Cine") return donde(p)?.tipo === "cine";
+  if (canal === "Stremio") return !!enStremio(p);
+  return p.mis_plataformas?.includes(canal);
+}
 let filtro = "todas", genero = "", busca = "", cuantas = 60;
 const GENEROS = { drm: "Drama", trl: "Thriller", cmy: "Comedia", act: "Acción", hrr: "Terror", scf: "Ciencia ficción", crm: "Crimen",
   rma: "Romance", fnt: "Fantasía", ani: "Animación", doc: "Documental", hst: "Historia", war: "Bélica", msc: "Música", wsn: "Western", fml: "Familia" };
@@ -402,12 +414,13 @@ const FILTROS = { todas: () => true, Imprescindible: p => estadoDe(p) === "Impre
 function vistaTodas() {
   const vistas = local.vistas;
   const deGen = p => !genero || (p.generos_jw || []).includes(genero);
-  const n = k => PELIS.filter(p => FILTROS[k](p) && deGen(p) && (k === "vistas" || !vistas[p.k])).length;
+  const n = k => PELIS.filter(p => FILTROS[k](p) && deGen(p) && coincideCanal(p) && (k === "vistas" || !vistas[p.k])).length;
   const chip = (k, t) => `<button class="chip" data-filtro="${esc(k)}" aria-pressed="${filtro === k}">${esc(t)} <small>${n(k)}</small></button>`;
   const gchip = (k, t) => `<button class="gen" data-genero="${esc(k)}" aria-pressed="${genero === k}">${esc(t)}</button>`;
   $("#vista").innerHTML = `<div class="buscador"><input id="busca" type="search" placeholder="Busca una película o un director" value="${esc(busca)}" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false">
       <button class="borrar" id="borrar" aria-label="Borrar la búsqueda" ${busca ? "" : "hidden"}><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
     <div class="filtros">${chip("todas", "Todas")}${chip("Imprescindible", "Imprescindibles")}${chip("Probable", "Probables")}${chip("En observación", "En observación")}${chip("Pasa", "Pasa")}${chip("sin", "Sin veredicto")}${chip("vistas", "Vistas aquí")}</div>
+    <div class="filtros canales" role="group" aria-label="Dónde verla">${["", "Cine", "Movistar Plus+", "Prime Video", "Stremio"].map(c => `<button class="chip" data-canal="${esc(c)}" aria-pressed="${canal === c}">${esc(c || "Cualquier sitio")}</button>`).join("")}</div>
     <div class="generos">${gchip("", "Todos los géneros")}${Object.entries(GENEROS).map(([k, t]) => gchip(k, t)).join("")}</div>
     <div id="lista"></div>` + pie();
   pintarLista();
@@ -419,8 +432,8 @@ function vistaTodas() {
 }
 function pintarLista() {
   const vistas = local.vistas, q = norm(busca);
-  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && FILTROS[filtro](p) && (!genero || (p.generos_jw || []).includes(genero)) && (!q || p.busca.includes(q))).sort(orden);
-  if (q) YA_VISTAS.filter(p => p.busca.includes(q)).forEach(p => lista.push(p));  // al buscar, también las ya vistas
+  const lista = PELIS.filter(p => (filtro === "vistas" || !vistas[p.k]) && FILTROS[filtro](p) && coincideCanal(p) && (!genero || (p.generos_jw || []).includes(genero)) && (!q || p.busca.includes(q))).sort(orden);
+  if (q && filtro === "todas") YA_VISTAS.filter(p => coincideCanal(p) && (!genero || (p.generos_jw || []).includes(genero)) && p.busca.includes(q)).forEach(p => lista.push(p));  // al buscar, también las ya vistas
   const meta = p => p.vistaLB ? "Ya vista" + (p.vistaLB.nota ? ` (${String(p.vistaLB.nota).replace(".", ",")}★)` : "")
     : [p.anio, p.fa?.nota ? "FA " + num(p.fa.nota) : ""].filter(Boolean).join(", ");
   const celda = p => `<button class="cartel" data-k="${esc(p.k)}"><div class="poster">${imagenPoster(p)}${PESO[estadoDe(p)] >= 8 ? chipEstado(p) : ""}</div>
@@ -543,7 +556,7 @@ function pintar() {
   ({ hoy: vistaHoy, agenda: vistaAgenda, todo: vistaTodas })[VISTA]();
 }
 document.addEventListener("click", ev => {
-  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-genero], [data-mas], [data-agdia], [data-agmes], [data-agmodo], [data-vista-k], .cerrar, #velo");
+  const t = ev.target.closest("[data-k], [data-vista], [data-filtro], [data-genero], [data-canal], [data-mas], [data-agdia], [data-agmes], [data-agmodo], [data-vista-k], .cerrar, #velo");
   if (!t) return;
   if (t.matches(".cerrar, #velo")) return cerrarFicha();
   if (t.dataset.vistaK) {
@@ -553,6 +566,7 @@ document.addEventListener("click", ev => {
   }
   if (t.dataset.k) return abrirFicha(t.dataset.k);
   if (t.dataset.filtro) { filtro = t.dataset.filtro; cuantas = 60; return vistaTodas(); }
+  if (t.dataset.canal != null) { canal = t.dataset.canal; cuantas = 60; const y = scrollY; vistaTodas(); return scrollTo(0, y); }
   if (t.dataset.genero != null) { genero = t.dataset.genero; cuantas = 60; const y = scrollY; vistaTodas(); return scrollTo(0, y); }
   if (t.dataset.mas) { cuantas += 60; const y = scrollY; pintarLista(); return scrollTo(0, y); }
   if (t.dataset.agdia) { agDia = t.dataset.agdia; const y = scrollY; vistaAgenda(); scrollTo(0, y); return $(".dia-elegido")?.scrollIntoView({ behavior: "smooth", block: "start" }); }
