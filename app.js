@@ -401,8 +401,13 @@ const opciones = {
   sitios: ["Cine","Movistar Plus+","Prime Video","Stremio"],
   estados: ["Imprescindible","Probable","En observación","Pasa","Sin veredicto"]
 };
-function sinFiltros() { return { sitios: [], estados: [], generos: [], vistas: false, min: null, max: null }; }
+function sinFiltros() { return { sitios: [], estados: [], generos: [], vistas: false, min: null, max: null, faMin: null, faMax: null, anioMin: null, anioMax: null }; }
 let seleccion = sinFiltros();
+function enIntervalo(valor, desde, hasta) {
+  if (desde == null && hasta == null) return true;
+  const n = Number(String(valor).replace(",", "."));
+  return n > 0 && (desde == null || n >= desde) && (hasta == null || n <= hasta);
+}
 function resultados(f) {
   const q = norm(busca), locales = local.vistas;
   const catalogo = f.vistas || q ? PELIS.concat(YA_VISTAS) : PELIS;
@@ -410,6 +415,7 @@ function resultados(f) {
     const vista = !!(locales[p.k] || p.vistaLB);
     if (f.vistas ? !vista : locales[p.k] && !p.vistaLB) return false;
     if (q && !p.busca.includes(q)) return false;
+    if (!enIntervalo(p.fa?.nota, f.faMin, f.faMax) || !enIntervalo(p.anio, f.anioMin, f.anioMax)) return false;
     if (f.min != null || f.max != null) {
       if (!(p.duracion > 0) || (f.min != null && p.duracion < f.min) || (f.max != null && p.duracion > f.max)) return false;
     }
@@ -423,6 +429,9 @@ function filtrosActivos(f) {
   if (f.vistas) filas.push(["vistas","","Ya vistas"]);
   if (f.min != null) filas.push(["min","","Desde " + f.min + " min"]);
   if (f.max != null) filas.push(["max","","Hasta " + f.max + " min"]);
+  for (const [k, titulo] of [["faMin","FA desde"],["faMax","FA hasta"],["anioMin","Año desde"],["anioMax","Año hasta"]]) {
+    if (f[k] != null) filas.push([k,"",titulo+" "+String(f[k]).replace(".",",")]);
+  }
   return filas;
 }
 function vistaTodas() {
@@ -449,33 +458,43 @@ function abrirFiltros() {
   function opcionesGrupo(k,pares) {
     return pares.map(([v,t])=>`<button type="button" class="chip" data-grupo="${k}" data-opcion="${esc(v)}" aria-pressed="${f[k].includes(v)}">${esc(t)}</button>`).join("");
   }
-  function minutos(k,t) {
-    return `<label>${t}<input type="number" inputmode="numeric" min="0" step="1" data-num="${k}" placeholder="Sin límite"></label>`;
+  const anios = PELIS.concat(YA_VISTAS).map(p=>Number(p.anio)).filter(a=>Number.isInteger(a) && a>0);
+  const intervalos = [
+    {titulo:"Duración", unidad:"minutos", claves:["min","max"], inicio:0, fin:limite, paso:1},
+    {titulo:"FilmAffinity", unidad:"nota", claves:["faMin","faMax"], inicio:1, fin:10, paso:0.1},
+    {titulo:"Año de la película", unidad:"", claves:["anioMin","anioMax"], inicio:Math.min(AÑO,...anios), fin:Math.max(AÑO,...anios), paso:1}
+  ];
+  function controles(r) {
+    const limites = 'min="'+r.inicio+'" max="'+r.fin+'" step="'+r.paso+'"';
+    const campos = r.claves.map((k,i)=>`<label>${i?"Hasta":"Desde"}<input type="number" inputmode="${r.paso<1?"decimal":"numeric"}" ${limites} data-num="${k}" placeholder="Sin límite"></label>`);
+    const barras = r.claves.map((k,i)=>`<input type="range" ${limites} data-rango="${k}" aria-label="${r.titulo}, ${i?"hasta":"desde"}">`);
+    return `<fieldset><legend>${r.titulo} <small>${r.unidad}</small></legend><div class="minutos">${campos.join("")}</div><div class="rango">${barras.join("")}</div></fieldset>`;
   }
   panel.innerHTML=`<header><h2 id="nombre-panel">Filtros</h2><button aria-label="Cerrar filtros" id="cerrar-panel">×</button></header>
-    <div class="interior-panel"><fieldset><legend>Duración <small>minutos</small></legend><div class="minutos">${minutos("min","Desde")}${minutos("max","Hasta")}</div>
-    <div class="rango"><input type="range" min="0" max="${limite}" data-rango="min" aria-label="Duración mínima"><input type="range" min="0" max="${limite}" data-rango="max" aria-label="Duración máxima"></div></fieldset>
+    <div class="interior-panel">${intervalos.map(controles).join("")}
     ${[["sitios","Dónde verla"],["estados","Veredicto"]].map(([k,t])=>`<fieldset><legend>${t}</legend><div class="opciones">${opcionesGrupo(k,opciones[k].map(v=>[v,v]))}</div></fieldset>`).join("")}
     <details><summary>Géneros</summary><div class="opciones">${opcionesGrupo("generos",Object.entries(GENEROS))}</div></details>
     <label class="solo-vistas"><input type="checkbox" id="solo-vistas"> Solo películas ya vistas</label></div>
     <footer><button id="limpiar">Limpiar filtros</button><button id="aplicar" class="boton principal"></button></footer>`;
   function actualizar() {
-    for(const k of ["min","max"]) {
+    for(const r of intervalos) for(const k of r.claves) {
       const n=panel.querySelector('[data-num="'+k+'"]');
       if(document.activeElement!==n) n.value=f[k]??"";
-      panel.querySelector('[data-rango="'+k+'"]').value=f[k]??(k==="min"?0:limite);
+      panel.querySelector('[data-rango="'+k+'"]').value=f[k]??(k===r.claves[0]?r.inicio:r.fin);
     }
-    const mal=f.min!=null && f.max!=null && f.min>f.max;
+    const mal=intervalos.find(({claves:[a,b]})=>f[a]!=null && f[b]!=null && f[a]>f[b]) || panel.querySelector("input[type=number]:invalid");
     const total=mal?0:resultados(f).length;
     $("#aplicar").disabled=mal;
-    $("#aplicar").textContent=mal?"Revisa los minutos":"Ver "+total.toLocaleString("es-ES")+(total===1?" película":" películas");
+    $("#aplicar").textContent=mal?"Revisa el intervalo":"Ver "+total.toLocaleString("es-ES")+(total===1?" película":" películas");
   }
   $("#solo-vistas").checked=f.vistas;
   panel.oninput=e=>{
     const el=e.target,k=el.dataset.num||el.dataset.rango;
     if(k){
-      let v=el.value===""?null:Math.max(0,Math.round(Number(el.value)));
-      if(el.type==="range") v=k==="min"?(v===0?null:Math.min(v,f.max??limite)):(v===limite?null:Math.max(v,f.min??0));
+      const r=intervalos.find(r=>r.claves.includes(k));
+      const [a,b]=r.claves;
+      let v=el.value===""?null:el.valueAsNumber;
+      if(el.type==="range") v=k===a?(v===r.inicio?null:Math.min(v,f[b]??r.fin)):(v===r.fin?null:Math.max(v,f[a]??r.inicio));
       f[k]=v;
     }else if(el.id==="solo-vistas") f.vistas=el.checked;
     actualizar();
