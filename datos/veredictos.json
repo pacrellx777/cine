@@ -43426,13 +43426,760 @@
    "fecha": "2026-12-08",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:the-italian-job-2003": {
+   "estado": "Pasa",
+   "resumen": "Atraco comercial correcto sin voz de autor: FilmAffinity 6,5 y Letterboxd 3,26. Nada que ver con lo que buscas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 49273,
+    "letterboxd": 3.26,
+    "fa_titulo": "The Italian Job",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film186586.html",
+    "critica": "FilmAffinity 6,5 (49.273 votos), Letterboxd 3,26, IMDb 7,0; entretenimiento de estudio sin reseñas destacadas leídas.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film186586.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Su media en crimen es 3,91 (27 películas), pero Edward Norton te queda -0,71 bajo Letterboxd (4 películas).",
+    "a_favor": [
+     "Crimen: 3,91 de media en 27 películas"
+    ],
+    "en_contra": [
+     "Edward Norton: tu media 3,38, -0,71 bajo Letterboxd (4 películas)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:le-cercle-rouge": {
+   "estado": "Imprescindible",
+   "resumen": "Atraco de Melville, referente del thriller criminal: Rotten Tomatoes 96 %, FilmAffinity 7,5, Letterboxd 4,21. Encaja con tu gusto por el crimen y el thriller europeo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 5429,
+    "letterboxd": 4.21,
+    "fa_titulo": "Círculo rojo",
+    "fa_anio": 1970,
+    "fa_url": "https://www.filmaffinity.com/es/film755726.html",
+    "critica": "Rotten Tomatoes 96 % (69 reseñas): tenso, sombrío, sobre amistad y traición; Letterboxd 4,21.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/le_cercle_rouge",
+     "https://www.filmaffinity.com/es/film755726.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu media en crimen es 3,91 (27 películas) y en thriller 3,85 (49); en cine francés 3,83 (15). Sin notas tuyas a Melville.",
+    "a_favor": [
+     "Crimen 3,91 (27)",
+     "Thriller 3,85 (49)",
+     "Francia 3,83 (15)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:tokyo-story": {
+   "estado": "Probable",
+   "resumen": "Cumbre del cine japonés: tercera en la encuesta de críticos de Sight & Sound 2012 y primera en la de directores. Ritmo muy pausado; sin notas tuyas a Ozu.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 13841,
+    "letterboxd": 4.43,
+    "fa_titulo": "Cuentos de Tokio",
+    "fa_anio": 1953,
+    "fa_url": "https://www.filmaffinity.com/es/film911508.html",
+    "critica": "Sight & Sound 2012: nº3 en críticos y nº1 en directores; FilmAffinity 8,2, Letterboxd 4,43.",
+    "fuentes": [
+     "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012",
+     "https://letterboxd.com/film/tokyo-story/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, que es altísimo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-girl-with-the-dragon-tattoo-2011": {
+   "estado": "Pasa",
+   "resumen": "Fincher, a quien le pones -0,8 sobre Letterboxd en 5 películas; Metacritic 71 y FilmAffinity 7,0, buena pero sin nada que te empuje.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 39005,
+    "letterboxd": 3.91,
+    "fa_titulo": "Millennium: Los hombres que no amaban a las mujeres",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film145687.html",
+    "critica": "Metacritic 71 (41 reseñas); Rotten Tomatoes la dio Certified Fresh; FilmAffinity 7,0.",
+    "fuentes": [
+     "https://editorial.rottentomatoes.com/article/critics-consensus-tintin-dragon-tattoo-are-certified-fresh",
+     "https://m.imdb.com/title/tt1568346/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Fincher: tu media queda 0,80 por debajo de Letterboxd en 5 películas.",
+    "a_favor": [],
+    "en_contra": [
+     "David Fincher: -0,80 frente a Letterboxd (5 películas)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:green-room": {
+   "estado": "Probable",
+   "resumen": "Thriller de asedio de Saulnier, estrenado en Cannes: Metacritic 79 y Rotten Tomatoes 90 %. FilmAffinity solo 6,1, pero es violento y de género, tu terreno.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 13731,
+    "letterboxd": 3.61,
+    "fa_titulo": "Green Room",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film738639.html",
+    "critica": "Metacritic 79, Rotten Tomatoes 90 %: «emociones de género sin complejos con inteligencia y gran reparto»; FilmAffinity 6,1.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/green_room_2016",
+     "https://www.imdb.com/title/tt4062536/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Saulnier; decide el consenso crítico.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-invisible-man-2020": {
+   "estado": "Pasa",
+   "resumen": "Terror comercial de Whannell: FilmAffinity 6,1, Letterboxd 3,39. Sin notas tuyas a él; no hay razón para subirla.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 19122,
+    "letterboxd": 3.39,
+    "fa_titulo": "El hombre invisible",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film934181.html",
+    "critica": "FilmAffinity 6,1 (19.122 votos), Letterboxd 3,39; sin reseñas destacadas leídas hoy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film934181.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, flojo para ti.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:locke": {
+   "estado": "Pasa",
+   "resumen": "Un solo actor en un coche: FilmAffinity 6,3 y Letterboxd 3,59. Tom Hardy te queda -0,51 bajo la media.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 19526,
+    "letterboxd": 3.59,
+    "fa_titulo": "Locke",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film450101.html",
+    "critica": "FilmAffinity 6,3 (19.526 votos), Letterboxd 3,59; sin reseñas destacadas leídas hoy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film450101.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tom Hardy: tu media -0,51 frente a Letterboxd (2 películas); Andrew Scott -0,42 (2).",
+    "a_favor": [],
+    "en_contra": [
+     "Tom Hardy -0,51 (2)",
+     "Andrew Scott -0,42 (2)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:big-fish": {
+   "estado": "En observación",
+   "resumen": "Fábula de Burton muy querida (FilmAffinity 7,9 con 134.627 votos), pero viste una sola suya y la puntuaste -0,41 bajo Letterboxd.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 134627,
+    "letterboxd": 3.96,
+    "fa_titulo": "Big Fish",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film974553.html",
+    "critica": "FilmAffinity 7,9 (134.627 votos), Letterboxd 3,96, IMDb 7,9; sin reseña de prensa leída hoy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film974553.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una sola de Burton y la puntuaste 0,41 por debajo de Letterboxd; dato de n = 1.",
+    "a_favor": [],
+    "en_contra": [
+     "Burton: una sola película vista, -0,41"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-usual-suspects": {
+   "estado": "Probable",
+   "resumen": "Clásico del thriller con giro final: FilmAffinity 8,0 (88.797 votos), Letterboxd 4,08 e IMDb 8,5. Encaja con tu gusto por el crimen.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 88797,
+    "letterboxd": 4.08,
+    "fa_titulo": "Sospechosos habituales",
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film408515.html",
+    "critica": "FilmAffinity 8,0 con casi 89.000 votos, Letterboxd 4,08, IMDb 8,5.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film408515.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Tu media en crimen es 3,91 (27 películas); sin notas tuyas a Singer.",
+    "a_favor": [
+     "Crimen 3,91 (27)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:superman-returns": {
+   "estado": "Pasa",
+   "resumen": "Superhéroes comerciales flojos: FilmAffinity 5,1 (unos 44.000 votos), Letterboxd 2,71.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.1,
+    "fa_votos": 44000,
+    "letterboxd": 2.71,
+    "fa_titulo": "Superman Returns: El regreso",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film300630.html",
+    "critica": "FilmAffinity 5,1 (~44.000 votos), Letterboxd 2,71, IMDb 6,1; solo se salva la escena del avión.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/reviews/1/300630.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso flojo.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-intouchables": {
+   "estado": "En observación",
+   "resumen": "Comedia dramática muy popular (FilmAffinity 8,0 con 115.205 votos, Letterboxd 4,16) pero comercial y sin conexión con tu perfil; por eso no sube más.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 115205,
+    "letterboxd": 4.16,
+    "fa_titulo": "Intocable",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film217719.html",
+    "critica": "FilmAffinity 8,0 (115.205 votos), Letterboxd 4,16, IMDb 8,5: éxito de público.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film217719.html"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, alto pero de público general.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:lords of war:2025": {
+   "estado": "En observación",
+   "resumen": "Secuela de Lord of War anunciada, de Andrew Niccol; sin fecha de cines ni reseñas. Su predecesora tuvo críticas mixtas. Se revisa cuando haya estreno.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Sin datos de la secuela; la original Lord of War (2005) tuvo críticas mixtas (Slant la tumba, Time Out salva el arranque).",
+    "fuentes": [
+     "https://www.sensacine.com/peliculas/pelicula-54676/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin datos de encaje para esta película.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:la coleccionista:2023": {
+   "estado": "Pasa",
+   "resumen": "Terror español de 2025 con poca crítica: IMDb 5,8 con 74 votos y 3,0 la crítica de SensaCine; taquilla de 113.510 dólares. No hay motivo para verla.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "SensaCine: 3,0 de prensa (1 crítica) y 2,2 usuarios; IMDb 5,8 (74 votos).",
+    "fuentes": [
+     "https://www.sensacine.com/peliculas/pelicula-1000026178/",
+     "https://www.imdb.com/title/tt36459558"
+    ]
+   },
+   "encaje": {
+    "texto": "Cine español: solo si es muy bueno, y aquí no hay señales de ello.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:barry-lyndon": {
+   "estado": "Imprescindible",
+   "resumen": "Kubrick, tu director más alto: Rotten Tomatoes 97 %, Letterboxd 4,42 y Calvo la llama «obra total» rodada a la luz de las velas. Es largo y pausado.",
+   "sensacine": {
+    "linea": "La califica como una magnífica obra total rodada a la luz de las velas. (Mencionada como la película anterior de Kubrick cuyo relativo fracaso comercial le impulsó a hacer terror)",
+    "contexto": "Mencionada como la película anterior de Kubrick cuyo relativo fracaso comercial le impulsó a hacer terror",
+    "tono": "entusiasta",
+    "video": "2C-_1iYSr98"
+   },
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 38218,
+    "letterboxd": 4.42,
+    "fa_titulo": "Barry Lyndon",
+    "fa_anio": 1975,
+    "fa_url": "https://www.filmaffinity.com/es/film921503.html",
+    "critica": "Rotten Tomatoes 97 %: vida hueca filmada con pulso pictórico; FilmAffinity 7,9, Letterboxd 4,42.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/barry_lyndon_1975",
+     "https://letterboxd.com/film/barry-lyndon/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Kubrick: tu media queda 0,82 sobre Letterboxd en 3 películas.",
+    "a_favor": [
+     "Kubrick +0,82 en 3 películas"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-passion-of-joan-of-arc": {
+   "estado": "Probable",
+   "resumen": "Muda de 1928 con Metacritic 98 y Rotten Tomatoes 98 %; Calvo habla de la «luz de Dreyer», aunque Bresson la veía histriónica. Sin notas tuyas a Dreyer.",
+   "sensacine": {
+    "linea": "Considera a Dreyer un cineasta de luz mística e inalcanzable, cuya influencia es clave en la película 'Rose'. (Referente estilístico y espiritual para 'Rose')",
+    "contexto": "Referente estilístico y espiritual para 'Rose'",
+    "tono": "entusiasta",
+    "video": "X0WlGS3hmZc"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 11289,
+    "letterboxd": 4.42,
+    "fa_titulo": "La pasión de Juana de Arco",
+    "fa_anio": 1928,
+    "fa_url": "https://www.filmaffinity.com/es/film780465.html",
+    "critica": "Rotten Tomatoes 98 % (61 reseñas), Metacritic 98; consenso: cine esencial por Falconetti.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/passion_of_joan_of_arc",
+     "https://imdb.com/title/tt0019254/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, casi unánime.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:au-hasard-balthazar": {
+   "estado": "Probable",
+   "resumen": "Bresson, visión sombría de la condición humana contada con un burro: consenso muy alto (Metacritic 98 en IMDb), FilmAffinity 7,5 con solo 4.060 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 4060,
+    "letterboxd": 4.06,
+    "fa_titulo": "Al azar, Baltasar",
+    "fa_anio": 1966,
+    "fa_url": "https://www.filmaffinity.com/es/film936254.html",
+    "critica": "Rotten Tomatoes: sobrio y desgarrador; Metacritic 98 (20 reseñas, vía IMDb); Letterboxd 4,06.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/au_hasard_balthazar",
+     "https://imdb.com/title/tt0060138/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Bresson; decide el consenso. Cine muy austero.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:adventureland": {
+   "estado": "En observación",
+   "resumen": "Calvo la defiende como favorita del siglo, pero el consenso es discreto (FilmAffinity 6,1, Letterboxd 3,32) y es comedia romántica, lo que sueles puntuar bajo.",
+   "sensacine": {
+    "linea": "Le parece una película increíble y una de sus favoritas del siglo XXI gracias al estilo frágil y nervioso de Jesse Eisenberg. (Ejemplo del modelo interpretativo característico de Jesse Eisenberg)",
+    "contexto": "Ejemplo del modelo interpretativo característico de Jesse Eisenberg",
+    "tono": "entusiasta",
+    "video": "BZooDYxDGKc"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 14630,
+    "letterboxd": 3.32,
+    "fa_titulo": "Adventureland",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film386695.html",
+    "critica": "Letterboxd 3,32, FilmAffinity 6,1, IMDb 6,8; la defiende Calvo, sin reseñas de prensa leídas hoy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film386695.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "El romance es un género que sueles puntuar por debajo de la media; sin notas tuyas a Mottola.",
+    "a_favor": [],
+    "en_contra": [
+     "Romance: tu perfil baja en este género"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:la-chimera": {
+   "estado": "Imprescindible",
+   "resumen": "Rohrwacher en Cannes 2023: Metacritic 90, Letterboxd 4,09 y Calvo la llama «obra maestra total». Cine de autor puro, con Josh O'Connor.",
+   "sensacine": {
+    "linea": "Obra maestra total que expone los misterios de la historia entre la mística, la picaresca y la tragedia.",
+    "contexto": null,
+    "tono": "entusiasta",
+    "video": "Xi8hkW_gL5k"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 6504,
+    "letterboxd": 4.09,
+    "fa_titulo": "La quimera",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film821897.html",
+    "critica": "Metacritic 90 (30 de 31 reseñas positivas); Cannes 2023; FilmAffinity 6,9.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/la-chimera/critic-reviews",
+     "https://imdb.de/title/tt14561712/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Rohrwacher; encaja con tu gusto por cine de autor y festivales.",
+    "a_favor": [
+     "Cine de autor de Cannes"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-raid-2011": {
+   "estado": "Imprescindible",
+   "resumen": "Acción extrema de Evans: Metacritic 73 y Letterboxd 4,04; Calvo la llama «obra maestra absoluta» tras verla en Sitges. FilmAffinity más tibia (6,7).",
+   "sensacine": {
+    "linea": "La considera una obra maestra absoluta del cine de artes marciales y violencia, destacando la experiencia inolvidable de haberla visto en cines con el público enfervorizado. (Recuerdo de su visionado en el Festival de Sitges / Cine Retiro en 2012)",
+    "contexto": "Recuerdo de su visionado en el Festival de Sitges / Cine Retiro en 2012",
+    "tono": "entusiasta",
+    "video": "uIkVRpE3_v4"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 17759,
+    "letterboxd": 4.04,
+    "fa_titulo": "Redada asesina (The Raid)",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film346008.html",
+    "critica": "Metacritic 73 (31 reseñas); Letterboxd 4,04; FilmAffinity 6,7.",
+    "fuentes": [
+     "https://www.imdb.com:443/title/tt1899353/criticreviews",
+     "https://letterboxd.com/film/the-raid/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Cine violento y extremo de acción: Oldboy (5★) y EEAAO (5★) en tu lista de acción (14 películas, 3,75). Sin notas a Evans.",
+    "a_favor": [
+     "Acción 3,75 (14)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:drive-2011": {
+   "estado": "Probable",
+   "resumen": "Refn, culto con Calvo entusiasta (FilmAffinity 7,2 con 88.458 votos, Letterboxd 3,91). Carey Mulligan y Oscar Isaac te quedan algo bajos.",
+   "sensacine": {
+    "linea": "Una relectura de Walter Hill al estilo de Melville y Bresson, difícil de superar en estilo y molar.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 88458,
+    "letterboxd": 3.91,
+    "fa_titulo": "Drive",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film832415.html",
+    "critica": "FilmAffinity 7,2 (88.458 votos), Letterboxd 3,91; Cannes 2011; Calvo: «difícil molar más que Drive».",
+    "fuentes": [
+     "https://letterboxd.com/film/drive-2011/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Carey Mulligan -0,76 (2) y Oscar Isaac -0,66 (3) frente a Letterboxd; es un dato menor.",
+    "a_favor": [],
+    "en_contra": [
+     "Carey Mulligan -0,76 (2)",
+     "Oscar Isaac -0,66 (3)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:25th-hour": {
+   "estado": "Probable",
+   "resumen": "Spike Lee, la mejor película sobre Nueva York tras el 11-S según Calvo; FilmAffinity 7,5 y Letterboxd 3,86. Edward Norton te queda algo bajo.",
+   "sensacine": {
+    "linea": "Crónica de las últimas 24 horas en libertad de un hombre, siendo el mejor retrato del Nueva York post-11S con un gran Edward Norton.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 7.5,
+    "fa_votos": 36854,
+    "letterboxd": 3.86,
+    "fa_titulo": "La última noche",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film229509.html",
+    "critica": "FilmAffinity 7,5 (36.854 votos), Letterboxd 3,86; Calvo: «posiblemente el mejor retrato del Nueva York post 11S».",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film229509.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Edward Norton: tu media -0,71 frente a Letterboxd (4 películas).",
+    "a_favor": [],
+    "en_contra": [
+     "Edward Norton -0,71 (4)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:son-of-saul": {
+   "estado": "Probable",
+   "resumen": "Holocausto en plano secuencia y fuera de campo, con Metacritic 91 y Grand Prix en Cannes 2015. Muy duro; FilmAffinity solo 6,6.",
+   "sensacine": {
+    "linea": "Un retrato visceral y desolador del holocausto usando el plano secuencia y el fuera de campo como cuestión moral.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 13051,
+    "letterboxd": 4.08,
+    "fa_titulo": "El hijo de Saúl",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film697248.html",
+    "critica": "Metacritic 91 (49 reseñas), Rotten Tomatoes 92 %; Grand Prix de Cannes y Oscar a mejor película extranjera.",
+    "fuentes": [
+     "https://www.imdb.de/title/tt3808342/criticreviews/",
+     "https://editorial.rottentomatoes.com/gallery/2015-the-year-in-certified-fresh-movies/sonofsaulcannes"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Nemes; decide el consenso. Es durísima.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-tale-of-the-princess-kaguya": {
+   "estado": "Probable",
+   "resumen": "Takahata en animación al óleo, Metacritic 89 y Letterboxd 4,26; Calvo habla de un «milagro de cuento de hadas». No es infantil: es melancólica y pausada.",
+   "sensacine": {
+    "linea": "Un milagro de cuento de hadas narrado con animación al óleo donde la vanguardia se viste de clasicismo y el corazón late con fuerza.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 10090,
+    "letterboxd": 4.26,
+    "fa_titulo": "El cuento de la princesa Kaguya",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film931294.html",
+    "critica": "Metacritic 89 (28 reseñas), 100 % Rotten Tomatoes según listados; nominada al Oscar; FilmAffinity 7,6.",
+    "fuentes": [
+     "https://s.media-imdb.com/title/tt2576852/criticreviews/",
+     "https://www.rottentomatoes.com/m/the_tale_of_the_princess_kaguya"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:tinker-tailor-soldier-spy": {
+   "estado": "Probable",
+   "resumen": "Espionaje elegante de Alfredson: Metacritic 85, Calvo la ve «suspense elegante y afilado». FilmAffinity 6,4; Hardy y Cumberbatch te quedan bajos.",
+   "sensacine": {
+    "linea": "Una dosis de cine clásico en vena, peli de espías que adapta a John le Carré con un cast inmejorable y un suspense elegante y afilado.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 25534,
+    "letterboxd": 3.69,
+    "fa_titulo": "El topo",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film274340.html",
+    "critica": "Metacritic 85 (42 reseñas); FilmAffinity 6,4, Letterboxd 3,69.",
+    "fuentes": [
+     "https://legacy.prod.metacritic.com/movie/tinker-tailor-soldier-spy/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tom Hardy -0,51 (2) y Benedict Cumberbatch -0,44 (3) frente a Letterboxd; Mark Strong -0,10.",
+    "a_favor": [],
+    "en_contra": [
+     "Tom Hardy -0,51 (2)",
+     "Benedict Cumberbatch -0,44 (3)"
+    ]
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-village": {
+   "estado": "En observación",
+   "resumen": "Calvo la defiende (su favorita de Shyamalan), pero el consenso es flojo: FilmAffinity 6,0 y Letterboxd 3,39. Viste una de Shyamalan y la subiste +0,88.",
+   "sensacine": {
+    "linea": "Afirma que es su película favorita dentro de toda la filmografía de Shyamalan. (elección personal dentro de la carrera del director)",
+    "contexto": "elección personal dentro de la carrera del director",
+    "tono": "entusiasta",
+    "video": "PQySAYMEKDE"
+   },
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 111092,
+    "letterboxd": 3.39,
+    "fa_titulo": "El bosque",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film631270.html",
+    "critica": "FilmAffinity 6,0 (111.092 votos), Letterboxd 3,39; la defiende Calvo, sin reseñas de prensa leídas hoy.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film631270.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una sola de Shyamalan y la puntuaste +0,88 sobre Letterboxd (n = 1); Joaquin Phoenix +0,45 (3).",
+    "a_favor": [
+     "Joaquin Phoenix +0,45 (3)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-09",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-08 07:13",
+ "actualizado": "2026-12-09 07:12",
  "cuenta": {
-  "Imprescindible": 304,
-  "Probable": 493,
-  "En observación": 226,
-  "Pasa": 307
+  "Imprescindible": 308,
+  "Probable": 503,
+  "En observación": 231,
+  "Pasa": 313
  }
 }
