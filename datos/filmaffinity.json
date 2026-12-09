@@ -332,14 +332,18 @@
   },
   "lb:all-of-a-sudden-2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.6,
-     "votos": 204,
      "url": "https://www.filmaffinity.com/es/film982123.html",
-     "titulo_fa": "De repente",
-     "anio_fa": 2026,
-     "fecha": "2026-12-05"
+     "titulo": "De repente",
+     "anio": 2026,
+     "nota": 7.6,
+     "votos": 222,
+     "directores": [
+      "Ryûsuke Hamaguchi"
+     ],
+     "serie": false
     }
    ]
   },
@@ -702,17 +706,15 @@
   },
   "lb:silence": {
    "nota": 6.4,
-   "votos": 17477,
+   "votos": 17560,
    "url": "https://www.filmaffinity.com/es/film556741.html",
    "titulo_fa": "Silencio",
-   "titulo_original_fa": "Silence",
    "anio_fa": 2016,
+   "titulo_original_fa": "Silence",
    "directores_fa": [
     "Martin Scorsese"
    ],
-   "fecha": "2026-12-06",
-   "origen": "ficha indexada; recuento pendiente de refrescar",
-   "revisar_primero": true
+   "fecha": "2026-12-09"
   },
   "lb:rrr": {
    "nota": 6.9,
@@ -788,14 +790,18 @@
   },
   "lb:the-experiment": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.2,
-     "votos": 28459,
      "url": "https://www.filmaffinity.com/es/film156441.html",
-     "titulo_fa": "El experimento",
-     "anio_fa": 2001,
-     "fecha": "2026-12-05"
+     "titulo": "El experimento",
+     "anio": 2001,
+     "nota": 7.2,
+     "votos": 28460,
+     "directores": [
+      "Oliver Hirschbiegel"
+     ],
+     "serie": false
     }
    ]
   },
@@ -854,14 +860,458 @@
   },
   "lb:old-2021": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 5.5,
-     "votos": 2193,
      "url": "https://www.filmaffinity.com/es/film320602.html",
-     "titulo_fa": "Una cita con el pasado",
-     "anio_fa": 2022,
-     "fecha": "2026-12-05"
+     "titulo": "Una cita con el pasado",
+     "anio": 2022,
+     "nota": 5.5,
+     "votos": 2196,
+     "directores": [
+      "Janus Metz Pedersen"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film506901.html",
+     "titulo": "Todo a la vez en todas partes",
+     "anio": 2022,
+     "nota": 6.4,
+     "votos": 34601,
+     "directores": [
+      "Dan Kwan",
+      "Daniel Scheinert",
+      "Daniels"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film930636.html",
+     "titulo": "Tiempo de victoria: La dinastía de Los Lakers",
+     "anio": 2022,
+     "nota": 7.6,
+     "votos": 4160,
+     "directores": [
+      "Max Borenstein",
+      "Jim Hecht"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film782332.html",
+     "titulo": "Armageddon Time",
+     "anio": 2022,
+     "nota": 6.3,
+     "votos": 3171,
+     "directores": [
+      "James Gray"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film614140.html",
+     "titulo": "Tiempo para mí",
+     "anio": 2022,
+     "nota": 4.1,
+     "votos": 1807,
+     "directores": [
+      "John Hamburg"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film250205.html",
+     "titulo": "La mujer del viajero en el tiempo",
+     "anio": 2022,
+     "nota": 6.2,
+     "votos": 622,
+     "directores": [
+      "Steven Moffat",
+      "David Nutter"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film478536.html",
+     "titulo": "Has estado, hace tiempo",
+     "anio": 2022,
+     "nota": 5.3,
+     "votos": 43,
+     "directores": [
+      "Gerard Oms"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film845190.html",
+     "titulo": "Sifu: At the Cost of Time",
+     "anio": 2022,
+     "nota": 6.3,
+     "votos": 69,
+     "directores": [
+      "Christopher C. Cowan"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film515620.html",
+     "titulo": "Ángel Nieto: el hombre que venció al tiempo",
+     "anio": 2022,
+     "nota": 6.5,
+     "votos": 237,
+     "directores": [
+      "Hugo Stuven"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film416474.html",
+     "titulo": "Matando el tiempo",
+     "anio": 2022,
+     "nota": 3.0,
+     "votos": 179,
+     "directores": [
+      "Norberto Ramos del Val"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film289273.html",
+     "titulo": "Desfase en Navidad",
+     "anio": 2022,
+     "nota": 3.0,
+     "votos": 79,
+     "directores": [
+      "Jordan VanDina"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film644362.html",
+     "titulo": "Sin tiempo para amar",
+     "anio": 2022,
+     "nota": 3.6,
+     "votos": 74,
+     "directores": [
+      "Ivan Sen"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film221515.html",
+     "titulo": "Tener tiempo",
+     "anio": 2022,
+     "nota": 5.2,
+     "votos": 104,
+     "directores": [
+      "Mario Alejandro Arias",
+      "Gabriela Alma",
+      "Nicolás Martín Ruiz"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film645568.html",
+     "titulo": "Tiempo para amar",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Ömer Aydin",
+      "Yildiz Hülya Bilban"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film796164.html",
+     "titulo": "Sea of Time",
+     "anio": 2022,
+     "nota": 6.1,
+     "votos": 21,
+     "directores": [
+      "Theu Boermans"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film149889.html",
+     "titulo": "Me contro Te - La película: Perdidos en el tiempo",
+     "anio": 2022,
+     "nota": 2.4,
+     "votos": 30,
+     "directores": [
+      "Gianluca Leuzzi"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film811127.html",
+     "titulo": "Viajeros: Perdidos en el tiempo",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Ana Cristina Martínez"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film979434.html",
+     "titulo": "Jennifer Lopez: Halftime",
+     "anio": 2022,
+     "nota": 5.7,
+     "votos": 905,
+     "directores": [
+      "Amanda Micheli"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film113600.html",
+     "titulo": "Teorema de tiempo",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Andrés Kaiser"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film816329.html",
+     "titulo": "Vicente Ruiz: A tiempo real",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Julio Jorquera Arriagada",
+      "Matías Cardone"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film525699.html",
+     "titulo": "En tiempo de huerta",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Carmen Granxeiro"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film879809.html",
+     "titulo": "The Old Man",
+     "anio": 2022,
+     "nota": 6.2,
+     "votos": 2105,
+     "directores": [
+      "Robert Levine",
+      "Jonathan E. Steinberg"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film491099.html",
+     "titulo": "Los ancianos",
+     "anio": 2022,
+     "nota": 4.3,
+     "votos": 1093,
+     "directores": [
+      "Andy Fetscher"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film404799.html",
+     "titulo": "Old Man",
+     "anio": 2022,
+     "nota": 4.9,
+     "votos": 103,
+     "directores": [
+      "Lucky McKee"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film474872.html",
+     "titulo": "Oak Thorn & The Old Rose of Love",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "David Lowery"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film901507.html",
+     "titulo": "Mi segunda vuelta a clase",
+     "anio": 2022,
+     "nota": 6.2,
+     "votos": 55,
+     "directores": [
+      "Jono McLeod"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film151030.html",
+     "titulo": "Old Fashion Cupcake",
+     "anio": 2022,
+     "nota": 6.2,
+     "votos": 24,
+     "directores": [
+      "Kato Ayaka"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film182346.html",
+     "titulo": "Old Tricks",
+     "anio": 2022,
+     "nota": 5.5,
+     "votos": 24,
+     "directores": [
+      "Viktor Ivanov",
+      "Edoardo Pasquini"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film284542.html",
+     "titulo": "Same Old",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Lloyd Lee Choi"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film561845.html",
+     "titulo": "Los viejos soldados",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Jorge Sanjinés"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film932965.html",
+     "titulo": "Kap sap gau seui dik ngo",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Mabel Cheung",
+      "William Kwok"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film772613.html",
+     "titulo": "Good Old Czechs",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Tomas Bojar"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film626266.html",
+     "titulo": "Old Strangers",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Nick Gregorio"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film604298.html",
+     "titulo": "How a 100-Year-Old Animated Film Is Restored",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Josh Self"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film351471.html",
+     "titulo": "Old Flames Never Die",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Jake Helgren"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film524800.html",
+     "titulo": "My Old Man",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Steven Vit"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film834008.html",
+     "titulo": "Old Man Jackson",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Johnny Ray Gibbs"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film770081.html",
+     "titulo": "Old Friends, A Dogumentary",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Gorman Bechard"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film741688.html",
+     "titulo": "Getting Old Stinks",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Peter Entell"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film874097.html",
+     "titulo": "Tricky Old Dogs 2",
+     "anio": 2022,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Christophe Duthuron"
+     ],
+     "serie": false
     }
    ]
   },
@@ -899,14 +1349,18 @@
   },
   "lb:the-girl-with-the-dragon-tattoo": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 6.7,
-     "votos": 45508,
      "url": "https://www.filmaffinity.com/es/film675920.html",
-     "titulo_fa": "Millennium: Los hombres que no amaban a las mujeres",
-     "anio_fa": 2009,
-     "fecha": "2026-12-05"
+     "titulo": "Millennium: Los hombres que no amaban a las mujeres",
+     "anio": 2009,
+     "nota": 6.7,
+     "votos": 45509,
+     "directores": [
+      "Niels Arden Oplev"
+     ],
+     "serie": false
     }
    ]
   },
@@ -1120,14 +1574,18 @@
   },
   "lb:the-conjuring": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 6.8,
-     "votos": 53834,
      "url": "https://www.filmaffinity.com/es/film233180.html",
-     "titulo_fa": "Expediente Warren: The Conjuring",
-     "anio_fa": 2013,
-     "fecha": "2026-12-05"
+     "titulo": "Expediente Warren: The Conjuring",
+     "anio": 2013,
+     "nota": 6.8,
+     "votos": 53840,
+     "directores": [
+      "James Wan"
+     ],
+     "serie": false
     }
    ]
   },
@@ -1533,14 +1991,75 @@
   },
   "lb:jurassic-park": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.1,
-     "votos": 151532,
      "url": "https://www.filmaffinity.com/es/film152490.html",
-     "titulo_fa": "Parque Jurásico (Jurassic Park)",
-     "anio_fa": 1993,
-     "fecha": "2026-12-05"
+     "titulo": "Parque Jurásico (Jurassic Park)",
+     "anio": 1993,
+     "nota": 7.1,
+     "votos": 151540,
+     "directores": [
+      "Steven Spielberg"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film409842.html",
+     "titulo": "Jurassic Park (Mega CD)",
+     "anio": 1994,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film263722.html",
+     "titulo": "Jurassic Park 2: The Chaos Continues",
+     "anio": 1994,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film662016.html",
+     "titulo": "Jurassic Park: Rampage Edition",
+     "anio": 1994,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film642289.html",
+     "titulo": "Jurassic Park (Videojuego de 8-BIT)",
+     "anio": 1993,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film724351.html",
+     "titulo": "Jurassic Park (Megadrive)",
+     "anio": 1993,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film976265.html",
+     "titulo": "Jurassic Park (SNES)",
+     "anio": 1993,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "J.H. Beard",
+      "C. Kerry"
+     ],
+     "serie": false
     }
    ]
   },
@@ -1658,14 +2177,18 @@
   },
   "sc:tender loving care:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.2,
-     "votos": 190,
      "url": "https://www.filmaffinity.com/es/film782578.html",
-     "titulo_fa": "Todo va a salir bien",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "Todo va a salir bien",
+     "anio": 2026,
+     "nota": 7.2,
+     "votos": 192,
+     "directores": [
+      "Mike Leigh"
+     ],
+     "serie": false
     }
    ]
   },
@@ -1823,27 +2346,35 @@
   },
   "sc:the mandalorian grogu:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 6.2,
-     "votos": 9648,
      "url": "https://www.filmaffinity.com/es/film986518.html",
-     "titulo_fa": "The Mandalorian and Grogu",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "The Mandalorian and Grogu",
+     "anio": 2026,
+     "nota": 6.2,
+     "votos": 9713,
+     "directores": [
+      "Jon Favreau"
+     ],
+     "serie": false
     }
    ]
   },
   "sc:lee cronin s the mummy:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 5.9,
-     "votos": 8520,
      "url": "https://www.filmaffinity.com/es/film126148.html",
-     "titulo_fa": "La momia de Lee Cronin",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "La momia de Lee Cronin",
+     "anio": 2026,
+     "nota": 5.9,
+     "votos": 8555,
+     "directores": [
+      "Lee Cronin"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2142,27 +2673,55 @@
   },
   "fu:sheep in the box:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 5.8,
-     "votos": 302,
      "url": "https://www.filmaffinity.com/es/film448187.html",
-     "titulo_fa": "Kakeru",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "Kakeru",
+     "anio": 2026,
+     "nota": 5.8,
+     "votos": 306,
+     "directores": [
+      "Hirokazu Koreeda"
+     ],
+     "serie": false
     }
    ]
   },
   "fu:the unknown:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film287165.html",
+     "titulo": "La desconocida",
+     "anio": 2026,
      "nota": 6.1,
      "votos": 74,
-     "url": "https://www.filmaffinity.com/es/film287165.html",
-     "titulo_fa": "La desconocida",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Arthur Harari"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film408083.html",
+     "titulo": "Into the Unknown",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Tom Putnam"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film914409.html",
+     "titulo": "Crimson Desert: Charting the Unknown",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
     }
    ]
   },
@@ -2200,14 +2759,18 @@
   },
   "fu:a good little soldier:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film333741.html",
+     "titulo": "Un bon petit soldat",
+     "anio": 2026,
      "nota": 7.3,
      "votos": 100,
-     "url": "https://www.filmaffinity.com/es/film333741.html",
-     "titulo_fa": "Un bon petit soldat",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Stéphane Brizé"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2221,14 +2784,41 @@
   },
   "fu:look back:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.4,
-     "votos": 624,
      "url": "https://www.filmaffinity.com/es/film836737.html",
-     "titulo_fa": "Oasis: Don't Look Back in Anger",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "Oasis: Don't Look Back in Anger",
+     "anio": 2026,
+     "nota": 7.4,
+     "votos": 627,
+     "directores": [
+      "Dylan Southern",
+      "Will Lovelace"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film754740.html",
+     "titulo": "Euphoria: Echando la vista atrás",
+     "anio": 2026,
+     "nota": 6.2,
+     "votos": 72,
+     "directores": [
+      "Sam Levinson"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film483992.html",
+     "titulo": "Look Back",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Hirokazu Koreeda"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2250,14 +2840,18 @@
   },
   "fu:woman unknown:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.0,
-     "votos": 169,
      "url": "https://www.filmaffinity.com/es/film862458.html",
-     "titulo_fa": "Mujer desconocida",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "Mujer desconocida",
+     "anio": 2026,
+     "nota": 7.0,
+     "votos": 170,
+     "directores": [
+      "May el-Toukhy"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2295,14 +2889,19 @@
   },
   "fu:the loneliest man in town:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film187238.html",
+     "titulo": "El hombre más solitario de la ciudad",
+     "anio": 2026,
      "nota": 7.0,
      "votos": 74,
-     "url": "https://www.filmaffinity.com/es/film187238.html",
-     "titulo_fa": "El hombre más solitario de la ciudad",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Tizza Covi",
+      "Rainer Frimmel"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2348,27 +2947,90 @@
   },
   "fu:salvation:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film113234.html",
+     "titulo": "Salvación",
+     "anio": 2026,
      "nota": 6.5,
      "votos": 46,
-     "url": "https://www.filmaffinity.com/es/film113234.html",
-     "titulo_fa": "Salvación",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Emin Alper"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film247101.html",
+     "titulo": "Salvation",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Tom Nicoll"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film755967.html",
+     "titulo": "League of Legends: Salvation",
+     "anio": 2026,
+     "nota": 5.8,
+     "votos": 36,
+     "directores": [
+      "Ben Hibon"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film939018.html",
+     "titulo": "Opera of Horror and Salvation",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Anastasia Veber"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film776046.html",
+     "titulo": "Spring Breakers 2: Salvation Mountain",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Matthew Bright"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film176216.html",
+     "titulo": "Salvation",
+     "anio": 2025,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Mackenzie Munro"
+     ],
+     "serie": false
     }
    ]
   },
   "fu:yellow letters:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.0,
-     "votos": 183,
      "url": "https://www.filmaffinity.com/es/film487202.html",
-     "titulo_fa": "Cartas de Estado (Yellow Letters)",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "Cartas de Estado (Yellow Letters)",
+     "anio": 2026,
+     "nota": 6.9,
+     "votos": 187,
+     "directores": [
+      "Ilker Çatak"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2382,14 +3044,18 @@
   },
   "fu:5 more minutes:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 7.2,
-     "votos": 383,
      "url": "https://www.filmaffinity.com/es/film836838.html",
-     "titulo_fa": "5 minutos más",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "titulo": "5 minutos más",
+     "anio": 2026,
+     "nota": 7.2,
+     "votos": 389,
+     "directores": [
+      "Javier Ruiz Caldera"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2427,14 +3093,18 @@
   },
   "fu:growth of the soil:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film687752.html",
+     "titulo": "La bendición de la tierra",
+     "anio": 2026,
      "nota": 7.4,
      "votos": 84,
-     "url": "https://www.filmaffinity.com/es/film687752.html",
-     "titulo_fa": "La bendición de la tierra",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Hans Petter Moland"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2480,14 +3150,40 @@
   },
   "fu:saints:2026": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film673578.html",
+     "titulo": "Sants",
+     "anio": 2026,
      "nota": 4.6,
      "votos": 98,
-     "url": "https://www.filmaffinity.com/es/film673578.html",
-     "titulo_fa": "Sants",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Mikel Gurrea"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film920818.html",
+     "titulo": "Martin Scorsese Presents: The Saints: Mary",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Matti Leshem"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film796608.html",
+     "titulo": "Saints and Warriors",
+     "anio": 2025,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Patrick Shannon"
+     ],
+     "serie": false
     }
    ]
   },
@@ -2813,14 +3509,18 @@
   },
   "sc:the shrouds:2024": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 5.2,
-     "votos": 2235,
      "url": "https://www.filmaffinity.com/es/film957199.html",
-     "titulo_fa": "Los sudarios",
-     "anio_fa": 2024,
-     "fecha": "2026-12-06"
+     "titulo": "Los sudarios",
+     "anio": 2024,
+     "nota": 5.2,
+     "votos": 2238,
+     "directores": [
+      "David Cronenberg"
+     ],
+     "serie": false
     }
    ]
   },
@@ -3119,14 +3819,230 @@
   },
   "fu:girl:2025": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film993535.html",
+     "titulo": "Chica y lobo",
+     "anio": 2026,
      "nota": 6.3,
      "votos": 21,
-     "url": "https://www.filmaffinity.com/es/film993535.html",
-     "titulo_fa": "Chica y lobo",
-     "anio_fa": 2026,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Roc Espinet"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film904573.html",
+     "titulo": "Baby Doll",
+     "anio": 2026,
+     "nota": 5.7,
+     "votos": 402,
+     "directores": [
+      "Laura Way",
+      "Bindu De Stoppani"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film421396.html",
+     "titulo": "La timonel",
+     "anio": 2026,
+     "nota": 5.2,
+     "votos": 228,
+     "directores": [
+      "Vivian Lin",
+      "Morwyn Brebner"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film506919.html",
+     "titulo": "Girl from Nowhere: The Reset",
+     "anio": 2026,
+     "nota": 5.4,
+     "votos": 27,
+     "directores": [
+      "Waasuthep Ketpetch",
+      "Pairach Khumwan",
+      "Sivaroj Kongsakul"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film149416.html",
+     "titulo": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+     "anio": 2026,
+     "nota": 6.4,
+     "votos": 25,
+     "directores": [
+      "Daiji Iwanaga"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film458650.html",
+     "titulo": "Kaiju Girl Caramelise",
+     "anio": 2026,
+     "nota": 6.4,
+     "votos": 25,
+     "directores": [
+      "Teruyuki Omine"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film638127.html",
+     "titulo": "I Made Friends with the Second Prettiest Girl in My Class",
+     "anio": 2026,
+     "nota": 6.8,
+     "votos": 48,
+     "directores": [
+      "Hideki Tachibana"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film611726.html",
+     "titulo": "There Was a Cute Girl in the Hero's Party, So I Tried Confessing to Her",
+     "anio": 2026,
+     "nota": 5.0,
+     "votos": 21,
+     "directores": [
+      "Yasutaka Yamamoto",
+      "Tomonori Mine"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film367610.html",
+     "titulo": "Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Takayuki Hamana"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film906024.html",
+     "titulo": "The Girl With the Leica",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Alina Marazzi"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film638488.html",
+     "titulo": "Rich Girl Caretaker",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Shūsei Morishita"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film907665.html",
+     "titulo": "Needy Streamer Overload",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Masaoki Nakajima"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film934004.html",
+     "titulo": "Tove Lo: I’m your girl right?",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Fernando Nogari"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film636482.html",
+     "titulo": "Delivery Girl",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Jorge Shinno"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film809984.html",
+     "titulo": "Una chica de ensueño: la creación de Marilyn Monroe",
+     "anio": 2026,
+     "nota": 7.2,
+     "votos": 42,
+     "directores": [
+      "Ian Ayres"
+     ],
+     "serie": true
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film403269.html",
+     "titulo": "Perfect Girl",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Hong Won-ki"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film827562.html",
+     "titulo": "Dayoung: What's a girl to do",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film480143.html",
+     "titulo": "Girl in the Night",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Luka Marcetic"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film576120.html",
+     "titulo": "Henry is a Girl Who Likes to Sleep",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Marthe Peters"
+     ],
+     "serie": false
+    },
+    {
+     "url": "https://www.filmaffinity.com/es/film164452.html",
+     "titulo": "La fille dans les nuages",
+     "anio": 2026,
+     "nota": null,
+     "votos": 0,
+     "directores": [
+      "Philippe Riche"
+     ],
+     "serie": false
     }
    ]
   },
@@ -3196,14 +4112,18 @@
   },
   "fu:hot milk:2025": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
+     "url": "https://www.filmaffinity.com/es/film939594.html",
+     "titulo": "Agua salada",
+     "anio": 2025,
      "nota": 5.1,
      "votos": 229,
-     "url": "https://www.filmaffinity.com/es/film939594.html",
-     "titulo_fa": "Agua salada",
-     "anio_fa": 2025,
-     "fecha": "2026-12-06"
+     "directores": [
+      "Rebecca Lenkiewicz"
+     ],
+     "serie": false
     }
    ]
   },
@@ -3217,14 +4137,18 @@
   },
   "fu:if i had legs i d kick you:2025": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 6.2,
-     "votos": 3157,
      "url": "https://www.filmaffinity.com/es/film194845.html",
-     "titulo_fa": "Si pudiera, te daría una patada",
-     "anio_fa": 2025,
-     "fecha": "2026-12-06"
+     "titulo": "Si pudiera, te daría una patada",
+     "anio": 2025,
+     "nota": 6.2,
+     "votos": 3161,
+     "directores": [
+      "Mary Bronstein"
+     ],
+     "serie": false
     }
    ]
   },
@@ -3238,14 +4162,18 @@
   },
   "fu:living the land:2025": {
    "dudosa": true,
+   "ultimo_intento": "2026-12-09",
    "candidatos": [
     {
-     "nota": 6.9,
-     "votos": 392,
      "url": "https://www.filmaffinity.com/es/film330727.html",
-     "titulo_fa": "Vivir la tierra",
-     "anio_fa": 2025,
-     "fecha": "2026-12-06"
+     "titulo": "Vivir la tierra",
+     "anio": 2025,
+     "nota": 6.9,
+     "votos": 393,
+     "directores": [
+      "Huo Meng"
+     ],
+     "serie": false
     }
    ]
   },
@@ -3479,5 +4407,5 @@
    "fecha": "2026-12-06"
   }
  },
- "actualizado": "2026-12-06 20:56"
+ "actualizado": "2026-12-09 10:56"
 }
