@@ -91127,6 +91127,92 @@
      "cita": null
     }
    ]
+  },
+  "AaG5TArrW_E": {
+   "id": "AaG5TArrW_E",
+   "titulo": "Crítica 'Artificial'",
+   "fecha": "2026-12-09",
+   "publicado": "2026-12-09T17:00:07+00:00",
+   "corto": false,
+   "analizado": "2026-12-09",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 35969,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Crítica de Artificial, película de Luca Guadagnino sobre el nacimiento y ascenso de OpenAI y las inteligencias artificiales.",
+   "peliculas": [
+    {
+     "titulo_es": "Artificial",
+     "titulo_original": "Artificial",
+     "anio": 2026,
+     "director": "Luca Guadagnino",
+     "papel": "principal",
+     "opinion": "La considera una película súper pertinente y necesaria sobre el impacto aterrador de la inteligencia artificial. Destaca la dirección estética de Guadagnino y su retrato corporativo, aunque percibe cierto desequilibrio de tono entre lo cómico y lo dramático en el guion.",
+     "tono": "positivo",
+     "contexto": "crítica principal",
+     "estreno_espana": null,
+     "cita": "Una peli súper pertinente y hasta cierto punto necesaria."
+    },
+    {
+     "titulo_es": "La red social",
+     "titulo_original": "The Social Network",
+     "anio": 2010,
+     "director": "David Fincher",
+     "papel": "mencion",
+     "opinion": "La califica de obra maestra absoluta, con una dirección de Fincher en su mejor momento y un guion brutal de Aaron Sorkin.",
+     "tono": "entusiasta",
+     "contexto": "comparación de estructura narrativa con Artificial",
+     "estreno_espana": null,
+     "cita": "La red social es una obra maestra absoluta con un guion brutal de Aaron Sorkin."
+    },
+    {
+     "titulo_es": "El precio de la red",
+     "titulo_original": "The Social Reckoning",
+     "anio": 2026,
+     "director": "Aaron Sorkin",
+     "papel": "mencion",
+     "opinion": "Le parece una película floja y obvia al estar dirigida por Sorkin y no por Fincher, aunque valora su pertinencia al abordar los efectos destructivos de las redes sociales.",
+     "tono": "mixto",
+     "contexto": "comparación con Artificial",
+     "estreno_espana": null,
+     "cita": "Una peli mucho más floja porque la dirige Sorkin y no Fincher... pero sí que es tremendamente pertinente."
+    },
+    {
+     "titulo_es": "We Are Who We Are",
+     "titulo_original": "We Are Who We Are",
+     "anio": 2020,
+     "director": "Luca Guadagnino",
+     "papel": "mencion",
+     "opinion": "Afirma categóricamente que se trata de la mejor obra de la carrera de Luca Guadagnino.",
+     "tono": "entusiasta",
+     "contexto": "repaso a la filmografía de Luca Guadagnino",
+     "estreno_espana": null,
+     "cita": "Su mejor obra es una serie: We Are Who We Are."
+    },
+    {
+     "titulo_es": "Suspiria",
+     "titulo_original": "Suspiria",
+     "anio": 2018,
+     "director": "Luca Guadagnino",
+     "papel": "mencion",
+     "opinion": "Comenta que Guadagnino tuvo el atrevimiento de rehacer este clásico y que el resultado no estaba nada mal.",
+     "tono": "positivo",
+     "contexto": "repaso a la filmografía de Luca Guadagnino",
+     "estreno_espana": null,
+     "cita": "Tuvo el descaro de hacer un remake de Suspiria, que no estaba nada mal."
+    },
+    {
+     "titulo_es": "Caza de brujas",
+     "titulo_original": "Caza de brujas",
+     "anio": 2025,
+     "director": "Luca Guadagnino",
+     "papel": "mencion",
+     "opinion": "Le gusta muchísimo por ser cine irreverente, pertinente y que busca incomodar.",
+     "tono": "entusiasta",
+     "contexto": "repaso a la filmografía reciente de Luca Guadagnino",
+     "estreno_espana": null,
+     "cita": "Me gusta muchísimo esa peli, cine pertinente, cine que toca las narices."
+    }
+   ]
   }
  }
 }
