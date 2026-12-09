@@ -2563,7 +2563,10 @@
 "pais_principal": "US"
 },
 "tt0120755": {
-"en": "Mission: Impossible 2"
+"en": "Mission: Impossible 2",
+"es": "Misión imposible II",
+"es_pais": false,
+"pais_principal": "US"
 },
 "tt0120815": {
 "en": "Saving Private Ryan",
@@ -4910,7 +4913,10 @@
 "pais_principal": "US"
 },
 "tt16968450": {
-"en": "The Wonderful Story of Henry Sugar"
+"en": "The Wonderful Story of Henry Sugar",
+"es": "La maravillosa historia de Henry Sugar",
+"es_pais": false,
+"pais_principal": "US"
 },
 "tt16968488": {},
 "tt17009348": {
