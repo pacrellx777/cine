@@ -676,40 +676,49 @@
    "estado_antes": "Probable"
   },
   "sc:the social reckoning:2026": {
-   "estado": "Probable",
-   "resumen": "The Social Reckoning tiene dos razones para entrar en tu lista: las 4★ que diste a The Trial of the Chicago 7 y el entusiasmo de Calvo por su investigación sobre Meta. El 51 de Metacritic rebaja la prioridad.",
+   "estado": "Pasa",
+   "resumen": "Sorkin sobre Meta/Facebook: Metacritic 50, Rotten Tomatoes 59% y FilmAffinity 6.4. Calvo está dividido (un vídeo «me gustó muchísimo», otro «mucho más floja» sin Fincher). Solo viste de Sorkin The Trial of the Chicago 7 (4★), poco para fiarse.",
    "sensacine": {
-    "linea": "En su reseña de estreno, Calvo celebró el ritmo del thriller periodístico y dijo que lo que cuenta sobre Meta resulta terrorífico.",
-    "tono": "entusiasta",
-    "video": "kcHht8H7Sf0"
+    "linea": "Dividido: «Una peli mucho más floja porque la dirige Sorkin y no Fincher», aunque pertinente.",
+    "contexto": "comparación con Artificial",
+    "tono": "mixto",
+    "video": "AaG5TArrW_E"
    },
    "consenso": {
     "filmaffinity": 6.4,
-    "fa_votos": 2329,
-    "letterboxd": 2.97,
-    "critica": "Metacritic 51 con 58 reseñas. The Film Verdict destacó el guion y la energía con que Sorkin lo dirige.",
+    "fa_votos": 2396,
+    "letterboxd": null,
+    "fa_titulo": "El precio de la red",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film279550.html",
+    "critica": "Metacritic 50; Rotten Tomatoes 59% (144 reseñas): buen guion, dirección sin ritmo.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/mostrated.php",
-     "https://www.imdb.com/title/tt37510326/criticreviews/",
-     "https://editorial.rottentomatoes.com/article/the-social-reckoning-first-reviews/",
-     "https://www.filmdraft.co/movies/the-social-reckoning"
-    ]
+     "https://www.rottentomatoes.com/m/the_social_reckoning",
+     "https://editorial.rottentomatoes.com/article/the-social-reckoning-first-reviews/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Viste una de Aaron Sorkin, The Trial of the Chicago 7, y le diste 4★.",
+    "texto": "Viste una de Sorkin (The Trial of the Chicago 7, 4★): un solo dato, no un gusto.",
     "a_favor": [
-     "The Trial of the Chicago 7, 4★"
+     "Viste una de Sorkin y la puntuaste con 4★"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Metacritic 50 y dirección floja"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-10",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "En observación"
+    },
+    {
+     "fecha": "2026-12-06",
+     "estado": "Probable"
     }
    ],
-   "estado_antes": "En observación"
+   "estado_antes": "Probable"
   },
   "sc:supergirl:2026": {
    "estado": "Pasa",
@@ -1845,34 +1854,36 @@
    "estado_antes": "En observación"
   },
   "sc:after the hunt:2025": {
-   "titulo": "After the Hunt",
    "estado": "Pasa",
-   "resumen": "Una acusación de abuso en Yale enfrenta a Julia Roberts y Ayo Edebiri. Calvo la defendió en Venecia y abrió debate por cómo Guadagnino aborda el #MeToo, pero el 5,6 de FilmAffinity y las críticas al guion pesan más.",
+   "resumen": "Consenso flojo: 37% en Rotten Tomatoes (228 reseñas), Metacritic 55 y FilmAffinity 5.6. Calvo la defiende en tres vídeos como cine incómodo, pero la crítica la ve tímida con sus temas. Revisable si cambia tu ánimo hacia Guadagnino.",
    "sensacine": {
-    "linea": "En Venecia, Calvo defendió la dirección y las dudas incómodas que abre la acusación. En otro vídeo criticó el título español por evocar el macartismo.",
+    "linea": "«Muy potente, muy bien dirigida»; la defiende pese a la polémica del MeToo.",
+    "contexto": "Vista en el Festival de Venecia",
     "tono": "entusiasta",
     "video": "4D3ihNjkhdM"
    },
    "consenso": {
     "filmaffinity": 5.6,
-    "fa_votos": 4496,
+    "fa_votos": 4544,
     "letterboxd": null,
-    "critica": "The Guardian cuestiona la claridad del guion, mientras Associated Press lee el conflicto universitario como una tragedia.",
+    "fa_titulo": "Caza de brujas",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film240564.html",
+    "critica": "Rotten Tomatoes 37% (228); Metacritic 55: «inofensiva» para una provocación de Guadagnino.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film240564.html",
-     "https://www.theguardian.com/film/2025/aug/29/after-the-hunt-review-julia-roberts-luca-guadagnino-ayo-edebiri-andrew-garfield-yale",
-     "https://apnews.com/article/ea42390cb5442a35df1d4985f2cb9632",
-     "https://www.youtube.com/watch?v=4D3ihNjkhdM",
-     "https://www.youtube.com/watch?v=eKQLzFqZsVY",
-     "https://www.youtube.com/watch?v=QmhNLkFOWGk"
-    ]
+     "https://www.rottentomatoes.com/m/after_the_hunt",
+     "https://legacy.prod.metacritic.com/movie/after-the-hunt/critic-reviews"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Guadagnino ni al reparto; decide el consenso.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Consenso flojo frente al entusiasmo de Calvo"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-10",
    "historial": [
     {
      "fecha": "2026-12-05",
@@ -16347,38 +16358,38 @@
   },
   "lb:suspiria-2018": {
    "estado": "Probable",
-   "resumen": "Luca Guadagnino transforma el clásico de Argento en una experiencia de terror corporal, rituales, danza y culpa histórica. Su radicalidad formal encaja mucho contigo, aunque su 6,1 en FilmAffinity y su recepción dividida impiden garantizar una recomendación máxima.",
+   "resumen": "Remake arriesgado de Guadagnino, de 2h32: Metacritic 64, FilmAffinity 6.1 y Calvo la defiende en tres vídeos cuando se pone terrorífica. Divide, pero encaja con tu terror de autor (34 films de terror con media 3.65).",
    "sensacine": {
-    "linea": "Calvo celebra su riesgo artístico y sus secuencias de terror, aunque señala altibajos derivados de su duración.",
+    "linea": "«Me ha funcionado» en sus momentos de terror; larga y con altibajos.",
+    "contexto": "película inaugural del Festival de Sitges 2018",
     "tono": "positivo",
     "video": "bgW5iB8EECk"
    },
    "consenso": {
     "filmaffinity": 6.1,
     "fa_votos": 9193,
+    "letterboxd": 3.73,
     "fa_titulo": "Suspiria",
-    "fa_titulo_original": null,
     "fa_anio": 2018,
     "fa_url": "https://www.filmaffinity.com/es/film576961.html",
-    "letterboxd": 3.73,
-    "critica": "Presentada en competición en Venecia; Mark Kermode celebra su libertad creativa, mientras Peter Bradshaw cuestiona su eficacia.",
+    "critica": "Metacritic 64 (56 reseñas); Rotten Tomatoes ~64%; «audaz y no apta para todos».",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film576961.html",
-     "https://www.theguardian.com/film/2018/nov/18/suspiria-review-mark-kermode-film-of-the-week",
-     "https://www.theguardian.com/film/2018/sep/01/suspiria-review-luca-guadagninos-horror-remake-has-sex-and-style-but-fails-to-bewitch"
-    ]
+     "https://www.rottentomatoes.com/m/suspiria_2018",
+     "https://legacy.prod.metacritic.com/movie/suspiria-2018/critic-reviews"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Conexión muy clara con Midsommar (5★) por su terror ritual y con Black Swan (5★) por la danza, la transformación corporal y la identidad.",
+    "texto": "Tu terror (34 películas, media 3.65) va 0.12 por encima de Letterboxd; en cine italiano solo tienes 3 películas, media 4.33.",
     "a_favor": [
-     "Midsommar: 5★.",
-     "Black Swan: 5★.",
-     "The Lighthouse: 5★.",
-     "Producciones italianas: 4,33★ en 3 títulos."
+     "Terror: 34 films, media 3.65 (+0.12)",
+     "Cine italiano: 3 films, media 4.33"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Duración y ritmo lento divide a la crítica"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-10",
    "historial": [],
    "estado_antes": null
   },
@@ -44173,13 +44184,786 @@
    "fecha": "2026-12-09",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:artificial:2026": {
+   "estado": "En observación",
+   "resumen": "Guadagnino sobre la IA, con Garfield y Borisov. Calvo la ve «súper pertinente» aunque con tono desigual entre comedia y drama, y en Rotten Tomatoes arranca en torno al 91% con solo 11-12 críticas. Aún sin nota de FilmAffinity ni estreno en España hasta febrero de 2027: espera a más reseñas.",
+   "sensacine": {
+    "linea": "«Súper pertinente y necesaria»; elogia la dirección estética pero ve desequilibrio de tono.",
+    "contexto": "crítica principal",
+    "tono": "positivo",
+    "video": "AaG5TArrW_E"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Rotten Tomatoes ~91% (11 reseñas, tras el NYFF); aún sin Metacritic fiable ni nota de FilmAffinity.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/artificial_2026",
+     "https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Guadagnino, así que se decide solo por el consenso, todavía escaso.",
+    "a_favor": [],
+    "en_contra": [
+     "Sin notas tuyas a su director, reparto o tema"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:after": {
+   "estado": "Pasa",
+   "resumen": "After (2009), de Alberto Rodríguez: Letterboxd 3.29 y FilmAffinity 5.4 (5.078 votos). Calvo la elogia por su atmósfera y su retrato de tres amigos en crisis, pero es cine español de nota media. Solo merece la pena si te tira el drama nocturno.",
+   "sensacine": {
+    "linea": "«Un viaje al fin de la noche» de tres amigos ahogados en la soledad.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 5.4,
+    "fa_votos": 5078,
+    "letterboxd": 3.29,
+    "fa_titulo": "After",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film314479.html",
+    "critica": "Sin reseñas relevantes localizadas; Letterboxd 3.29 y FilmAffinity 5.4.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film314479.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu drama va 0.16 por debajo de Letterboxd; cine español: 16 films, media 3.56.",
+    "a_favor": [],
+    "en_contra": [
+     "Drama: 98 films, 0.16 por debajo de Letterboxd",
+     "Cine español de nota media"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:mirror": {
+   "estado": "Probable",
+   "resumen": "Clásico de Tarkovsky: Rotten Tomatoes 100% (29), FilmAffinity 7.7 y 9º en la encuesta de directores de Sight & Sound 2012. Es cine contemplativo y críptico; no tienes notas suyas, así que dependerá de tu paciencia. Con subtítulos, al ser en ruso.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 7268,
+    "letterboxd": 4.3,
+    "fa_titulo": "El espejo",
+    "fa_anio": 1975,
+    "fa_url": "https://www.filmaffinity.com/es/film871444.html",
+    "critica": "Rotten Tomatoes 100% (29 reseñas); 19ª en la lista de críticos de Sight & Sound 2012 y 9ª en la de directores.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_mirror_1975",
+     "https://www.bfi.org.uk/film/97341aa7-c937-57bf-9011-99bb084472b9"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No tienes notas de Tarkovsky; tu drama e historia puntúan por debajo de Letterboxd.",
+    "a_favor": [
+     "Cine de autor de culto, con consenso casi unánime"
+    ],
+    "en_contra": [
+     "Drama: -0.16 y Historia: -0.25 frente a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:booksmart": {
+   "estado": "Probable",
+   "resumen": "Comedia adolescente de Olivia Wilde con Metacritic 84 y Rotten Tomatoes 96%, aunque FilmAffinity solo 6.2. Calvo la puso en su top del año. Viste otra de Wilde (3★), poco para concluir; tu comedia está en la media.",
+   "sensacine": {
+    "linea": "«Buenísima e inteligentísima»; la incluyó en su top del año.",
+    "contexto": "referencia al debut como directora de Olivia Wilde",
+    "tono": "entusiasta",
+    "video": "NK4vreYVlQM"
+   },
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 11495,
+    "letterboxd": 3.69,
+    "fa_titulo": "Súper empollonas",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film380627.html",
+    "critica": "Metacritic 84 (52 reseñas); Rotten Tomatoes ~96%.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/booksmart",
+     "https://legacy.prod.metacritic.com/movie/booksmart/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una de Olivia Wilde (3★, 0.91 menos que Letterboxd): un solo dato. Comedia: 28 films en la media.",
+    "a_favor": [
+     "Comedia: 28 films, media 3.71 (-0.03)"
+    ],
+    "en_contra": [
+     "Viste una de Wilde y la puntuaste bajo (3★)"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-big-lebowski": {
+   "estado": "Probable",
+   "resumen": "Comedia de culto de los Coen: Letterboxd 4.11 y FilmAffinity 7.6 con 123.000 votos, aunque Metacritic solo 71 por una recepción tibia en 1998. Viste una sola de Joel Coen (3.5★, bastante por debajo de la media), así que ojo con el humor.",
+   "sensacine": {
+    "linea": "Incluida entre los trabajos de Jeff Bridges que justificaban un Óscar.",
+    "contexto": "Segundo ejemplo que cita al cuestionar el premio por Corazón rebelde.",
+    "tono": "positivo",
+    "video": "9UdWEB6czXY"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 123431,
+    "letterboxd": 4.11,
+    "fa_titulo": "El gran Lebowski",
+    "fa_anio": 1998,
+    "fa_url": "https://www.filmaffinity.com/es/film237285.html",
+    "critica": "Metacritic 71; Rotten Tomatoes ~79%; Ebert la rehabilitó en 2010.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/The_Big_Lebowski",
+     "https://newrepublic.com/article/147341/film-critics-blind-big-lebowskis-brilliance"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Viste una de Joel Coen (3.5★, 0.8 por debajo de Letterboxd): un solo dato. Crimen: 27 films, media 3.91.",
+    "a_favor": [
+     "Crimen: 27 films, media 3.91"
+    ],
+    "en_contra": [
+     "Viste una de Joel Coen y la puntuaste 0.8 por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:scream": {
+   "estado": "Probable",
+   "resumen": "Clásico del terror meta de Wes Craven: Letterboxd 4.02, Rotten Tomatoes 78% y Metacritic 66; FilmAffinity solo 5.8. Calvo la pone como equilibrio perfecto entre miedo y humor. Tu terror puntúa por encima de la media.",
+   "sensacine": {
+    "linea": "Meta slasher «brillante, divertido y terrorífico en un equilibrio perfecto».",
+    "contexto": "Repaso a los inicios de la saga",
+    "tono": "entusiasta",
+    "video": "aoc0MTaXfBo"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 73841,
+    "letterboxd": 4.02,
+    "fa_titulo": "Scream. Vigila quién llama",
+    "fa_anio": 1996,
+    "fa_url": "https://www.filmaffinity.com/es/film677939.html",
+    "critica": "Rotten Tomatoes 78% (131); Metacritic 66: ingeniosa deconstrucción del slasher.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/1074316-scream",
+     "https://www.imdb.com/title/tt0117571/criticreviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu terror (34 films) va 0.12 por encima de Letterboxd.",
+    "a_favor": [
+     "Terror: media 3.65 (+0.12)"
+    ],
+    "en_contra": [
+     "FilmAffinity solo 5.8"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-lodge-2019": {
+   "estado": "En observación",
+   "resumen": "Terror psicológico de los de Goodnight Mommy: Metacritic 64 y Rotten Tomatoes 75%, pero FilmAffinity 5.8 y Letterboxd 3.1. Calvo la ve como casa encantada sobre la obsesión. Críticas mezcladas con lentitud y tópicos; el terror de autor te suele gustar.",
+   "sensacine": {
+    "linea": "Terror abstracto, casa encantada sobre obsesión y paranoia.",
+    "contexto": "Largometraje previo de Fiala y Franz presentado en Sitges",
+    "tono": "positivo",
+    "video": "ifD3uVdL8AY"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 4127,
+    "letterboxd": 3.1,
+    "fa_titulo": "La cabaña siniestra",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film540071.html",
+    "critica": "Metacritic 64 (31); Rotten Tomatoes 75%; elogios a Riley Keough, críticas al ritmo.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_lodge",
+     "https://legacy.prod.metacritic.com/movie/the-lodge/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu terror (34 films) +0.12 y misterio (25) +0.02 frente a Letterboxd.",
+    "a_favor": [
+     "Terror de autor: media 3.65 (+0.12)"
+    ],
+    "en_contra": [
+     "FilmAffinity 5.8 y Letterboxd 3.1"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-ring-2002": {
+   "estado": "Pasa",
+   "resumen": "Remake comercial de terror: Metacritic 57, Rotten Tomatoes 71% y FilmAffinity 6.4. Calvo la defiende como adaptación personal. Ambientación inquietante pero sin interés de autor; revisable si quieres terror de los 2000.",
+   "sensacine": {
+    "linea": "Adaptación «muy lograda y personal».",
+    "contexto": "repaso a la trayectoria de Gore Verbinski",
+    "tono": "positivo",
+    "video": "ME1dhoqaJ1U"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 77634,
+    "letterboxd": 3.33,
+    "fa_titulo": "The Ring (La señal)",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film463599.html",
+    "critica": "Metacritic 57; Rotten Tomatoes ~71%: atmósfera y Naomi Watts.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_ring",
+     "https://legacy.prod.metacritic.com/movie/the-ring/user-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu terror (34 films) va 0.12 por encima de Letterboxd.",
+    "a_favor": [
+     "Terror: media 3.65 (+0.12)"
+    ],
+    "en_contra": [
+     "Remake comercial con Metacritic 57"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-neon-demon": {
+   "estado": "En observación",
+   "resumen": "Refn en Cannes 2016: abucheos y ovaciones a partes iguales, Metacritic 51 y Rotten Tomatoes 59%. Calvo la defiende por su estética pulp y expresionista. Visualmente espectacular, guion pobre. Tu cine danés puntúa por debajo de Letterboxd, pero el terror estilizado te suele ir.",
+   "sensacine": {
+    "linea": "Le entusiasma su atmósfera pulp y su diseño artístico expresionista.",
+    "contexto": "Repaso a la filmografía de Nicolas Winding Refn",
+    "tono": "entusiasta",
+    "video": "9aVxSlTHMQU"
+   },
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 11340,
+    "letterboxd": 3.13,
+    "fa_titulo": "The Neon Demon",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film522774.html",
+    "critica": "Metacritic 51; Rotten Tomatoes 59%; abucheada y ovacionada en Cannes 2016.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_neon_demon",
+     "https://www.dfi.dk/en/node/35474"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror +0.12 frente a Letterboxd; cine danés (3 films) -0.48.",
+    "a_favor": [
+     "Terror: 34 films (+0.12)"
+    ],
+    "en_contra": [
+     "Cine danés: 3 films, -0.48 frente a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-lords-of-salem": {
+   "estado": "Pasa",
+   "resumen": "Rob Zombie: FilmAffinity 4.8, Letterboxd 2.88, Rotten Tomatoes 45% y Metacritic 57. «Mucho ambiente y pocos sustos». No hay nada que la haga imprescindible para ti.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 4.8,
+    "fa_votos": 5264,
+    "letterboxd": 2.88,
+    "fa_titulo": "The Lords of Salem",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film287309.html",
+    "critica": "Rotten Tomatoes 45% (62); Metacritic 57: atmosférica pero corta de sustos.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_lords_of_salem",
+     "https://www.rogerebert.com/reviews/the-lords-of-salem-2013"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Tu terror va por encima de Letterboxd, pero esta es de las peor valoradas.",
+    "a_favor": [
+     "Terror: 34 films (+0.12)"
+    ],
+    "en_contra": [
+     "Consenso flojo (Letterboxd 2.88)"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rosemarys-baby": {
+   "estado": "Imprescindible",
+   "resumen": "Clásico de Polanski con Rotten Tomatoes 97%, Metacritic 96 y FilmAffinity 7.7. Calvo recuerda que Kubrick la adoraba y que su primera hora anticipa madre!. Terror psicológico opresivo, justo en tu zona (34 films de terror, media 3.65).",
+   "sensacine": {
+    "linea": "«Uno de los clásicos más bellos de la historia del cine»; a Kubrick le gustó muchísimo.",
+    "contexto": null,
+    "tono": "entusiasta",
+    "video": "KL6EBVUIWzY"
+   },
+   "consenso": {
+    "filmaffinity": 7.7,
+    "fa_votos": 64827,
+    "letterboxd": 4.21,
+    "fa_titulo": "La semilla del diablo",
+    "fa_anio": 1968,
+    "fa_url": "https://www.filmaffinity.com/es/film721028.html",
+    "critica": "Metacritic 96 (15 reseñas, Ebert 100); Rotten Tomatoes 97% (88).",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/rosemarys_baby",
+     "https://legacy.prod.metacritic.com/movie/rosemarys-baby/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror (34 films, +0.12) y thriller (49 films, +0.06) por encima de Letterboxd.",
+    "a_favor": [
+     "Terror: 34 films, media 3.65",
+     "Thriller: 49 films, +0.06"
+    ],
+    "en_contra": [
+     "Drama: -0.16 frente a Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-cabin-in-the-woods": {
+   "estado": "Probable",
+   "resumen": "Meta-terror muy aplaudido: Rotten Tomatoes 92%, Metacritic 72, Letterboxd 3.36 y FilmAffinity 6.1. Calvo la llama «maravillosa». Divertida y con giro final; terror ligero más que de autor.",
+   "sensacine": {
+    "linea": "«Maravillosa película de meta terror».",
+    "contexto": null,
+    "tono": "entusiasta",
+    "video": "VUA3M_R5MVo"
+   },
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 36465,
+    "letterboxd": 3.36,
+    "fa_titulo": "La cabaña en el bosque",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film637438.html",
+    "critica": "Rotten Tomatoes ~92%; Metacritic 72: «hazaña meta» graciosa y extraña.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_cabin_in_the_woods",
+     "https://www.washingtontimes.com/news/2012/apr/13/movie-scores-how-the-critics-rated-the-new-movies/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror (34 films) +0.12 y misterio (25) +0.02.",
+    "a_favor": [
+     "Terror: media 3.65 (+0.12)"
+    ],
+    "en_contra": [
+     "Terror más comercial que de autor"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:edge-of-tomorrow": {
+   "estado": "Pasa",
+   "resumen": "Buen blockbuster (Rotten Tomatoes 91%, Metacritic 71, FilmAffinity 6.8) pero es acción con Tom Cruise y tu ciencia ficción (29 films) y acción (14) puntúan por debajo de Letterboxd. Calvo la ve lo mejor de Liman. Revisable.",
+   "sensacine": {
+    "linea": "La considera la mejor película de Doug Liman.",
+    "contexto": "Filmografía de Doug Liman",
+    "tono": "entusiasta",
+    "video": "VtoVjHNRfns"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 46541,
+    "letterboxd": 3.78,
+    "fa_titulo": "Al filo del mañana",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film461628.html",
+    "critica": "Rotten Tomatoes ~91%; Metacritic 71: «absorbente, graciosa e inteligente».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/edge_of_tomorrow",
+     "https://editorial.rottentomatoes.com/article/critics-consensus-edge-of-tomorrow-is-certified-fresh/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Ciencia ficción -0.21 y acción -0.15 frente a Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Ciencia ficción: 29 films, -0.21",
+     "Acción: 14 films, -0.15"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:first-reformed": {
+   "estado": "Probable",
+   "resumen": "Schrader en plena forma: Metacritic 86, Letterboxd 4.03 y FilmAffinity 6.4. Calvo: «brutal e increíble». Drama espiritual y austero, lento. Ojo: sus 5 películas de Ethan Hawke tienen media 3.2, muy baja.",
+   "sensacine": {
+    "linea": "«Brutal e increíble».",
+    "contexto": "Etapa reciente de Paul Schrader",
+    "tono": "entusiasta",
+    "video": "p13jjSbtmto"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 7183,
+    "letterboxd": 4.03,
+    "fa_titulo": "El reverendo",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film479690.html",
+    "critica": "Metacritic 86 (48 reseñas); Rotten Tomatoes: «sensible y angustiosa», con Hawke como motor.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/first_reformed",
+     "https://www.rogerebert.com/reviews/first-reformed-2018"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Ethan Hawke (5 films): media 3.2, 0.81 bajo Letterboxd; drama -0.16.",
+    "a_favor": [
+     "Cine de autor aclamado (Metacritic 86)"
+    ],
+    "en_contra": [
+     "Ethan Hawke: 5 films, media 3.2 (-0.81)",
+     "Drama: -0.16"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:looper": {
+   "estado": "Probable",
+   "resumen": "Ciencia ficción inteligente: Metacritic 84, Rotten Tomatoes 93% y FilmAffinity 6.6. Viste una de Rian Johnson (4★) y Bruce Willis te va bien (2 films, 4.5), aunque tu ciencia ficción puntúa baja. Calvo: «buenísima».",
+   "sensacine": {
+    "linea": "La califica de buenísima.",
+    "contexto": "Filmografía de Ryan Johnson",
+    "tono": "positivo",
+    "video": "UM71UMpw_2s"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 64403,
+    "letterboxd": 3.58,
+    "fa_titulo": "Looper",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film301754.html",
+    "critica": "Metacritic 84 (44); Rotten Tomatoes 93%: «original mezcla de ciencia ficción y acción».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/looper",
+     "https://www.imdb.com/title/tt1276104/criticreviews/"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Rian Johnson: una película, 4★. Bruce Willis: 2 films, media 4.5.",
+    "a_favor": [
+     "Bruce Willis: 2 films, media 4.5 (+0.32)",
+     "Rian Johnson: viste una, 4★"
+    ],
+    "en_contra": [
+     "Ciencia ficción: -0.21"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:unbreakable": {
+   "estado": "Probable",
+   "resumen": "Superhéroes de autor de Shyamalan: Metacritic 62, Rotten Tomatoes 71% y FilmAffinity 6.7. Calvo la llama la mejor película de superhéroes. Viste una de Shyamalan (The Sixth Sense, 5★) y Bruce Willis (2 films, 4.5), poco para generalizar.",
+   "sensacine": {
+    "linea": "La considera «rotundamente» la mejor película de superhéroes.",
+    "contexto": "repaso a la obra de Shyamalan",
+    "tono": "entusiasta",
+    "video": "PQySAYMEKDE"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 61816,
+    "letterboxd": 3.68,
+    "fa_titulo": "El protegido",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film136438.html",
+    "critica": "Metacritic 62; Rotten Tomatoes 71%: final flojo, pero «tranquilamente sugerente».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/unbreakable",
+     "https://www.imdb.com/title/tt0217869/criticreviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Shyamalan: una película vista, 5★. Bruce Willis: 2 films, media 4.5.",
+    "a_favor": [
+     "Viste una de Shyamalan con 5★",
+     "Bruce Willis: 2 films, 4.5"
+    ],
+    "en_contra": [
+     "Metacritic 62, final flojo"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:speed": {
+   "estado": "Pasa",
+   "resumen": "Acción pura: Rotten Tomatoes 95% y Metacritic 78 pero FilmAffinity 5.9. Calvo la cita solo por su persecución. Tu acción (14 films) puntúa 0.15 bajo Letterboxd; no es lo tuyo.",
+   "sensacine": {
+    "linea": "Ejemplo de persecución de vehículos con planificación de velocidad clave.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wFUzpwMWUvI"
+   },
+   "consenso": {
+    "filmaffinity": 5.9,
+    "fa_votos": 91308,
+    "letterboxd": 3.7,
+    "fa_titulo": "Speed: Máxima potencia",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film324271.html",
+    "critica": "Rotten Tomatoes 95%; Metacritic 78 (17 reseñas): palomitas con ritmo.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/speed_1994",
+     "https://www.imdb.com/title/tt0111257/criticreviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Acción: 14 films, -0.15 frente a Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Acción: -0.15",
+     "Comercial sin interés de autor"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:dawn-of-the-dead-2004": {
+   "estado": "Probable",
+   "resumen": "Remake de Zack Snyder: Rotten Tomatoes ~76%, FilmAffinity 6.5 y Letterboxd 3.44. Calvo la cita como remake brillante con zombis rápidos. Terror comercial pero enérgico; tu terror va por encima de la media.",
+   "sensacine": {
+    "linea": "Brillante remake de Romero, con zombis rápidos.",
+    "contexto": "Top 10 de películas de zombis",
+    "tono": "positivo",
+    "video": "2jGQ3w7i15c"
+   },
+   "consenso": {
+    "filmaffinity": 6.5,
+    "fa_votos": 49201,
+    "letterboxd": 3.44,
+    "fa_titulo": "Amanecer de los muertos",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film473237.html",
+    "critica": "Rotten Tomatoes ~76% (190): «energético y brutal, respeta a Romero».",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/dawn_of_the_dead",
+     "https://editorial.rottentomatoes.com/dawn-of-the-dead-2"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 34 films, +0.12; acción: -0.15.",
+    "a_favor": [
+     "Terror: media 3.65 (+0.12)"
+    ],
+    "en_contra": [
+     "Acción: -0.15"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:watchmen": {
+   "estado": "En observación",
+   "resumen": "Adaptación de Snyder muy dividida: Metacritic 56, Rotten Tomatoes 64%, pero FilmAffinity 6.8 y Letterboxd 3.69. Calvo la defiende por adulta y amarga. Tu ciencia ficción va 0.21 bajo Letterboxd; se decide por tu tolerancia al estilo Snyder.",
+   "sensacine": {
+    "linea": "Superhéroes «adulto, violento, amargo, triste y complejo», fiel al cómic.",
+    "contexto": null,
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 79685,
+    "letterboxd": 3.69,
+    "fa_titulo": "Watchmen",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film267002.html",
+    "critica": "Metacritic 56 (39); Rotten Tomatoes 64%: visualmente potente, narrativa densa.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/watchmen",
+     "https://editorial.rottentomatoes.com/article/Critics-Consensus-Watch-Watchmen-But-Caveat-Emptor"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Ciencia ficción: 29 films, -0.21; Patrick Wilson, 2 films, 3.25.",
+    "a_favor": [],
+    "en_contra": [
+     "Ciencia ficción: -0.21",
+     "Metacritic 56"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:once-upon-a-time-in-the-west": {
+   "estado": "Imprescindible",
+   "resumen": "Obra maestra de Leone: Metacritic 82, Rotten Tomatoes 96%, FilmAffinity 8.2 y Letterboxd 4.39. Calvo la llama poema del tiempo muerto con calma tensa magistral. Tus 3 películas italianas tienen media 4.33. Vale la pena verla en pantalla grande.",
+   "sensacine": {
+    "linea": "«Un poema de lo mundano y el tiempo muerto» con calma tensa magistral.",
+    "contexto": null,
+    "tono": "entusiasta",
+    "video": "EejEK0avKNg"
+   },
+   "consenso": {
+    "filmaffinity": 8.2,
+    "fa_votos": 28309,
+    "letterboxd": 4.39,
+    "fa_titulo": "Hasta que llegó su hora",
+    "fa_anio": 1968,
+    "fa_url": "https://www.filmaffinity.com/es/film100958.html",
+    "critica": "Metacritic 82; Rotten Tomatoes 96%; en las listas de Sight & Sound.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/once_upon_a_time_in_the_west",
+     "https://www.bfi.org.uk/film/f3d8c1dc-2761-5fdc-ab54-9b054daec0ee"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Cine italiano: 3 films, media 4.33 (+0.28).",
+    "a_favor": [
+     "Cine italiano: 3 films, 4.33 (+0.28)"
+    ],
+    "en_contra": [
+     "Drama: -0.16"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:catch-me-if-you-can-2002": {
+   "estado": "Probable",
+   "resumen": "Spielberg ligero y elegante: Rotten Tomatoes 96%, Metacritic 75, FilmAffinity 7.3. De Spielberg tienes 4 films con media 3.75 y DiCaprio (6 films) algo por debajo (3.67, -0.24).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 93159,
+    "letterboxd": 4.06,
+    "fa_titulo": "Atrápame si puedes",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film264309.html",
+    "critica": "Rotten Tomatoes ~96% (204); Metacritic 75: estilosa, entretenida y cálida.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/catch_me_if_you_can",
+     "https://thumbscore.net/movie/catch-me-if-you-can-2002"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Spielberg: 4 films, 3.75 (+0.06). DiCaprio: 6 films, 3.67 (-0.24).",
+    "a_favor": [
+     "Spielberg: 4 films, +0.06"
+    ],
+    "en_contra": [
+     "DiCaprio: 6 films, -0.24"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:raiders-of-the-lost-ark": {
+   "estado": "Probable",
+   "resumen": "Aventura canónica: Metacritic 86, Rotten Tomatoes 95%, FilmAffinity 7.8. Calvo destaca su perfección técnica y concisión. Aventura y acción puntúan por debajo de Letterboxd en tus notas; de Spielberg tienes 4 films (3.75).",
+   "sensacine": {
+    "linea": "Perfección técnica y concisión narrativa: misterio, tensión, humor y aventura.",
+    "contexto": null,
+    "tono": "entusiasta",
+    "video": "EejEK0avKNg"
+   },
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 138247,
+    "letterboxd": 4.16,
+    "fa_titulo": "En busca del arca perdida",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film727297.html",
+    "critica": "Metacritic 86 (15); Rotten Tomatoes 95%: un hito del cine de aventuras.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/raiders_of_the_lost_ark",
+     "https://legacy.prod.metacritic.com/movie/raiders-of-the-lost-ark/critic-reviews"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Spielberg: 4 films, media 3.75; aventura: -0.11 y acción: -0.15.",
+    "a_favor": [
+     "Spielberg: 4 films, 3.75 (+0.06)"
+    ],
+    "en_contra": [
+     "Aventura: -0.11; acción: -0.15"
+    ]
+   },
+   "fecha": "2026-12-10",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-09 07:12",
+ "actualizado": "2026-12-10 07:13",
  "cuenta": {
-  "Imprescindible": 308,
-  "Probable": 503,
-  "En observación": 231,
-  "Pasa": 313
+  "Imprescindible": 310,
+  "Probable": 513,
+  "En observación": 235,
+  "Pasa": 319
  }
 }
