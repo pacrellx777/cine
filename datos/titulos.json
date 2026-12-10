@@ -8011,7 +8011,10 @@
 "pais_principal": "ES"
 },
 "tt6802308": {
-"en": "The 15:17 to Paris"
+"en": "The 15:17 to Paris",
+"es": "15.17. Tren a París",
+"es_pais": false,
+"pais_principal": "US"
 },
 "tt6803046": {
 "en": "The Vast of Night",
