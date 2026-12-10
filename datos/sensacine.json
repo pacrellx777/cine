@@ -91213,6 +91213,176 @@
      "cita": "Me gusta muchísimo esa peli, cine pertinente, cine que toca las narices."
     }
    ]
+  },
+  "DP2f0kNIwKE": {
+   "id": "DP2f0kNIwKE",
+   "titulo": "Crítica 'Dune: Parte Tres' (Dune: Part Three review)",
+   "fecha": "2026-12-10",
+   "publicado": "2026-12-10T16:12:59+00:00",
+   "corto": false,
+   "analizado": "2026-12-10",
+   "modelo": "gemini-3-flash-preview",
+   "tokens": 38457,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Alejandro G. Calvo realiza una crítica entusiasta de la (ficticia para el vídeo) 'Dune: Parte Tres' de Denis Villeneuve, destacando su manejo de la épica y comparándola con grandes hitos del cine.",
+   "peliculas": [
+    {
+     "titulo_es": "Dune: Parte Tres",
+     "titulo_original": "Dune: Part Three",
+     "anio": 2028,
+     "director": "Denis Villeneuve",
+     "papel": "principal",
+     "opinion": "Le parece una película increíble con un manejo de la épica dramática y visual apabullante. Destaca una secuencia de inicio brutal, aunque nota cierta confusión visual en las escenas del desierto.",
+     "tono": "entusiasta",
+     "contexto": "Análisis principal del vídeo (ficticio por patrocinio)",
+     "estreno_espana": "18 de diciembre",
+     "cita": "Es un nivel de épica tan bestia que realmente este año yo solo la encuentro en La Odisea."
+    },
+    {
+     "titulo_es": "Dune",
+     "titulo_original": "Dune",
+     "anio": 2021,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "Le pareció alucinante y supuso su primera acreditación en el Festival de Venecia.",
+     "tono": "entusiasta",
+     "contexto": "Comparación con la nueva entrega",
+     "estreno_espana": null,
+     "cita": "Fue algo increíble, fue algo alucinante."
+    },
+    {
+     "titulo_es": "Dune: Parte dos",
+     "titulo_original": "Dune: Part Two",
+     "anio": 2024,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "Afirma que la película le flipó.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de la saga",
+     "estreno_espana": null,
+     "cita": "La segunda me flipó."
+    },
+    {
+     "titulo_es": "La llegada",
+     "titulo_original": "Arrival",
+     "anio": 2016,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "La considera una de las grandes películas del siglo.",
+     "tono": "entusiasta",
+     "contexto": "Repaso de la filmografía del director",
+     "estreno_espana": null,
+     "cita": "Me parece una de las grandes películas del siglo."
+    },
+    {
+     "titulo_es": "Prisioneros",
+     "titulo_original": "Prisoners",
+     "anio": 2013,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "La define como una película magistral y muy seria, donde no hace falta el humor.",
+     "tono": "positivo",
+     "contexto": "Análisis del tono del director",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Sicario",
+     "titulo_original": "Sicario",
+     "anio": 2015,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "Es una película que le gusta mucho.",
+     "tono": "positivo",
+     "contexto": "Repaso de la filmografía del director",
+     "estreno_espana": null,
+     "cita": "Sicario me gusta mucho."
+    },
+    {
+     "titulo_es": "Blade Runner 2049",
+     "titulo_original": "Blade Runner 2049",
+     "anio": 2017,
+     "director": "Denis Villeneuve",
+     "papel": "mencion",
+     "opinion": "La incluye en su racha de películas magistrales.",
+     "tono": "positivo",
+     "contexto": "Repaso de la carrera de Villeneuve",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Dune",
+     "titulo_original": "Dune",
+     "anio": 1984,
+     "director": "David Lynch",
+     "papel": "mencion",
+     "opinion": "Nota que, a diferencia de la de Villeneuve, la versión de Lynch sí tenía algo de humor.",
+     "tono": "mixto",
+     "contexto": "Comparación de tono entre directores",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "El señor de los anillos: El retorno del rey",
+     "titulo_original": "The Lord of the Rings: The Return of the King",
+     "anio": 2003,
+     "director": "Peter Jackson",
+     "papel": "mencion",
+     "opinion": "La menciona como ejemplo de un tercer capítulo que cierra una trilogía de forma integrada.",
+     "tono": "sin opinion",
+     "contexto": "Comparación con Dune 3 como cierre de trilogía",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Star Wars: Episodio VI - El retorno del Jedi",
+     "titulo_original": "Star Wars: Episode VI - Return of the Jedi",
+     "anio": 1983,
+     "director": "Richard Marquand",
+     "papel": "mencion",
+     "opinion": "Mencionada como uno de los grandes cierres de trilogía de la historia del cine.",
+     "tono": "sin opinion",
+     "contexto": "Comparación con Dune 3",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Ran",
+     "titulo_original": "Ran",
+     "anio": 1985,
+     "director": "Akira Kurosawa",
+     "papel": "mencion",
+     "opinion": "La menciona porque la secuencia de inicio de Dune 3 le recordó al estilo de Kurosawa.",
+     "tono": "positivo",
+     "contexto": "Influencia visual en la escena de arranque",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Lawrence de Arabia",
+     "titulo_original": "Lawrence of Arabia",
+     "anio": 1962,
+     "director": "David Lean",
+     "papel": "mencion",
+     "opinion": "Compara la experiencia visual de Dune 3 con la de este clásico por el uso de la arena y la escala.",
+     "tono": "positivo",
+     "contexto": "Comparación de escala visual",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "La Odisea",
+     "titulo_original": "The Odyssey",
+     "anio": 2024,
+     "director": "Desconocido",
+     "papel": "mencion",
+     "opinion": "Única película del año que pone al nivel de épica de Dune 3.",
+     "tono": "positivo",
+     "contexto": "Comparación de estrenos del año",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
   }
  }
 }
