@@ -56,7 +56,8 @@ def coincide(p, r):
         return False
     dirs = {norm(d) for d in r.get("directores") or []} - {""}
     esperados = {norm(x) for d in p.get("directores") or [] for x in re.split(r",| y | & ", d)}
-    return not dirs or bool(dirs & esperados)
+    # 11-dic-2026: si el catálogo no trae director, basta con título y año (antes se descartaba toda ficha con director)
+    return not dirs or not esperados or bool(dirs & esperados)
 
 
 def oficial(p, h):
@@ -308,7 +309,8 @@ def main():
             votos_ya = max(h.get("votos") or 0, c.get("fa_votos") or 0)
             if k not in ver or (nota_ya and votos_ya >= 500): continue
             visto = h.get("fecha") or h.get("ultimo_intento") or sin_nota.get(k) or "2000-01-01"
-            if (hoy - dt.date.fromisoformat(max(visto, sin_nota.get(k) or "2000-01-01"))).days < 3: continue
+            if not h.get("nota"): visto = max(visto, sin_nota.get(k) or "2000-01-01")  # con nota, manda su fecha
+            if (hoy - dt.date.fromisoformat(visto)).days < 3: continue
             lista.append((0 if nota_ya else 1, -(p["anio"] or 0), k, p)); continue
         prio = prioridad_fa(hechas.get(k), k in ver, sin_nota.get(k), p["anio"], hoy, a.todas)
         if prio is None:
@@ -321,7 +323,8 @@ def main():
         r = None
         try:
             anterior = hechas.get(k, {})
-            if anterior.get("revisar_primero") and oficial(p, anterior) and id_ficha(anterior.get("url")):
+            # 11-dic-2026: en --dudosas, si ya se conoce la ficha buena, se relee directamente (una petición, sin buscar)
+            if (anterior.get("revisar_primero") or a.dudosas) and oficial(p, anterior) and id_ficha(anterior.get("url")):
                 r = ficha(*descargar(anterior["url"]))
                 time.sleep(18 + 8 * random.random())
                 if not coincide(p, r) or not r.get("nota") or not r.get("votos"):
