@@ -131,34 +131,41 @@
   },
   "sc:the further mis adventures of cliff booth:2026": {
    "estado": "En observación",
-   "resumen": "The Further Mis-Adventures of Cliff Booth recupera al personaje de Brad Pitt con guion de Tarantino, un gancho si Once Upon a Time... in Hollywood te dio 4★.\nCalvo celebra la mezcla de romance y tensión, aunque tus cinco notas a Fincher promedian 3,2★.",
+   "resumen": "Calvo salió «muy contento» y FilmAffinity da 7,3 (554 votos), pero la prensa está dividida: Variety y AZFamily alaban la primera hora; Vague Visages y butwhytho la ven calculada. Fincher te sale a la baja (3,2 de media en 5 películas): verla en Netflix y decidir.",
    "sensacine": {
-    "linea": "En el comentario presentado como crítica hipotética, Calvo celebra cómo se mezclan el guion de Tarantino, la atmósfera de Fincher y el romance.",
+    "linea": "Le ha gustado muchísimo y se lo ha pasado francamente bien. Destaca la perfecta mezcla del guion tarantiniano con la atmósfera tensa y mal sana de Fincher, así como su carga romántica.",
+    "contexto": "Crítica hipotética de la secuela centrada en el personaje de Brad Pitt de Érase una vez en... Hollywood",
     "tono": "entusiasta",
     "video": "o_N6sXw3DNs"
    },
    "consenso": {
     "filmaffinity": 7.3,
-    "fa_votos": 387,
-    "letterboxd": 3.65,
-    "critica": "Metacritic 69. Time Out destaca el carisma de Pitt y considera ligera la aventura.",
+    "fa_votos": 554,
+    "letterboxd": null,
+    "fa_titulo": "Las nuevas desventuras de Cliff Booth",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film630924.html",
+    "critica": "Crítica mixta-positiva (3,5/5 en Fox19; «divertida pero frustrante»); IMDb 7,7. Sin Metacritic/RT localizados.",
     "fuentes": [
-     "https://www.filmaffinity.com/ve/film630924.html",
-     "https://www.nacionale.com/en/articles/is-cliff-booth-movie-good-reviews-rotten-tomatoes-brad-pitt",
-     "https://www.timeout.com/movies/the-further-mis-adventures-of-cliff-booth-review-2026",
-     "https://moviebara.com/en/movie/284768"
-    ]
+     "https://au.variety.com/2026/film/global/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-42758/",
+     "https://www.fox19.com/2026/12/02/further-mis-adventures-cliff-booth-fun-yet-frustrating/",
+     "https://vaguevisages.com/2026/12/03/the-further-mis-adventures-of-cliff-booth-review-netflix-movie-film-david-fincher/",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Once Upon a Time... in Hollywood tiene 4★, pero cinco películas de Fincher promedian 3,2★, con 2,5★ para The Killer.",
+    "texto": "Fincher: 5 películas con 3,2 de media (0,8 por debajo de Letterboxd). Brad Pitt: 4 con 3,5. Pesa en contra.",
     "a_favor": [
-     "Once Upon a Time... in Hollywood: 4★."
+     "Guion de Tarantino con Calvo entusiasta",
+     "Yahya Abdul-Mateen II: 2 películas, 3,75"
     ],
     "en_contra": [
-     "David Fincher: 3,2★ de media en 5 películas."
+     "Fincher: 5 películas, 3,2 de media",
+     "Brad Pitt: 4 películas, 3,5"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -782,34 +789,36 @@
    "estado_antes": "En observación"
   },
   "os:ray gunn": {
-   "titulo": "Ray Gunn",
    "estado": "En observación",
-   "resumen": "Brad Bird recupera un proyecto concebido hace décadas y mezcla animación, cine negro y ciencia ficción retrofuturista. Su 7,2 inicial en FilmAffinity y las críticas favorables a su diseño visual justifican seguirla.",
+   "resumen": "Brad Bird en animación para adultos con aire noir: FilmAffinity 7,5 pero con solo 91 votos y la crítica está dividida (RT 93% con 15 reseñas, otros hablan de «más promesa que resultado»). Espera a que haya más votos; llega a Netflix el 18-dic.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.2,
-    "fa_votos": 33,
+    "filmaffinity": 7.5,
+    "fa_votos": 91,
+    "letterboxd": null,
     "fa_titulo": "Ray Gunn",
-    "fa_titulo_original": null,
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film276777.html",
-    "letterboxd": 3.72,
-    "critica": "Metacritic 73. RogerEbert.com y Time Out celebran su imaginación retrofuturista; Variety e IndieWire encuentran menos convincente el guion.",
+    "critica": "RT 93% (15 reseñas); Laughing Place: «más promesa que resultado»; RogerEbert.com y Time Out la celebran.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film276777.html",
      "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
-     "https://www.timeout.com/movies/ray-gunn-review-2026",
-     "https://www.filmdraft.co/movies/ray-gunn/reviews"
-    ]
+     "https://www.laughingplace.com/entertainment/ray-gunn-review-brad-bird-netflix/",
+     "https://www.cinemablend.com/movies/netflix-ray-gunn-reviews-mixed-big-reason-brad-bird-pixar-incredibles-ratatouille",
+     "https://www.filmaffinity.com/es/film276777.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Has valorado dos películas con Scarlett Johansson con una media de 3,75★, exactamente tu media general.",
+    "texto": "Solo Scarlett Johansson (2 películas, 3,75). Sin notas tuyas de Brad Bird.",
     "a_favor": [
-     "Jojo Rabbit: 4★"
+     "Imaginación retrofuturista elogiada"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Guion estirado según parte de la crítica",
+     "Solo 91 votos en FilmAffinity"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -10792,10 +10801,10 @@
   },
   "lb:ran": {
    "estado": "Imprescindible",
-   "resumen": "Ran (1985), de Kurosawa: El rey Lear en el Japón feudal. RT 96%, Letterboxd 4,51. Calvo la llama la última gran película de samuráis de Kurosawa y elogia su color.",
+   "resumen": "Obra cumbre de Kurosawa: FilmAffinity 8,0 (29.927 votos) y Letterboxd 4,51. Calvo la llama «la última gran película de samuráis» y alaba su color y composición. Cine de autor clásico que merece pantalla grande.",
    "sensacine": {
-    "linea": "La última gran película de samuráis de Kurosawa; elogia su color",
-    "contexto": "Sexta recomendación de la retrospectiva",
+    "linea": "La llama la última gran película de samuráis de Kurosawa y elogia su color. El director artístico del juego destaca la composición de castillos, banderas y ejércitos.",
+    "contexto": "Sexta recomendación. Adaptación de El rey Lear y referencia visual directa para Sucker Punch.",
     "tono": "entusiasta",
     "video": "64-9R7-JSCg"
    },
@@ -10803,17 +10812,23 @@
     "filmaffinity": 8.0,
     "fa_votos": 29927,
     "letterboxd": 4.51,
-    "critica": "RT 96%: debe ser obligatoria para fans de westerns, bélicas o cine de época.",
+    "fa_titulo": "Ran",
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film782065.html",
+    "critica": "Letterboxd 4,51 (307.005 votos); FilmAffinity 8,0; Calvo elogia color y composición.",
     "fuentes": [
-     "https://editorial.rottentomatoes.com/m/ran"
-    ]
+     "https://www.filmaffinity.com/es/film782065.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No tienes notas de Kurosawa; drama 3,79 (n=98).",
-    "a_favor": [],
+    "texto": "Sin notas tuyas de Kurosawa. Drama (99 pelis): 3,78 de media. Decide el consenso.",
+    "a_favor": [
+     "Cine de autor clásico"
+    ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -11270,38 +11285,36 @@
   },
   "lb:blade-runner-2049": {
    "estado": "Imprescindible",
-   "resumen": "Villeneuve desarrolla una ciencia ficción existencial sobre la identidad, la memoria y la naturaleza humana mediante una puesta en escena monumental. Uno de los ejemplos más representativos de blockbuster convertido en cine de autor.",
+   "resumen": "Secuela de culto con Metacritic 81 y RT «Certified Fresh». Villeneuve te sale alto (4 películas, 4,12 de media). Calvo: la secuela que consolidó la visión autoral en los grandes estudios. Larga, pero compensa.",
    "sensacine": {
-    "linea": "Calvo la considera una obra maestra absoluta y destaca su capacidad para ampliar el legado original mediante el existencialismo y la potencia visual.",
-    "tono": "entusiasta",
-    "video": "2jDiTWFx2Dw"
+    "linea": "Gran secuela de culto que consolidó la confianza de los grandes estudios en la visión autoral de Villeneuve.",
+    "contexto": "Antecedentes de Villeneuve antes de dirigir Dune",
+    "tono": "positivo",
+    "video": "ZaBRuz-V0lw"
    },
    "consenso": {
-    "filmaffinity": 7.0,
-    "fa_votos": 49881,
-    "fa_titulo": "Blade Runner 2049",
-    "fa_titulo_original": "Blade Runner 2049",
-    "fa_anio": 2017,
-    "fa_url": "https://www.filmaffinity.com/es/film236626.html",
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": 4.1,
-    "critica": "Dos Oscar, por fotografía y efectos visuales; The Guardian le otorgó la máxima puntuación y la crítica destacó su ambición estética y filosófica.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 81 (54 reseñas); RT Certified Fresh; Letterboxd 4,10.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film236626.html",
-     "https://www.metacritic.com/movie/blade-runner-2049/critic-reviews/"
+     "https://legacy.prod.metacritic.com/movie/blade-runner-2049/critic-reviews",
+     "https://rottentomatoes.com/m/blade_runner_2049"
     ]
    },
    "encaje": {
-    "texto": "Dune: Part Two (5★) y 2001: A Space Odyssey (5★) son referencias claras por su escala visual y ambición filosófica.",
+    "texto": "Denis Villeneuve: 4 películas con 4,12 de media (cerca de lo que da Letterboxd).",
     "a_favor": [
-     "Villeneuve: 4.12★ en 4 películas",
-     "Dune: Part Two: 5★",
-     "2001: A Space Odyssey: 5★"
+     "Villeneuve: 4 películas, 4,12"
     ],
     "en_contra": [
-     "Dune: 3.5★"
+     "Ciencia ficción: 3,53 de media (30 pelis)"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -15826,37 +15839,36 @@
   },
   "lb:lawrence-of-arabia": {
    "estado": "Imprescindible",
-   "resumen": "Una de las grandes epopeyas de la historia del cine, ganadora de siete Óscar. Su monumental puesta en escena, fotografía y exploración de la ambigüedad moral del protagonista encajan con tu interés por el cine de gran ambición formal.",
+   "resumen": "FilmAffinity 8,0 (49.607 votos), Letterboxd 4,42. Calvo: verla en el móvil «merece cadena perpetua»; es para pantalla grande. Épica de David Lean de casi 4 horas.",
    "sensacine": {
-    "linea": "Calvo la considera una obra de arte cuya dimensión visual merece una pantalla grande.",
+    "linea": "Sostiene de forma tajante que ver esta obra de arte en un teléfono móvil merece prisión perpetua.",
+    "contexto": "Reacción irónica ante las declaraciones de Ted Sarandos",
     "tono": "entusiasta",
     "video": "1Cqmp9bPRM8"
    },
    "consenso": {
     "filmaffinity": 8.0,
     "fa_votos": 49607,
+    "letterboxd": 4.42,
     "fa_titulo": "Lawrence de Arabia",
-    "fa_titulo_original": null,
     "fa_anio": 1962,
     "fa_url": "https://www.filmaffinity.com/es/film953245.html",
-    "letterboxd": 4.42,
-    "critica": "Siete Óscar; Roger Ebert la incluye entre las grandes obras de la historia del cine.",
+    "critica": "Letterboxd 4,42 (440.879 votos); FilmAffinity 8,0 (49.607).",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film953245.html",
-     "https://www.rogerebert.com/reviews/great-movie-lawrence-of-arabia-1962"
-    ]
+     "https://www.filmaffinity.com/es/film953245.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Su épica visual, sus paisajes desérticos y la construcción de un líder ambiguo conectan especialmente con Dune: Part Two (5★).",
+    "texto": "Sin notas tuyas de David Lean. Aventura: 3,78; bélico: 3,93.",
     "a_favor": [
-     "Dune: Part Two: 5★.",
-     "Cine bélico: 3,93★ en 7 títulos."
+     "Bélico: 3,93 de media (7 pelis)"
     ],
     "en_contra": [
-     "Cine histórico: 3,69★ en 8 títulos."
+     "Casi 4 horas"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -25928,35 +25940,36 @@
   },
   "sc:the lord of the rings the return of the king:2003": {
    "estado": "Probable",
-   "resumen": "Una culminación monumental del cine fantástico, ganadora de once Óscar. Destacan su escala y su espectacularidad, aunque Calvo cuestiona su Óscar a mejor película.",
+   "resumen": "Metacritic 94, RT 94% y 11 Oscars; Calvo entusiasta con la trilogía. Es fantasía épica, y el género te sale a la baja (3,57), así que Probable, no Imprescindible.",
    "sensacine": {
-    "linea": "Calvo admira la trilogía, pero considera superiores Mystic River, Lost in Translation y Master and Commander.",
-    "tono": "mixto",
-    "video": "J_BmOXX8bNk"
+    "linea": "la trilogía magnífica del señor de los anillos",
+    "contexto": "",
+    "tono": "entusiasta",
+    "video": "oH2YLBKe_2Y"
    },
    "consenso": {
-    "filmaffinity": 8.2,
-    "fa_votos": 189981,
-    "fa_titulo": "El señor de los anillos: El retorno del rey",
-    "fa_titulo_original": "The Lord of the Rings: The Return of the King",
-    "fa_anio": 2003,
-    "fa_url": "https://www.filmaffinity.com/es/film226427.html",
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "Once Óscar de once nominaciones; Roger Ebert elogia la dimensión monumental de la adaptación.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 94 (41 reseñas); RT 94% (280); 11 Oscars en 2004.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film226427.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php",
-     "https://www.rogerebert.com/reviews/lord-of-the-rings-the-return-of-the-king-2003"
+     "https://www.imdb.de/title/tt0167260/criticreviews",
+     "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king"
     ]
    },
    "encaje": {
-    "texto": "Su construcción de un universo fantástico y su ambición épica pueden conectar con Dune: Part Two (5★).",
+    "texto": "Fantasía: 15 películas con 3,57 (0,28 por debajo de Letterboxd).",
     "a_favor": [
-     "Dune: Part Two (5★)"
+     "Consenso excepcional"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Fantasía: 3,57 de media"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -42315,7 +42328,7 @@
   },
   "lb:arrival-2016": {
    "estado": "Imprescindible",
-   "resumen": "Villeneuve: Metacritic 81, Rotten Tomatoes 94% y Letterboxd 4,14. Tu media con él es 4,12 en 4 películas (Dune Part Two 5★, Prisoners e Incendies 4★). SensaCine dice que cambió la ciencia ficción. Encaje claro.",
+   "resumen": "Villeneuve (4 películas, 4,12 de media) y consenso fuerte: FilmAffinity 7,4 con 71.981 votos, Letterboxd 4,14. Calvo dice que cambió la ciencia ficción. Misterio: 3,87 en tus notas.",
    "sensacine": {
     "linea": "Considera que cambió el género de la ciencia ficción y supuso un salto de escala clave en la carrera de Villeneuve.",
     "contexto": "Evolución profesional de Denis Villeneuve hacia las superproducciones",
@@ -42323,28 +42336,29 @@
     "video": "ZaBRuz-V0lw"
    },
    "consenso": {
-    "letterboxd": 4.14,
-    "critica": "Metacritic 81; Rotten Tomatoes 94% (327 reseñas)",
-    "fuentes": [
-     "https://www.imdb.de/title/tt2543164/criticreviews/",
-     "https://www.rottentomatoes.com/m/arrival_2016"
-    ],
     "filmaffinity": 7.4,
     "fa_votos": 71981,
+    "letterboxd": 4.14,
     "fa_titulo": "La llegada",
     "fa_anio": 2016,
     "fa_url": "https://www.filmaffinity.com/es/film420650.html",
+    "critica": "FilmAffinity 7,4 (71.981); Letterboxd 4,14 (2,8 M votos); IMDb 7,9.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film420650.html"
+    ],
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Villeneuve: 4 películas, media 4,12 (Dune: Part Two 5★).",
+    "texto": "Villeneuve: 4 películas, 4,12. Misterio: 27 pelis con 3,87.",
     "a_favor": [
-     "Villeneuve: media 4,12 en 4 películas",
-     "Misterio: media 3,82"
+     "Villeneuve: 4 películas, 4,12",
+     "Misterio: 3,87"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Ciencia ficción: 3,53"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
   },
@@ -44957,13 +44971,1365 @@
    "fecha": "2026-12-10",
    "historial": [],
    "estado_antes": null
+  },
+  "sc:superman:2025": {
+   "estado": "Pasa",
+   "resumen": "Blockbuster de superhéroes sin interés de autor: Metacritic ~68 y RT ~83%, correcto pero no es lo tuyo. SensaCine no la valora. Sin nota de FilmAffinity en tus datos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Rotten Tomatoes ~83%, Metacritic ~68 (julio 2025).",
+    "fuentes": [
+     "https://comicbookmovie.com/superman/supermans-rotten-tomatoes-score-revealed---heres-how-it-compares-to-the-man-of-steels-previous-movies-a222666",
+     "https://beebom.com/superman-2025-rotten-tomatoes-ratings-promises-bright-future-dcu/amp/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso (bueno, pero comercial).",
+    "a_favor": [],
+    "en_contra": [
+     "Superhéroes comerciales: no es tu perfil"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:zatoichi:2003": {
+   "estado": "Probable",
+   "resumen": "Kitano ganó el León de Plata a mejor director en Venecia; Metacritic 75 y RT 87%. Samurái ciego con humor y violencia estilizada. Calvo la valora en positivo.",
+   "sensacine": {
+    "linea": "Valoración positiva sin detalle",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "j27zbRXCswY"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 75 (33 reseñas); RT 87% (127); León de Plata en Venecia 2003.",
+    "fuentes": [
+     "https://en.wikipedia.org/wiki/Zat%C5%8Dichi_(2003_film)",
+     "https://www.rottentomatoes.com/m/zatoichi_2003"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Kitano.",
+    "a_favor": [
+     "Cine de autor premiado"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:ban do:2020": {
+   "estado": "Pasa",
+   "resumen": "Secuela de «Train to Busan» más espectáculo que cine de autor: Metacritic 51, RT 55%. Calvo la disfruta como locura tipo Mad Max, pero la crítica la ve «episódica».",
+   "sensacine": {
+    "linea": "Le parece una secuela muy disfrutable y loca que se abre al espectáculo distópico, combinando referencias a '28 semanas después', 'Doomsday' y 'Mad Max 2'.",
+    "contexto": "Festival de Sitges 2020",
+    "tono": "positivo",
+    "video": "2jGQ3w7i15c"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 51 (26 reseñas); RT 55% (132).",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/peninsula",
+     "https://www.hollywoodreporter.com/news/peninsula-ban-do-film-review"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Yeon Sang-ho; el cine coreano te sube, pero esta es secuela comercial.",
+    "a_favor": [
+     "Cine coreano"
+    ],
+    "en_contra": [
+     "Crítica tibia"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:sin-city": {
+   "estado": "Probable",
+   "resumen": "Estética radical de Rodriguez/Miller; FilmAffinity 7,4 (123.231 votos), Letterboxd 3,71. Bruce Willis te sale muy alto (2 películas, 4,5). Calvo no la comenta.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 123231,
+    "letterboxd": 3.71,
+    "fa_titulo": "Sin City (Ciudad del pecado)",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film495832.html",
+    "critica": "FilmAffinity 7,4 (123.231 votos); Letterboxd 3,71; IMDb 8,0.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film495832.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Bruce Willis: 2 películas, 4,5. Thriller 3,87 y crimen 3,91.",
+    "a_favor": [
+     "Bruce Willis: 2 pelis, 4,5",
+     "Crimen: 3,91"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-green-mile": {
+   "estado": "Probable",
+   "resumen": "Letterboxd 4,31 (1,5 M votos) e IMDb 8,6: consenso excepcional para un drama carcelario de Darabont sobre Stephen King. Larga (3 h) y sentimental; Calvo la valora en positivo.",
+   "sensacine": {
+    "linea": "Película mítica surgida de la colaboración entre Stephen King y Frank Darabont.",
+    "contexto": "Repaso a colaboraciones entre director y autor",
+    "tono": "positivo",
+    "video": "P5WDKbX8054"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.31,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 4,31 (1,57 M votos); IMDb 8,6.",
+    "fuentes": [
+     "https://letterboxd.com/film/the-green-mile/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Darabont. Crimen: 3,91; fantasía: 3,57.",
+    "a_favor": [
+     "Consenso excepcional"
+    ],
+    "en_contra": [
+     "Sentimental y larga"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:thor-the-dark-world": {
+   "estado": "Pasa",
+   "resumen": "Peor valorada del MCU (Metacritic 57, RT ~66-74%); Letterboxd 2,34. Relleno de franquicia.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.34,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 57; Letterboxd 2,34.",
+    "fuentes": [
+     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/",
+     "https://time.com/5531408/best-reviewed-marvel-movies"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin datos de encaje relevantes; consenso flojo.",
+    "a_favor": [],
+    "en_contra": [
+     "Letterboxd 2,34"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-incredible-hulk": {
+   "estado": "Pasa",
+   "resumen": "Letterboxd 2,59. Calvo: un montaje a machetazos recortó a los secundarios. Edward Norton te sale bajo (4 películas, 3,38).",
+   "sensacine": {
+    "linea": "Una película perjudicada por un montaje a machetazos que redujo la presencia de grandes secundarios a la mínima expresión.",
+    "contexto": "",
+    "tono": "mixto",
+    "video": "Go1jFpgGNAI"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.59,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 2,59; Calvo: montaje a machetazos.",
+    "fuentes": [
+     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
+    ]
+   },
+   "encaje": {
+    "texto": "Edward Norton: 4 películas con 3,38 (0,71 por debajo de Letterboxd).",
+    "a_favor": [],
+    "en_contra": [
+     "Norton: 3,38"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:iron-man-3": {
+   "estado": "Pasa",
+   "resumen": "Letterboxd 3,16; Marvel comercial sin interés de autor. RT 79%.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.16,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 3,16; RT 79%.",
+    "fuentes": [
+     "https://collider.com/mcu-movies-ranked-rotten-tomatoes/"
+    ]
+   },
+   "encaje": {
+    "texto": "Paltrow: 2 películas, 4,25; Kingsley: 3,75. No compensa.",
+    "a_favor": [],
+    "en_contra": [
+     "Marvel comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:iron-man-2": {
+   "estado": "Pasa",
+   "resumen": "De lo más flojo del MCU: Metacritic 57, Letterboxd 3,09.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.09,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 57; RT 73-77%; Letterboxd 3,09.",
+    "fuentes": [
+     "https://www.cbr.com/mcu-movies-ranked-by-critic-reviews/2/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin encaje destacable.",
+    "a_favor": [],
+    "en_contra": [
+     "Letterboxd 3,09"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:captain-america-civil-war": {
+   "estado": "Pasa",
+   "resumen": "Metacritic 66, RT 75-80%, Letterboxd 3,71. Correcta pero Marvel de equipo; no es tu cine.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.71,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 66; Letterboxd 3,71.",
+    "fuentes": [
+     "https://www.cbr.com/mcu-movies-ranked-by-critic-reviews/2/"
+    ]
+   },
+   "encaje": {
+    "texto": "Johansson: 2 películas, 3,75; el género de acción te sale a 3,75.",
+    "a_favor": [],
+    "en_contra": [
+     "Marvel comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:captain-america-the-winter-soldier": {
+   "estado": "Pasa",
+   "resumen": "La mejor de los Capitán América (Metacritic 70, RT 90%, Letterboxd 3,79) y Calvo casi la corona como su favorita del MCU, pero sigue siendo Marvel.",
+   "sensacine": {
+    "linea": "Considera que es prácticamente su película favorita de todo el Universo Cinematográfico de Marvel.",
+    "contexto": "Comparación del tono de espionaje y suspense",
+    "tono": "entusiasta",
+    "video": "DYELvWdB2jE"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.79,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 70; RT 90%; Letterboxd 3,79.",
+    "fuentes": [
+     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de los Russo.",
+    "a_favor": [
+     "Thriller político con buena crítica"
+    ],
+    "en_contra": [
+     "Marvel comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:captain-america-the-first-avenger": {
+   "estado": "Pasa",
+   "resumen": "Letterboxd 3,38; origen de franquicia. Calvo solo elogia el efecto digital de Chris Evans.",
+   "sensacine": {
+    "linea": "Elogia como un logro técnico increíble el efecto digital utilizado para encoger el cuerpo del personaje de Chris Evans.",
+    "contexto": "Ejemplo de buenos efectos visuales e innovaciones cuidadas en los inicios de Marvel Studios",
+    "tono": "entusiasta",
+    "video": "ZaBRuz-V0lw"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.38,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 3,38.",
+    "fuentes": [
+     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin encaje destacable.",
+    "a_favor": [],
+    "en_contra": [
+     "Marvel comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spider-man-homecoming": {
+   "estado": "Pasa",
+   "resumen": "RT 92% pero Letterboxd 3,51. Jon Watts: viste una suya con un 3,0; Tom Holland te sale bajo (3 películas, 3,17).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.51,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT 92%; Letterboxd 3,51.",
+    "fuentes": [
+     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score"
+    ]
+   },
+   "encaje": {
+    "texto": "Tom Holland: 3 películas, 3,17 (0,9 por debajo de Letterboxd).",
+    "a_favor": [],
+    "en_contra": [
+     "Holland: 3,17"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-amazing-spider-man-2": {
+   "estado": "Pasa",
+   "resumen": "RT ~52%, Metacritic 53: de lo más flojo de Spider-Man.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.29,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT ~52%; Metacritic 53.",
+    "fuentes": [
+     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score",
+     "https://www.comicbookmovie.com/spider-man/spider-man-every-movie-ranked-according-to-their-rotten-tomatoes-score-a178589"
+    ]
+   },
+   "encaje": {
+    "texto": "Emma Stone: 3 películas, 4,0, pero no basta.",
+    "a_favor": [],
+    "en_contra": [
+     "Crítica floja"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-amazing-spider-man": {
+   "estado": "Pasa",
+   "resumen": "Reinicio comercial; Letterboxd 3,61. Sin interés de autor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.61,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 3,61.",
+    "fuentes": [
+     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score"
+    ]
+   },
+   "encaje": {
+    "texto": "Emma Stone 4,0 (3 pelis), Irrfan Khan 4,0 (2).",
+    "a_favor": [],
+    "en_contra": [
+     "Superhéroes comerciales"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spider-man-3": {
+   "estado": "Pasa",
+   "resumen": "Metacritic 59, RT ~62%; fue muy criticada en su estreno (Calvo lo recuerda) y Raimi se alejó de los superhéroes.",
+   "sensacine": {
+    "linea": "Recuerda que fue muy criticada en su estreno, lo que motivó que el director se alejase temporalmente de los superhéroes.",
+    "contexto": "Repaso a la filmografía de Sam Raimi",
+    "tono": "mixto",
+    "video": "XsAqMtj_f0g"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.28,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 59; RT 62%.",
+    "fuentes": [
+     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score",
+     "https://www.comicbookmovie.com/spider-man/spider-man-every-movie-ranked-according-to-their-rotten-tomatoes-score-a178589"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin encaje destacable.",
+    "a_favor": [],
+    "en_contra": [
+     "Crítica floja"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spider-man": {
+   "estado": "Pasa",
+   "resumen": "Metacritic 73, RT 90%; Calvo elogia la música de Elfman. Buena para su género, pero superhéroes.",
+   "sensacine": {
+    "linea": "Elogia la banda sonora de Danny Elfman por tener alma, heroísmo, tragedia e identidad sonora propia.",
+    "contexto": "Comparativa de bandas sonoras de superhéroes",
+    "tono": "entusiasta",
+    "video": "7YpivYUnMY0"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.88,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 73; RT 90%; Letterboxd 3,88.",
+    "fuentes": [
+     "https://comicbookmovie.com/spider_man/into-the-spider_verse/from-2002s-spider-man-to-across-the-spider-verse-every-movie-ranked-according-to-rotten-tomatoes-a203582"
+    ]
+   },
+   "encaje": {
+    "texto": "Willem Dafoe: 3 películas, 3,83.",
+    "a_favor": [],
+    "en_contra": [
+     "Superhéroes comerciales"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-great-dictator": {
+   "estado": "Probable",
+   "resumen": "Clásico de Chaplin: RT 92% y Letterboxd 4,33 (212.762 votos). Sátira de Hitler con el discurso final famoso. Corta de leer, fácil de ver.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.33,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT 92% (52 reseñas); Letterboxd 4,33.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/great_dictator"
+    ]
+   },
+   "encaje": {
+    "texto": "Comedia 3,71; bélico 3,93. Sin notas de Chaplin.",
+    "a_favor": [
+     "Bélico 3,93"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-good-the-bad-and-the-ugly": {
+   "estado": "Imprescindible",
+   "resumen": "Letterboxd 4,51 (860.564 votos), IMDb 8,8. Italia te sale alto (3 películas, 4,33). Western de Leone de casi 3 h.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.51,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 4,51 (860.564); IMDb 8,8.",
+    "fuentes": [
+     "https://letterboxd.com/film/the-good-the-bad-and-the-ugly/"
+    ]
+   },
+   "encaje": {
+    "texto": "Italia: 3 películas con 4,33 (0,28 por encima de Letterboxd).",
+    "a_favor": [
+     "Italia: 4,33 (3 pelis)"
+    ],
+    "en_contra": [
+     "Casi 3 horas"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:scarface-1983": {
+   "estado": "Probable",
+   "resumen": "Letterboxd 4,16 (1,9 M votos), RT ~87%. Calvo: «superemblemática, más pop y más loca». De Palma; crimen te sale a 3,91.",
+   "sensacine": {
+    "linea": "Es una película superfemblemática, más pop y más loca.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "LuPBO1AazAI"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.16,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "RT ~87%; Letterboxd 4,16.",
+    "fuentes": [
+     "https://cis.upenn.edu/~cis110/current/py/lectures/examples/full_rotten.html"
+    ]
+   },
+   "encaje": {
+    "texto": "Crimen: 27 pelis con 3,91. Sin notas de De Palma.",
+    "a_favor": [
+     "Crimen: 3,91"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:split-2016": {
+   "estado": "Probable",
+   "resumen": "Letterboxd 3,55. Viste otra de Shyamalan que puntuaste con 5★ (solo una). Terror/thriller te sale ligeramente alto.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.55,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 3,55 (2 M votos); IMDb 7,3.",
+    "fuentes": [
+     "https://letterboxd.com/film/split-2016/"
+    ]
+   },
+   "encaje": {
+    "texto": "Shyamalan: viste una (5★). Terror 3,69 y thriller 3,87.",
+    "a_favor": [
+     "Terror: 3,69 (+0,12)"
+    ],
+    "en_contra": [
+     "Solo una nota de Shyamalan"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:judas-and-the-black-messiah": {
+   "estado": "Probable",
+   "resumen": "Metacritic 84, RT 96%. LaKeith Stanfield (3 películas, 4,33) y Jesse Plemons (3, 4,0) te encajan; Kaluuya, no (3,25). Calvo: gran película con interpretaciones magníficas.",
+   "sensacine": {
+    "linea": "Una gran película que representa el movimiento actual, con una magnífica interpretación de sus protagonistas.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "vxBSNpBFcOc"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.04,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 84 (49 reseñas); RT 96%.",
+    "fuentes": [
+     "https://imdb.com/title/tt9784798/criticreviews"
+    ]
+   },
+   "encaje": {
+    "texto": "Stanfield: 3 pelis, 4,33. Plemons: 3, 4,0. Kaluuya: 2, 3,25.",
+    "a_favor": [
+     "Stanfield 4,33",
+     "Plemons 4,0"
+    ],
+    "en_contra": [
+     "Kaluuya 3,25"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-post-2017": {
+   "estado": "Pasa",
+   "resumen": "Spielberg te sale en la media (4 películas, 3,75) y la película es un drama político correcto (Letterboxd 3,51). Sin gancho especial.",
+   "sensacine": {
+    "linea": "Modelo de cine político americano distinto, aunque no exactamente comparable por el contexto.",
+    "contexto": "comparación de modelos de cine político",
+    "tono": "sin opinion",
+    "video": "J8FOCTNjSaE"
+   },
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.51,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 3,51.",
+    "fuentes": [
+     "https://letterboxd.com/film/the-post-2017/"
+    ]
+   },
+   "encaje": {
+    "texto": "Spielberg: 4 películas con 3,75.",
+    "a_favor": [],
+    "en_contra": [
+     "Drama menor"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:battleship-potemkin": {
+   "estado": "Probable",
+   "resumen": "Clásico mudo: FilmAffinity 8,0 (29.962 votos), Letterboxd 3,99. Histórico y corto; interés más de cine que de disfrute.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.0,
+    "fa_votos": 29962,
+    "letterboxd": 3.99,
+    "fa_titulo": "El acorazado Potemkin",
+    "fa_anio": 1925,
+    "fa_url": "https://www.filmaffinity.com/es/film961390.html",
+    "critica": "FilmAffinity 8,0; Letterboxd 3,99.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film961390.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Eisenstein.",
+    "a_favor": [
+     "Clásico"
+    ],
+    "en_contra": [
+     "Muy histórica"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:possessor": {
+   "estado": "Probable",
+   "resumen": "Terror de ciencia ficción de Brandon Cronenberg: Metacritic 72, Letterboxd 3,54, FilmAffinity 6,0 (5.351 votos). Violenta y fría; encaja con tu gusto por el terror de autor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.0,
+    "fa_votos": 5351,
+    "letterboxd": 3.54,
+    "fa_titulo": "Possessor",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film879212.html",
+    "critica": "Metacritic 72 (28 reseñas); Letterboxd 3,54.",
+    "fuentes": [
+     "https://imdb.de/title/tt5918982/criticreviews/",
+     "https://www.filmaffinity.com/es/film879212.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 36 pelis, 3,69 (+0,12). Thriller 3,87.",
+    "a_favor": [
+     "Terror de autor"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,0"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:spiral-from-the-book-of-saw": {
+   "estado": "Pasa",
+   "resumen": "Letterboxd 2,04, IMDb 5,2: secuela de Saw sin interés.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.04,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 2,04; IMDb 5,2.",
+    "fuentes": [
+     "https://letterboxd.com/film/spiral-from-the-book-of-saw/"
+    ]
+   },
+   "encaje": {
+    "texto": "Terror te sube, pero esta es floja.",
+    "a_favor": [],
+    "en_contra": [
+     "Consenso muy flojo"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:yi-yi": {
+   "estado": "Imprescindible",
+   "resumen": "Obra maestra de Edward Yang: Letterboxd 4,53, FilmAffinity 7,6. Calvo la incluye entre las tres películas «increíbles» de su lista. Drama taiwanés de 3 h.",
+   "sensacine": {
+    "linea": "La incluye entre las tres películas increíbles de esa edición.",
+    "contexto": "En competición en Cannes 2000.",
+    "tono": "entusiasta",
+    "video": "E_3WdtFdDWw"
+   },
+   "consenso": {
+    "filmaffinity": 7.6,
+    "fa_votos": 3957,
+    "letterboxd": 4.53,
+    "fa_titulo": "Yi Yi",
+    "fa_anio": 2000,
+    "fa_url": "https://www.filmaffinity.com/es/film243213.html",
+    "critica": "Letterboxd 4,53 (212.324 votos); FilmAffinity 7,6 (3.957).",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film243213.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Yang; drama: 3,78.",
+    "a_favor": [
+     "Calvo entusiasta"
+    ],
+    "en_contra": [
+     "3 horas"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:husbands": {
+   "estado": "En observación",
+   "resumen": "Cassavetes: FilmAffinity 6,8 (1.713 votos), Letterboxd 3,78. Cine de actores muy áspero; no hay señales claras de encaje.",
+   "sensacine": {
+    "linea": "La menciona simplemente como parte del grupo de películas que transcurren en una noche.",
+    "contexto": "Lista de cine de 'una sola noche'",
+    "tono": "sin opinion",
+    "video": "dzt4jdSQYRk"
+   },
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 1713,
+    "letterboxd": 3.78,
+    "fa_titulo": "Maridos",
+    "fa_anio": 1970,
+    "fa_url": "https://www.filmaffinity.com/es/film146204.html",
+    "critica": "FilmAffinity 6,8; Letterboxd 3,78.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film146204.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Cassavetes.",
+    "a_favor": [],
+    "en_contra": [
+     "Muy áspera"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:possession": {
+   "estado": "Imprescindible",
+   "resumen": "Culto del terror de autor extremo: Letterboxd 4,02 (569.762 votos), Metacritic 75; FilmAffinity 6,6. Calvo no la comenta. Adjani + Sam Neill, intensísima.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 6744,
+    "letterboxd": 4.02,
+    "fa_titulo": "La posesión",
+    "fa_anio": 1981,
+    "fa_url": "https://www.filmaffinity.com/es/film713191.html",
+    "critica": "Metacritic 75 (10 reseñas); Letterboxd 4,02 (569.762).",
+    "fuentes": [
+     "https://m.imdb.com/title/tt0082933/criticreviews",
+     "https://www.filmaffinity.com/es/film713191.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror: 36 pelis, 3,69 (+0,12). Francia 3,78.",
+    "a_favor": [
+     "Terror de autor y extremo"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,6"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:sunrise-a-song-of-two-humans": {
+   "estado": "Imprescindible",
+   "resumen": "Murnau, 1927: FilmAffinity 8,4 (15.559 votos), Letterboxd 4,17. Quinta en la encuesta de Sight & Sound de 2012; Calvo: «podría ser la mejor película de la historia». Muda.",
+   "sensacine": {
+    "linea": "Podría ser la mejor película de la historia del cine.",
+    "contexto": "elogio a la obra de Murnau",
+    "tono": "entusiasta",
+    "video": "mHXlZPOfHss"
+   },
+   "consenso": {
+    "filmaffinity": 8.4,
+    "fa_votos": 15559,
+    "letterboxd": 4.17,
+    "fa_titulo": "Amanecer",
+    "fa_anio": 1927,
+    "fa_url": "https://www.filmaffinity.com/es/film357856.html",
+    "critica": "Sight & Sound: 5ª (2012), 11ª (2022); FilmAffinity 8,4.",
+    "fuentes": [
+     "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012",
+     "https://www.cbsnews.com/amp/minnesota/pictures/the-25-greatest-movies-ever-sight-sound-2022-critics-poll-results",
+     "https://www.filmaffinity.com/es/film357856.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance te sale bajo (3,5), pero el consenso es muy fuerte.",
+    "a_favor": [
+     "Consenso excepcional"
+    ],
+    "en_contra": [
+     "Romance: 3,5"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:millennium-mambo": {
+   "estado": "Probable",
+   "resumen": "Hou Hsiao-hsien: FilmAffinity 6,7, Letterboxd 3,81. Calvo: «meditación etérea sobre la juventud». Lenta y de ambiente.",
+   "sensacine": {
+    "linea": "Una meditación orgánica y etérea de lo que significa estar en la frontera de la juventud y la desorientación.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 2423,
+    "letterboxd": 3.81,
+    "fa_titulo": "Millennium Mambo",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film242210.html",
+    "critica": "FilmAffinity 6,7; Letterboxd 3,81.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film242210.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas de Hou.",
+    "a_favor": [],
+    "en_contra": [
+     "Muy lenta"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:oasis": {
+   "estado": "Imprescindible",
+   "resumen": "Lee Chang-dong: León de Plata a la dirección y premio Mastroianni (Moon So-ri) en Venecia 2002. Letterboxd 4,07; Calvo está «absolutamente apasionado». Cine coreano: 6 películas con 4,58 en tus notas.",
+   "sensacine": {
+    "linea": "Le apasiona absolutamente y la sitúa entre las mejores películas del siglo XXI por narrar una historia dramática sin caer en ningún instante en el melodrama barato.",
+    "contexto": "Mencionada al repasar la filmografía de Lee Chang-dong",
+    "tono": "entusiasta",
+    "video": "gIr6DB7adgo"
+   },
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 1818,
+    "letterboxd": 4.07,
+    "fa_titulo": "Oasis",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film397369.html",
+    "critica": "Letterboxd 4,07; Venecia 2002: dirección y Mastroianni; FilmAffinity 7,4.",
+    "fuentes": [
+     "https://en.wikipedia.org/wiki/Oasis_(2002_film)",
+     "https://wikipedia.com/wiki/2002_Venice_Film_Festival",
+     "https://www.filmaffinity.com/es/film397369.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Corea del Sur: 6 películas con 4,58 (+0,47).",
+    "a_favor": [
+     "Corea: 4,58 (6 pelis)"
+    ],
+    "en_contra": [
+     "Romance: 3,5"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:2046": {
+   "estado": "Probable",
+   "resumen": "Wong Kar-wai: Metacritic 78, Letterboxd 4,05; FilmAffinity 7,0. Romance y ciencia ficción te salen bajos.",
+   "sensacine": {
+    "linea": "Valoración positiva sin detalle",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "j27zbRXCswY"
+   },
+   "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 26120,
+    "letterboxd": 4.05,
+    "fa_titulo": "2046",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film138562.html",
+    "critica": "Metacritic 78 (34); Letterboxd 4,05.",
+    "fuentes": [
+     "https://www.wikipedia.org/wiki/2046_(film)",
+     "https://legacy.prod.metacritic.com/movie/2046/critic-reviews",
+     "https://www.filmaffinity.com/es/film138562.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance 3,5 (-0,47); ciencia ficción 3,53.",
+    "a_favor": [
+     "Autor"
+    ],
+    "en_contra": [
+     "Romance bajo"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:melancholia": {
+   "estado": "Probable",
+   "resumen": "Letterboxd 3,83, FilmAffinity 6,8. Von Trier: viste una suya con 4,5★ (solo una). Apocalipsis íntimo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.8,
+    "fa_votos": 33483,
+    "letterboxd": 3.83,
+    "fa_titulo": "Melancolía",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film131917.html",
+    "critica": "Letterboxd 3,83; FilmAffinity 6,8.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film131917.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Von Trier: viste una (4,5★). Skarsgård: 3 películas, 3,83.",
+    "a_favor": [
+     "Von Trier: 4,5★ (1 peli)"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:right-now-wrong-then": {
+   "estado": "Probable",
+   "resumen": "Hong Sang-soo: Letterboxd 3,88, FilmAffinity 6,6. Calvo la elogia por su estructura en bisagra. Corea: 4,58; romance, 3,5.",
+   "sensacine": {
+    "linea": "Variaciones mínimas sobre el ser humano bebiendo soju, destacando su maravillosa estructura en bisagra.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 2396,
+    "letterboxd": 3.88,
+    "fa_titulo": "Ahora sí, antes no",
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film298777.html",
+    "critica": "Letterboxd 3,88; FilmAffinity 6,6.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film298777.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Corea: 6 pelis, 4,58. Romance: 3,5.",
+    "a_favor": [
+     "Corea 4,58"
+    ],
+    "en_contra": [
+     "Romance 3,5"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:hard-to-be-a-god": {
+   "estado": "Probable",
+   "resumen": "Metacritic 93 (13 reseñas) y RT 93%. Monstruo de 3 horas en blanco y negro, opresivo; Calvo: «arrollador y sombrío». No apta para ver sin ganas. Letterboxd 3,83.",
+   "sensacine": {
+    "linea": "Un transatlántico cinematográfico soviético, visualmente arrollador, sombrío y opresivo que succiona el colapso estético y moral.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 1294,
+    "letterboxd": 3.83,
+    "fa_titulo": "Qué difícil es ser un dios",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film109699.html",
+    "critica": "Metacritic 93 (13); RT 93% (44).",
+    "fuentes": [
+     "https://www.wikipedia.com/wiki/Hard_to_Be_a_God_(2013_film)",
+     "https://www.slantmagazine.com/film/hard-to-be-a-god/",
+     "https://www.filmaffinity.com/es/film109699.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Ciencia ficción 3,53; drama 3,78.",
+    "a_favor": [
+     "Cine extremo y de autor"
+    ],
+    "en_contra": [
+     "3 horas, muy exigente"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:rrr": {
+   "estado": "Probable",
+   "resumen": "RT 96%, Letterboxd 4,21, Oscar a mejor canción. Calvo: «locurón» de 3 horas. Acción: 3,75.",
+   "sensacine": {
+    "linea": "Un locurón bollywoodiense de tres horas, despiporre de acción bigger than life, comedia hilarante y épica melodramática.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 6890,
+    "letterboxd": 4.21,
+    "fa_titulo": "RRR",
+    "fa_anio": 2022,
+    "fa_url": "https://www.filmaffinity.com/es/film492409.html",
+    "critica": "RT 96% (104); Letterboxd 4,21.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/RRR",
+     "https://www.npr.org/2023/03/12/1161379659/rrr-naatu-naatu-best-original-song-oscar",
+     "https://www.filmaffinity.com/es/film492409.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Acción 3,75 (-0,15).",
+    "a_favor": [
+     "Consenso fuerte"
+    ],
+    "en_contra": [
+     "3 horas"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:elle": {
+   "estado": "Probable",
+   "resumen": "Verhoeven: Letterboxd 3,7, FilmAffinity 6,4 (20.048). Calvo: Huppert magnífica, tabúes pisoteados. Thriller 3,87.",
+   "sensacine": {
+    "linea": "Siempre transgresora y violenta, cuenta con una magnífica Isabelle Huppert en un juego macabro sin miedo a pisotear tabús.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "wB8ch8zcqxI"
+   },
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 20048,
+    "letterboxd": 3.7,
+    "fa_titulo": "Elle",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film765960.html",
+    "critica": "Letterboxd 3,7; FilmAffinity 6,4; RT Certified Fresh.",
+    "fuentes": [
+     "https://editorial.rottentomatoes.com/gallery/2016-the-year-in-certified-fresh-movies/elle",
+     "https://www.filmaffinity.com/es/film765960.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Thriller 3,87. Sin notas de Verhoeven.",
+    "a_favor": [
+     "Transgresora"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:ichi-the-killer": {
+   "estado": "Probable",
+   "resumen": "Miike extremo: Letterboxd 3,62, FilmAffinity 6,3 (10.121), RT ~63%. Terror/crimen. Muy violenta.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 10121,
+    "letterboxd": 3.62,
+    "fa_titulo": "Ichi the Killer",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film152584.html",
+    "critica": "RT ~63%; Letterboxd 3,62.",
+    "fuentes": [
+     "https://rottentomatoes.com/m/ichi_the_killer",
+     "https://www.filmaffinity.com/es/film152584.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Terror 3,69; crimen 3,91.",
+    "a_favor": [
+     "Cine extremo"
+    ],
+    "en_contra": [
+     "Crítica dividida"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:under-the-skin-2013": {
+   "estado": "Probable",
+   "resumen": "Glazer: Letterboxd 3,58, FilmAffinity 5,8; Calvo la ve de lo mejor de la ciencia ficción reciente. Muy dividida. Scarlett Johansson: 2 películas, 3,75.",
+   "sensacine": {
+    "linea": "La considera uno de los mejores títulos de ciencia ficción de los últimos tiempos y una obra magnífica.",
+    "contexto": "Repaso de la filmografía de Jonathan Glazer",
+    "tono": "entusiasta",
+    "video": "w48J5gvHB3A"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 15402,
+    "letterboxd": 3.58,
+    "fa_titulo": "Under the Skin",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film189028.html",
+    "critica": "Letterboxd 3,58; FilmAffinity 5,8; RT: «imágenes absorbentes y actuación hipnótica».",
+    "fuentes": [
+     "https://rottentomatoes.com/m/under_the_skin_2013",
+     "https://legacy.prod.metacritic.com/movie/under-the-skin/critic-reviews",
+     "https://www.filmaffinity.com/es/film189028.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Johansson: 2 pelis, 3,75. Terror 3,69.",
+    "a_favor": [
+     "Calvo entusiasta"
+    ],
+    "en_contra": [
+     "FilmAffinity 5,8"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:leon-the-professional": {
+   "estado": "Probable",
+   "resumen": "Besson: Letterboxd 4,0 (1,56 M votos), IMDb 8,5. Thriller comercial de culto; sin interés de autor fuerte, pero buen consenso.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Letterboxd 4,0; IMDb 8,5.",
+    "fuentes": [
+     "https://letterboxd.com/film/leon-the-professional/"
+    ]
+   },
+   "encaje": {
+    "texto": "Crimen 3,91; acción 3,75.",
+    "a_favor": [
+     "Consenso fuerte"
+    ],
+    "en_contra": [
+     "Comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:a-thousand-words": {
+   "estado": "Pasa",
+   "resumen": "FilmAffinity 4,5, Letterboxd 2,57: comedia comercial floja.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 4.5,
+    "fa_votos": 3003,
+    "letterboxd": 2.57,
+    "fa_titulo": "Mil palabras",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film482708.html",
+    "critica": "FilmAffinity 4,5; Letterboxd 2,57.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film482708.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Sin encaje.",
+    "a_favor": [],
+    "en_contra": [
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:hitch-2005": {
+   "estado": "Pasa",
+   "resumen": "FilmAffinity 5,7, Letterboxd 3,18: comedia romántica comercial.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 39281,
+    "letterboxd": 3.18,
+    "fa_titulo": "Hitch, especialista en ligues",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film777007.html",
+    "critica": "FilmAffinity 5,7; Letterboxd 3,18.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film777007.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "Romance 3,5 (-0,47).",
+    "a_favor": [],
+    "en_contra": [
+     "Romance y comercial"
+    ]
+   },
+   "fecha": "2026-12-11",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-10 07:13",
+ "actualizado": "2026-12-11 07:14",
  "cuenta": {
-  "Imprescindible": 310,
-  "Probable": 500,
-  "En observación": 226,
-  "Pasa": 341
+  "Imprescindible": 315,
+  "Probable": 519,
+  "En observación": 227,
+  "Pasa": 359
  }
 }
