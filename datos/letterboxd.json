@@ -1,132 +1,160 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "vistas": [
   {
    "slug": "resident-evil-2026",
    "nombre": "Resident Evil (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-10-11"
   },
   {
    "slug": "you-can-see-everything",
    "nombre": "You Can See Everything (2026)",
    "nota": 4.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-12-03"
   },
   {
    "slug": "primetime-2026",
    "nombre": "Primetime (2026)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-11-21"
   },
   {
    "slug": "the-end-of-oak-street",
    "nombre": "The End of Oak Street (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-08-20"
   },
   {
    "slug": "spider-man-brand-new-day",
    "nombre": "Spider-Man: Brand New Day (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-07-31"
   },
   {
    "slug": "the-odyssey-2026",
    "nombre": "The Odyssey (2026)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-09-11"
   },
   {
    "slug": "la-luz-2026",
    "nombre": "La luz (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-06-11"
   },
   {
    "slug": "la-bola-negra",
    "nombre": "La Bola Negra (2026)",
    "nota": 5.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-09-26"
   },
   {
    "slug": "the-beloved-2026",
    "nombre": "The Beloved (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-09-11"
   },
   {
    "slug": "backrooms-2026",
    "nombre": "Backrooms (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-07-03"
   },
   {
    "slug": "bitter-christmas",
    "nombre": "Bitter Christmas (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-03-25"
   },
   {
    "slug": "the-drama",
    "nombre": "The Drama (2026)",
    "nota": 2.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-05-30"
   },
   {
    "slug": "torrente-for-president",
    "nombre": "Torrente for President (2026)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-03-19"
   },
   {
    "slug": "project-hail-mary",
    "nombre": "Project Hail Mary (2026)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-04-08"
   },
   {
    "slug": "the-invite-2026",
    "nombre": "The Invite (2026)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-10-20"
   },
   {
    "slug": "28-years-later-the-bone-temple",
    "nombre": "28 Years Later: The Bone Temple (2026)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-04-03"
+  },
+  {
+   "slug": "the-anatomy-of-a-moment",
+   "nombre": "The Anatomy of a Moment (2025)",
+   "nota": 3.0,
+   "like": false,
+   "fecha": "2026-12-11"
   },
   {
    "slug": "marty-supreme",
    "nombre": "Marty Supreme (2025)",
    "nota": 5.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-02-05"
   },
   {
    "slug": "sundays-2025",
    "nombre": "Sundays (2025)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-03-05"
   },
   {
    "slug": "one-battle-after-another",
    "nombre": "One Battle After Another (2025)",
    "nota": 4.5,
-   "like": false
+   "like": false,
+   "fecha": "2025-09-28"
   },
   {
    "slug": "i-swear",
    "nombre": "I Swear (2025)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-10-31"
   },
   {
    "slug": "obsession-2025",
    "nombre": "Obsession (2025)",
    "nota": 5.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-06-21"
   },
   {
    "slug": "the-conjuring-last-rites",
@@ -138,25 +166,29 @@
    "slug": "frankenstein-2025",
    "nombre": "Frankenstein (2025)",
    "nota": 2.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-12-06"
   },
   {
    "slug": "hamnet",
    "nombre": "Hamnet (2025)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-01-26"
   },
   {
    "slug": "bugonia",
    "nombre": "Bugonia (2025)",
    "nota": 5.0,
-   "like": false
+   "like": false,
+   "fecha": "2025-11-08"
   },
   {
    "slug": "weapons-2025",
    "nombre": "Weapons (2025)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-12-06"
   },
   {
    "slug": "28-years-later",
@@ -174,13 +206,15 @@
    "slug": "resurrection-2025",
    "nombre": "Resurrection (2025)",
    "nota": 4.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-05-19"
   },
   {
    "slug": "sentimental-value-2025",
    "nombre": "Sentimental Value (2025)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-04-20"
   },
   {
    "slug": "the-eternaut",
@@ -198,13 +232,15 @@
    "slug": "companion-2025",
    "nombre": "Companion (2025)",
    "nota": 2.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-03-28"
   },
   {
    "slug": "querer-2024",
    "nombre": "Querer (2024)",
    "nota": 4.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-04-13"
   },
   {
    "slug": "the-platform-2",
@@ -216,7 +252,8 @@
    "slug": "afternoons-of-solitude",
    "nombre": "Afternoons of Solitude (2024)",
    "nota": 4.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-09-17"
   },
   {
    "slug": "terrifier-3",
@@ -294,7 +331,8 @@
    "slug": "a-brighter-tomorrow-2023",
    "nombre": "A Brighter Tomorrow (2023)",
    "nota": 4.0,
-   "like": false
+   "like": false,
+   "fecha": "2025-09-25"
   },
   {
    "slug": "beef-2023",
@@ -312,7 +350,8 @@
    "slug": "20000-species-of-bees",
    "nombre": "20,000 Species of Bees (2023)",
    "nota": 4.5,
-   "like": false
+   "like": false,
+   "fecha": "2026-05-05"
   },
   {
    "slug": "all-quiet-on-the-western-front-2022",
@@ -324,7 +363,8 @@
    "slug": "sisu-2022",
    "nombre": "Sisu (2022)",
    "nota": 3.0,
-   "like": false
+   "like": false,
+   "fecha": "2026-12-06"
   },
   {
    "slug": "terrifier-2",
@@ -354,7 +394,8 @@
    "slug": "everything-everywhere-all-at-once",
    "nombre": "Everything Everywhere All at Once (2022)",
    "nota": 5.0,
-   "like": false
+   "like": false,
+   "fecha": "2025-10-04"
   },
   {
    "slug": "spider-man-no-way-home",
@@ -390,7 +431,8 @@
    "slug": "dune-2021",
    "nombre": "Dune (2021)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2022-01-06"
   },
   {
    "slug": "belfast",
@@ -438,13 +480,15 @@
    "slug": "cruella",
    "nombre": "Cruella (2021)",
    "nota": 3.5,
-   "like": false
+   "like": false,
+   "fecha": "2021-06-10"
   },
   {
    "slug": "nobody-2021",
    "nombre": "Nobody (2021)",
    "nota": 4.0,
-   "like": false
+   "like": false,
+   "fecha": "2021-08-20"
   },
   {
    "slug": "the-minions-of-midas",
@@ -499,21 +543,24 @@
    "nombre": "His House",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "minari",
    "nombre": "Minari",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-11-06"
   },
   {
    "slug": "1917",
    "nombre": "1917",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-23"
   },
   {
    "slug": "jojo-rabbit",
@@ -527,7 +574,8 @@
    "nombre": "Saint Maud",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-05"
   },
   {
    "slug": "knives-out-2019",
@@ -541,7 +589,8 @@
    "nombre": "Sound of Metal",
    "nota": 4.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-12"
   },
   {
    "slug": "the-platform",
@@ -562,14 +611,16 @@
    "nombre": "Uncut Gems",
    "nota": 4.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-10-04"
   },
   {
    "slug": "midsommar",
    "nombre": "Midsommar",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-01-17"
   },
   {
    "slug": "parasite-2019",
@@ -590,7 +641,8 @@
    "nombre": "The Lighthouse",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-06"
   },
   {
    "slug": "us-2019",
@@ -604,7 +656,8 @@
    "nombre": "Ma",
    "nota": 2.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "the-haunting-2018",
@@ -618,7 +671,8 @@
    "nombre": "Green Book",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-07-11"
   },
   {
    "slug": "ready-player-one",
@@ -632,7 +686,8 @@
    "nombre": "Hereditary",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "forgotten-2017",
@@ -646,21 +701,24 @@
    "nombre": "Veronica",
    "nota": 2.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "dunkirk-2017",
    "nombre": "Dunkirk",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-10"
   },
   {
    "slug": "get-out-2017",
    "nombre": "Get Out",
    "nota": 4.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-11"
   },
   {
    "slug": "mudbound",
@@ -681,14 +739,16 @@
    "nombre": "Moonlight",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-04"
   },
   {
    "slug": "raw-2016",
    "nombre": "Raw",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-18"
   },
   {
    "slug": "the-conjuring-2",
@@ -702,21 +762,24 @@
    "nombre": "Spotlight",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-10-04"
   },
   {
    "slug": "the-jinx-the-life-and-deaths-of-robert-durst",
    "nombre": "The Jinx: The Life and Deaths of Robert Durst",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-10-04"
   },
   {
    "slug": "the-witch-2015",
    "nombre": "The Witch",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-11"
   },
   {
    "slug": "interstellar",
@@ -737,7 +800,8 @@
    "nombre": "Nightcrawler",
    "nota": 3.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-12-03"
   },
   {
    "slug": "birdman-or-the-unexpected-virtue-of-ignorance",
@@ -751,7 +815,8 @@
    "nombre": "The Babadook",
    "nota": 3.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-21"
   },
   {
    "slug": "whiplash-2014",
@@ -772,49 +837,56 @@
    "nombre": "Prisoners",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-10-16"
   },
   {
    "slug": "life-of-pi",
    "nombre": "Life of Pi",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "holy-motors",
    "nombre": "Holy Motors",
    "nota": 2.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-09-17"
   },
   {
    "slug": "the-social-network",
    "nombre": "The Social Network",
    "nota": 3.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-10-10"
   },
   {
    "slug": "incendies",
    "nombre": "Incendies",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-07-10"
   },
   {
    "slug": "black-swan",
    "nombre": "Black Swan",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-11-23"
   },
   {
    "slug": "inception",
    "nombre": "Inception",
    "nota": 3.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-11"
   },
   {
    "slug": "shutter-island",
@@ -835,35 +907,40 @@
    "nombre": "Dogtooth",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-09-29"
   },
   {
    "slug": "slumdog-millionaire",
    "nombre": "Slumdog Millionaire",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-09-11"
   },
   {
    "slug": "no-country-for-old-men",
    "nombre": "No Country for Old Men",
    "nota": 3.5,
    "like": true,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-02-21"
   },
   {
    "slug": "before-sunset",
    "nombre": "Before Sunset",
    "nota": 3.0,
    "like": true,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-06-20"
   },
   {
    "slug": "oldboy",
    "nombre": "Oldboy",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-10-05"
   },
   {
    "slug": "dogville",
@@ -877,7 +954,8 @@
    "nombre": "Memories of Murder",
    "nota": 5.0,
    "like": true,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2025-09-29"
   },
   {
    "slug": "fight-club",
@@ -891,7 +969,8 @@
    "nombre": "The Sixth Sense",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-06-09"
   },
   {
    "slug": "the-matrix",
@@ -905,7 +984,8 @@
    "nombre": "The Blair Witch Project",
    "nota": 3.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-06-09"
   },
   {
    "slug": "american-history-x",
@@ -919,21 +999,24 @@
    "nombre": "Thesis",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-12-02"
   },
   {
    "slug": "se7en",
    "nombre": "Se7en",
    "nota": 3.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-09"
   },
   {
    "slug": "before-sunrise",
    "nombre": "Before Sunrise",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-06-09"
   },
   {
    "slug": "pulp-fiction",
@@ -961,7 +1044,8 @@
    "nombre": "GoodFellas",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-09"
   },
   {
    "slug": "dead-poets-society",
@@ -1003,7 +1087,8 @@
    "nombre": "Taxi Driver",
    "nota": 4.5,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-06"
   },
   {
    "slug": "one-flew-over-the-cuckoos-nest",
@@ -1024,42 +1109,56 @@
    "nombre": "The Conversation",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-02-12"
   },
   {
    "slug": "a-clockwork-orange",
    "nombre": "A Clockwork Orange",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-10"
   },
   {
    "slug": "2001-a-space-odyssey",
    "nombre": "2001: A Space Odyssey",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-05-29"
   },
   {
    "slug": "persona",
    "nombre": "Persona",
    "nota": 4.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-07-10"
   },
   {
    "slug": "12-angry-men",
    "nombre": "12 Angry Men",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2021-08-05"
   },
   {
    "slug": "the-seventh-seal",
    "nombre": "The Seventh Seal",
    "nota": 5.0,
    "like": false,
-   "origen": "capturas 5-dic-2026"
+   "origen": "capturas 5-dic-2026",
+   "fecha": "2026-06-02"
+  },
+  {
+   "slug": "the-thing",
+   "nombre": "The Thing (1982)",
+   "nota": 4.0,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-10"
   }
  ],
  "watchlist": [
@@ -3288,6 +3387,36 @@
    "votos_lb": 892812,
    "v": 2,
    "poster": "https://image.tmdb.org/t/p/w500/2DTPapravB7kVBWjm6RsqEWyNqn.jpg"
+  },
+  {
+   "slug": "the-anatomy-of-a-moment",
+   "titulo": "The Anatomy of a Moment",
+   "anio": 2025,
+   "poster": "https://image.tmdb.org/t/p/w500/fVXSyFnTHKflLhYmwb9vvCES6qr.jpg",
+   "directores": [
+    "Alberto Rodríguez",
+    "Paco R. Baños"
+   ],
+   "reparto": [
+    "Álvaro Morte",
+    "Eduard Fernández",
+    "Manolo Solo",
+    "David Lorente",
+    "Raúl Arévalo",
+    "Antonio Casares",
+    "Roberto Chapu",
+    "Antonio Esquinas"
+   ],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "Spain",
+    "France"
+   ],
+   "media_lb": 3.7,
+   "votos_lb": 4541,
+   "v": 2
   },
   {
    "slug": "marty-supreme",
@@ -7617,6 +7746,36 @@
    "votos_lb": 467053,
    "v": 2,
    "poster": "https://image.tmdb.org/t/p/w500/qo3JypyrkPvH8Na3Ir0IpjCwOCS.jpg"
+  },
+  {
+   "slug": "the-thing",
+   "titulo": "The Thing",
+   "anio": 1982,
+   "poster": "https://image.tmdb.org/t/p/w500/5hkM27bPdkgQli5g5zR5pp9bkNZ.jpg",
+   "directores": [
+    "John Carpenter"
+   ],
+   "reparto": [
+    "Kurt Russell",
+    "Wilford Brimley",
+    "T.K. Carter",
+    "David Clennon",
+    "Keith David",
+    "Richard Dysart",
+    "Charles Hallahan",
+    "Peter Maloney"
+   ],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.35,
+   "votos_lb": 1563269,
+   "v": 2
   },
   {
    "slug": "fermats-room",
@@ -16063,5 +16222,6 @@
    "votos_lb": 5601604,
    "v": 2
   }
- ]
+ ],
+ "avisadas_sin_diario": []
 }
