@@ -173,8 +173,9 @@ function sesionDeHoy() {
   const candidatas = PELIS.filter(p => !vistas[p.k] && PESO[estadoDe(p)] >= 8);
   const recientes = [];
   let elegidas = [];
-  // Reproducir la rotación desde su estreno con el catálogo disponible en esta versión.
-  const dia = new Date(2026, 11, 7);
+  // Reproducir la rotación de los últimos días para no repetir. 11-dic-2026 (Pablo): solo 6 días hacia atrás (basta
+  // para el «no repetir» de 5 días); antes iba desde el 7-dic y cada día tardaba un poco más en abrir.
+  const dia = new Date(Math.max(new Date(2026, 11, 7), new Date(HOY.getFullYear(), HOY.getMonth(), HOY.getDate() - 6)));
   for (; dia <= HOY; dia.setDate(dia.getDate() + 1)) {
     const rnd = semilla(ISO(dia));
     const repetidas = new Set(recientes.flat());
@@ -251,10 +252,11 @@ const orden = (a, b) => (PESO[estadoDe(b)] ?? -1) - (PESO[estadoDe(a)] ?? -1) ||
 function vistaHoy() {
   const ses = sesionDeHoy();
   const vistas = local.vistas;
-  const fechaFilas = ISO(new Date());
+  // Cada día cambia el orden, pero dentro de cada veredicto: las Imprescindibles siempre delante (11-dic-2026, Pablo).
+  const fechaFilas = ISO(HOY);
   const libres = PELIS.filter(p => !vistas[p.k] && !ses.includes(p))
-    .map(p => ({ p, posicion: semilla(fechaFilas + "|" + p.k)() }))
-    .sort((a, b) => a.posicion - b.posicion || a.p.k.localeCompare(b.p.k))
+    .map(p => ({ p, peso: PESO[estadoDe(p)] ?? -1, posicion: semilla(fechaFilas + "|" + p.k)() }))
+    .sort((a, b) => b.peso - a.peso || a.posicion - b.posicion || a.p.k.localeCompare(b.p.k))
     .map(item => item.p);
   const buena = p => PESO[estadoDe(p)] >= 20;
   const alCine = libres.filter(p => donde(p)?.tipo === "cine" && buena(p));
@@ -439,9 +441,11 @@ function vistaTodas() {
   $("#vista").innerHTML = `<div class="barra-todas"><div class="buscador"><input id="busca" type="search" aria-label="Buscar película o director" placeholder="Película o director" value="${esc(busca)}" enterkeyhint="search"><button id="borrar" class="borrar" aria-label="Borrar búsqueda" ${busca ? "" : "hidden"}>×</button></div><button id="abrir-filtros" class="chip" aria-haspopup="dialog">Filtros${activos.length ? " · "+activos.length : ""}</button></div>
     <div class="aplicados">${activos.map(([k,v,t]) => `<button class="chip" data-quitar="${esc(k)}" data-valor="${esc(v)}" aria-label="Quitar ${esc(t)}">${esc(t)} ×</button>`).join("")}</div><div id="lista"></div><dialog id="panel" aria-labelledby="nombre-panel"></dialog>` + pie();
   const i=$("#busca"), x=$("#borrar");
-  i.oninput=()=>{busca=i.value; x.hidden=!busca; cuantas=60; pintarLista();};
+  // Espera 180 ms a que deje de teclear antes de repintar (5-dic-2026, Pablo: se comía letras al escribir rápido).
+  let espera=null;
+  i.oninput=()=>{x.hidden=!i.value; clearTimeout(espera); espera=setTimeout(()=>{busca=i.value; cuantas=60; pintarLista();},180);};
   i.onkeydown=e=>{if(e.key==="Enter") i.blur();};
-  x.onclick=()=>{i.value="";i.oninput();i.focus();};
+  x.onclick=()=>{i.value="";busca="";x.hidden=true;clearTimeout(espera);cuantas=60;pintarLista();i.focus();};
   $("#abrir-filtros").onclick=abrirFiltros;
   $(".aplicados").onclick=e=>{
     const b=e.target.closest("[data-quitar]"); if (!b) return;
@@ -471,8 +475,8 @@ function abrirFiltros() {
     return `<fieldset><legend>${r.titulo} <small>${r.unidad}</small></legend><div class="minutos">${campos.join("")}</div><div class="rango">${barras.join("")}</div></fieldset>`;
   }
   panel.innerHTML=`<header><h2 id="nombre-panel">Filtros</h2><button aria-label="Cerrar filtros" id="cerrar-panel">×</button></header>
-    <div class="interior-panel">${intervalos.map(controles).join("")}
-    ${[["sitios","Dónde verla"],["estados","Veredicto"]].map(([k,t])=>`<fieldset><legend>${t}</legend><div class="opciones">${opcionesGrupo(k,opciones[k].map(v=>[v,v]))}</div></fieldset>`).join("")}
+    <div class="interior-panel">${[["estados","Veredicto"],["sitios","Dónde verla"]].map(([k,t])=>`<fieldset><legend>${t}</legend><div class="opciones">${opcionesGrupo(k,opciones[k].map(v=>[v,v]))}</div></fieldset>`).join("")}
+    ${intervalos.map(controles).join("")}
     <details><summary>Géneros</summary><div class="opciones">${opcionesGrupo("generos",Object.entries(GENEROS))}</div></details>
     <label class="solo-vistas"><input type="checkbox" id="solo-vistas"> Solo películas ya vistas</label></div>
     <footer><button id="limpiar">Limpiar filtros</button><button id="aplicar" class="boton principal"></button></footer>`;
