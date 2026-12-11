@@ -19,6 +19,10 @@ Orden (6-dic-2026): primero las que tienen veredicto y no tienen nota, luego las
 Repaso: sin nota o < 500 votos, cada 3 días; de los 2 últimos años, cada 14; el resto, cada 90.
 Las que FilmAffinity aún no puntúa se apuntan en ~/cine-fa-sin.json para no buscarlas cada día.
 --top solo se rehace si fa_top.json tiene 6 días o más (o con --forzar).
+--dudosas (11-dic-2026, sí de Pablo): solo las que tienen veredicto y no tienen nota o tienen < 500 votos, sin repetir
+  una mirada en 3 días; primero las de < 500 votos (así se ve cuándo pasan de 500 y preparar.py rehace el veredicto).
+  Es lo que corre cada día en el PC (cine-fa-semanal.ps1, --max 30). Si 3 seguidas que ya tenían nota salen «sin nota»,
+  FilmAffinity está cortando sin decirlo: se para como con un 429. Una nota buena nunca se borra por una vuelta fallida.
 """
 import argparse, datetime as dt, html, json, os, random, re, subprocess, sys, time, unicodedata
 import urllib.parse, urllib.request
@@ -285,6 +289,7 @@ def main():
     ap.add_argument("--max", type=int, default=150)
     ap.add_argument("--subir", action="store_true")
     ap.add_argument("--forzar", action="store_true")
+    ap.add_argument("--dudosas", action="store_true")
     a = ap.parse_args()
     if a.top: return top(a)
     fa = leer("filmaffinity.json", {"peliculas": {}})
@@ -296,13 +301,22 @@ def main():
     hoy = dt.date.today()
     todas = peliculas(); lista = []
     for k, p in todas.items():
+        if a.dudosas:
+            h = hechas.get(k) or {}
+            c = ver.get(k, {}).get("consenso") or {} if k in ver else {}
+            nota_ya = h.get("nota") or c.get("filmaffinity")  # la nota puede venir del veredicto (búsqueda web)
+            votos_ya = max(h.get("votos") or 0, c.get("fa_votos") or 0)
+            if k not in ver or (nota_ya and votos_ya >= 500): continue
+            visto = h.get("fecha") or h.get("ultimo_intento") or sin_nota.get(k) or "2000-01-01"
+            if (hoy - dt.date.fromisoformat(max(visto, sin_nota.get(k) or "2000-01-01"))).days < 3: continue
+            lista.append((0 if nota_ya else 1, -(p["anio"] or 0), k, p)); continue
         prio = prioridad_fa(hechas.get(k), k in ver, sin_nota.get(k), p["anio"], hoy, a.todas)
         if prio is None:
             continue
         lista.append((prio, -(p["anio"] or 0), k, p))
     lista.sort(key=lambda x: x[:2])
     print(f"{len(lista)} películas que mirar (de {len(todas)}); hoy, hasta {a.max}.", flush=True)
-    bien = sin = fallos = 0; cortado = False
+    bien = sin = fallos = 0; cortado = False; seguidas = 0
     for i, (_, _, k, p) in enumerate(lista[:a.max], 1):
         r = None
         try:
@@ -324,10 +338,18 @@ def main():
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
                          "anio_fa": r["anio"], "titulo_original_fa": r.get("titulo_original"),
                          "directores_fa": r["directores"], "fecha": HOY}
-            sin_nota.pop(k, None)
+            sin_nota.pop(k, None); seguidas = 0
             bien += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> FA {r['nota']} ({r['votos']} votos) {r['titulo']}", flush=True)
         else:
             previo = hechas.get(k, {})
+            if previo.get("nota"):
+                # 11-dic-2026: antes tenía nota y ahora no sale: no se borra (suele ser FilmAffinity cortando sin 429)
+                sin_nota[k] = HOY; sin += 1; seguidas += 1
+                print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> no sale ahora; se queda la nota de antes", flush=True)
+                if seguidas >= 3:
+                    print("  FilmAffinity corta (3 seguidas sin nota que ya la tenían): se para y se guarda lo hecho.", flush=True)
+                    cortado = True; break
+                continue
             if not r:
                 anteriores = previo.get("candidatos", [])
                 if previo.get("nota"):
