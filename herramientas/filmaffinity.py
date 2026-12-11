@@ -56,8 +56,11 @@ def coincide(p, r):
         return False
     dirs = {norm(d) for d in r.get("directores") or []} - {""}
     esperados = {norm(x) for d in p.get("directores") or [] for x in re.split(r",| y | & ", d)}
-    # 11-dic-2026: si el catálogo no trae director, basta con título y año (antes se descartaba toda ficha con director)
-    return not dirs or not esperados or bool(dirs & esperados)
+    if dirs and not esperados:
+        # 11-dic-2026: el catálogo no trae director (74 con veredicto). Antes se descartaba toda ficha con director, aunque
+        # fuera la buena. Ahora vale solo con título y año EXACTO; y elegir() sigue exigiendo que encaje una sola ficha.
+        return int(p["anio"]) == int(r["anio"])
+    return not dirs or bool(dirs & esperados)
 
 
 def oficial(p, h):
