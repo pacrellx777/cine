@@ -1,0 +1,1526 @@
+{
+ "correcciones": {
+  "lb:all-of-a-sudden-2026": {
+   "titulo": "Soudain",
+   "anio": 2026,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "All of a Sudden",
+   "tmdb": 1476614
+  },
+  "lb:creepy": {
+   "titulo": "クリーピー 偽りの隣人",
+   "anio": 2016,
+   "directores": [
+    "Kiyoshi Kurosawa"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Creepy",
+   "tmdb": 380620
+  },
+  "sc:elvis:1979": {
+   "titulo": "Elvis",
+   "anio": 1979,
+   "directores": [
+    "John Carpenter"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Elvis",
+   "tmdb": 40047
+  },
+  "sc:sant hander inte har:1950": {
+   "titulo": "Sånt händer inte här",
+   "anio": 1950,
+   "directores": [
+    "Ingmar Bergman"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Sånt händer inte här",
+   "tmdb": 45941
+  },
+  "sc:for the love of the game:1999": {
+   "titulo": "For Love of the Game",
+   "anio": 1999,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "For the Love of the Game",
+   "tmdb": "10390"
+  },
+  "sc:the incomer:2026": {
+   "titulo": "The Incomer",
+   "anio": 2025,
+   "directores": [
+    "Louis Paxton"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Incomer",
+   "tmdb": 1554956
+  },
+  "sc:primetime:2026": {
+   "titulo": "Primetime",
+   "anio": 2025,
+   "directores": [
+    "Lance Oppenheim"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Primetime",
+   "tmdb": 1375441
+  },
+  "sc:basics of philosophy:2024": {
+   "titulo": "Basics of Philosophy",
+   "anio": 2025,
+   "directores": [
+    "Paul Schrader"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Basics of Philosophy",
+   "tmdb": 1336855
+  },
+  "sc:soudain:2026": {
+   "titulo": "Soudain",
+   "anio": 2026,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Soudain",
+   "tmdb": 1476614
+  },
+  "sc:kabul jan:2025": {
+   "titulo": "Kabul Jan",
+   "anio": 2025,
+   "directores": [
+    "Shahrbanoo Sadat"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Kabul Jan",
+   "tmdb": 1241574
+  },
+  "sc:ban do:2020": {
+   "titulo": "반도",
+   "anio": 2020,
+   "directores": [
+    "Yeon Sang-ho"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Ban-do",
+   "tmdb": "581392"
+  },
+  "sc:cosmetique de l ennemi:2020": {
+   "titulo": "Cosmética del enemigo",
+   "anio": 2020,
+   "directores": [
+    "Kike Maíllo"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Cosmétique de l'ennemi",
+   "tmdb": "655917"
+  },
+  "sc:151:2025": {
+   "titulo": "Chien 51",
+   "anio": 2025,
+   "directores": [
+    "Cédric Jimenez"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "151",
+   "tmdb": "1266798"
+  },
+  "sc:anihilation:2018": {
+   "titulo": "Annihilation",
+   "anio": 2018,
+   "directores": [
+    "Alex Garland"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Anihilation",
+   "tmdb": "300668"
+  },
+  "sc:fixated:2025": {
+   "titulo": "Fixed",
+   "anio": 2024,
+   "directores": [
+    "Genndy Tartakovsky"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Fixated",
+   "tmdb": "537921"
+  },
+  "sc:a son giu:2024": {
+   "titulo": "À son image",
+   "anio": 2024,
+   "directores": [
+    "Thierry de Peretti"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "A son giu",
+   "tmdb": "1000127"
+  },
+  "sc:seven women:1965": {
+   "titulo": "7 Women",
+   "anio": 1966,
+   "directores": [
+    "John Ford"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Seven Women",
+   "tmdb": 68692
+  },
+  "sc:disraeli:1929": {
+   "titulo": "Disraeli",
+   "anio": 1929,
+   "directores": [
+    "Alfred E. Green"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Disraeli",
+   "tmdb": 84274
+  },
+  "sc:charly:1968": {
+   "titulo": "Charly",
+   "anio": 1968,
+   "directores": [
+    "Ralph Nelson"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Charly",
+   "tmdb": 29146
+  },
+  "sc:harry and tonto:1974": {
+   "titulo": "Harry and Tonto",
+   "anio": 1974,
+   "directores": [
+    "Paul Mazursky"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Harry and Tonto",
+   "tmdb": 42448
+  },
+  "sc:de r de enge:1945": {
+   "titulo": "De røde enge",
+   "anio": 1945,
+   "directores": [
+    "Bodil Ipsen",
+    "Lau Lauritzen Jr."
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "De røde enge",
+   "tmdb": 99272
+  },
+  "sc:neecha nagar:1946": {
+   "titulo": "नीचा नगर",
+   "anio": 1946,
+   "directores": [
+    "Chetan Anand"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Neecha Nagar",
+   "tmdb": 154879
+  },
+  "sc:maria candelaria:1944": {
+   "titulo": "María Candelaria",
+   "anio": 1944,
+   "directores": [
+    "Emilio Fernández"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "María Candelaria",
+   "tmdb": 60225
+  },
+  "sc:velikiy perelom:1945": {
+   "titulo": "Великий перелом",
+   "anio": 1945,
+   "directores": [
+    "Fridrikh Ermler"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Velikiy perelom",
+   "tmdb": 154620
+  },
+  "sc:la symphonie pastorale:1946": {
+   "titulo": "La Symphonie pastorale",
+   "anio": 1946,
+   "directores": [
+    "Jean Delannoy"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "La Symphonie pastorale",
+   "tmdb": 117500
+  },
+  "sc:die letzte chance:1945": {
+   "titulo": "Die letzte Chance",
+   "anio": 1945,
+   "directores": [
+    "Leopold Lindtberg"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Die letzte Chance",
+   "tmdb": 101772
+  },
+  "sc:muzi bez kridel:1946": {
+   "titulo": "Muži bez křídel",
+   "anio": 1946,
+   "directores": [
+    "František Čáp"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Muži bez křídel",
+   "tmdb": 154623
+  },
+  "sc:ziegfeld follies:1945": {
+   "titulo": "Ziegfeld Follies",
+   "anio": 1945,
+   "directores": [
+    "Vincente Minnelli"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Ziegfeld Follies",
+   "tmdb": 43176
+  },
+  "sc:antoine et antoinette:1947": {
+   "titulo": "Antoine et Antoinette",
+   "anio": 1947,
+   "directores": [
+    "Jacques Becker"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Antoine et Antoinette",
+   "tmdb": 44532
+  },
+  "sc:froken julie:1951": {
+   "titulo": "Fröken Julie",
+   "anio": 1951,
+   "directores": [
+    "Alf Sjöberg"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Fröken Julie",
+   "tmdb": 18650
+  },
+  "sc:due soldi di speranza:1952": {
+   "titulo": "Due soldi di speranza",
+   "anio": 1952,
+   "directores": [
+    "Renato Castellani"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Due soldi di speranza",
+   "tmdb": 117478
+  },
+  "sc:le monde du silence:1956": {
+   "titulo": "Le Monde du silence",
+   "anio": 1956,
+   "directores": [
+    "Jacques-Yves Cousteau",
+    "Louis Malle"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Le Monde du silence",
+   "tmdb": 60234
+  },
+  "sc:une aussi longue absence:1961": {
+   "titulo": "Une aussi longue absence",
+   "anio": 1961,
+   "directores": [
+    "Henri Colpi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Une aussi longue absence",
+   "tmdb": 131836
+  },
+  "sc:o pagador de promessas:1962": {
+   "titulo": "O Pagador de Promessas",
+   "anio": 1962,
+   "directores": [
+    "Anselmo Duarte"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "O Pagador de Promessas",
+   "tmdb": 59990
+  },
+  "sc:il caso mattei:1972": {
+   "titulo": "Il caso Mattei",
+   "anio": 1972,
+   "directores": [
+    "Francesco Rosi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Il caso Mattei",
+   "tmdb": 62382
+  },
+  "sc:yol:1982": {
+   "titulo": "Yol",
+   "anio": 1982,
+   "directores": [
+    "Şerif Gören",
+    "Yılmaz Güney"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Yol",
+   "tmdb": 52556
+  },
+  "sc:rosetta:1999": {
+   "titulo": "Rosetta",
+   "anio": 1999,
+   "directores": [
+    "Jean-Pierre Dardenne",
+    "Luc Dardenne"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Rosetta",
+   "tmdb": 11489
+  },
+  "sc:l enfant:2005": {
+   "titulo": "L'Enfant",
+   "anio": 2005,
+   "directores": [
+    "Jean-Pierre Dardenne",
+    "Luc Dardenne"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "L’Enfant",
+   "tmdb": 11490
+  },
+  "sc:manbiki kazoku:2018": {
+   "titulo": "万引き家族",
+   "anio": 2018,
+   "directores": [
+    "Hirokazu Kore-eda"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Manbiki kazoku",
+   "tmdb": "505192"
+  },
+  "os:once upon a time in harlem": {
+   "titulo": "Once Upon a Time in Harlem",
+   "anio": 2025,
+   "directores": [
+    "David Greaves"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Once Upon a Time in Harlem",
+   "tmdb": 1596300
+  },
+  "os:nuisance bear": {
+   "titulo": "Nuisance Bear",
+   "anio": 2021,
+   "directores": [
+    "Jack Weisman",
+    "Gabriela Osio Vanden"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Nuisance Bear",
+   "tmdb": "865342"
+  },
+  "fu:woman and child:2025": {
+   "titulo": "Woman and Child",
+   "anio": 2025,
+   "directores": [
+    "Saeed Roustayi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Woman and Child",
+   "tmdb": 1430386
+  },
+  "fu:bravo bene:2025": {
+   "titulo": "Bravo Bene!",
+   "anio": 2025,
+   "directores": [
+    "Franco Maresco"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Bravo Bene!",
+   "tmdb": 1276271
+  },
+  "fu:elisa:2025": {
+   "titulo": "Elisa",
+   "anio": 2025,
+   "directores": [
+    "Leonardo Di Costanzo"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Elisa",
+   "tmdb": 1438959
+  },
+  "fu:girl:2025": {
+   "titulo": "Girl",
+   "anio": 2025,
+   "directores": [
+    "Shu Qi"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Girl",
+   "tmdb": 1357759
+  },
+  "fu:orphan:2025": {
+   "titulo": "Árva",
+   "anio": 2025,
+   "directores": [
+    "László Nemes"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Orphan",
+   "tmdb": 803208
+  },
+  "fu:the sun rises on us all:2025": {
+   "titulo": "The Sun Rises on Us All",
+   "anio": 2025,
+   "directores": [
+    "Cai Shangjun"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Sun Rises on Us All",
+   "tmdb": 1329673
+  },
+  "fu:ari:2025": {
+   "titulo": "Ari",
+   "anio": 2025,
+   "directores": [
+    "Léonor Serraille"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Ari",
+   "tmdb": 1256192
+  },
+  "fu:girls on wire:2025": {
+   "titulo": "Girls on Wire",
+   "anio": 2025,
+   "directores": [
+    "Vivian Qu"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Girls on Wire",
+   "tmdb": 1275332
+  },
+  "fu:living the land:2025": {
+   "titulo": "Living the Land",
+   "anio": 2025,
+   "directores": [
+    "Huo Meng"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Living the Land",
+   "tmdb": 1421153
+  },
+  "fu:the safe house:2025": {
+   "titulo": "The Safe House",
+   "anio": 2025,
+   "directores": [
+    "Lionel Baier"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Safe House",
+   "tmdb": 1266809
+  },
+  "fu:timestamp:2025": {
+   "titulo": "Timestamp",
+   "anio": 2025,
+   "directores": [
+    "Kateryna Gornostai"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Timestamp",
+   "tmdb": 1421157
+  },
+  "fu:the fence:2025": {
+   "titulo": "The Fence",
+   "anio": 2025,
+   "directores": [
+    "Claire Denis"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Fence",
+   "tmdb": 1254800
+  },
+  "fu:sai disaster:2025": {
+   "titulo": "SAI: Disaster",
+   "anio": 2025,
+   "directores": [
+    "Kentaro Hirase",
+    "Yutaro Seki"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "SAI: disaster",
+   "tmdb": 1521352
+  },
+  "fu:two pianos:2025": {
+   "titulo": "Deux pianos",
+   "anio": 2025,
+   "directores": [
+    "Arnaud Desplechin"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Two Pianos",
+   "tmdb": 1331349
+  },
+  "fu:ungrateful beings eu:2025": {
+   "titulo": "Ungrateful Beings",
+   "anio": 2025,
+   "directores": [
+    "Olmo Omerzu"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Ungrateful Beings [ eu ]",
+   "tmdb": 1532470
+  },
+  "fu:to the victory:2025": {
+   "titulo": "To the Victory!",
+   "anio": 2025,
+   "directores": [
+    "Valentyn Vasyanovych"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "To the Victory!",
+   "tmdb": 1036954
+  },
+  "fu:another day:2026": {
+   "titulo": "Un autre jour",
+   "anio": 2026,
+   "directores": [
+    "Jeanne Herry"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Another Day",
+   "tmdb": 1507877
+  },
+  "fu:the dreamed adventure:2026": {
+   "titulo": "Das geträumte Abenteuer",
+   "anio": 2026,
+   "directores": [
+    "Valeska Grisebach"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Dreamed Adventure",
+   "tmdb": 1013822
+  },
+  "fu:nagi notes:2026": {
+   "titulo": "Nagi Notes",
+   "anio": 2026,
+   "directores": [
+    "Koji Fukada"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Nagi Notes",
+   "tmdb": 1448971
+  },
+  "fu:the unknown:2026": {
+   "titulo": "L'Inconnue",
+   "anio": 2026,
+   "directores": [
+    "Arthur Harari"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Unknown",
+   "tmdb": 1182935
+  },
+  "fu:back to buenos aires:2026": {
+   "titulo": "Back to Buenos Aires",
+   "anio": 2026,
+   "directores": [
+    "Marco Bechis"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Back to Buenos Aires",
+   "tmdb": 1597199
+  },
+  "fu:a bit of light:2026": {
+   "titulo": "A Bit of Light",
+   "anio": 2026,
+   "directores": [
+    "Ali Asgari"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "A Bit of Light",
+   "tmdb": 1736490
+  },
+  "fu:company:2026": {
+   "titulo": "Company",
+   "anio": 2026,
+   "directores": [
+    "Casey Affleck"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Company",
+   "tmdb": 1733908
+  },
+  "fu:the fire within you:2026": {
+   "titulo": "The Fire Within You",
+   "anio": 2026,
+   "directores": [
+    "Edoardo De Angelis"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Fire Within You",
+   "tmdb": 1632188
+  },
+  "fu:a good little soldier:2026": {
+   "titulo": "Un bon petit soldat",
+   "anio": 2026,
+   "directores": [
+    "Stéphane Brizé"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "A Good Little Soldier",
+   "tmdb": 1430815
+  },
+  "fu:look back:2026": {
+   "titulo": "Look Back",
+   "anio": 2026,
+   "directores": [
+    "Hirokazu Kore-eda"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Look Back",
+   "tmdb": 1591675
+  },
+  "fu:mr nelson did you kill people:2026": {
+   "titulo": "Mr. Nelson, Did You Kill People?",
+   "anio": 2026,
+   "directores": [
+    "Shinya Tsukamoto"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Mr. Nelson, Did You Kill People?",
+   "tmdb": 1497946
+  },
+  "fu:one minute to midnight:2026": {
+   "titulo": "Minuit moins une",
+   "anio": 2026,
+   "directores": [
+    "Nicolas Pariser"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "One Minute to Midnight",
+   "tmdb": 1480672
+  },
+  "fu:a place to heal:2026": {
+   "titulo": "A Place to Heal",
+   "anio": 2026,
+   "directores": [
+    "Cédric Kahn"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "A Place to Heal",
+   "tmdb": 1429602
+  },
+  "fu:the spiral:2026": {
+   "titulo": "La spirale",
+   "anio": 2026,
+   "directores": [
+    "Paolo Strippoli"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Spiral",
+   "tmdb": 1412795
+  },
+  "fu:at the sea:2026": {
+   "titulo": "At the Sea",
+   "anio": 2025,
+   "directores": [
+    "Kornél Mundruczó"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "At the Sea",
+   "tmdb": 1279548
+  },
+  "fu:dao:2026": {
+   "titulo": "Dao",
+   "anio": 2026,
+   "directores": [
+    "Alain Gomis"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Dao",
+   "tmdb": 1135582
+  },
+  "fu:dust:2026": {
+   "titulo": "Dust",
+   "anio": 2026,
+   "directores": [
+    "Anke Blondé"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Dust",
+   "tmdb": 1001375
+  },
+  "fu:home stories:2026": {
+   "titulo": "Home Stories",
+   "anio": 2026,
+   "directores": [
+    "Eva Trobisch"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Home Stories",
+   "tmdb": 1299061
+  },
+  "fu:the loneliest man in town:2026": {
+   "titulo": "The Loneliest Man in Town",
+   "anio": 2026,
+   "directores": [
+    "Tizza Covi",
+    "Rainer Frimmel"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "The Loneliest Man in Town",
+   "tmdb": 1426957
+  },
+  "fu:my wife cries:2026": {
+   "titulo": "Meine Frau weint",
+   "anio": 2026,
+   "directores": [
+    "Angela Schanelec"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "My Wife Cries",
+   "tmdb": 1152312
+  },
+  "fu:nina roza:2026": {
+   "titulo": "Nina Roza",
+   "anio": 2026,
+   "directores": [
+    "Geneviève Dulude-De Celles"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Nina Roza",
+   "tmdb": 1527449
+  },
+  "fu:queen at sea:2026": {
+   "titulo": "Queen at Sea",
+   "anio": 2025,
+   "directores": [
+    "Lance Hammer"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Queen at Sea",
+   "tmdb": 1021848
+  },
+  "fu:soumsoum the night of the stars:2026": {
+   "titulo": "Soumsoum, la nuit des étoiles",
+   "anio": 2026,
+   "directores": [
+    "Mahamat-Saleh Haroun"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Soumsoum, the Night of the Stars",
+   "tmdb": 1376457
+  },
+  "fu:salvation:2026": {
+   "titulo": "Kurtuluş",
+   "anio": 2026,
+   "directores": [
+    "Emin Alper"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Salvation",
+   "tmdb": 1401106
+  },
+  "fu:we are all strangers:2026": {
+   "titulo": "We Are All Strangers",
+   "anio": 2026,
+   "directores": [
+    "Anthony Chen"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "We Are All Strangers",
+   "tmdb": 884692
+  },
+  "fu:wolfram:2026": {
+   "titulo": "Wolfram",
+   "anio": 2026,
+   "directores": [
+    "Warwick Thornton"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Wolfram",
+   "tmdb": 1476362
+  },
+  "fu:yo love is a rebellious bird:2026": {
+   "titulo": "Yo (Love Is a Rebellious Bird)",
+   "anio": 2026,
+   "directores": [
+    "Anna Fitch",
+    "Banker White"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Yo (Love Is a Rebellious Bird)",
+   "tmdb": 1619820
+  },
+  "fu:the bad father:2026": {
+   "titulo": "El mal padre",
+   "anio": 2026,
+   "directores": [
+    "Roberto Bueso"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "The Bad Father",
+   "tmdb": "1736705"
+  },
+  "fu:brace your heart:2026": {
+   "titulo": "Brace Your Heart",
+   "anio": 2026,
+   "directores": [
+    "Amanda Kernell"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Brace Your Heart",
+   "tmdb": 1432701
+  },
+  "fu:ghost song:2026": {
+   "titulo": "Ghost Song",
+   "anio": 2026,
+   "directores": [
+    "Fatih Akin"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Ghost Song",
+   "tmdb": 1447206
+  },
+  "fu:glaxo:2026": {
+   "titulo": "Glaxo",
+   "anio": 2026,
+   "directores": [
+    "Benjamín Naishtat"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Glaxo",
+   "tmdb": 1551179
+  },
+  "fu:growth of the soil:2026": {
+   "titulo": "Markens grøde",
+   "anio": 2026,
+   "directores": [
+    "Hans Petter Moland"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Growth of the Soil",
+   "tmdb": 1729732
+  },
+  "fu:in my father s room:2026": {
+   "titulo": "In My Father's Room",
+   "anio": 2026,
+   "directores": [
+    "Maha Harada"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "In My Father's Room",
+   "tmdb": 1739413
+  },
+  "fu:krux:2026": {
+   "titulo": "Krux",
+   "anio": 2026,
+   "directores": [
+    "Tony Vahl"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Krux",
+   "tmdb": 1653830
+  },
+  "fu:milo:2026": {
+   "titulo": "Milo",
+   "anio": 2026,
+   "directores": [
+    "Nicole Garcia"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Milo",
+   "tmdb": 1673346
+  },
+  "fu:saints:2026": {
+   "titulo": "Sants",
+   "anio": 2026,
+   "directores": [
+    "Mikel Gurrea"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Saints",
+   "tmdb": null
+  },
+  "fu:angh:2026": {
+   "titulo": "Angh",
+   "anio": 2021,
+   "directores": [
+    "Theja Rio"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Angh",
+   "tmdb": 850201
+  },
+  "fu:dry leaf:2025": {
+   "titulo": "Dry Leaf",
+   "anio": 2025,
+   "directores": [
+    "Alexandre Koberidze"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Dry Leaf",
+   "tmdb": 1057888
+  },
+  "fu:afternoons of solitude:2024": {
+   "titulo": "Tardes de soledad",
+   "anio": 2024,
+   "directores": [
+    "Albert Serra"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Afternoons of Solitude",
+   "tmdb": "975324"
+  },
+  "fu:the love that remains:2025": {
+   "titulo": "The Love That Remains",
+   "anio": 2025,
+   "directores": [
+    "Hlynur Pálmason"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "The Love That Remains",
+   "tmdb": "1258509"
+  },
+  "fu:remake:2025": {
+   "titulo": "Remake",
+   "anio": 2025,
+   "directores": [
+    "Ross McElwee"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Remake",
+   "tmdb": 1329909
+  },
+  "fu:with hasan in gaza:2025": {
+   "titulo": "With Hasan in Gaza",
+   "anio": 2025,
+   "directores": [
+    "Kamal Aljafari"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "With Hasan in Gaza",
+   "tmdb": 1510306
+  },
+  "fu:blknws terms conditions:2025": {
+   "titulo": "BLKNWS: Terms & Conditions",
+   "anio": 2025,
+   "directores": [
+    "Kahlil Joseph"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "BLKNWS: Terms & Conditions",
+   "tmdb": 931942
+  },
+  "fu:who by fire:2024": {
+   "titulo": "Comme le feu",
+   "anio": 2024,
+   "directores": [
+    "Philippe Lesage"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Who by Fire",
+   "tmdb": "1001432"
+  },
+  "fu:videoheaven:2025": {
+   "titulo": "Videoheaven",
+   "anio": 2025,
+   "directores": [
+    "Alex Ross Perry"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Videoheaven",
+   "tmdb": 1387976
+  },
+  "fu:henry fonda for president:2024": {
+   "titulo": "Henry Fonda for President",
+   "anio": 2024,
+   "directores": [
+    "Alexander Horwath"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Henry Fonda for President",
+   "tmdb": 1221622
+  },
+  "fu:by the stream:2024": {
+   "titulo": "수유천",
+   "anio": 2024,
+   "directores": [
+    "Hong Sang-soo"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "By the Stream",
+   "tmdb": "1315057"
+  },
+  "fu:milisuthando:2023": {
+   "titulo": "Milisuthando",
+   "anio": 2023,
+   "directores": [
+    "Milisuthando Bongela"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Milisuthando",
+   "tmdb": 1058682
+  },
+  "fu:seeds:2025": {
+   "titulo": "Seeds",
+   "anio": 2024,
+   "directores": [
+    "Kaniehtiio Horn"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Seeds",
+   "tmdb": 1005860
+  },
+  "fu:wake up dead man:2025": {
+   "titulo": "Wake Up Dead Man: A Knives Out Mystery",
+   "anio": 2025,
+   "directores": [
+    "Rian Johnson"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Wake Up Dead Man",
+   "tmdb": "812583"
+  },
+  "fu:cameron winter at carnegie hall:2026": {
+   "titulo": "The Battle of Baktan Cross",
+   "anio": 2025,
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "Cameron Winter at Carnegie Hall",
+   "tmdb": "1054867"
+  },
+  "fu:my undesirable friends part ii exile:2026": {
+   "titulo": "My Undesirable Friends: Part II - Exile",
+   "anio": 2025,
+   "directores": [
+    "Julia Loktev"
+   ],
+   "fecha": "2026-12-11",
+   "por": "justwatch",
+   "antes": "My Undesirable Friends: Part II - Exile",
+   "tmdb": "1326015"
+  },
+  "fu:mouse:2026": {
+   "titulo": "Mouse",
+   "anio": 2025,
+   "directores": [
+    "Kelly O'Sullivan",
+    "Alex Thompson"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Mouse",
+   "tmdb": 1241052
+  },
+  "fu:serpent s path:2024": {
+   "titulo": "Le Serpent",
+   "anio": 2024,
+   "directores": [
+    "Kiyoshi Kurosawa"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Serpent's Path",
+   "tmdb": 1115780
+  },
+  "fu:drunken noodles:2025": {
+   "titulo": "Drunken Noodles",
+   "anio": 2025,
+   "directores": [
+    "Lucio Castro"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "Drunken Noodles",
+   "tmdb": 1462889
+  },
+  "fu:to a land unknown:2025": {
+   "titulo": "To a Land Unknown",
+   "anio": 2024,
+   "directores": [
+    "Mahdi Fleifel"
+   ],
+   "fecha": "2026-12-11",
+   "por": "tmdb",
+   "antes": "To a Land Unknown",
+   "tmdb": 1214052
+  }
+ },
+ "descartadas": {
+  "sc:bajo la superficie:2023": {
+   "titulo": "Bajo la superficie",
+   "anio": 2023,
+   "fecha": "2026-12-11",
+   "ia": "O miniserie danesa 'Gidseltagningen' (Bajo la superficie, 2017) o serie documental",
+   "motivo": "es una serie"
+  },
+  "sc:biografia de jorge luis borges:2022": {
+   "titulo": "Biografía de Jorge Luis Borges",
+   "anio": 2022,
+   "fecha": "2026-12-11",
+   "ia": "Estrenada en festivales en 2024",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Biografía de Jorge Luis Borges», 2024)"
+  },
+  "sc:david und der steinerne riese:1999": {
+   "titulo": "David und der steinerne Riese",
+   "anio": 1999,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «David und der steinerne Riese», 1999)"
+  },
+  "sc:cinco minutos mas:2024": {
+   "titulo": "Cinco minutos más",
+   "anio": 2024,
+   "fecha": "2026-12-11",
+   "ia": "Comedia romántica en producción/estreno 2025",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Cinco minutos más», 2025)"
+  },
+  "sc:the toxic avenger:2023": {
+   "titulo": "The Toxic Avenger",
+   "anio": 2023,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «The Toxic Avenger», 2023)"
+  },
+  "sc:the curse of widow s bay:2026": {
+   "titulo": "The Curse of Widow's Bay",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Proyecto anunciado",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «The Curse of Widow's Bay», 2026)"
+  },
+  "sc:something terrible is about to happen:2026": {
+   "titulo": "Something Terrible Is About to Happen",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Serie de Netflix creada por Haley Z. Boston; título correcto 'Very Bad'",
+   "motivo": "es una serie"
+  },
+  "sc:true detective night country:2024": {
+   "titulo": "True Detective: Night Country",
+   "anio": 2024,
+   "fecha": "2026-12-11",
+   "ia": "Temporada 4 / miniserie",
+   "motivo": "es una serie"
+  },
+  "sc:ojin geo geim:2021": {
+   "titulo": "Ojin-geo Geim",
+   "anio": 2021,
+   "fecha": "2026-12-11",
+   "ia": "Serie de televisión",
+   "motivo": "es una serie"
+  },
+  "sc:shatterbelt:2024": {
+   "titulo": "Shatterbelt",
+   "anio": 2024,
+   "fecha": "2026-12-11",
+   "ia": "Serie antológica de ciencia ficción",
+   "motivo": "es una serie"
+  },
+  "sc:estado de fuga:2026": {
+   "titulo": "Estado de Fuga",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "O proyecto en desarrollo",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Estado de fuga», 2025)"
+  },
+  "sc:ruroni kenshin meiji kenkaku romantan tsuioku hen:1999": {
+   "titulo": "Rurōni Kenshin: Meiji Kenkaku Romantan – Tsuioku-hen",
+   "anio": 1999,
+   "fecha": "2026-12-11",
+   "ia": "Miniserie OVA de 4 episodios",
+   "motivo": "es una serie"
+  },
+  "os:american doctor": {
+   "titulo": "American Doctor",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Título genérico sin coincidencias claras",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "os:tangles": {
+   "titulo": "Tangles",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Animación basada en la novela gráfica de Sarah Leavitt",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Tangles», 2025)"
+  },
+  "os:iron boy": {
+   "titulo": "Iron Boy",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Iron Boy», 2023)"
+  },
+  "os:the only living pickpocket in new york": {
+   "titulo": "The Only Living Pickpocket in New York",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «The Only Living Pickpocket in New York», 2024)"
+  },
+  "os:misty green": {
+   "titulo": "Misty Green",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:her heart beats in its cage zh:2025": {
+   "titulo": "Her Heart Beats in Its Cage [ zh ]",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Her Heart Beats in Its Cage», 2025)"
+  },
+  "fu:cactus pears:2025": {
+   "titulo": "Cactus Pears",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Cactus Pears», 2025)"
+  },
+  "fu:5 more minutes:2026": {
+   "titulo": "5 More Minutes",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Misma película que 'Cinco minutos más'",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Cinco minutos más», 2025)"
+  },
+  "fu:border:2026": {
+   "titulo": "Border",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Border», 2026)"
+  },
+  "fu:my sad dead es:2026": {
+   "titulo": "My Sad Dead [ es ]",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Proyecto de Pablo Larraín",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Mis muertos tristes», 2026)"
+  },
+  "fu:what remains:2026": {
+   "titulo": "What Remains",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «What Remains», 2026)"
+  },
+  "fu:shame and money:2026": {
+   "titulo": "Shame and Money",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:hold onto me:2026": {
+   "titulo": "Hold onto Me",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:our land:2025": {
+   "titulo": "Our Land",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "Título muy genérico",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:mr scorsese:2025": {
+   "titulo": "Mr. Scorsese",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Mr. Scorsese», 2025)"
+  },
+  "fu:pin de fartie:2025": {
+   "titulo": "Pin de Fartie",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:everytime:2026": {
+   "titulo": "Everytime",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Everytime», 2025)"
+  },
+  "fu:chronovisor:2026": {
+   "titulo": "Chronovisor",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:night nurse:2026": {
+   "titulo": "Night Nurse",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:clarissa:2026": {
+   "titulo": "Clarissa",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:maddie s secret:2025": {
+   "titulo": "Maddie's Secret",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:life of jorge luis borges:2026": {
+   "titulo": "Life of Jorge Luis Borges",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "Mismo film de Mariano Llinás",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Biografía de Jorge Luis Borges», 2024)"
+  },
+  "fu:dreams in nightmares:2024": {
+   "titulo": "Dreams in Nightmares",
+   "anio": 2024,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "no aparece en JustWatch ni en TMDB (buscada como «Dreams in Nightmares», 2024)"
+  },
+  "fu:union town:2026": {
+   "titulo": "Union Town",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:the last one for the road:2025": {
+   "titulo": "The Last One for the Road",
+   "anio": 2025,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:double freedom:2026": {
+   "titulo": "Double Freedom",
+   "anio": 2026,
+   "fecha": "2026-12-11",
+   "ia": "",
+   "motivo": "la IA no sabe cuál es"
+  }
+ },
+ "actualizado": "2026-12-11 02:16"
+}
