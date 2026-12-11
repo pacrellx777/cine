@@ -2508,11 +2508,15 @@
   },
   "os:being heumann": {
    "nota": 6.2,
-   "votos": 174,
+   "votos": 187,
    "url": "https://www.filmaffinity.com/es/film123837.html",
    "titulo_fa": "Siendo Heumann",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Being Heumann",
+   "directores_fa": [
+    "Siân Heder"
+   ],
+   "fecha": "2026-12-11"
   },
   "os:behemoth": {
    "nota": 6.3,
@@ -2565,11 +2569,15 @@
   },
   "os:tangles": {
    "nota": 7.9,
-   "votos": 138,
+   "votos": 140,
    "url": "https://www.filmaffinity.com/es/film904968.html",
    "titulo_fa": "Tangles",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Tangles",
+   "directores_fa": [
+    "Leah Nelson"
+   ],
+   "fecha": "2026-12-11"
   },
   "os:ray gunn": {
    "nota": 7.5,
@@ -2584,12 +2592,16 @@
    "fecha": "2026-12-11"
   },
   "os:iron boy": {
-   "nota": 7.4,
-   "votos": 177,
+   "nota": 7.5,
+   "votos": 178,
    "url": "https://www.filmaffinity.com/es/film947062.html",
    "titulo_fa": "Iron Boy",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Le Corset",
+   "directores_fa": [
+    "Louis Clichy"
+   ],
+   "fecha": "2026-12-11"
   },
   "os:coward": {
    "nota": 7.2,
@@ -2605,11 +2617,15 @@
   },
   "os:the only living pickpocket in new york": {
    "nota": 6.7,
-   "votos": 83,
+   "votos": 85,
    "url": "https://www.filmaffinity.com/es/film456402.html",
    "titulo_fa": "The Only Living Pickpocket in New York",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "The Only Living Pickpocket in New York",
+   "directores_fa": [
+    "Noah Segan"
+   ],
+   "fecha": "2026-12-11"
   },
   "os:misty green": {
    "nota": 5.7,
@@ -2617,7 +2633,11 @@
    "url": "https://www.filmaffinity.com/es/film786006.html",
    "titulo_fa": "Misty Green",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Misty Green",
+   "directores_fa": [
+    "Chris Rock"
+   ],
+   "fecha": "2026-12-11"
   },
   "os:coyote vs acme": {
    "nota": 6.6,
@@ -2769,7 +2789,11 @@
    "url": "https://www.filmaffinity.com/es/film970843.html",
    "titulo_fa": "Historias paralelas",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Histoires parallèles",
+   "directores_fa": [
+    "Asghar Farhadi"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:sheep in the box:2026": {
    "dudosa": true,
@@ -2827,19 +2851,27 @@
   },
   "fu:a woman s life:2026": {
    "nota": 6.2,
-   "votos": 123,
+   "votos": 124,
    "url": "https://www.filmaffinity.com/es/film172492.html",
    "titulo_fa": "La vida de una mujer",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "La vie d'une femme",
+   "directores_fa": [
+    "Charline Bourgeois-Tacquet"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:a bit of light:2026": {
    "nota": 6.8,
-   "votos": 61,
+   "votos": 62,
    "url": "https://www.filmaffinity.com/es/film793642.html",
    "titulo_fa": "A Bit of Light",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Kami nour",
+   "directores_fa": [
+    "Ali Asgari"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:company:2026": {
    "nota": 6.1,
@@ -2847,7 +2879,11 @@
    "url": "https://www.filmaffinity.com/es/film902416.html",
    "titulo_fa": "Company",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Company",
+   "directores_fa": [
+    "Casey Affleck"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:the echo chamber:2026": {
    "nota": 4.9,
@@ -2855,7 +2891,11 @@
    "url": "https://www.filmaffinity.com/es/film645954.html",
    "titulo_fa": "The Echo Chamber",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "The Echo Chamber",
+   "directores_fa": [
+    "Andrea Pallaoro"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:a good little soldier:2026": {
    "dudosa": true,
@@ -2876,11 +2916,15 @@
   },
   "fu:it will happen tonight:2026": {
    "nota": 6.3,
-   "votos": 121,
+   "votos": 132,
    "url": "https://www.filmaffinity.com/es/film822886.html",
    "titulo_fa": "Sucederá esta noche",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Succederà questa notte",
+   "directores_fa": [
+    "Nanni Moretti"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:look back:2026": {
    "dudosa": true,
@@ -2928,15 +2972,23 @@
    "url": "https://www.filmaffinity.com/es/film811299.html",
    "titulo_fa": "Mr. Nelson, Did You Kill People?",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Nelson-san, anata wa hito o koro shimashita ka?",
+   "directores_fa": [
+    "Shinya Tsukamoto"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:the spiral:2026": {
    "nota": 7.1,
-   "votos": 333,
+   "votos": 335,
    "url": "https://www.filmaffinity.com/es/film292944.html",
    "titulo_fa": "The Spiral",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "L'estranea",
+   "directores_fa": [
+    "Paolo Strippoli"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:woman unknown:2026": {
    "dudosa": true,
@@ -2957,11 +3009,15 @@
   },
   "fu:dao:2026": {
    "nota": 6.0,
-   "votos": 53,
+   "votos": 56,
    "url": "https://www.filmaffinity.com/es/film165732.html",
    "titulo_fa": "Dao",
    "anio_fa": 2026,
-   "fecha": "2026-12-06"
+   "titulo_original_fa": "Dao",
+   "directores_fa": [
+    "Alain Gomis"
+   ],
+   "fecha": "2026-12-11"
   },
   "fu:everybody digs bill evans:2026": {
    "nota": 6.6,
@@ -4554,5 +4610,5 @@
    ]
   }
  },
- "actualizado": "2026-12-11 02:53"
+ "actualizado": "2026-12-11 02:59"
 }
