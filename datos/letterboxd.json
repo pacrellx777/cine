@@ -1159,6 +1159,14 @@
    "like": false,
    "origen": "diario",
    "fecha": "2026-12-10"
+  },
+  {
+   "slug": "psycho",
+   "nombre": "Psycho (1960)",
+   "nota": 5.0,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-11"
   }
  ],
  "watchlist": [
@@ -2203,12 +2211,6 @@
   {
    "slug": "citizen-kane",
    "nombre": "Citizen Kane (1941)",
-   "nota": null,
-   "like": false
-  },
-  {
-   "slug": "psycho",
-   "nombre": "Psycho (1960)",
    "nota": null,
    "like": false
   },
@@ -7778,6 +7780,36 @@
    "v": 2
   },
   {
+   "slug": "psycho",
+   "titulo": "Psycho",
+   "anio": 1960,
+   "poster": "https://image.tmdb.org/t/p/w500/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "reparto": [
+    "Anthony Perkins",
+    "Janet Leigh",
+    "Vera Miles",
+    "John Gavin",
+    "Martin Balsam",
+    "John McIntire",
+    "Simon Oakland",
+    "Frank Albertson"
+   ],
+   "generos": [
+    "Mystery",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 4.3,
+   "votos_lb": 1536062,
+   "v": 2
+  },
+  {
    "slug": "fermats-room",
    "titulo": "Fermat's Room",
    "anio": 2007,
@@ -12826,35 +12858,6 @@
    ],
    "media_lb": 4.19,
    "votos_lb": 711398,
-   "v": 2
-  },
-  {
-   "slug": "psycho",
-   "titulo": "Psycho",
-   "anio": 1960,
-   "directores": [
-    "Alfred Hitchcock"
-   ],
-   "reparto": [
-    "Anthony Perkins",
-    "Janet Leigh",
-    "Vera Miles",
-    "John Gavin",
-    "Martin Balsam",
-    "John McIntire",
-    "Simon Oakland",
-    "Frank Albertson"
-   ],
-   "generos": [
-    "Mystery",
-    "Thriller",
-    "Horror"
-   ],
-   "paises": [
-    "USA"
-   ],
-   "media_lb": 4.3,
-   "votos_lb": 1532126,
    "v": 2
   },
   {
