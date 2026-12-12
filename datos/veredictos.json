@@ -46323,13 +46323,972 @@
    "fecha": "2026-12-11",
    "historial": [],
    "estado_antes": null
+  },
+  "lb:flipped": {
+   "estado": "Pasa",
+   "resumen": "Comedia romántica adolescente con críticas flojas (Metacritic 45, Rotten Tomatoes 54%). Es romance, un género donde sueles puntuar por debajo de la media. No hay motivo para priorizarla.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 9480,
+    "letterboxd": 3.81,
+    "critica": "Metacritic 45 (24 reseñas); Rotten Tomatoes 54%",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/flipped"
+    ],
+    "fa_titulo": "Flipped",
+    "fa_titulo_original": null,
+    "fa_anio": 2010,
+    "fa_url": "https://www.filmaffinity.com/es/film562428.html"
+   },
+   "encaje": {
+    "texto": "Romance: tu media es 3,5★ (11 películas), 0,47 por debajo de Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Romance: 3,5★ de media, por debajo de la media general"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:lady-bird": {
+   "estado": "Pasa",
+   "resumen": "Coming-of-age muy querida en Letterboxd (3,81), pero FilmAffinity solo le da 6,6. Drama intimista sin riesgo formal; Timothée Chalamet sale poco. Puede esperar.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 29109,
+    "letterboxd": 3.81,
+    "critica": "Letterboxd 3,81 con 3,3 M de votos; FilmAffinity 6,6",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film600146.html"
+    ],
+    "fa_titulo": "Lady Bird",
+    "fa_titulo_original": null,
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film600146.html"
+   },
+   "encaje": {
+    "texto": "Solo Chalamet cuadra (3 películas, 4,5★ de media) y es un papel secundario. En drama sueles puntuar 0,17 por debajo de Letterboxd.",
+    "a_favor": [
+     "Timothée Chalamet: 3 películas, 4,5★"
+    ],
+    "en_contra": [
+     "Drama: 3,78★, 0,17 por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-ritual-2017": {
+   "estado": "Pasa",
+   "resumen": "Terror de bosque escandinavo con reparto británico. Críticas correctas (Rotten Tomatoes 74%, Metacritic 57) pero FilmAffinity 5,5 y Letterboxd 3,16: historia conocida. Hay terror mejor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 12236,
+    "letterboxd": 3.16,
+    "critica": "Rotten Tomatoes 74% (94 reseñas); Metacritic 57; «argumento familiar»",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_ritual_2017"
+    ],
+    "fa_titulo": "El ritual",
+    "fa_titulo_original": null,
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film759721.html"
+   },
+   "encaje": {
+    "texto": "Terror: 3,69★ de media en 36 películas (+0,12 sobre Letterboxd). El género te gusta, esta entrega no destaca.",
+    "a_favor": [
+     "Terror: 36 películas, 3,69★"
+    ],
+    "en_contra": [
+     "FilmAffinity 5,5 y Letterboxd 3,16"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:it-comes-at-night": {
+   "estado": "Probable",
+   "resumen": "Terror de Trey Edward Shults: Metacritic 78 y Rotten Tomatoes ~88%, aunque el público la dejó en 3,1 en Letterboxd y 5,5 en FilmAffinity por no ser el terror que esperaba. Paranoia tensa, de autor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 7822,
+    "letterboxd": 3.1,
+    "critica": "Metacritic 78 (43 reseñas); Rotten Tomatoes ~88%; público dividido",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/it_comes_at_night"
+    ],
+    "fa_titulo": "Llega de noche",
+    "fa_titulo_original": null,
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film846046.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Shults. Misterio: 3,87★ en 27 películas.",
+    "a_favor": [
+     "Misterio: 27 películas, 3,87★"
+    ],
+    "en_contra": [
+     "Público más frío: Letterboxd 3,1"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:twelve-monkeys": {
+   "estado": "Probable",
+   "resumen": "Clásico de ciencia ficción de Gilliam: Rotten Tomatoes 88%, Metacritic 75, FilmAffinity 7,4 con 122.000 votos. Bruce Willis te funcionó en The Sixth Sense (5★).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 122441,
+    "letterboxd": 3.89,
+    "critica": "Rotten Tomatoes 88% (76 reseñas); Metacritic 75",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/12_monkeys"
+    ],
+    "fa_titulo": "12 monos",
+    "fa_titulo_original": null,
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film486826.html"
+   },
+   "encaje": {
+    "texto": "Bruce Willis: 2 películas, 4,5★ de media. Brad Pitt: 4 películas, 3,5★ (-0,52 frente a Letterboxd).",
+    "a_favor": [
+     "Bruce Willis: 2 películas, 4,5★"
+    ],
+    "en_contra": [
+     "Brad Pitt: 3,5★ de media en 4"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-mauritanian": {
+   "estado": "Pasa",
+   "resumen": "Drama judicial sobre Guantánamo correcto pero convencional: FilmAffinity 6,7, Letterboxd 3,71. Cumberbatch no te ha cuadrado (3,5★ en 3). Sin interés de autor claro.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.7,
+    "fa_votos": 5256,
+    "letterboxd": 3.71,
+    "critica": "FilmAffinity 6,7; Letterboxd 3,71",
+    "fuentes": [
+     "https://letterboxd.com/film/the-mauritanian/"
+    ],
+    "fa_titulo": "The Mauritanian",
+    "fa_titulo_original": null,
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film660089.html"
+   },
+   "encaje": {
+    "texto": "Benedict Cumberbatch: 3 películas, 3,5★ de media, 0,44 por debajo de Letterboxd.",
+    "a_favor": [],
+    "en_contra": [
+     "Cumberbatch: 3,5★ de media"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:friday": {
+   "estado": "Pasa",
+   "resumen": "Comedia de barrio de 1995 con FilmAffinity 5,7 (1.265 votos) y Letterboxd 3,6. Culto en EE. UU., pero no encaja con tu cine de autor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.7,
+    "fa_votos": 1265,
+    "letterboxd": 3.6,
+    "critica": "FilmAffinity 5,7; Letterboxd 3,6",
+    "fuentes": [
+     "https://letterboxd.com/film/friday/"
+    ],
+    "fa_titulo": "Todo en un viernes (Friday)",
+    "fa_titulo_original": null,
+    "fa_anio": 1995,
+    "fa_url": "https://www.filmaffinity.com/es/film896459.html"
+   },
+   "encaje": {
+    "texto": "Comedia: 3,71★ en 28 películas, pero esta es comercial y casi sin votos en España.",
+    "a_favor": [],
+    "en_contra": [
+     "Comedia comercial sin recorrido de autor"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:sleepy-hollow": {
+   "estado": "Pasa",
+   "resumen": "Gótico de Tim Burton con Rotten Tomatoes 71% y Metacritic 65: consenso correcto, no más. Solo viste una suya (Edward Scissorhands, 3,5★).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 88294,
+    "letterboxd": 3.59,
+    "critica": "Rotten Tomatoes 71% (130 reseñas); Metacritic 65",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/sleepy_hollow"
+    ],
+    "fa_titulo": "Sleepy Hollow",
+    "fa_titulo_original": null,
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film575519.html"
+   },
+   "encaje": {
+    "texto": "Viste una sola de Burton (Edward Scissorhands, 3,5★). Fantasía: 3,57★, 0,28 por debajo de Letterboxd.",
+    "a_favor": [
+     "Estética gótica y misterio (3,87★)"
+    ],
+    "en_contra": [
+     "Fantasía: 0,28 por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-aviator": {
+   "estado": "Probable",
+   "resumen": "Biopic de Scorsese sobre Howard Hughes. Letterboxd 3,76 pero FilmAffinity solo 6,4 (58.000 votos). Scorsese te encaja: 4 películas con 4,25★, GoodFellas 5★.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.4,
+    "fa_votos": 58647,
+    "letterboxd": 3.76,
+    "critica": "FilmAffinity 6,4 (58.647 votos); Letterboxd 3,76",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film753145.html"
+    ],
+    "fa_titulo": "El aviador",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/us/film753145.html"
+   },
+   "encaje": {
+    "texto": "Scorsese: 4 películas, 4,25★ de media. DiCaprio: 6 películas, 3,67★ (-0,24).",
+    "a_favor": [
+     "Scorsese: 4 películas, 4,25★"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,4: de lo menos valorado de Scorsese"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:cape-fear-1991": {
+   "estado": "Probable",
+   "resumen": "Thriller de Scorsese con De Niro: FilmAffinity 7,3 (60.000 votos), Letterboxd 3,73. Combina dos nombres que te funcionan: Scorsese (4,25★ en 4) y De Niro (4,38★ en 4).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 60412,
+    "letterboxd": 3.73,
+    "critica": "FilmAffinity 7,3 (60.412 votos); Letterboxd 3,73",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film147394.html"
+    ],
+    "fa_titulo": "El cabo del miedo",
+    "fa_anio": 1991,
+    "fa_url": "https://www.filmaffinity.com/us/film147394.html"
+   },
+   "encaje": {
+    "texto": "Scorsese: 4 películas, 4,25★. Robert De Niro: 4 películas, 4,38★ (+0,27).",
+    "a_favor": [
+     "Scorsese: 4,25★ en 4",
+     "De Niro: 4,38★ en 4"
+    ],
+    "en_contra": []
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw-vi": {
+   "estado": "Pasa",
+   "resumen": "Sexta entrega de la saga: Rotten Tomatoes 39%, FilmAffinity 5,5, Letterboxd 2,99. Es la mejor valorada por la crítica tras la primera, pero sigue siendo relleno de franquicia.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 15997,
+    "letterboxd": 2.99,
+    "critica": "Rotten Tomatoes 39%; FilmAffinity 5,5",
+    "fuentes": [
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/",
+     "https://www.filmaffinity.com/us/film181409.html"
+    ],
+    "fa_titulo": "Saw VI (Saw 6)",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/us/film181409.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": [
+     "Secuela de franquicia con consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw-v": {
+   "estado": "Pasa",
+   "resumen": "Quinta entrega: Rotten Tomatoes 13% y Letterboxd 2,77. De las peores de la saga según la crítica.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.77,
+    "critica": "Rotten Tomatoes 13%; Letterboxd 2,77",
+    "fuentes": [
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
+    ]
+   },
+   "encaje": {
+    "texto": "Género crimen: 3,91★, pero esta secuela no tiene nada de autor.",
+    "a_favor": [],
+    "en_contra": [
+     "Rotten Tomatoes 13%"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw-iv": {
+   "estado": "Pasa",
+   "resumen": "Cuarta entrega: Rotten Tomatoes 18%, Metacritic 36, FilmAffinity 5,5. Consenso claramente negativo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.5,
+    "fa_votos": 23597,
+    "letterboxd": 2.82,
+    "critica": "Rotten Tomatoes 18%; Metacritic 36",
+    "fuentes": [
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/",
+     "https://www.filmaffinity.com/us/film645384.html"
+    ],
+    "fa_titulo": "Saw 4",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/us/film645384.html"
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": [
+     "Metacritic 36"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw-iii": {
+   "estado": "Pasa",
+   "resumen": "Tercera entrega: Rotten Tomatoes 30%, Letterboxd 3,08. Sube la violencia sin que suba la película.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.08,
+    "critica": "Rotten Tomatoes 30%; Letterboxd 3,08",
+    "fuentes": [
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": [
+     "Rotten Tomatoes 30%"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw-ii": {
+   "estado": "Pasa",
+   "resumen": "Segunda entrega: Rotten Tomatoes 37%, Letterboxd 3,3. Mejor que las siguientes, pero secuela de franquicia. Si te interesa la saga, empieza por la primera.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.3,
+    "critica": "Rotten Tomatoes 37%; Letterboxd 3,3",
+    "fuentes": [
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin notas tuyas comparables.",
+    "a_favor": [],
+    "en_contra": [
+     "Rotten Tomatoes 37%"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:saw": {
+   "estado": "Probable",
+   "resumen": "El original: culto del terror extremo, FilmAffinity 7,2 (~109.000 votos) y Letterboxd 3,69 con 1,3 M de votos. Críticos divididos (Rotten Tomatoes 50%). Viste una de James Wan (The Conjuring 2, 4★).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 109000,
+    "letterboxd": 3.69,
+    "critica": "FilmAffinity 7,2; Rotten Tomatoes 50%; Letterboxd 3,69",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film988480.html",
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
+    ],
+    "fa_titulo": "Saw (Juego macabro)",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/us/film988480.html"
+   },
+   "encaje": {
+    "texto": "Viste una sola de James Wan (The Conjuring 2, 4★). Misterio: 3,87★ en 27.",
+    "a_favor": [
+     "Terror extremo, un género que te gusta"
+    ],
+    "en_contra": [
+     "Críticos divididos: Rotten Tomatoes 50%"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-wave-2008": {
+   "estado": "Probable",
+   "resumen": "Thriller alemán sobre un experimento escolar de autocracia. FilmAffinity 7,4 (~86.000 votos), IMDb 7,6, Letterboxd 3,64; la crítica, más tibia (3/5). Cine alemán: tu media es baja (3,5★).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 86000,
+    "letterboxd": 3.64,
+    "critica": "FilmAffinity 7,4; IMDb 7,6; críticos 3/5 en Time Out",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film695239.html",
+     "https://www.rottentomatoes.com/m/the_wave_2008"
+    ],
+    "fa_titulo": "La ola",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/us/film695239.html"
+   },
+   "encaje": {
+    "texto": "Cine alemán: 8 películas, 3,5★ (-0,46 frente a Letterboxd). Pesa en contra.",
+    "a_favor": [
+     "Buen boca a boca: FilmAffinity 7,4"
+    ],
+    "en_contra": [
+     "Cine alemán: 3,5★ de media"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:thor": {
+   "estado": "Pasa",
+   "resumen": "Marvel de 2011 con Letterboxd 2,9 (casi 2 M de votos). Cine de franquicia sin interés de autor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 2.9,
+    "critica": "Letterboxd 2,9",
+    "fuentes": [
+     "https://letterboxd.com/film/thor/"
+    ]
+   },
+   "encaje": {
+    "texto": "Acción y aventura te funcionan en películas de autor; esto es Marvel.",
+    "a_favor": [],
+    "en_contra": [
+     "Letterboxd 2,9"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-mole-agent": {
+   "estado": "Probable",
+   "resumen": "Documental chileno de Maite Alberdi, nominado al Oscar: un detective en un geriátrico. Letterboxd 3,9, FilmAffinity 7,2, IMDb 7,5. Más humano que de autor extremo; tu cine español sube solo si es muy bueno, y esto es chileno.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 5700,
+    "letterboxd": 3.9,
+    "critica": "FilmAffinity 7,2 (~5.700 votos); nominada al Oscar de documental; Letterboxd 3,9",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film330011.html"
+    ],
+    "fa_titulo": "El agente topo",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/us/film330011.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a la directora. Cine español: 3,53★ en 17.",
+    "a_favor": [
+     "Letterboxd 3,9 y nominación al Oscar"
+    ],
+    "en_contra": [
+     "Tono amable, lejos de tu terror y cine de autor extremo"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-killing-of-a-sacred-deer": {
+   "estado": "Imprescindible",
+   "resumen": "Lanthimos en su versión más fría: Cannes 2017, premio al mejor guion, Rotten Tomatoes 79% y Metacritic 73. Viste dos suyas: Bugonia (5★) y Dogtooth (3,5★), media de 4,25★, +0,5 sobre Letterboxd. Es la que más te conviene.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 21000,
+    "letterboxd": 3.69,
+    "critica": "Cannes 2017 (mejor guion); Rotten Tomatoes 79%; Metacritic 73",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_killing_of_a_sacred_deer",
+     "https://www.filmaffinity.com/us/film839710.html"
+    ],
+    "fa_titulo": "El sacrificio de un ciervo sagrado",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/us/film839710.html"
+   },
+   "encaje": {
+    "texto": "Lanthimos: 2 películas (Bugonia 5★, Dogtooth 3,5★), 4,25★ de media, +0,5 sobre Letterboxd. Nicole Kidman: 2 películas, 4★.",
+    "a_favor": [
+     "Lanthimos: 4,25★ en 2",
+     "Cannes y buena crítica"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,6: el público español la valora menos"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:satantango": {
+   "estado": "Probable",
+   "resumen": "Obra de culto de Béla Tarr: FilmAffinity 7,9 y Letterboxd 4,36. Siete horas largas de planos secuencia, para una tarde entera. Poca muestra en FilmAffinity (2.460 votos).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.9,
+    "fa_votos": 2460,
+    "letterboxd": 4.36,
+    "critica": "Letterboxd 4,36; FilmAffinity 7,9 (2.460 votos); IMDb 8,1",
+    "fuentes": [
+     "https://letterboxd.com/film/satantango/"
+    ],
+    "fa_titulo": "Sátántangó",
+    "fa_titulo_original": null,
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film530324.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Tarr.",
+    "a_favor": [
+     "Cine de culto con nota altísima"
+    ],
+    "en_contra": [
+     "Duración extrema; no hay datos de gusto tuyo por cine así"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:ugetsu": {
+   "estado": "Probable",
+   "resumen": "Clásico japonés de Mizoguchi de fantasmas y ambición: FilmAffinity 8,1 (10.550 votos), Letterboxd 4,25, IMDb 8,1. Consenso fortísimo; falta saber si te tira el cine japonés clásico (no tienes notas).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 8.1,
+    "fa_votos": 10550,
+    "letterboxd": 4.25,
+    "critica": "FilmAffinity 8,1; Letterboxd 4,25; IMDb 8,1",
+    "fuentes": [
+     "https://letterboxd.com/film/ugetsu/"
+    ],
+    "fa_titulo": "Cuentos de la luna pálida",
+    "fa_titulo_original": null,
+    "fa_anio": 1953,
+    "fa_url": "https://www.filmaffinity.com/es/film568981.html"
+   },
+   "encaje": {
+    "texto": "Fantasía: 3,57★ (-0,28); misterio: 3,87★. No hay notas tuyas a Mizoguchi.",
+    "a_favor": [
+     "Consenso muy alto"
+    ],
+    "en_contra": [
+     "Fantasía: por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:man-with-a-movie-camera": {
+   "estado": "Probable",
+   "resumen": "Vertov, 1929: Sight & Sound lo eligió el mejor documental de la historia y quedó 8.º en su lista general de 2012. Cine mudo experimental de 68 minutos; Letterboxd 4,25. Sin nota FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.25,
+    "critica": "Sight & Sound: n.º 1 documental (2014); 8.º en la lista de 2012; Letterboxd 4,25",
+    "fuentes": [
+     "https://www.bfi.org.uk/sight-and-sound/critics-50-greatest-documentaries-all-time",
+     "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [
+     "Referencia absoluta del cine experimental"
+    ],
+    "en_contra": [
+     "Mudo y sin trama"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:last-year-at-marienbad": {
+   "estado": "Probable",
+   "resumen": "Resnais, 1961: Letterboxd 4,08 y FilmAffinity 7,3. Cine críptico y de culto, de los que dividen. Los romances te bajan la nota (3,5★), pero esto es más puzle formal que romance.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.3,
+    "fa_votos": 5891,
+    "letterboxd": 4.08,
+    "critica": "Letterboxd 4,08; FilmAffinity 7,3 (5.891 votos); divide al público",
+    "fuentes": [
+     "https://letterboxd.com/film/last-year-at-marienbad/"
+    ],
+    "fa_titulo": "El año pasado en Marienbad",
+    "fa_titulo_original": null,
+    "fa_anio": 1961,
+    "fa_url": "https://www.filmaffinity.com/es/film667037.html"
+   },
+   "encaje": {
+    "texto": "Romance: 3,5★ (-0,47). Francia: 3,78★. Italia: 4,33★ (3).",
+    "a_favor": [
+     "Francia: 16 películas, 3,78★"
+    ],
+    "en_contra": [
+     "Romance: 0,47 por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:ordet": {
+   "estado": "Probable",
+   "resumen": "Dreyer, 1955: drama rural con un milagro final. Letterboxd 4,33 e IMDb 8,2. Muy lento y religioso; Dinamarca: tu media es 3,67★ (3). Sin nota FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 4.33,
+    "critica": "Letterboxd 4,33; IMDb 8,2",
+    "fuentes": [
+     "https://letterboxd.com/film/ordet/"
+    ]
+   },
+   "encaje": {
+    "texto": "Cine danés: 3 películas, 3,67★ (-0,48 frente a Letterboxd).",
+    "a_favor": [
+     "Consenso altísimo"
+    ],
+    "en_contra": [
+     "Dinamarca: 3,67★, por debajo de Letterboxd"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-experiment": {
+   "estado": "En observación",
+   "resumen": "Thriller alemán de 2001 sobre una cárcel simulada: FilmAffinity ~7,2, IMDb 7,7, Letterboxd 3,7. Reseñas divididas (para unos, «rígida y repetitiva»; para otros, terror creciente). Cine alemán: 3,5★ de media.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.2,
+    "fa_votos": 28000,
+    "letterboxd": 3.7,
+    "critica": "FilmAffinity ~7,2 (~28.000 votos); reseñas divididas",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film156441.html"
+    ],
+    "fa_titulo": "El experimento",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/us/film156441.html"
+   },
+   "encaje": {
+    "texto": "Cine alemán: 8 películas, 3,5★ (-0,46).",
+    "a_favor": [
+     "IMDb 7,7"
+    ],
+    "en_contra": [
+     "Críticas divididas",
+     "Alemania: 3,5★"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-girl-who-kicked-the-hornets-nest": {
+   "estado": "Pasa",
+   "resumen": "Tercera parte de la trilogía Millennium: FilmAffinity 6,3 y Letterboxd 3,56. Solo tiene sentido si ves las dos primeras.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 14088,
+    "letterboxd": 3.56,
+    "critica": "FilmAffinity 6,3 (14.088 votos); Letterboxd 3,56",
+    "fuentes": [
+     "https://letterboxd.com/film/the-girl-who-kicked-the-hornets-nest/"
+    ],
+    "fa_titulo": "Millennium 3: La reina en el palacio de las corrientes de aire",
+    "fa_titulo_original": null,
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film964268.html"
+   },
+   "encaje": {
+    "texto": "Crimen: 3,91★; Dinamarca/Alemania/Suecia, desiguales. Sin datos que la distingan.",
+    "a_favor": [],
+    "en_contra": [
+     "Cierre de trilogía"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-girl-with-the-dragon-tattoo": {
+   "estado": "Probable",
+   "resumen": "La versión sueca original: Rotten Tomatoes ~86%, Letterboxd 3,85, IMDb 7,8. Thriller criminal con Noomi Rapace; el consenso alaba su interpretación, aunque avisa de violencia gráfica y duración.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.85,
+    "critica": "Rotten Tomatoes ~86%; Letterboxd 3,85",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_girl_with_the_dragon_tattoo_2009"
+    ]
+   },
+   "encaje": {
+    "texto": "Crimen: 3,91★ (27); misterio: 3,87★ (27).",
+    "a_favor": [
+     "Crimen: 27 películas, 3,91★",
+     "Misterio: 27, 3,87★"
+    ],
+    "en_contra": [
+     "Violencia gráfica y duración, según el consenso"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:creepy": {
+   "estado": "En observación",
+   "resumen": "Kurosawa (Kiyoshi) en modo thriller sobre un vecino inquietante: Letterboxd 3,5. No he encontrado reseñas ni nota de FilmAffinity, así que lo dejo en observación.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.5,
+    "critica": "Letterboxd 3,5; sin reseñas localizadas",
+    "fuentes": [
+     "https://letterboxd.com/film/creepy/"
+    ]
+   },
+   "encaje": {
+    "texto": "Crimen: 3,91★ (27). No hay notas tuyas a Kurosawa.",
+    "a_favor": [
+     "Cine japonés de suspense"
+    ],
+    "en_contra": [
+     "No he podido leer críticas"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:the-invitation-2015": {
+   "estado": "Probable",
+   "resumen": "Thriller de cena con paranoia, de Karyn Kusama: Rotten Tomatoes ~89%, Metacritic 74, pero Letterboxd 3,24 y FilmAffinity 6,3. Crítica más entusiasta que el público.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 20788,
+    "letterboxd": 3.24,
+    "critica": "Rotten Tomatoes ~89%; Metacritic 74",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/the_invitation_2015"
+    ],
+    "fa_titulo": "La invitación",
+    "fa_titulo_original": null,
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film779556.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [
+     "Crítica alta: Rotten Tomatoes ~89%"
+    ],
+    "en_contra": [
+     "Público tibio: Letterboxd 3,24"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:come-and-see": {
+   "estado": "Imprescindible",
+   "resumen": "Klimov, 1985: la película de guerra más dura del cine. Rotten Tomatoes 90%, Letterboxd 4,61 con 529.000 votos, FilmAffinity 7,8. Guerra: 3,93★ de media en 7 películas. Terror real, sin concesiones.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.8,
+    "fa_votos": 9799,
+    "letterboxd": 4.61,
+    "critica": "Rotten Tomatoes 90%; Letterboxd 4,61; IMDb 8,3",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/come_and_see"
+    ],
+    "fa_titulo": "Masacre. Ven y mira",
+    "fa_titulo_original": null,
+    "fa_anio": 1985,
+    "fa_url": "https://www.filmaffinity.com/es/film843365.html"
+   },
+   "encaje": {
+    "texto": "Cine de guerra: 7 películas, 3,93★ (-0,1 frente a Letterboxd). Cine duro te encaja.",
+    "a_favor": [
+     "Guerra: 7 películas, 3,93★",
+     "Consenso casi unánime"
+    ],
+    "en_contra": [
+     "Muy dura emocionalmente"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "lb:shiva-baby-2020": {
+   "estado": "Probable",
+   "resumen": "Comedia de ansiedad de Emma Seligman: Metacritic 79, Letterboxd 3,76, FilmAffinity 6,3. Corta y muy tensa. Comedia: 3,71★ de media, neutral.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 4440,
+    "letterboxd": 3.76,
+    "critica": "Metacritic 79 (24 reseñas); Letterboxd 3,76",
+    "fuentes": [
+     "https://www.rogerebert.com/reviews/shiva-baby-movie-review-2021"
+    ],
+    "fa_titulo": "Shiva Baby",
+    "fa_titulo_original": null,
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film119467.html"
+   },
+   "encaje": {
+    "texto": "Comedia: 28 películas, 3,71★ (-0,03).",
+    "a_favor": [
+     "Metacritic 79"
+    ],
+    "en_contra": [
+     "FilmAffinity 6,3"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:paranormal activity:2007": {
+   "estado": "Pasa",
+   "resumen": "Found footage de 2007 con Rotten Tomatoes 83% y Metacritic 68, pero FilmAffinity 5,4 y IMDb 6,3. Muy imitada; hoy no aporta frente al terror de autor que sigues.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 83%; Metacritic 68; FilmAffinity 5,4",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/paranormal_activity"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": [
+     "FilmAffinity 5,4"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
+  },
+  "sc:historia de lo oculto:2020": {
+   "estado": "En observación",
+   "resumen": "Terror argentino de 2020 (MotelX, Fantaspoa): reseñas de mixtas a positivas («extraña, hipnótica», 2,5/5 en Moria). FilmAffinity ~6,0 con unos 1.800 votos y fuera del catálogo oficial. Poca información.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Reseñas mixtas-positivas; FilmAffinity ~6,0",
+    "fuentes": [
+     "https://screenanarchy.com/2020/09/motelx-2020-review-the-history-of-the-occult.html",
+     "https://www.dreadcentral.com/reviews/394912/review-fantaspoa-2021-history-of-the-occult-lovely-weird-argentina/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [
+     "Terror de festival"
+    ],
+    "en_contra": [
+     "Poca información"
+    ]
+   },
+   "fecha": "2026-12-12",
+   "historial": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-11 07:14",
+ "actualizado": "2026-12-12 07:14",
  "cuenta": {
-  "Imprescindible": 315,
-  "Probable": 519,
-  "En observación": 227,
-  "Pasa": 359
+  "Imprescindible": 317,
+  "Probable": 534,
+  "En observación": 230,
+  "Pasa": 373
  }
 }
