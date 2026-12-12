@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 06:58",
+ "actualizado": "2026-12-12 06:43",
  "peliculas": {
   "lb:fermats-room": {
    "titulo": "Fermat's Room",
@@ -45,8 +45,8 @@
     "Mar del Hoyo"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 24285,
-   "mirado": "2026-12-11",
+   "imdb_votos": 24287,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-10-07"
    },
@@ -103,7 +103,7 @@
    ],
    "imdb_nota": 5.9,
    "imdb_votos": 45364,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2012-07-01"
    },
@@ -163,8 +163,8 @@
     "Olek Krupa"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 412636,
-   "mirado": "2026-12-11",
+   "imdb_votos": 412666,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-09-26"
    },
@@ -212,7 +212,6 @@
    "duracion": 118,
    "generos_jw": [
     "cmy",
-    "drm",
     "rma"
    ],
    "reparto": [
@@ -226,8 +225,8 @@
     "Nathan Lee Graham"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 353693,
-   "mirado": "2026-12-11",
+   "imdb_votos": 353695,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-03-04"
    },
@@ -291,7 +290,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 27245,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1975-10-31"
    },
@@ -377,8 +376,8 @@
     "Benjamin Cléry"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 12940,
-   "mirado": "2026-12-11",
+   "imdb_votos": 12941,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-19",
     "cines": "2026-01-09"
@@ -427,7 +426,7 @@
    "poster": "https://images.justwatch.com/poster/136422664/s332/lawrence-de-arabia.webp",
    "fondo": "https://images.justwatch.com/backdrop/331532139/s1440/lawrence-de-arabia.webp",
    "sinopsis": "Biografía de T.E. Lawrence. El Cairo, 1917. Un conflictivo y enigmático oficial británico es enviado al desierto árabe durante la Gran Guerra en la campaña de ayuda a Arabia contra Turquía. En el desierto, se hace amigo de Sherif Ali Ben El Kharish y pone todo su empeño en la ayuda a los árabes. Éstos creen que Lawrence es otro amante del desierto que ayuda porque cree que Arabia es débil, mientras que sus superiores británicos creen que se ha vuelto loco. Cuando los planes de Lawrence consiguen llevarse a cabo con éxito, comienza a ganarse enemigos.",
-   "duracion": 227,
+   "duracion": 228,
    "generos_jw": [
     "act",
     "drm",
@@ -445,8 +444,8 @@
     "Claude Rains"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 349279,
-   "mirado": "2026-12-11",
+   "imdb_votos": 349312,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1963-10-01"
    },
@@ -517,7 +516,7 @@
    ],
    "imdb_nota": 8,
    "imdb_votos": 234774,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -570,8 +569,8 @@
     "Michael Tao"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 35643,
-   "mirado": "2026-12-11",
+   "imdb_votos": 35646,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -609,7 +608,7 @@
    "poster": "https://images.justwatch.com/poster/9034233/s332/videodrome.webp",
    "fondo": "https://images.justwatch.com/backdrop/9034077/s1440/videodrome.webp",
    "sinopsis": "Max Renn, un aburrido operador de televisión por cable, un día descubre una televisión \"real\" llamada Videodrome. Una palpitante pesadilla de ciencia-ficción que nos muestra un mundo en el que el vídeo puede controlar y alterar la vida humana. Considerada por Andy Warhol la \"Naranja mecánica\" de los 80.",
-   "duracion": 84,
+   "duracion": 87,
    "generos_jw": [
     "drm",
     "hrr",
@@ -627,8 +626,8 @@
     "Julie Khaner"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 117114,
-   "mirado": "2026-12-11",
+   "imdb_votos": 117115,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1987-03-07",
     "cines_limitado": "2016-02-10"
@@ -669,9 +668,10 @@
    "poster": "https://images.justwatch.com/poster/8714103/s332/barry-lyndon.webp",
    "fondo": "https://images.justwatch.com/backdrop/188499626/s1440/barry-lyndon.webp",
    "sinopsis": "Siglo XVIII. El joven Redmond Barry, huérfano de padre, se ha enamorado de su prima, a la que también pretende el Capitán John Quin. El asunto se resuelve por medio de un duelo, del que Redmond resulta vencedor. A continuación se va a Dublín y decide alistarse en el ejército inglés, donde empieza a desarrollar sus extraordinarias habilidades para sobrevivir. Estando en Alemania, se le presenta la posibilidad de desertar, pero es capturado por el Capitán Potzdorf, un oficial prusiano que le ofrece la posibilidad de unirse a sus tropas o ser colgado por desertor. Una vez en el ejército prusiano, tiene la fortuna de salvarle la vida a Potzdorf, lo que le abre las puertas del servicio secreto prusiano.",
-   "duracion": 184,
+   "duracion": 188,
    "generos_jw": [
     "drm",
+    "hst",
     "war"
    ],
    "reparto": [
@@ -685,8 +685,8 @@
     "Diana Körner"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 211059,
-   "mirado": "2026-12-11",
+   "imdb_votos": 211066,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1976-11-15",
     "cines_limitado": "2002-12-18"
@@ -751,8 +751,8 @@
     "Liliane Dreyfus"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 97132,
-   "mirado": "2026-12-11",
+   "imdb_votos": 97133,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1966-04-10"
    },
@@ -765,71 +765,6 @@
      "Amazon Video",
      "Apple TV Store",
      "Rakuten TV"
-    ]
-   }
-  },
-  "lb:rashomon": {
-   "titulo": "Rashomon",
-   "anio": 1950,
-   "directores": [
-    "Akira Kurosawa"
-   ],
-   "origen": [
-    "watchlist"
-   ],
-   "jw_titulo": "Rashomon",
-   "tmdb": "548",
-   "imdb": "tt0042876",
-   "jw": "https://www.justwatch.com/es/pelicula/rashomon",
-   "cines": [],
-   "mis_plataformas": [
-    "Prime Video"
-   ],
-   "otras_plataformas": [
-    "Acontra Plus",
-    "Filmin",
-    "Plex"
-   ],
-   "enlaces": {
-    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.109a5bd9-5059-4a0c-8521-eea9fe91d2ac"
-   },
-   "digital": [
-    "Acontra Plus",
-    "Amazon Video"
-   ],
-   "poster": "https://images.justwatch.com/poster/8741613/s332/rashomon.webp",
-   "fondo": "https://images.justwatch.com/backdrop/8741631/s1440/rashomon.webp",
-   "sinopsis": "Japón, siglo XII. En Kioto, bajo las puertas del derruido templo de Rashomon, se guarecen de la torrencial lluvia un leñador, un sacerdote budista y un peregrino. Los tres discuten sobre el juicio a un bandido, acusado de haber dado muerte a un señor feudal y violado a su esposa. Los detalles del crimen son narrados desde el punto de vista del bandido, de la mujer, del señor feudal -con la ayuda de un médium- y del leñador, único testigo de los hechos.",
-   "duracion": 88,
-   "generos_jw": [
-    "crm",
-    "drm",
-    "trl"
-   ],
-   "reparto": [
-    "Toshirō Mifune",
-    "Machiko Kyō",
-    "Takashi Shimura",
-    "Masayuki Mori",
-    "Minoru Chiaki",
-    "Kichijirō Ueda",
-    "Noriko Honma",
-    "Daisuke Katō"
-   ],
-   "imdb_nota": 8.1,
-   "imdb_votos": 200141,
-   "mirado": "2026-12-11",
-   "fechas_es": {
-    "cines": "1984-07-19"
-   },
-   "vistos": {
-    "cines": [],
-    "mis_plataformas": [
-     "Prime Video"
-    ],
-    "digital": [
-     "Acontra Plus",
-     "Amazon Video"
     ]
    }
   },
@@ -881,8 +816,8 @@
     "Brian Avery"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 305809,
-   "mirado": "2026-12-11",
+   "imdb_votos": 305812,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1969-04-18"
    },
@@ -945,8 +880,8 @@
     "Raymo Rendi"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 159530,
-   "mirado": "2026-12-11",
+   "imdb_votos": 159531,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1984-11-05"
    },
@@ -999,8 +934,8 @@
     "Irén Szajki"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 14789,
-   "mirado": "2026-12-11",
+   "imdb_votos": 14792,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -1063,8 +998,8 @@
     "Siegfried Breuer"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 198690,
-   "mirado": "2026-12-11",
+   "imdb_votos": 198694,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -1125,8 +1060,8 @@
     "Colleen Foy"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 725800,
-   "mirado": "2026-12-11",
+   "imdb_votos": 725801,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2008-02-15"
    },
@@ -1179,8 +1114,8 @@
     "Meta Shaw Stevens"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 8357,
-   "mirado": "2026-12-11",
+   "imdb_votos": 8360,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -1234,8 +1169,8 @@
     "Louis Ravet"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 69979,
-   "mirado": "2026-12-11",
+   "imdb_votos": 69991,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1996-04-12"
    },
@@ -1301,8 +1236,8 @@
     "Anna Thomson"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 475985,
-   "mirado": "2026-12-11",
+   "imdb_votos": 475987,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1992-09-23"
    },
@@ -1357,8 +1292,8 @@
     "Michael Hogben"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 62511,
-   "mirado": "2026-12-11",
+   "imdb_votos": 62521,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1981-09-19"
    },
@@ -1375,7 +1310,6 @@
     "Henri-Georges Clouzot"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "El salario del miedo",
@@ -1415,8 +1349,8 @@
     "Darío Moreno"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 74975,
-   "mirado": "2026-12-11",
+   "imdb_votos": 74976,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "1953-10-30",
     "cines": "1970-08-29",
@@ -1473,8 +1407,8 @@
     "Ryōsuke Kagawa"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 28819,
-   "mirado": "2026-12-11",
+   "imdb_votos": 28824,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "tv": "1972-01-23",
     "cines_limitado": "2019-05-23"
@@ -1533,8 +1467,8 @@
     "André Ekyan"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 32633,
-   "mirado": "2026-12-11",
+   "imdb_votos": 32642,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1971-12-02"
    },
@@ -1603,8 +1537,8 @@
     "Joan Shawlee"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 225124,
-   "mirado": "2026-12-11",
+   "imdb_votos": 225131,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "1962-12-23"
    },
@@ -1672,8 +1606,8 @@
     "George Davis"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 67826,
-   "mirado": "2026-12-11",
+   "imdb_votos": 67828,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1982-03-03"
    },
@@ -1739,8 +1673,8 @@
     "Walter Santesso"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 87125,
-   "mirado": "2026-12-11",
+   "imdb_votos": 87131,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "1981-06-01"
    },
@@ -1807,7 +1741,7 @@
    ],
    "imdb_nota": 8.1,
    "imdb_votos": 170462,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2000-09-26",
     "cines": "2001-02-16"
@@ -1855,8 +1789,8 @@
     "Mikhail Kaufman"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 31014,
-   "mirado": "2026-12-11",
+   "imdb_votos": 31020,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "fisico": "2007-03-21"
    },
@@ -1916,7 +1850,7 @@
    ],
    "imdb_nota": 7.9,
    "imdb_votos": 66114,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1931-01-14"
    },
@@ -1971,8 +1905,8 @@
     "Marie-Claire Fremont"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 25378,
-   "mirado": "2026-12-11",
+   "imdb_votos": 25383,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1967-04-23",
     "tv": "1973-12-30",
@@ -2036,8 +1970,8 @@
     "Eijirō Tōno"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 79588,
-   "mirado": "2026-12-11",
+   "imdb_votos": 79589,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-11-21"
    },
@@ -2101,8 +2035,8 @@
     "Henry Brandon"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 104666,
-   "mirado": "2026-12-11",
+   "imdb_votos": 104668,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1961-06-16"
    },
@@ -2156,8 +2090,8 @@
     "Karin Toche-Mittler"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 27546,
-   "mirado": "2026-12-11",
+   "imdb_votos": 27553,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -2208,7 +2142,7 @@
    ],
    "imdb_nota": 8.1,
    "imdb_votos": 57464,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1982-07-27"
    },
@@ -2265,8 +2199,8 @@
     "John Carradine"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 90462,
-   "mirado": "2026-12-11",
+   "imdb_votos": 90463,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "1962-11-05",
     "tv": "1971-03-10"
@@ -2341,8 +2275,8 @@
     "Elizabeth Marvel"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 191274,
-   "mirado": "2026-12-11",
+   "imdb_votos": 191341,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-06-12"
    },
@@ -2404,7 +2338,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 529,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-04-24"
    },
@@ -2451,8 +2385,8 @@
     "Sylvia Eckhausen"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 19359,
-   "mirado": "2026-12-11",
+   "imdb_votos": 19366,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1974-01-28"
    },
@@ -2469,7 +2403,6 @@
     "Iván Zulueta"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "Arrebato",
@@ -2512,8 +2445,8 @@
     "Alaska"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 4221,
-   "mirado": "2026-12-11",
+   "imdb_votos": 4225,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1979-03-02",
     "cines": "1980-06-09",
@@ -2580,7 +2513,7 @@
    ],
    "imdb_nota": 7.7,
    "imdb_votos": 23220,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1973-09-18",
     "cines": "1973-10-08",
@@ -2638,7 +2571,7 @@
    "tmdb_rescate": 1476614,
    "tmdb": 1476614,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-24",
     "cines": "2027-02-19"
@@ -2723,8 +2656,8 @@
     "Theo Trebs"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 6723,
-   "mirado": "2026-12-11",
+   "imdb_votos": 6797,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-10",
     "cines": "2026-12-04"
@@ -2793,8 +2726,8 @@
     "Dylan Baker"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 99240,
-   "mirado": "2026-12-11",
+   "imdb_votos": 99242,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-03-01"
    },
@@ -2854,7 +2787,7 @@
    ],
    "imdb_nota": 7.8,
    "imdb_votos": 41893,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1980-09-05"
    },
@@ -2926,7 +2859,7 @@
    ],
    "imdb_nota": 7.2,
    "imdb_votos": 2244,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-20",
     "cines": "2025-09-26",
@@ -2995,8 +2928,8 @@
     "David Viviers"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 58665,
-   "mirado": "2026-12-11",
+   "imdb_votos": 58718,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-03-27"
    },
@@ -3069,8 +3002,8 @@
     "William H. Macy"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 120638,
-   "mirado": "2026-12-11",
+   "imdb_votos": 120643,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2025-11-07",
     "digital": "2025-11-21"
@@ -3088,9 +3021,8 @@
     "Jafar Panahi"
    ],
    "origen": [
-    "fuentes",
-    "sensacine",
-    "watchlist"
+    "watchlist",
+    "fuentes"
    ],
    "fuentes": [
     {
@@ -3152,7 +3084,7 @@
    "poster": "https://images.justwatch.com/poster/343119623/s332/un-simple-accidente.webp",
    "fondo": "https://images.justwatch.com/backdrop/334954964/s1440/un-simple-accidente.webp",
    "sinopsis": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-   "duracion": 103,
+   "duracion": 106,
    "generos_jw": [
     "crm",
     "drm",
@@ -3164,8 +3096,8 @@
     "Mohsen Maleki"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 41353,
-   "mirado": "2026-12-11",
+   "imdb_votos": 41354,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-20",
     "cines": "2025-10-17",
@@ -3224,8 +3156,8 @@
     "Kevin Weisman"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 110561,
-   "mirado": "2026-12-11",
+   "imdb_votos": 110562,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -3280,8 +3212,8 @@
     "Shidou Nakamura"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 44820,
-   "mirado": "2026-12-11",
+   "imdb_votos": 44822,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-09-29"
    },
@@ -3342,8 +3274,8 @@
     "Peter Gerety"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 82899,
-   "mirado": "2026-12-11",
+   "imdb_votos": 82900,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-03-19"
    },
@@ -3408,8 +3340,8 @@
     "Angelo Badalamenti"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 438608,
-   "mirado": "2026-12-11",
+   "imdb_votos": 438614,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2001-10-08",
     "cines": "2002-03-08"
@@ -3473,8 +3405,8 @@
     "Elliot Villar"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 46784,
-   "mirado": "2026-12-11",
+   "imdb_votos": 46793,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -3533,8 +3465,8 @@
     "Max Benitz"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 261959,
-   "mirado": "2026-12-11",
+   "imdb_votos": 261963,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-11-28"
    },
@@ -3596,8 +3528,8 @@
     "Dylan Flashner"
    ],
    "imdb_nota": 6.2,
-   "imdb_votos": 47969,
-   "mirado": "2026-12-11",
+   "imdb_votos": 47978,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-24",
     "cines": "2021-12-29"
@@ -3650,8 +3582,8 @@
     "Josh Pais"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 175864,
-   "mirado": "2026-12-11",
+   "imdb_votos": 175882,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-09-24"
    },
@@ -3711,8 +3643,8 @@
     "Gian Piero Capretto"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 23924,
-   "mirado": "2026-12-11",
+   "imdb_votos": 23926,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-26",
     "cines": "2024-04-19"
@@ -3766,8 +3698,8 @@
     "Iang Darmawan"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 234607,
-   "mirado": "2026-12-11",
+   "imdb_votos": 234608,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "fisico": "2012-08-29",
     "preestreno": "2013-04-06"
@@ -3821,7 +3753,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 8941,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2002-07-12"
    },
@@ -3880,7 +3812,7 @@
    ],
    "imdb_nota": 7.2,
    "imdb_votos": 38019,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-11-14",
     "cines": "2023-12-27"
@@ -3940,7 +3872,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 40110,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -3996,7 +3928,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 165771,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-02-02"
    },
@@ -4054,8 +3986,8 @@
     "Kaden Leos"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 780336,
-   "mirado": "2026-12-11",
+   "imdb_votos": 780348,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2011-09-24",
     "cines": "2011-12-28"
@@ -4070,7 +4002,7 @@
   },
   "lb:25th-hour": {
    "titulo": "25th Hour",
-   "anio": 2003,
+   "anio": 2002,
    "directores": [
     "Spike Lee"
    ],
@@ -4109,7 +4041,7 @@
    ],
    "imdb_nota": 7.6,
    "imdb_votos": 192445,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-04-25"
    },
@@ -4167,8 +4099,8 @@
     "Kevin Crowley"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 156035,
-   "mirado": "2026-12-11",
+   "imdb_votos": 156038,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-02-05"
    },
@@ -4223,8 +4155,8 @@
     "Yoon Ga-hyun"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 12223,
-   "mirado": "2026-12-11",
+   "imdb_votos": 12226,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -4275,8 +4207,8 @@
     "Chang Chen"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 65332,
-   "mirado": "2026-12-11",
+   "imdb_votos": 65338,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-11-26"
    },
@@ -4330,7 +4262,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 194246,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2011-09-16"
    },
@@ -4389,8 +4321,8 @@
     "Antonio Dechent"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 5151,
-   "mirado": "2026-12-11",
+   "imdb_votos": 5153,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-09-29"
    },
@@ -4446,7 +4378,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 198441,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2011-10-11",
     "cines": "2011-11-04"
@@ -4464,7 +4396,6 @@
     "Pedro Almodóvar"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "La piel que habito",
@@ -4505,8 +4436,8 @@
     "Blanca Suárez"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 183674,
-   "mirado": "2026-12-11",
+   "imdb_votos": 183683,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2011-09-02"
    },
@@ -4570,7 +4501,7 @@
    ],
    "imdb_nota": 7.2,
    "imdb_votos": 137400,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-01-06"
    },
@@ -4636,8 +4567,8 @@
     "Fisher Stevens"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 216808,
-   "mirado": "2026-12-11",
+   "imdb_votos": 216811,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-04-20",
     "digital": "2021-03-12"
@@ -4690,7 +4621,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 5618,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2016-05-06",
     "cines": "2016-05-06"
@@ -4747,8 +4678,8 @@
     "Ahn Hwi-tae"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 79009,
-   "mirado": "2026-12-11",
+   "imdb_votos": 79010,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-02-04"
    },
@@ -4811,8 +4742,8 @@
     "Take"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 537887,
-   "mirado": "2026-12-11",
+   "imdb_votos": 537916,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2003-10-26",
     "cines": "2004-02-13"
@@ -4877,8 +4808,8 @@
     "An Min-young"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 181126,
-   "mirado": "2026-12-11",
+   "imdb_votos": 181132,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-11-01"
    },
@@ -4935,8 +4866,8 @@
     "Jean-Pierre Bouyxou"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 11318,
-   "mirado": "2026-12-11",
+   "imdb_votos": 11319,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-09-20",
     "cines": "2022-07-29"
@@ -4994,8 +4925,8 @@
     "Sándor Zsótér"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 55127,
-   "mirado": "2026-12-11",
+   "imdb_votos": 55129,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2015-09-24",
     "cines": "2015-12-04"
@@ -5023,7 +4954,9 @@
    "tmdb": "149871",
    "imdb": "tt2576852",
    "jw": "https://www.justwatch.com/es/pelicula/el-cuento-de-la-princesa-kaguya",
-   "cines": [],
+   "cines": [
+    "Cine Yelmo"
+   ],
    "mis_plataformas": [],
    "otras_plataformas": [
     "Netflix",
@@ -5055,13 +4988,15 @@
     "Takaya Kamikawa"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 63869,
-   "mirado": "2026-12-11",
+   "imdb_votos": 63874,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-03-18"
    },
    "vistos": {
-    "cines": [],
+    "cines": [
+     "Cine Yelmo"
+    ],
     "mis_plataformas": [],
     "digital": [
      "Apple TV Store"
@@ -5107,8 +5042,8 @@
     "Ciarán Hinds"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 229709,
-   "mirado": "2026-12-11",
+   "imdb_votos": 229711,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2011-12-23"
    },
@@ -5173,8 +5108,8 @@
     "Kathryn Hunter"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 429273,
-   "mirado": "2026-12-11",
+   "imdb_votos": 429276,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-10",
     "cines": "2024-01-26",
@@ -5208,8 +5143,7 @@
    "cines": [],
    "mis_plataformas": [],
    "otras_plataformas": [
-    "Disney Plus",
-    "fuboTV"
+    "Disney Plus"
    ],
    "enlaces": {},
    "digital": [
@@ -5236,8 +5170,8 @@
     "Celia Weston"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 301867,
-   "mirado": "2026-12-11",
+   "imdb_votos": 301870,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-09-24"
    },
@@ -5289,7 +5223,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 7216,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-03-12"
    },
@@ -5340,8 +5274,8 @@
     "Samuthirakani"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 229546,
-   "mirado": "2026-12-11",
+   "imdb_votos": 229562,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-03-25"
    },
@@ -5397,8 +5331,8 @@
     "William Sterchi"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 284498,
-   "mirado": "2026-12-11",
+   "imdb_votos": 284519,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-12-30"
    },
@@ -5420,7 +5354,6 @@
     "Ari Folman"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "Vals con Bashir",
@@ -5455,8 +5388,8 @@
     "Ron Ben-Yishai"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 63122,
-   "mirado": "2026-12-11",
+   "imdb_votos": 63126,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2008-11-28",
     "cines": "2009-02-12"
@@ -5509,7 +5442,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 72293,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2016-09-18",
     "cines": "2016-09-30"
@@ -5564,8 +5497,8 @@
     "Frances Conroy"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 246206,
-   "mirado": "2026-12-11",
+   "imdb_votos": 246216,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-09-24",
     "cines": "2021-11-19",
@@ -5633,8 +5566,8 @@
     "Holmes Osborne"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 927175,
-   "mirado": "2026-12-11",
+   "imdb_votos": 927187,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2001-10-08",
     "cines": "2002-07-05"
@@ -5704,7 +5637,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 9440,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2017-03-17",
     "cines": "2017-06-30"
@@ -5760,8 +5693,8 @@
     "Toru Tezuka"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 65003,
-   "mirado": "2026-12-11",
+   "imdb_votos": 65021,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2002-10-04",
     "fisico": "2005-01-19"
@@ -5814,8 +5747,8 @@
     "Valeria Alonso"
    ],
    "imdb_nota": 5.6,
-   "imdb_votos": 687,
-   "mirado": "2026-12-11",
+   "imdb_votos": 688,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-10-23"
    },
@@ -5865,8 +5798,8 @@
     "Wotan Wilke Möhring"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 99634,
-   "mirado": "2026-12-11",
+   "imdb_votos": 99638,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -5903,7 +5836,7 @@
    "poster": "https://images.justwatch.com/poster/215551048/s332/el-espejo-1975.webp",
    "fondo": "https://images.justwatch.com/backdrop/248012373/s1440/el-espejo-1975.webp",
    "sinopsis": "Un hombre, Alekséi, habla con su esposa sobre su situación actual y los motivos por los que se han distanciado. La película es una evocación continua de recuerdos y sentimientos que viajan en diferentes tiempos sin orden aparente: la relación con su madre, su infancia,...que se mezclan con material fílmico de noticiario sobre la Guerra civil española, la Segunda guerra mundial y el enfrentamiento entre la URSS y China por la isla Damanski. En la película suenan poemas escritos y recitados por Arseni Tarkovski, padre del director. Retrata un pasado que es el suyo, pero también el de un país y el del acontecer mundial.",
-   "duracion": 107,
+   "duracion": 103,
    "generos_jw": [
     "drm",
     "hst",
@@ -5921,7 +5854,7 @@
    ],
    "imdb_nota": 7.9,
    "imdb_votos": 59071,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -5981,8 +5914,8 @@
     "Esmond Knight"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 44774,
-   "mirado": "2026-12-11",
+   "imdb_votos": 44776,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -6039,8 +5972,8 @@
     "Konstantin Shayne"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 465935,
-   "mirado": "2026-12-11",
+   "imdb_votos": 465934,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1958-07-22",
     "cines": "1989-01-06",
@@ -6103,8 +6036,8 @@
     "Georgine Darcy"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 578005,
-   "mirado": "2026-12-11",
+   "imdb_votos": 578009,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1955-10-03",
     "tv": "1990-02-20"
@@ -6166,8 +6099,8 @@
     "S.Z. Sakall"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 665485,
-   "mirado": "2026-12-11",
+   "imdb_votos": 665491,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1946-12-19",
     "tv": "1972-03-21"
@@ -6230,7 +6163,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 436299,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-06-30",
     "cines": "2021-07-09",
@@ -6297,7 +6230,7 @@
    ],
    "imdb_nota": 5.8,
    "imdb_votos": 170528,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-07-30"
    },
@@ -6318,8 +6251,8 @@
     "James Gunn"
    ],
    "origen": [
-    "sensacine",
-    "watchlist"
+    "watchlist",
+    "sensacine"
    ],
    "alias_es": [
     "El escuadrón suicida",
@@ -6338,7 +6271,8 @@
     "HBO Max Amazon Channel",
     "Movistar Plus+ Ficción Total ",
     "Netflix",
-    "Netflix Standard with Ads"
+    "Netflix Standard with Ads",
+    "fuboTV"
    ],
    "enlaces": {
     "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bea1a212-e906-4112-a920-00c2ff185c7f"
@@ -6368,8 +6302,8 @@
     "Daniela Melchior"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 470682,
-   "mirado": "2026-12-11",
+   "imdb_votos": 470686,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-08-06",
     "fisico": "2021-11-02"
@@ -6432,7 +6366,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 156099,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2020-09-16"
    },
@@ -6482,8 +6416,8 @@
     "Micke Spreitz"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 78652,
-   "mirado": "2026-12-11",
+   "imdb_votos": 78656,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2010-03-05"
    },
@@ -6539,8 +6473,8 @@
     "Joely Richardson"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 537849,
-   "mirado": "2026-12-11",
+   "imdb_votos": 537887,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2012-01-13"
    },
@@ -6597,8 +6531,8 @@
     "Ingvar Hirdwall"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 233250,
-   "mirado": "2026-12-11",
+   "imdb_votos": 233252,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-05-29"
    },
@@ -6662,8 +6596,8 @@
     "Tom Wu"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 474159,
-   "mirado": "2026-12-11",
+   "imdb_votos": 474167,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-02-28",
     "fisico": "2020-07-14"
@@ -6723,8 +6657,8 @@
     "Mason Gooding"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 143144,
-   "mirado": "2026-12-11",
+   "imdb_votos": 143146,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-07-26"
    },
@@ -6789,8 +6723,8 @@
     "Matt Ross"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 867795,
-   "mirado": "2026-12-11",
+   "imdb_votos": 867883,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2000-10-11"
    },
@@ -6858,7 +6792,7 @@
    ],
    "imdb_nota": 7.8,
    "imdb_votos": 328167,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2017-09-22",
     "cines": "2018-01-26"
@@ -6916,8 +6850,8 @@
     "Philip Moon"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 929580,
-   "mirado": "2026-12-11",
+   "imdb_votos": 929587,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-04-24"
    },
@@ -6979,8 +6913,8 @@
     "Julia Scarlett Dan"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 889822,
-   "mirado": "2026-12-11",
+   "imdb_votos": 889840,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2016-09-23",
     "cines": "2016-11-18"
@@ -7043,7 +6977,7 @@
    ],
    "imdb_nota": 5.7,
    "imdb_votos": 92422,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -7096,8 +7030,8 @@
     "David Cross"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 1205081.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1205089.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-09-23"
    },
@@ -7166,8 +7100,8 @@
     "Flea"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 701461,
-   "mirado": "2026-12-11",
+   "imdb_votos": 701471,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-07-07"
    },
@@ -7233,8 +7167,8 @@
     "Harvey Keitel"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 994503,
-   "mirado": "2026-12-11",
+   "imdb_votos": 994513,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2014-03-21"
    },
@@ -7308,8 +7242,8 @@
     "Jessica Rothe"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 786987,
-   "mirado": "2026-12-11",
+   "imdb_votos": 787000,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-01-13"
    },
@@ -7370,8 +7304,8 @@
     "Stephen McKinley Henderson"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 371938,
-   "mirado": "2026-12-11",
+   "imdb_votos": 371944,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-02-23"
    },
@@ -7400,7 +7334,7 @@
    ],
    "jw_titulo": "Scott Pilgrim contra el mundo",
    "tmdb": "22538",
-   "imdb": "tt0446029",
+   "imdb": "tt1821598",
    "jw": "https://www.justwatch.com/es/pelicula/scott-pilgrim-contra-el-mundo",
    "cines": [],
    "mis_plataformas": [
@@ -7438,8 +7372,8 @@
     "Jason Schwartzman"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 503908,
-   "mirado": "2026-12-11",
+   "imdb_votos": 503911,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2010-11-12"
    },
@@ -7502,8 +7436,8 @@
     "Carlos Vicente"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 222849,
-   "mirado": "2026-12-11",
+   "imdb_votos": 222869,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2007-10-05",
     "cines": "2007-11-20",
@@ -7568,8 +7502,8 @@
     "John Noble"
    ],
    "imdb_nota": 6.2,
-   "imdb_votos": 176478,
-   "mirado": "2026-12-11",
+   "imdb_votos": 176484,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-06-04"
    },
@@ -7632,8 +7566,8 @@
     "Mark Webber"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 157651,
-   "mirado": "2026-12-11",
+   "imdb_votos": 157658,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-06-07",
     "fisico": "2017-07-20"
@@ -7656,7 +7590,6 @@
     "Akira Kurosawa"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "Los siete samuráis",
@@ -7702,8 +7635,8 @@
     "Keiko Tsushima"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 408649,
-   "mirado": "2026-12-11",
+   "imdb_votos": 408665,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1967-04-20"
    },
@@ -7726,7 +7659,6 @@
     "Masaki Kobayashi"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "Harakiri",
@@ -7769,8 +7701,8 @@
     "Yoshio Inaba"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 96161,
-   "mirado": "2026-12-11",
+   "imdb_votos": 96165,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1965-11-09"
    },
@@ -7835,8 +7767,8 @@
     "Rudolf Schündler"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 118007,
-   "mirado": "2026-12-11",
+   "imdb_votos": 118009,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1977-06-11"
    },
@@ -7883,7 +7815,7 @@
    "poster": "https://images.justwatch.com/poster/254051017/s332/scream-vigila-quien-llama.webp",
    "fondo": "https://images.justwatch.com/backdrop/301193678/s1440/scream-vigila-quien-llama.webp",
    "sinopsis": "Sidney Prescott, una adolescente de la pequeña comunidad de Woodsboro, se convierte en el objetivo de un misterioso asesino en serie. Una reportera de un canal de noticias, Gale Weathers, que cubrió el asesinato un año atrás de la madre de Sidney, cubre ahora estos asesinatos, además ha escrito un libro en el que defiende al supuesto asesino de Maureen, Cotton Weary, que va a ir a la cámara de gas, alegando que cayó en una trampa, lo que hace reavivar la polémica. Los crímenes dejan de ser aislados y continúan los asesinatos. Ahora Sidney, su novio y sus amigos están en peligro, ya que el asesino quiere revivir lo sucedido un año atrás con Maureen Prescott, pero esta vez con su hija.",
-   "duracion": 112,
+   "duracion": 111,
    "generos_jw": [
     "hrr"
    ],
@@ -7898,8 +7830,8 @@
     "Drew Barrymore"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 461017,
-   "mirado": "2026-12-11",
+   "imdb_votos": 461018,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1997-04-10"
    },
@@ -7956,8 +7888,8 @@
     "Danny Keough"
    ],
    "imdb_nota": 6,
-   "imdb_votos": 66820,
-   "mirado": "2026-12-11",
+   "imdb_votos": 66823,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -8011,8 +7943,8 @@
     "Maria Erwolter"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 151264,
-   "mirado": "2026-12-11",
+   "imdb_votos": 151266,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2018-02-09"
    },
@@ -8070,8 +8002,8 @@
     "Rachael Bella"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 410351,
-   "mirado": "2026-12-11",
+   "imdb_votos": 410354,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-01-10"
    },
@@ -8137,7 +8069,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 65417,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2014-10-07"
    },
@@ -8197,7 +8129,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 105133,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-07-07"
    },
@@ -8260,8 +8192,8 @@
     "Mackenzie Foy"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 640220,
-   "mirado": "2026-12-11",
+   "imdb_votos": 640226,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2013-06-08",
     "cines": "2013-07-19"
@@ -8329,8 +8261,8 @@
     "Thea Carla Schøtt"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 92300,
-   "mirado": "2026-12-11",
+   "imdb_votos": 92308,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-10-04",
     "cines_limitado": "2018-10-11"
@@ -8391,8 +8323,8 @@
     "Bolaji Badejo"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 1085616.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1085621.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1979-09-16",
     "cines": "1979-09-24"
@@ -8460,8 +8392,8 @@
     "Barton Heyman"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 511169,
-   "mirado": "2026-12-11",
+   "imdb_votos": 511174,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1975-09-01"
    },
@@ -8528,8 +8460,8 @@
     "Zara Michales"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 294110,
-   "mirado": "2026-12-11",
+   "imdb_votos": 294114,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-02-28"
    },
@@ -8600,8 +8532,8 @@
     "Line Pillet"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 100507,
-   "mirado": "2026-12-11",
+   "imdb_votos": 100508,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-10-06",
     "cines_limitado": "2018-11-09",
@@ -8660,8 +8592,8 @@
     "Scott Dymond"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 175148,
-   "mirado": "2026-12-11",
+   "imdb_votos": 175151,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-07-10"
    },
@@ -8713,8 +8645,8 @@
     "Christina Hendricks"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 113156,
-   "mirado": "2026-12-11",
+   "imdb_votos": 113166,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2016-10-14",
     "cines_limitado": "2016-11-25"
@@ -8740,7 +8672,7 @@
    "tmdb_rescate": 380620,
    "tmdb": 380620,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/ii0SE3sd333lAd0FalOZFJUoGnz.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/i9iDQ3lrW2mZHnSWWCLeefwurXo.jpg",
@@ -8796,7 +8728,7 @@
    ],
    "imdb_nota": 5.2,
    "imdb_votos": 34825,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2012-10-08",
     "cines": "2013-05-17"
@@ -8856,8 +8788,8 @@
     "Patsy Kelly"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 263834,
-   "mirado": "2026-12-11",
+   "imdb_votos": 263837,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1969-02-03",
     "tv": "1976-02-29",
@@ -8921,7 +8853,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 253898,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-09-29"
    },
@@ -8984,8 +8916,8 @@
     "Sylvie Testud"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 107794,
-   "mirado": "2026-12-11",
+   "imdb_votos": 107796,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-10-04",
     "cines_limitado": "2018-12-05"
@@ -9048,8 +8980,8 @@
     "Carollette Phillips"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 308939,
-   "mirado": "2026-12-11",
+   "imdb_votos": 308943,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-05-29"
    },
@@ -9102,7 +9034,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 120838,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -9154,8 +9086,8 @@
     "Amy Acker"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 500598,
-   "mirado": "2026-12-11",
+   "imdb_votos": 500600,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-11-08"
    },
@@ -9213,8 +9145,8 @@
     "Raoul Bhaneja"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 55861,
-   "mirado": "2026-12-11",
+   "imdb_votos": 55869,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2020-10-12",
     "digital": "2021-06-10"
@@ -9234,7 +9166,6 @@
     "Luc Besson"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "El quinto elemento",
@@ -9255,7 +9186,7 @@
    "poster": "https://images.justwatch.com/poster/139846901/s332/el-quinto-elemento.webp",
    "fondo": "https://images.justwatch.com/backdrop/327332643/s1440/el-quinto-elemento.webp",
    "sinopsis": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
-   "duracion": 126,
+   "duracion": 127,
    "generos_jw": [
     "act",
     "scf"
@@ -9271,8 +9202,8 @@
     "Tommy Lister Jr."
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 555732,
-   "mirado": "2026-12-11",
+   "imdb_votos": 555768,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1997-05-30"
    },
@@ -9332,8 +9263,8 @@
     "William Atherton"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1047780.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1047900.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1988-09-30"
    },
@@ -9387,8 +9318,8 @@
     "Joey Perillo"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 688168,
-   "mirado": "2026-12-11",
+   "imdb_votos": 688186,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1996-03-06"
    },
@@ -9453,8 +9384,8 @@
     "Scoot McNairy"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 333025,
-   "mirado": "2026-12-11",
+   "imdb_votos": 333028,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-06-16",
     "fisico": "2021-09-15"
@@ -9521,8 +9452,8 @@
     "Rhoda Pell"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 676361,
-   "mirado": "2026-12-11",
+   "imdb_votos": 676368,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-04-20"
    },
@@ -9591,8 +9522,8 @@
     "Hisashi Igawa"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 156541,
-   "mirado": "2026-12-11",
+   "imdb_votos": 156543,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1985-08-31",
     "cines": "1985-11-22"
@@ -9659,8 +9590,8 @@
     "Beck Bennett"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 146503,
-   "mirado": "2026-12-11",
+   "imdb_votos": 146505,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2021-04-30"
    },
@@ -9720,8 +9651,8 @@
     "Franz Drameh"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 823323,
-   "mirado": "2026-12-11",
+   "imdb_votos": 823337,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2014-05-30"
    },
@@ -9779,8 +9710,8 @@
     "Chris Cooper"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 1294426.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1294439.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2000-01-28"
    },
@@ -9839,8 +9770,8 @@
     "Deobia Oparei"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 246141,
-   "mirado": "2026-12-11",
+   "imdb_votos": 246146,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-05-28",
     "fisico": "2021-07-23",
@@ -9897,8 +9828,8 @@
     "Yevgeni Tilicheyev"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 128838,
-   "mirado": "2026-12-11",
+   "imdb_votos": 128841,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1986-05-13"
    },
@@ -9949,7 +9880,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 73577,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-03-19",
     "digital": "2021-03-19",
@@ -10016,7 +9947,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 188663,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1976-09-23"
    },
@@ -10084,7 +10015,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 171935,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2014-08-22"
    },
@@ -10138,7 +10069,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 43603,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2021-05-14"
    },
@@ -10189,8 +10120,8 @@
     "Kristin Villanueva"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 69024,
-   "mirado": "2026-12-11",
+   "imdb_votos": 69023,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-04-28",
     "cines": "2018-09-28"
@@ -10250,8 +10181,8 @@
     "Pierce Gagnon"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 636070,
-   "mirado": "2026-12-11",
+   "imdb_votos": 636074,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2012-10-19"
    },
@@ -10311,8 +10242,8 @@
     "Johnny Hiram Jamison"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 474220,
-   "mirado": "2026-12-11",
+   "imdb_votos": 474223,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2001-01-12"
    },
@@ -10383,8 +10314,8 @@
     "Bill Nighy"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 649386,
-   "mirado": "2026-12-11",
+   "imdb_votos": 649409,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-10-29"
    },
@@ -10444,8 +10375,8 @@
     "Richard Lineback"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 430747,
-   "mirado": "2026-12-11",
+   "imdb_votos": 430751,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1994-08-05"
    },
@@ -10499,8 +10430,8 @@
     "Paula Jai Parker"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 140107,
-   "mirado": "2026-12-11",
+   "imdb_votos": 140109,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -10543,7 +10474,7 @@
    "poster": "https://images.justwatch.com/poster/335838259/s332/the-host.webp",
    "fondo": "https://images.justwatch.com/backdrop/310324521/s1440/the-host.webp",
    "sinopsis": "Los habitantes de Seúl observan sorprendidos un extraño objeto que cuelga de un puente sobre el río Han. El objeto es, en realidad, una monstruosa criatura mutante que al despertar devora a todo aquel que se cruza en su camino. En medio de tanto horror, la criatura mutante rapta a la hija del dueño de un quiosco que vive felizmente a la orilla del río. Mientras el ejército fracasa una y otra vez en sus intentos de destruir al monstruo, este hombrecillo anónimo y su familia intentan recuperar a su hija.",
-   "duracion": 120,
+   "duracion": 119,
    "generos_jw": [
     "drm",
     "hrr",
@@ -10560,8 +10491,8 @@
     "Lee Dong-ho"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 145948,
-   "mirado": "2026-12-11",
+   "imdb_votos": 145964,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-03-02"
    },
@@ -10630,8 +10561,8 @@
     "Rosie Huntington-Whiteley"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 1229993.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1230006.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-05-15"
    },
@@ -10693,8 +10624,8 @@
     "Ruth Warrick"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 499435,
-   "mirado": "2026-12-11",
+   "imdb_votos": 499439,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1989-03-31"
    },
@@ -10735,7 +10666,7 @@
    "poster": "https://images.justwatch.com/poster/139466021/s332/amanecer-de-los-muertos.webp",
    "fondo": "https://images.justwatch.com/backdrop/176347010/s1440/amanecer-de-los-muertos.webp",
    "sinopsis": "Un grupo de supervivientes se refugia en un centro comercial tras una epidemia que ha convertido a la mayoría de la población en zombis. El líder del grupo es el policía Kenneth Hall (Ving Rhames), que junto con otros personajes como la enfermera Ana Clark (Sarah Polley), el vendedor Michael (Jake Weber) o el experto en armas Andy (Bruce Bohne) intenta sobrevivir y escapar de los muertos vivientes. El grupo tendrá que enfrentarse a los zombis, a otros supervivientes hostiles y a sus propios conflictos internos, mientras busca una salida y una esperanza.",
-   "duracion": 110,
+   "duracion": 101,
    "generos_jw": [
     "act",
     "hrr"
@@ -10751,8 +10682,8 @@
     "Ty Burrell"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 292691,
-   "mirado": "2026-12-11",
+   "imdb_votos": 292693,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-04-23"
    },
@@ -10815,8 +10746,8 @@
     "Andrew Pleavin"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 926053,
-   "mirado": "2026-12-11",
+   "imdb_votos": 926059,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-03-23"
    },
@@ -10875,8 +10806,8 @@
     "Laura Mennell"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 619462,
-   "mirado": "2026-12-11",
+   "imdb_votos": 619466,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-03-06"
    },
@@ -10943,8 +10874,8 @@
     "Brian Cox"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 700468,
-   "mirado": "2026-12-11",
+   "imdb_votos": 700481,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-05-18"
    },
@@ -11010,8 +10941,8 @@
     "Jared Harris"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 759538,
-   "mirado": "2026-12-11",
+   "imdb_votos": 759546,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-02-06"
    },
@@ -11071,8 +11002,8 @@
     "Jack Elam"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 390055,
-   "mirado": "2026-12-11",
+   "imdb_votos": 390058,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1969-11-24",
     "tv": "1986-01-11"
@@ -11123,7 +11054,7 @@
    "poster": "https://images.justwatch.com/poster/309011844/s332/tarde-de-perros.webp",
    "fondo": "https://images.justwatch.com/backdrop/238578718/s1440/tarde-de-perros.webp",
    "sinopsis": "Unos delincuentes de poca monta deciden atracar la sucursal de un banco de Brooklyn. Sin embargo, debido a su inexperiencia, el robo, que había sido planeado para ser ejecutado en apenas diez minutos, se convierte en una trampa para los atracadores y en un espectáculo para la televisión en directo.",
-   "duracion": 124,
+   "duracion": 125,
    "generos_jw": [
     "crm",
     "drm",
@@ -11140,8 +11071,8 @@
     "Beulah Garrick"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 296695,
-   "mirado": "2026-12-11",
+   "imdb_votos": 296699,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "1975-09-19",
     "cines": "1976-03-24"
@@ -11210,7 +11141,7 @@
    ],
    "imdb_nota": 8.4,
    "imdb_votos": 721097,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1979-11-07"
    },
@@ -11272,8 +11203,8 @@
     "Brian Howe"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 1277916.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1277941.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-01-24"
    },
@@ -11342,8 +11273,8 @@
     "Joseph Mazzello"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1209051.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1209062.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1993-09-30"
    },
@@ -11405,8 +11336,8 @@
     "Denholm Elliott"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 1127546.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1127555.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1981-10-04"
    },
@@ -11461,8 +11392,8 @@
     "Ian McDiarmid"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 421393,
-   "mirado": "2026-12-11",
+   "imdb_votos": 421411,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2000-01-13"
    },
@@ -11524,8 +11455,8 @@
     "Marion Cotillard"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 482171,
-   "mirado": "2026-12-11",
+   "imdb_votos": 482189,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-03-05"
    },
@@ -11574,7 +11505,6 @@
    "sinopsis": "\"Death Proof\", dirigida por Tarantino, gira en torno a un psicópata de la carretera llamado Especialista Mike, un asesino en serie que va aniquilando a sus víctimas, siempre chicas jóvenes, con su coche de especialista \"a prueba de muerte\".",
    "duracion": 113,
    "generos_jw": [
-    "act",
     "drm",
     "trl"
    ],
@@ -11589,8 +11519,8 @@
     "Jordan Ladd"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 338849,
-   "mirado": "2026-12-11",
+   "imdb_votos": 338856,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-08-31"
    },
@@ -11657,8 +11587,8 @@
     "Chris Tucker"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 410850,
-   "mirado": "2026-12-11",
+   "imdb_votos": 410884,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-02-27"
    },
@@ -11720,8 +11650,8 @@
     "Michael Madsen"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 826447,
-   "mirado": "2026-12-11",
+   "imdb_votos": 826453,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-08-12"
    },
@@ -11768,7 +11698,7 @@
    "poster": "https://images.justwatch.com/poster/127840803/s332/los-odiosos-ocho.webp",
    "fondo": "https://images.justwatch.com/backdrop/8719937/s1440/los-odiosos-ocho.webp",
    "sinopsis": "Seis, ocho o doce años después de la Guerra de Secesión, una diligencia avanza a toda velocidad por el invernal paisaje de Wyoming. Los pasajeros, el cazarrecompensas John Ruth y su fugitiva Daisy Domergue, intentan llegar rápidamente al pueblo de Red Rock, donde Ruth, conocido en estos lares como 'el Verdugo', entregará a Domergue a la justicia. Por el camino, se encuentran con dos desconocidos: el mayor Marquis Warren, un antiguo soldado negro de la Unión convertido en cazarrecompensas de mala reputación, y Chris Mannix, un renegado sureño que afirma ser el nuevo sheriff del pueblo. Como una ventisca está a punto de alcanzarlos, Ruth, Domergue, Warren y Mannix se refugian en la Mercería de Minnie, una parada para diligencias de un puerto de montaña. Cuando llegan al local de Minnie, en lugar de recibirlos su dueña, se topan con cuatro rostros desconocidos.",
-   "duracion": 188,
+   "duracion": 167,
    "generos_jw": [
     "crm",
     "drm",
@@ -11787,7 +11717,7 @@
    ],
    "imdb_nota": 7.8,
    "imdb_votos": 671328,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-01-15"
    },
@@ -11845,7 +11775,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 415998,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-01-14"
    },
@@ -11906,7 +11836,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 252704,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1992-03-11"
    },
@@ -11967,8 +11897,8 @@
     "Ali Johnson"
    ],
    "imdb_nota": 5.2,
-   "imdb_votos": 79610,
-   "mirado": "2026-12-11",
+   "imdb_votos": 79620,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-05-21"
    },
@@ -12023,8 +11953,8 @@
     "Samantha Lemole"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 138477,
-   "mirado": "2026-12-11",
+   "imdb_votos": 138501,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2010-10-08"
    },
@@ -12081,8 +12011,8 @@
     "Carlo Rota"
    ],
    "imdb_nota": 5.8,
-   "imdb_votos": 151272,
-   "mirado": "2026-12-11",
+   "imdb_votos": 151297,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2008-11-14"
    },
@@ -12140,8 +12070,8 @@
     "Simon Reynolds"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 179994,
-   "mirado": "2026-12-11",
+   "imdb_votos": 180023,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-10-26"
    },
@@ -12199,7 +12129,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 232314,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2006-11-08"
    },
@@ -12256,7 +12186,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 302233,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-12-02"
    },
@@ -12313,8 +12243,8 @@
     "Paul Gutrecht"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 521319,
-   "mirado": "2026-12-11",
+   "imdb_votos": 521323,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-03-18"
    },
@@ -12377,8 +12307,8 @@
     "Hiroyuki Sanada"
    ],
    "imdb_nota": 5.8,
-   "imdb_votos": 204391,
-   "mirado": "2026-12-11",
+   "imdb_votos": 204418,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2021-05-14",
     "digital": "2021-05-21"
@@ -12433,8 +12363,8 @@
     "Jacob Matschenz"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 123640,
-   "mirado": "2026-12-11",
+   "imdb_votos": 123647,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -12498,8 +12428,8 @@
     "Vivica A. Fox"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 886453,
-   "mirado": "2026-12-11",
+   "imdb_votos": 886459,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-07-23"
    },
@@ -12568,8 +12498,8 @@
     "Chiaki Kuriyama"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1335358.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1335365.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-03-05"
    },
@@ -12635,8 +12565,8 @@
     "Ed O'Ross"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 866277,
-   "mirado": "2026-12-11",
+   "imdb_votos": 866287,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1988-01-22"
    },
@@ -12699,8 +12629,8 @@
     "Danny Aiello"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 415114,
-   "mirado": "2026-12-11",
+   "imdb_votos": 415116,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1985-01-24",
     "fisico": "2011-07-08"
@@ -12762,8 +12692,8 @@
     "Ashley Judd"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 827424,
-   "mirado": "2026-12-11",
+   "imdb_votos": 827436,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1996-02-21"
    },
@@ -12826,8 +12756,8 @@
     "Frank Adonis"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 417144,
-   "mirado": "2026-12-11",
+   "imdb_votos": 417168,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-06-03"
    },
@@ -12882,8 +12812,8 @@
     "L.Q. Jones"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 633321,
-   "mirado": "2026-12-11",
+   "imdb_votos": 633328,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1996-02-19"
    },
@@ -12938,8 +12868,8 @@
     "Suzy Amis"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1265171.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1265278.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1995-09-08"
    },
@@ -13003,7 +12933,7 @@
    ],
    "imdb_nota": 8.5,
    "imdb_votos": 1729714.0,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-01-18"
    },
@@ -13065,8 +12995,8 @@
     "Anthony Anderson"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1594159.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1594279.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2006-10-27"
    },
@@ -13122,8 +13052,8 @@
     "Doug Hutchison"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 1601143.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1601164.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2000-02-18"
    },
@@ -13191,8 +13121,8 @@
     "Michael Caine"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 2042835.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2042855.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2012-07-18",
     "cines": "2012-07-20"
@@ -13265,8 +13195,8 @@
     "Monique Gabriela Curnen"
    ],
    "imdb_nota": 9.1,
-   "imdb_votos": 3258288.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 3258532.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2008-08-11"
    },
@@ -13333,8 +13263,8 @@
     "Karl Urban"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 923750,
-   "mirado": "2026-12-11",
+   "imdb_votos": 923770,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-10-27"
    },
@@ -13392,8 +13322,8 @@
     "Ray Stevenson"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 800190,
-   "mirado": "2026-12-11",
+   "imdb_votos": 800200,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-10-31"
    },
@@ -13450,8 +13380,8 @@
     "Colm Feore"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 993298,
-   "mirado": "2026-12-11",
+   "imdb_votos": 993312,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2011-04-29"
    },
@@ -13506,8 +13436,8 @@
     "Peter Mensah"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 583624,
-   "mirado": "2026-12-11",
+   "imdb_votos": 583631,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2008-06-20"
    },
@@ -13568,7 +13498,7 @@
    ],
    "imdb_nota": 5.7,
    "imdb_votos": 297686,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-07-04"
    },
@@ -13625,8 +13555,8 @@
     "James Badge Dale"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 993222,
-   "mirado": "2026-12-11",
+   "imdb_votos": 993230,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-04-26"
    },
@@ -13684,8 +13614,8 @@
     "Clark Gregg"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 967244,
-   "mirado": "2026-12-11",
+   "imdb_votos": 967258,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2010-04-30"
    },
@@ -13732,7 +13662,7 @@
    "poster": "https://images.justwatch.com/poster/243962162/s332/iron-man.webp",
    "fondo": "https://images.justwatch.com/backdrop/301554841/s1440/iron-man.webp",
    "sinopsis": "El multimillonario fabricante de armas Tony Stark debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en 'El hombre de hierro' para combatir el mal a escala global.",
-   "duracion": 126,
+   "duracion": 125,
    "generos_jw": [
     "act",
     "scf"
@@ -13748,8 +13678,8 @@
     "Clark Gregg"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 1262387.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1262519.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2008-04-30"
    },
@@ -13808,8 +13738,8 @@
     "Chadwick Boseman"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 960654,
-   "mirado": "2026-12-11",
+   "imdb_votos": 960669,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-04-29"
    },
@@ -13868,8 +13798,8 @@
     "Frank Grillo"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 999642,
-   "mirado": "2026-12-11",
+   "imdb_votos": 999653,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2014-03-28"
    },
@@ -13910,7 +13840,7 @@
    "poster": "https://images.justwatch.com/poster/247592212/s332/capitan-america-el-primer-vengador.webp",
    "fondo": "https://images.justwatch.com/backdrop/198981995/s1440/capitan-america-el-primer-vengador.webp",
    "sinopsis": "Nacido durante la Gran Depresión, Steve Rogers creció como un chico enclenque en una familia pobre. Horrorizado por las noticias que llegaban de Europa sobre los nazis, decidió enrolarse en el ejército; sin embargo, debido a su precaria salud, fue rechazado una y otra vez. Enternecido por sus súplicas, el general Chester Phillips le ofrece la oportunidad de tomar parte en un experimento especial: la Operación Renacimiento. Tras meses de preparación y entrenamiento recibe su primera misión como Capitán América. Armado con un escudo indestructible y su inteligencia para la batalla, el Capitán América emprende la guerra contra el mal, como centinela de la libertad y como líder de los Vengadores.",
-   "duracion": 125,
+   "duracion": 124,
    "generos_jw": [
     "act",
     "scf"
@@ -13926,8 +13856,8 @@
     "Stanley Tucci"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 997895,
-   "mirado": "2026-12-11",
+   "imdb_votos": 998035,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2011-08-05"
    },
@@ -13992,8 +13922,8 @@
     "Vanessa Kirby"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 428007,
-   "mirado": "2026-12-11",
+   "imdb_votos": 428011,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-07-27",
     "digital": "2018-11-21",
@@ -14058,8 +13988,8 @@
     "Richard Schiff"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 882373,
-   "mirado": "2026-12-11",
+   "imdb_votos": 882425,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-06-21"
    },
@@ -14123,8 +14053,8 @@
     "Eva Marie Saint"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 305920,
-   "mirado": "2026-12-11",
+   "imdb_votos": 305950,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2006-07-12"
    },
@@ -14179,7 +14109,7 @@
    "poster": "https://images.justwatch.com/poster/264501574/s332/the-batman.webp",
    "fondo": "https://images.justwatch.com/backdrop/201892308/s1440/the-batman.webp",
    "sinopsis": "Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes del autor, Batman debe forjar nuevas relaciones, desenmascarar al culpable y hacer justicia al abuso de poder y la corrupción que durante mucho tiempo han asolado Gotham City.",
-   "duracion": 177,
+   "duracion": 175,
    "generos_jw": [
     "act",
     "crm",
@@ -14196,8 +14126,8 @@
     "Peter Sarsgaard"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 962350,
-   "mirado": "2026-12-11",
+   "imdb_votos": 962361,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-03-04"
    },
@@ -14267,7 +14197,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 759502,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-03-23"
    },
@@ -14336,8 +14266,8 @@
     "Harriet Sansom Harris"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 1470353.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1470445.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2001-01-19"
    },
@@ -14402,8 +14332,8 @@
     "David Bowie"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1646717.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1646743.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-01-12"
    },
@@ -14473,8 +14403,8 @@
     "Rutger Hauer"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1758489.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1758511.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-06-17"
    },
@@ -14544,8 +14474,8 @@
     "Tony Revolori"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 688255,
-   "mirado": "2026-12-11",
+   "imdb_votos": 688377,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-07-05",
     "digital": "2019-10-25"
@@ -14608,7 +14538,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 734024,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-07-28"
    },
@@ -14670,8 +14600,8 @@
     "Sally Field"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 614975,
-   "mirado": "2026-12-11",
+   "imdb_votos": 614980,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2014-04-16"
    },
@@ -14732,8 +14662,8 @@
     "Campbell Scott"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 795461,
-   "mirado": "2026-12-11",
+   "imdb_votos": 795471,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2012-07-06"
    },
@@ -14793,8 +14723,8 @@
     "J.K. Simmons"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 726618,
-   "mirado": "2026-12-11",
+   "imdb_votos": 726630,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2007-08-23"
    },
@@ -14857,8 +14787,8 @@
     "Daniel Gillies"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 816435,
-   "mirado": "2026-12-11",
+   "imdb_votos": 816445,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-07-14"
    },
@@ -14917,8 +14847,8 @@
     "Joe Manganiello"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 1006768.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1006780.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2002-06-21"
    },
@@ -14988,8 +14918,8 @@
     "Derek Jacobi"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 739504,
-   "mirado": "2026-12-11",
+   "imdb_votos": 739508,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2010-12-16",
     "cines": "2010-12-22"
@@ -15059,8 +14989,8 @@
     "Brian Howe"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 875331,
-   "mirado": "2026-12-11",
+   "imdb_votos": 875336,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2009-03-06"
    },
@@ -15126,8 +15056,8 @@
     "Carter DeHaven"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 261808,
-   "mirado": "2026-12-11",
+   "imdb_votos": 261834,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1989-04-15"
    },
@@ -15182,8 +15112,8 @@
     "Frank Senger"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1375981.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1375990.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1995-04-06"
    },
@@ -15242,8 +15172,8 @@
     "Jefechander Suplino"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 889259,
-   "mirado": "2026-12-11",
+   "imdb_votos": 889267,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-01-31"
    },
@@ -15296,7 +15226,7 @@
    "poster": "https://images.justwatch.com/poster/244596928/s332/godzilla-vs-kong.webp",
    "fondo": "https://images.justwatch.com/backdrop/243705821/s1440/godzilla-vs-kong.webp",
    "sinopsis": "Godzilla y Kong, dos de las fuerzas más poderosas de un planeta habitado por todo tipo de aterradoras criaturas, se enfrentan en un espectacular combate que sacude los cimientos de la humanidad. Monarch (Kyle Chandler) se embarca en una misión de alto riesgo y pone rumbo hacia territorios inexplorados para descubrir los orígenes de estos dos titanes, en un último esfuerzo por tratar de salvar a dos bestias que parecen tener las horas contadas sobre la faz de la Tierra.",
-   "duracion": 114,
+   "duracion": 113,
    "generos_jw": [
     "act",
     "trl",
@@ -15313,8 +15243,8 @@
     "Eiza González"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 274059,
-   "mirado": "2026-12-11",
+   "imdb_votos": 274063,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-03-25"
    },
@@ -15382,8 +15312,8 @@
     "Castulo Guerra"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 1313612.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1313619.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1991-12-05"
    },
@@ -15449,8 +15379,8 @@
     "Earl Boen"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 1027365.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1027370.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1985-01-18"
    },
@@ -15515,8 +15445,8 @@
     "Jared Leto"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 780944,
-   "mirado": "2026-12-11",
+   "imdb_votos": 780960,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2017-10-05",
     "cines": "2017-10-06"
@@ -15578,8 +15508,8 @@
     "Claudio Scarchilli"
    ],
    "imdb_nota": 8.8,
-   "imdb_votos": 908577,
-   "mirado": "2026-12-11",
+   "imdb_votos": 908634,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1968-08-07"
    },
@@ -15633,8 +15563,8 @@
     "Rubira Olivares"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 10409,
-   "mirado": "2026-12-11",
+   "imdb_votos": 10410,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-03-18",
     "digital": "2021-06-23",
@@ -15705,8 +15635,8 @@
     "Nick Searcy"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 483357,
-   "mirado": "2026-12-11",
+   "imdb_votos": 483381,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2017-10-05",
     "cines": "2018-02-13"
@@ -15775,8 +15705,8 @@
     "Brion James"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 900703,
-   "mirado": "2026-12-11",
+   "imdb_votos": 900815,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1982-08-21",
     "fisico": "1992-12-29"
@@ -15839,8 +15769,8 @@
     "Anthony Rapp"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1070473.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1070480.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2002-02-21"
    },
@@ -15904,8 +15834,8 @@
     "Cyril Mendy"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1051253.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1051315.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2011-09-23",
     "cines": "2012-03-09",
@@ -15977,8 +15907,8 @@
     "Peter Dobson"
    ],
    "imdb_nota": 8.8,
-   "imdb_votos": 2558694.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2558716.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1994-09-23"
    },
@@ -16035,8 +15965,8 @@
     "Paul Shenar"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 1045131.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1045145.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1984-03-12"
    },
@@ -16097,7 +16027,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 221078,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-12-01"
    },
@@ -16157,8 +16087,8 @@
     "Sebastian Arcelus"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 637017,
-   "mirado": "2026-12-11",
+   "imdb_votos": 637026,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-01-27"
    },
@@ -16225,8 +16155,8 @@
     "David Schofield"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1898862.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1898880.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2000-05-17",
     "cines_limitado": "2015-07-10",
@@ -16300,8 +16230,8 @@
     "Jessica Kate Meyer"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1034203.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1034208.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2002-09-26",
     "cines": "2002-10-25"
@@ -16372,8 +16302,8 @@
     "Shmuel Levy"
    ],
    "imdb_nota": 9,
-   "imdb_votos": 1616627.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1616635.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1994-03-04",
     "fisico": "1994-09-28"
@@ -16397,7 +16327,6 @@
     "Roberto Benigni"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "La vida es bella",
@@ -16434,7 +16363,7 @@
    ],
    "imdb_nota": 8.6,
    "imdb_votos": 754680,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1999-02-26"
    },
@@ -16497,8 +16426,8 @@
     "Kasi Lemmons"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 1770896.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1770914.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1991-09-04",
     "cines_limitado": "2014-10-21"
@@ -16568,8 +16497,8 @@
     "Til Schweiger"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 1834853.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1834871.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2009-08-17",
     "cines": "2009-09-18"
@@ -16639,8 +16568,8 @@
     "Jeremy Davies"
    ],
    "imdb_nota": 8.6,
-   "imdb_votos": 1676438.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1676449.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-09-18"
    },
@@ -16707,8 +16636,8 @@
     "Michael V. Gazzo"
    ],
    "imdb_nota": 9,
-   "imdb_votos": 1527109.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1527224.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1975-10-13"
    },
@@ -16775,8 +16704,8 @@
     "Gianni Russo"
    ],
    "imdb_nota": 9.2,
-   "imdb_votos": 2277236.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2277262.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1972-10-20"
    },
@@ -16816,8 +16745,7 @@
    "otras_plataformas": [
     "HBO Max",
     "HBO Max Amazon Channel",
-    "Movistar Plus+ Ficción Total ",
-    "fuboTV"
+    "Movistar Plus+ Ficción Total "
    ],
    "enlaces": {
     "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b4c3cf-b703-aebb-41bd-0dc683f8c0c8"
@@ -16847,7 +16775,7 @@
    ],
    "imdb_nota": 9.3,
    "imdb_votos": 2944002.0,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1995-02-24"
    },
@@ -16911,8 +16839,8 @@
     "Molly Shannon"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 262558,
-   "mirado": "2026-12-11",
+   "imdb_votos": 262560,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-04-16",
     "digital": "2021-08-06",
@@ -16983,7 +16911,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 191607,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-03-05",
     "digital": "2021-03-12"
@@ -17053,8 +16981,8 @@
     "Jon Favreau"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1843503.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1843519.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2014-01-15",
     "cines": "2014-01-17"
@@ -17086,7 +17014,9 @@
    "jw": "https://www.justwatch.com/es/pelicula/judas-y-el-mesias-negro",
    "cines": [],
    "mis_plataformas": [],
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    "fuboTV"
+   ],
    "enlaces": {},
    "digital": [
     "Amazon Video",
@@ -17114,7 +17044,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 92816,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-03-26"
    },
@@ -17173,7 +17103,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 106374,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-11-20",
     "digital": "2020-12-04"
@@ -17231,8 +17161,8 @@
     "Amy Adams"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 484280,
-   "mirado": "2026-12-11",
+   "imdb_votos": 484282,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2021-03-18"
    },
@@ -17291,8 +17221,8 @@
     "Matthew Rhys"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 175135,
-   "mirado": "2026-12-11",
+   "imdb_votos": 175137,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-01-19"
    },
@@ -17354,8 +17284,8 @@
     "Kevin Vance"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 624823,
-   "mirado": "2026-12-11",
+   "imdb_votos": 624829,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-01-09"
    },
@@ -17421,7 +17351,7 @@
    ],
    "imdb_nota": 7.7,
    "imdb_votos": 512631,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-01-16"
    },
@@ -17486,7 +17416,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 176355,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-01-25",
     "digital": "2019-05-17",
@@ -17551,7 +17481,7 @@
    ],
    "imdb_nota": 7.6,
    "imdb_votos": 343130,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2016-02-05"
    },
@@ -17620,8 +17550,8 @@
     "Ye Su-jeong"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 320359,
-   "mirado": "2026-12-11",
+   "imdb_votos": 320365,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2016-10-07",
     "cines": "2017-01-04"
@@ -17688,8 +17618,8 @@
     "Bob Odenkirk"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 291917,
-   "mirado": "2026-12-11",
+   "imdb_votos": 291922,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-12-25"
    },
@@ -17757,7 +17687,7 @@
    ],
    "imdb_nota": 8.1,
    "imdb_votos": 749919,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2013-12-12"
    },
@@ -17817,8 +17747,8 @@
     "Stephen Graham"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 484008,
-   "mirado": "2026-12-11",
+   "imdb_votos": 484013,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2019-11-15",
     "digital": "2019-11-27"
@@ -17879,8 +17809,8 @@
     "Clément Bouyssou"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 131965,
-   "mirado": "2026-12-11",
+   "imdb_votos": 131987,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-10-18"
    },
@@ -17903,7 +17833,6 @@
     "Pedro Almodóvar"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "Dolor y gloria",
@@ -17942,7 +17871,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 68119,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-03-13",
     "cines": "2019-03-22",
@@ -18007,7 +17936,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 264124,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-09-20"
    },
@@ -18028,7 +17957,6 @@
     "Marco Bellocchio"
    ],
    "origen": [
-    "sensacine",
     "watchlist"
    ],
    "jw_titulo": "El traidor",
@@ -18065,7 +17993,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 14938,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-12-05"
    },
@@ -18124,8 +18052,8 @@
     "Brian Delate"
    ],
    "imdb_nota": 8.2,
-   "imdb_votos": 1423571.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1423590.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-10-30"
    },
@@ -18188,8 +18116,8 @@
     "Miss Benny"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 6738,
-   "mirado": "2026-12-11",
+   "imdb_votos": 6890,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-23",
     "cines": "2026-12-04"
@@ -18253,8 +18181,8 @@
     "Adrienne Barbeau"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 177166,
-   "mirado": "2026-12-11",
+   "imdb_votos": 177170,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1981-09-15"
    },
@@ -18273,7 +18201,6 @@
     "Denis Villeneuve"
    ],
    "origen": [
-    "oscars",
     "sensacine"
    ],
    "alias_es": [
@@ -18287,6 +18214,7 @@
    "cines": [
     "Cine Yelmo",
     "Cinesa",
+    "Ociné",
     "Odeon Multicines"
    ],
    "mis_plataformas": [],
@@ -18296,7 +18224,7 @@
    "poster": "https://images.justwatch.com/poster/347338887/s332/dune-part-three.webp",
    "fondo": "https://images.justwatch.com/backdrop/358564615/s1440/dune-part-three.webp",
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "duracion": 151,
+   "duracion": 150,
    "generos_jw": [
     "act",
     "drm",
@@ -18315,7 +18243,7 @@
    ],
    "imdb_nota": null,
    "imdb_votos": null,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-12-18"
    },
@@ -18323,13 +18251,12 @@
     "cines": [
      "Cine Yelmo",
      "Cinesa",
+     "Ociné",
      "Odeon Multicines"
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "oscars": 5,
-   "vista_segun_cerebro": false
+   }
   },
   "sc:avengers doomsday:2026": {
    "titulo": "Avengers: Doomsday",
@@ -18338,7 +18265,6 @@
     "Anthony Russo, Joe Russo"
    ],
    "origen": [
-    "oscars",
     "sensacine"
    ],
    "alias_es": [
@@ -18380,9 +18306,9 @@
    ],
    "imdb_nota": null,
    "imdb_votos": null,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
-    "cines": "2026-12-18"
+    "cines": "2026-12-17"
    },
    "vistos": {
     "cines": [
@@ -18393,9 +18319,7 @@
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "oscars": 30,
-   "vista_segun_cerebro": false
+   }
   },
   "sc:the last witch hunter:2015": {
    "titulo": "The Last Witch Hunter",
@@ -18444,8 +18368,8 @@
     "Isaach De Bankolé"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 118466,
-   "mirado": "2026-12-11",
+   "imdb_votos": 118477,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-10-30"
    },
@@ -18517,8 +18441,8 @@
     "Berton Churchill"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 60180,
-   "mirado": "2026-12-11",
+   "imdb_votos": 60181,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1944-10-16",
     "tv": "1970-05-05"
@@ -18579,7 +18503,7 @@
    ],
    "imdb_nota": null,
    "imdb_votos": null,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2027-04-16"
    },
@@ -18646,8 +18570,8 @@
     "Austin Butler"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 990578,
-   "mirado": "2026-12-11",
+   "imdb_votos": 990611,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-07-24",
     "cines": "2019-08-15"
@@ -18671,9 +18595,8 @@
     "David Fincher"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
-    "sensacine"
+    "sensacine",
+    "fuentes"
    ],
    "alias_es": [
     "Las nuevas desventuras de Cliff Booth"
@@ -18719,8 +18642,8 @@
     "Corey Fogelmanis"
    ],
    "imdb_nota": 7.7,
-   "imdb_votos": 7858,
-   "mirado": "2026-12-11",
+   "imdb_votos": 7891,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2026-12-23",
     "cines": "2026-11-25"
@@ -18732,8 +18655,6 @@
     "mis_plataformas": [],
     "digital": []
    },
-   "oscars": 14,
-   "vista_segun_cerebro": false,
    "titulo_es_verificado": "Las nuevas desventuras de Cliff Booth",
    "fuente_estreno_es": "https://www.elseptimoarte.net/peliculas/las-nuevas-desventuras-de-cliff-booth-29409.html"
   },
@@ -18799,8 +18720,8 @@
     "Phillip Andre Botello"
    ],
    "imdb_nota": 8.7,
-   "imdb_votos": 83350,
-   "mirado": "2026-12-11",
+   "imdb_votos": 83610,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2026-11-26",
     "cines": "2026-12-25"
@@ -18858,8 +18779,8 @@
     "Lena Horne"
    ],
    "imdb_nota": 5.7,
-   "imdb_votos": 20268,
-   "mirado": "2026-12-11",
+   "imdb_votos": 20271,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -18886,7 +18807,7 @@
    "tmdb_rescate": 40047,
    "tmdb": 40047,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/fYsrWZrLZMH9duwXPtaoheunUz4.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/iru06HSbB0IxGJHrhjI7vnChhw5.jpg",
@@ -18954,8 +18875,8 @@
     "Emma Mackey"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 712725,
-   "mirado": "2026-12-11",
+   "imdb_votos": 712791,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-07-20"
    },
@@ -18987,7 +18908,7 @@
    "tmdb_rescate": 45941,
    "tmdb": 45941,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/eeaLshpofGyoHixX6YbTMG5ZaIh.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/rcvClvL4bYtwWVbBMQXNxnAq6z2.jpg",
@@ -19042,8 +18963,8 @@
     "Burgess Meredith"
    ],
    "imdb_nota": 4.7,
-   "imdb_votos": 2089,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2090,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19095,7 +19016,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 13421,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19152,8 +19073,8 @@
     "Steve Lyons"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 40940,
-   "mirado": "2026-12-11",
+   "imdb_votos": 40949,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19209,8 +19130,8 @@
     "MacIntyre Dixon"
    ],
    "imdb_nota": 5.4,
-   "imdb_votos": 38379,
-   "mirado": "2026-12-11",
+   "imdb_votos": 38388,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1981-12-18"
    },
@@ -19266,8 +19187,8 @@
     "Steven Wright"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 38131,
-   "mirado": "2026-12-11",
+   "imdb_votos": 38135,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19324,8 +19245,8 @@
     "Anna Massey"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 449448,
-   "mirado": "2026-12-11",
+   "imdb_votos": 449454,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-11-26"
    },
@@ -19380,8 +19301,8 @@
     "Ann Cusack"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 689130,
-   "mirado": "2026-12-11",
+   "imdb_votos": 689136,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2015-01-30"
    },
@@ -19440,8 +19361,8 @@
     "Victor Ortiz"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 284628,
-   "mirado": "2026-12-11",
+   "imdb_votos": 284629,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2017-03-24"
    },
@@ -19508,8 +19429,8 @@
     "Anthony Mackie"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 778380,
-   "mirado": "2026-12-11",
+   "imdb_votos": 778388,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2005-02-04"
    },
@@ -19571,8 +19492,8 @@
     "Kate Higgins"
    ],
    "imdb_nota": 5.6,
-   "imdb_votos": 12166,
-   "mirado": "2026-12-11",
+   "imdb_votos": 12169,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19624,8 +19545,8 @@
     "Marc Macaulay"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 174916,
-   "mirado": "2026-12-11",
+   "imdb_votos": 174922,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -19678,7 +19599,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 63700,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-06-22",
     "digital": "2018-10-03",
@@ -19744,8 +19665,8 @@
     "Griffin Dunne"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 555873,
-   "mirado": "2026-12-11",
+   "imdb_votos": 555881,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2013-09-25",
     "cines": "2014-03-14"
@@ -19812,8 +19733,8 @@
     "Vik Sahay"
    ],
    "imdb_nota": 8.4,
-   "imdb_votos": 1257619.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1257633.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-03-06"
    },
@@ -19879,8 +19800,8 @@
     "Sakura Ando"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 36092,
-   "mirado": "2026-12-11",
+   "imdb_votos": 36140,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-11-06"
    },
@@ -19942,8 +19863,8 @@
     "Miou Tanaka"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 244672,
-   "mirado": "2026-12-11",
+   "imdb_votos": 244687,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-12-15",
     "digital": "2024-06-01"
@@ -20009,8 +19930,8 @@
     "Melanie-Joyce Bermudez"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 72193,
-   "mirado": "2026-12-11",
+   "imdb_votos": 73548,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-10-22"
    },
@@ -20078,8 +19999,8 @@
     "Sam Skolnik"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 19137,
-   "mirado": "2026-12-11",
+   "imdb_votos": 19462,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-14",
     "cines": "2026-10-16"
@@ -20103,9 +20024,8 @@
     "Travis Knight"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
-    "sensacine"
+    "sensacine",
+    "fuentes"
    ],
    "alias_es": [
     "Wildwood"
@@ -20157,8 +20077,8 @@
     "Amandla Stenberg"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 39062,
-   "mirado": "2026-12-11",
+   "imdb_votos": 39206,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-15",
     "cines": "2026-10-23"
@@ -20172,9 +20092,7 @@
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "oscars": 18,
-   "vista_segun_cerebro": false
+   }
   },
   "sc:the incomer:2026": {
    "titulo": "The Incomer",
@@ -20192,7 +20110,7 @@
    "tmdb_rescate": 1554956,
    "tmdb": 1554956,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
@@ -20256,8 +20174,8 @@
     "Davida McKenzie"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 24058,
-   "mirado": "2026-12-11",
+   "imdb_votos": 24063,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-08",
     "cines": "2026-10-30"
@@ -20310,8 +20228,8 @@
     "Kellen Boyle"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 289,
-   "mirado": "2026-12-11",
+   "imdb_votos": 290,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-08",
     "cines": "2027-01-29"
@@ -20378,8 +20296,8 @@
     "Gbenga Akinnagbe"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 17881,
-   "mirado": "2026-12-11",
+   "imdb_votos": 17920,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-10-09"
    },
@@ -20472,7 +20390,7 @@
    ],
    "imdb_nota": 7.6,
    "imdb_votos": 523,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-22",
     "cines": "2027-02-26"
@@ -20533,8 +20451,8 @@
     "Justin Melnick"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 77247,
-   "mirado": "2026-12-11",
+   "imdb_votos": 77652,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-22",
     "cines": "2026-09-25"
@@ -20565,9 +20483,8 @@
     "Olivia Wilde"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
-    "sensacine"
+    "sensacine",
+    "fuentes"
    ],
    "alias_es": [
     "La invitación"
@@ -20608,8 +20525,8 @@
     "Edward Norton"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 115919,
-   "mirado": "2026-12-11",
+   "imdb_votos": 115974,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-10-16"
    },
@@ -20620,9 +20537,7 @@
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "oscars": 6,
-   "vista_segun_cerebro": true
+   }
   },
   "sc:resident evil:2026": {
    "titulo": "Resident Evil",
@@ -20674,8 +20589,8 @@
     "Emily Piggford"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 192246,
-   "mirado": "2026-12-11",
+   "imdb_votos": 192365,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-09-17"
    },
@@ -20743,8 +20658,8 @@
     "Mark Gatiss"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 490,
-   "mirado": "2026-12-11",
+   "imdb_votos": 491,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2027-02-12"
    },
@@ -20761,7 +20676,6 @@
     "Werner Herzog"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -20796,7 +20710,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 371,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-18"
    },
@@ -20805,14 +20719,6 @@
     "mis_plataformas": [],
     "digital": []
    },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Venecia 2026",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 10,
    "revision_salas_es": {
     "titulo": "Bucking Bastard",
     "revisado": "2026-12-07",
@@ -20854,7 +20760,7 @@
    "tmdb_rescate": 1375441,
    "tmdb": 1375441,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
@@ -20946,8 +20852,8 @@
     "Paola Giannini"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 34769,
-   "mirado": "2026-12-11",
+   "imdb_votos": 34997,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-11-13"
    },
@@ -21019,7 +20925,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 865,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-29",
     "cines": "2027-01-06"
@@ -21079,8 +20985,8 @@
     "Eli Fucile"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 925297,
-   "mirado": "2026-12-11",
+   "imdb_votos": 925439,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2004-11-26"
    },
@@ -21142,8 +21048,8 @@
     "Leonard Stone"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 248989,
-   "mirado": "2026-12-11",
+   "imdb_votos": 248988,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1971-12-20"
    },
@@ -21207,8 +21113,8 @@
     "Eli Marienthal"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 268643,
-   "mirado": "2026-12-11",
+   "imdb_votos": 268646,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1999-12-17"
    },
@@ -21271,8 +21177,8 @@
     "Frankie Darro"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 175898,
-   "mirado": "2026-12-11",
+   "imdb_votos": 175919,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1944-02-07"
    },
@@ -21334,8 +21240,8 @@
     "Cliff Edwards"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 152743,
-   "mirado": "2026-12-11",
+   "imdb_votos": 152763,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1947-10-25"
    },
@@ -21402,8 +21308,8 @@
     "John Lawrence"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 170483,
-   "mirado": "2026-12-11",
+   "imdb_votos": 170484,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1992-06-12"
    },
@@ -21464,7 +21370,7 @@
    ],
    "imdb_nota": 7.7,
    "imdb_votos": 15452,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1987-09-21"
    },
@@ -21515,7 +21421,7 @@
    ],
    "imdb_nota": 7.7,
    "imdb_votos": 76029,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1998-10-30"
    },
@@ -21575,8 +21481,8 @@
     "Anne Gee Byrd"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 123116,
-   "mirado": "2026-12-11",
+   "imdb_votos": 123161,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-08-14"
    },
@@ -21643,8 +21549,8 @@
     "Alfred Molina"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 1094143.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1094164.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-12-16"
    },
@@ -21709,8 +21615,8 @@
     "Dean O'Gorman"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 943523,
-   "mirado": "2026-12-11",
+   "imdb_votos": 943536,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2012-12-14"
    },
@@ -21776,8 +21682,8 @@
     "Derek Jacobi"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 319005,
-   "mirado": "2026-12-11",
+   "imdb_votos": 319016,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-11-15"
    },
@@ -21802,9 +21708,8 @@
     "Christopher Nolan"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
-    "sensacine"
+    "sensacine",
+    "fuentes"
    ],
    "alias_es": [
     "La Odisea"
@@ -21862,8 +21767,8 @@
     "Travis Scott"
    ],
    "imdb_nota": 8.3,
-   "imdb_votos": 618113,
-   "mirado": "2026-12-11",
+   "imdb_votos": 619141,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-07-17"
    },
@@ -21882,9 +21787,7 @@
      "Apple TV Store",
      "Movistar Plus+ Ficción Total "
     ]
-   },
-   "oscars": 1,
-   "vista_segun_cerebro": true
+   }
   },
   "sc:evil dead burn:2026": {
    "titulo": "Evil Dead Burn",
@@ -21930,8 +21833,8 @@
     "Victory Ndukwe"
    ],
    "imdb_nota": 6.2,
-   "imdb_votos": 69553,
-   "mirado": "2026-12-11",
+   "imdb_votos": 69627,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-07-14"
    },
@@ -21967,7 +21870,8 @@
    "otras_plataformas": [
     "HBO Max",
     "HBO Max Amazon Channel",
-    "Movistar Plus+ Ficción Total "
+    "Movistar Plus+ Ficción Total ",
+    "fuboTV"
    ],
    "enlaces": {},
    "digital": [
@@ -21995,8 +21899,8 @@
     "Kadiff Kirwan"
    ],
    "imdb_nota": 5.8,
-   "imdb_votos": 126115,
-   "mirado": "2026-12-11",
+   "imdb_votos": 126127,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-06-26"
    },
@@ -22058,8 +21962,8 @@
     "Bodhi Rae Breathnach"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 15223,
-   "mirado": "2026-12-11",
+   "imdb_votos": 15329,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-10-23"
    },
@@ -22129,8 +22033,8 @@
     "Julian Arahanga"
    ],
    "imdb_nota": 8.7,
-   "imdb_votos": 2299130.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2299150.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1999-06-25",
     "cines_limitado": "2012-05-05"
@@ -22190,8 +22094,8 @@
     "Patton Oswalt"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 29623,
-   "mirado": "2026-12-11",
+   "imdb_votos": 29644,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-13",
     "cines": "2026-11-16"
@@ -22245,8 +22149,8 @@
     "Emma D'Arcy"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 49778,
-   "mirado": "2026-12-11",
+   "imdb_votos": 49809,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-10-02"
    },
@@ -22307,8 +22211,8 @@
     "Edward Ivory"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 422329,
-   "mirado": "2026-12-11",
+   "imdb_votos": 422345,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "1994-12-02"
    },
@@ -22332,8 +22236,6 @@
     "Lee Chang-dong"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
     "sensacine"
    ],
    "alias_es": [
@@ -22370,8 +22272,8 @@
     "Lee Hye-rin"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 7950,
-   "mirado": "2026-12-11",
+   "imdb_votos": 7995,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-23",
     "digital": "2026-11-06"
@@ -22381,31 +22283,6 @@
     "mis_plataformas": [],
     "digital": []
    },
-   "oscars": 11,
-   "vista_segun_cerebro": false,
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Gran Premio del Jurado · Venecia 2026",
-     "peso": 25
-    },
-    {
-     "tipo": "critica",
-     "texto": "Metacritic 95 (33 críticas)",
-     "peso": 18
-    },
-    {
-     "tipo": "critica",
-     "texto": "The Film Stage: mejores de 2026 (#5)",
-     "peso": 12
-    },
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Venecia 2026",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 45,
    "revision_salas_es": {
     "titulo": "Ganeunghan sarang",
     "revisado": "2026-12-07",
@@ -22430,12 +22307,12 @@
    "tmdb_rescate": 1336855,
    "tmdb": 1336855,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/qETQX3ztFtkM5BvOUyVbtEFbXBv.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/oUFo3cN4XZAZlz0AR3l6dHLkDLT.jpg",
-   "poster_de": "tmdb",
    "tmdb_poster_id": "movie/1336855",
+   "poster_de": "tmdb",
    "vistos": {
     "cines": [],
     "mis_plataformas": [],
@@ -22494,8 +22371,8 @@
     "Tom Guiry"
    ],
    "imdb_nota": 7.9,
-   "imdb_votos": 537696,
-   "mirado": "2026-12-11",
+   "imdb_votos": 537739,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2003-10-24"
    },
@@ -22564,8 +22441,8 @@
     "Florence Pugh"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 414116,
-   "mirado": "2026-12-11",
+   "imdb_votos": 415162,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-07-29"
    },
@@ -22635,8 +22512,8 @@
     "Philip Granger"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 262024,
-   "mirado": "2026-12-11",
+   "imdb_votos": 262102,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-06-05",
     "preestreno": "2026-08-01"
@@ -22724,8 +22601,8 @@
     "Julio Torres"
    ],
    "imdb_nota": 8.1,
-   "imdb_votos": 21252,
-   "mirado": "2026-12-11",
+   "imdb_votos": 21548,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-19",
     "cines": "2026-09-25",
@@ -22800,8 +22677,8 @@
     "Dimiter D. Marinov"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 5537,
-   "mirado": "2026-12-11",
+   "imdb_votos": 5548,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-11-13",
     "cines": "2027-02-12"
@@ -22862,7 +22739,7 @@
    ],
    "imdb_nota": 4.5,
    "imdb_votos": 5540,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-08",
     "cines": "2026-10-09"
@@ -22883,7 +22760,6 @@
     "Na Hong-jin"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -22922,8 +22798,8 @@
     "Lee Sang-hee"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 40331,
-   "mirado": "2026-12-11",
+   "imdb_votos": 40394,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-18",
     "cines": "2026-10-30"
@@ -22935,20 +22811,7 @@
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Cannes 2026",
-     "peso": 10
-    },
-    {
-     "tipo": "critica",
-     "texto": "The Film Stage: mejores de 2026 (#46)",
-     "peso": 7
-    }
-   ],
-   "peso_fuentes": 17
+   }
   },
   "sc:el ser querido:2026": {
    "titulo": "El ser querido",
@@ -22957,8 +22820,8 @@
     "Rodrigo Sorogoyen"
    ],
    "origen": [
-    "fuentes",
-    "sensacine"
+    "sensacine",
+    "fuentes"
    ],
    "alias_es": [
     "El ser querido"
@@ -23005,8 +22868,8 @@
     "Pablo Gómez-Pando"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 5218,
-   "mirado": "2026-12-11",
+   "imdb_votos": 5224,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-08-02",
     "cines": "2026-08-28",
@@ -23081,8 +22944,8 @@
     "Zach Cherry"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 29785,
-   "mirado": "2026-12-11",
+   "imdb_votos": 29797,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-09-18",
     "cines": "2026-11-20"
@@ -23140,7 +23003,7 @@
    ],
    "imdb_nota": null,
    "imdb_votos": null,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-03-08",
     "cines": "2026-04-17",
@@ -23204,7 +23067,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 278,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-03-08",
     "cines": "2026-06-12"
@@ -23270,7 +23133,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 379,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-03-09",
     "cines": "2026-04-01"
@@ -23337,8 +23200,8 @@
     "George Burgess"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 11853,
-   "mirado": "2026-12-11",
+   "imdb_votos": 11860,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-11-27"
    },
@@ -23361,9 +23224,8 @@
     "Markus Schleinzer"
    ],
    "origen": [
-    "fuentes",
-    "oscars",
-    "sensacine"
+    "sensacine",
+    "oscars"
    ],
    "alias_es": [
     "Rose"
@@ -23402,8 +23264,8 @@
     "Annalisa Hohl"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 4355,
-   "mirado": "2026-12-11",
+   "imdb_votos": 4362,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-10-24",
     "cines": "2026-11-20"
@@ -23416,25 +23278,7 @@
     ],
     "mis_plataformas": [],
     "digital": []
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Oso de Plata · Berlín 2026",
-     "peso": 20
-    },
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Berlín 2026",
-     "peso": 10
-    },
-    {
-     "tipo": "critica",
-     "texto": "The Film Stage: mejores de 2026 (#21)",
-     "peso": 7
-    }
-   ],
-   "peso_fuentes": 37
+   }
   },
   "sc:rosebush pruning:2024": {
    "titulo": "Rosebush Pruning",
@@ -23443,7 +23287,6 @@
     "Karim Aïnouz"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -23484,8 +23327,8 @@
     "Elena Anaya"
    ],
    "imdb_nota": 5.1,
-   "imdb_votos": 3445,
-   "mirado": "2026-12-11",
+   "imdb_votos": 3456,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2026-08-21"
    },
@@ -23497,14 +23340,6 @@
      "Apple TV Store"
     ]
    },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Berlín 2026",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 10,
    "revision_salas_es": {
     "titulo": "Rosebush Pruning",
     "revisado": "2026-12-07",
@@ -23529,7 +23364,7 @@
    "tmdb_rescate": 1241574,
    "tmdb": 1241574,
    "solo_tmdb": true,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "poster": "https://image.tmdb.org/t/p/w342/l08yVCNk1IrdyXZb1xhdvsJkbO0.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
@@ -23598,8 +23433,8 @@
     "Maev Beaty"
    ],
    "imdb_nota": 6,
-   "imdb_votos": 73903,
-   "mirado": "2026-12-11",
+   "imdb_votos": 73910,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-24"
    },
@@ -23665,8 +23500,8 @@
     "Bertrand-Xavier Corbi"
    ],
    "imdb_nota": 6.2,
-   "imdb_votos": 49966,
-   "mirado": "2026-12-11",
+   "imdb_votos": 49974,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-11-21"
    },
@@ -23735,8 +23570,8 @@
     "Maksim Demidov"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 41534,
-   "mirado": "2026-12-11",
+   "imdb_votos": 41536,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-15",
     "cines": "2025-11-21"
@@ -23760,7 +23595,6 @@
     "Kenji Tanigaki"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -23806,8 +23640,8 @@
     "Sahajak Boonthanakit"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 32049,
-   "mirado": "2026-12-11",
+   "imdb_votos": 32093,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-06-12"
    },
@@ -23821,15 +23655,7 @@
      "Filmin Plus",
      "Rakuten TV"
     ]
-   },
-   "fuentes": [
-    {
-     "tipo": "critica",
-     "texto": "Metacritic 85 (21 críticas)",
-     "peso": 12
-    }
-   ],
-   "peso_fuentes": 12
+   }
   },
   "sc:together:2024": {
    "titulo": "Together",
@@ -23879,8 +23705,8 @@
     "Aljin Abella"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 93393,
-   "mirado": "2026-12-11",
+   "imdb_votos": 93399,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-31"
    },
@@ -23946,8 +23772,8 @@
     "John Robinson"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 16841,
-   "mirado": "2026-12-11",
+   "imdb_votos": 16867,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-03-13"
    },
@@ -24026,8 +23852,8 @@
     "Jonah Hauer-King"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 126334,
-   "mirado": "2026-12-11",
+   "imdb_votos": 126358,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2025-10-24",
     "cines": "2025-10-10"
@@ -24067,7 +23893,7 @@
    ],
    "otras_plataformas": [],
    "enlaces": {
-    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b9f75b23-1a79-4f91-9298-9bd74c113090"
+    "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4564354-ceed-4136-a050-37d366c5e0f1"
    },
    "digital": [],
    "poster": "https://images.justwatch.com/poster/338838718/s332/caza-de-brujas.webp",
@@ -24090,8 +23916,8 @@
     "Christine Dye"
    ],
    "imdb_nota": 5.7,
-   "imdb_votos": 25758,
-   "mirado": "2026-12-11",
+   "imdb_votos": 25759,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-17",
     "digital": "2025-11-20"
@@ -24167,8 +23993,8 @@
     "Lars Mikkelsen"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 351041,
-   "mirado": "2026-12-11",
+   "imdb_votos": 351132,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-17",
     "cines_limitado": "2025-10-24",
@@ -24189,7 +24015,6 @@
     "Park Chan-wook"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -24231,8 +24056,8 @@
     "Kim Woo-seung"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 80619,
-   "mirado": "2026-12-11",
+   "imdb_votos": 80625,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-14",
     "cines": "2026-02-12",
@@ -24245,40 +24070,7 @@
      "Amazon Video",
      "Apple TV Store"
     ]
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Premio del Público internacional · TIFF 2025",
-     "peso": 20
-    },
-    {
-     "tipo": "critica",
-     "texto": "Sight and Sound: las 50 mejores de 2025 (#15)",
-     "peso": 20
-    },
-    {
-     "tipo": "critica",
-     "texto": "Tops de los críticos 2025 (#18)",
-     "peso": 15
-    },
-    {
-     "tipo": "critica",
-     "texto": "A.A. Dowd (crítico independiente): mejores de 2025 (#4)",
-     "peso": 12
-    },
-    {
-     "tipo": "critica",
-     "texto": "Metacritic 86 (46 críticas)",
-     "peso": 12
-    },
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Venecia 2025",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 45
+   }
   },
   "sc:bugonia:2025": {
    "titulo": "Bugonia",
@@ -24332,7 +24124,7 @@
    "poster": "https://images.justwatch.com/poster/337804195/s332/bugonia.webp",
    "fondo": "https://images.justwatch.com/backdrop/335328244/s1440/bugonia.webp",
    "sinopsis": "Un joven captura e interroga a un hombre de negocios que cree que es un invasor alienígena. El captor, su novia, el empresario y un detective privado se enzarzan en una tensa batalla psicológica. Remake del film coreano \"Save the Green Planet\".",
-   "duracion": 118,
+   "duracion": 119,
    "generos_jw": [
     "cmy",
     "crm",
@@ -24350,8 +24142,8 @@
     "Aiecia Harper"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 238067,
-   "mirado": "2026-12-11",
+   "imdb_votos": 238165,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-24",
     "cines": "2025-11-07"
@@ -24434,7 +24226,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 12471,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-21",
     "cines_limitado": "2026-03-19"
@@ -24502,8 +24294,8 @@
     "Peter Mark Kendall"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 10313,
-   "mirado": "2026-12-11",
+   "imdb_votos": 10315,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-02-20"
    },
@@ -24596,8 +24388,8 @@
     "Bruno Núñez"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 40252,
-   "mirado": "2026-12-11",
+   "imdb_votos": 40254,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-05-31",
     "cines": "2025-06-06",
@@ -24672,7 +24464,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 3801,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-09-05",
     "digital": "2026-01-02"
@@ -24748,7 +24540,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 36539,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2025-09-05"
    },
@@ -24795,8 +24587,7 @@
     "Movistar Plus+"
    ],
    "otras_plataformas": [
-    "Movistar Plus+ Ficción Total ",
-    "fuboTV"
+    "Movistar Plus+ Ficción Total "
    ],
    "enlaces": {
     "Movistar Plus+": "http://wl.movistarplus.es/ficha/?id=4205869&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
@@ -24826,8 +24617,8 @@
     "Jean-Charles Clichet"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 5282,
-   "mirado": "2026-12-11",
+   "imdb_votos": 5284,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-09",
     "cines": "2025-11-14"
@@ -24919,8 +24710,8 @@
     "Richard Ayoade"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 75827,
-   "mirado": "2026-12-11",
+   "imdb_votos": 75834,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-05-30"
    },
@@ -25005,8 +24796,8 @@
     "Sarah Lind"
    ],
    "imdb_nota": 6,
-   "imdb_votos": 52465,
-   "mirado": "2026-12-11",
+   "imdb_votos": 52470,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-09-25",
     "cines": "2025-11-14"
@@ -25082,7 +24873,6 @@
    "duracion": 148,
    "generos_jw": [
     "cmy",
-    "crm",
     "drm",
     "wsn"
    ],
@@ -25097,8 +24887,8 @@
     "Luke Grimes"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 68154,
-   "mirado": "2026-12-11",
+   "imdb_votos": 68158,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-09-12"
    },
@@ -25155,7 +24945,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 1682,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-03-20"
    },
@@ -25226,8 +25016,8 @@
     "Holt McCallany"
    ],
    "imdb_nota": 7.1,
-   "imdb_votos": 245775,
-   "mirado": "2026-12-11",
+   "imdb_votos": 245782,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-05-23"
    },
@@ -25287,8 +25077,8 @@
     "Nathan Gordon"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 41175,
-   "mirado": "2026-12-11",
+   "imdb_votos": 41177,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-08-14",
     "fisico": "2025-12-17"
@@ -25343,8 +25133,8 @@
     "Àstrid Bergès-Frisbey"
    ],
    "imdb_nota": 5.6,
-   "imdb_votos": 37390,
-   "mirado": "2026-12-11",
+   "imdb_votos": 37392,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-02-16"
    },
@@ -25401,7 +25191,7 @@
    ],
    "imdb_nota": 5.4,
    "imdb_votos": 841,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-08",
     "cines": "2025-02-21"
@@ -25460,8 +25250,8 @@
     "James Foster, Jr."
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 40994,
-   "mirado": "2026-12-11",
+   "imdb_votos": 41002,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-01-31"
    },
@@ -25521,7 +25311,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 8976,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-05",
     "cines": "2024-11-15"
@@ -25581,8 +25371,8 @@
     "John Kerry"
    ],
    "imdb_nota": 8,
-   "imdb_votos": 12062,
-   "mirado": "2026-12-11",
+   "imdb_votos": 12067,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-04",
     "cines": "2024-10-10"
@@ -25649,8 +25439,8 @@
     "Antonella Rose"
    ],
    "imdb_nota": 6.2,
-   "imdb_votos": 67402,
-   "mirado": "2026-12-11",
+   "imdb_votos": 67406,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-04",
     "cines": "2024-10-31"
@@ -25706,8 +25496,8 @@
     "Anya Krawcheck"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 39695,
-   "mirado": "2026-12-11",
+   "imdb_votos": 39696,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-17",
     "preestreno": "2026-02-01"
@@ -25767,8 +25557,8 @@
     "Georgia Goodman"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 90457,
-   "mirado": "2026-12-11",
+   "imdb_votos": 90467,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-04-09"
    },
@@ -25847,8 +25637,8 @@
     "Satoshi Ishii"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 79640,
-   "mirado": "2026-12-11",
+   "imdb_votos": 79641,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-03"
    },
@@ -25941,8 +25731,8 @@
     "Lillah Indya Moore"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 16689,
-   "mirado": "2026-12-11",
+   "imdb_votos": 16701,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-28",
     "cines": "2025-12-24"
@@ -26006,7 +25796,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 82719,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-10-17"
    },
@@ -26068,7 +25858,7 @@
    ],
    "imdb_nota": 6.1,
    "imdb_votos": 12242,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-10",
     "cines": "2025-09-12"
@@ -26148,7 +25938,7 @@
    ],
    "imdb_nota": 5.7,
    "imdb_votos": 10156,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-07-05",
     "digital": "2025-09-19"
@@ -26217,8 +26007,8 @@
     "Alex Høgh Andersen"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 29992,
-   "mirado": "2026-12-11",
+   "imdb_votos": 29999,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-26",
     "cines": "2024-10-18"
@@ -26288,8 +26078,8 @@
     "Tom Morton"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 478968,
-   "mirado": "2026-12-11",
+   "imdb_votos": 478982,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-20",
     "cines": "2024-10-11"
@@ -26353,7 +26143,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 69313,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-09-22",
     "cines": "2023-10-27"
@@ -26414,8 +26204,8 @@
     "Charlotte Maggi"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 23113,
-   "mirado": "2026-12-11",
+   "imdb_votos": 23117,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -26489,8 +26279,8 @@
     "Gralen Bryant Banks"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 136324,
-   "mirado": "2026-12-11",
+   "imdb_votos": 136326,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-04-26",
     "cines": "2024-06-07"
@@ -26554,8 +26344,8 @@
     "Jeanne Bournaud"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 12475,
-   "mirado": "2026-12-11",
+   "imdb_votos": 12476,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-09-17",
     "cines": "2023-09-29"
@@ -26613,8 +26403,8 @@
     "Talia Shire"
    ],
    "imdb_nota": 4.6,
-   "imdb_votos": 43719,
-   "mirado": "2026-12-11",
+   "imdb_votos": 43720,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-24",
     "cines": "2024-09-27"
@@ -26673,8 +26463,8 @@
     "Francisco Romero"
    ],
    "imdb_nota": 7.8,
-   "imdb_votos": 180568,
-   "mirado": "2026-12-11",
+   "imdb_votos": 180569,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2023-12-15",
     "digital": "2024-01-04"
@@ -26731,8 +26521,8 @@
     "George Tchortov"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 66497,
-   "mirado": "2026-12-11",
+   "imdb_votos": 66498,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-02-06"
    },
@@ -26791,7 +26581,7 @@
    ],
    "imdb_nota": 5.6,
    "imdb_votos": 91,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-28",
     "cines": "2024-11-08"
@@ -26855,8 +26645,8 @@
     "Leigh Gill"
    ],
    "imdb_nota": 5.2,
-   "imdb_votos": 191514,
-   "mirado": "2026-12-11",
+   "imdb_votos": 191533,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-24",
     "cines": "2024-10-04"
@@ -26927,8 +26717,8 @@
     "Daniel Danielson"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 46468,
-   "mirado": "2026-12-11",
+   "imdb_votos": 46470,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-03",
     "cines": "2025-03-07"
@@ -26994,8 +26784,8 @@
     "Alessandro Nivola"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 167778,
-   "mirado": "2026-12-11",
+   "imdb_votos": 167784,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-10-19",
     "cines": "2025-01-24"
@@ -27061,8 +26851,8 @@
     "Frances McDormand"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 110772,
-   "mirado": "2026-12-11",
+   "imdb_votos": 110777,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2024-09-27"
    },
@@ -27121,8 +26911,8 @@
     "Lisandro Alonso"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 31749,
-   "mirado": "2026-12-11",
+   "imdb_votos": 31750,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-11-17",
     "cines": "2025-01-01",
@@ -27190,7 +26980,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 46841,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-06-28"
    },
@@ -27228,8 +27018,7 @@
    ],
    "otras_plataformas": [
     "HBO Max",
-    "HBO Max Amazon Channel",
-    "fuboTV"
+    "HBO Max Amazon Channel"
    ],
    "enlaces": {
     "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cce7f3be-5e37-4bf5-b4b0-fe07f8e026d5"
@@ -27259,8 +27048,8 @@
     "Arthur Conti"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 183918,
-   "mirado": "2026-12-11",
+   "imdb_votos": 183922,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-09-06"
    },
@@ -27320,8 +27109,8 @@
     "Joanne Matthews"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 13556,
-   "mirado": "2026-12-11",
+   "imdb_votos": 13559,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-22",
     "cines": "2024-11-29"
@@ -27384,7 +27173,7 @@
    ],
    "imdb_nota": 5.3,
    "imdb_votos": 136220,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-20",
     "cines": "2024-12-05"
@@ -27441,8 +27230,8 @@
     "María Barrios"
    ],
    "imdb_nota": 4.5,
-   "imdb_votos": 418,
-   "mirado": "2026-12-11",
+   "imdb_votos": 419,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-11",
     "cines": "2023-10-18"
@@ -27492,8 +27281,8 @@
     "Josh Quong Tart"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 156916,
-   "mirado": "2026-12-11",
+   "imdb_votos": 156918,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-07",
     "cines": "2024-05-21",
@@ -27553,7 +27342,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 75473,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-06-28",
     "digital": "2024-08-30"
@@ -27615,7 +27404,7 @@
    ],
    "imdb_nota": 6.3,
    "imdb_votos": 16885,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2023-09-15"
    },
@@ -27670,8 +27459,8 @@
     "Ivy Wolk"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 317012,
-   "mirado": "2026-12-11",
+   "imdb_votos": 317097,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-24",
     "cines": "2024-10-31"
@@ -27736,7 +27525,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 26554,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-02-07"
    },
@@ -27800,8 +27589,8 @@
     "Isabel Quinteros"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 66670,
-   "mirado": "2026-12-11",
+   "imdb_votos": 66675,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-10",
     "cines": "2024-01-18"
@@ -27862,7 +27651,7 @@
    ],
    "imdb_nota": 5.8,
    "imdb_votos": 11528,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-05",
     "digital": "2023-10-27"
@@ -27896,7 +27685,8 @@
    "otras_plataformas": [
     "HBO Max",
     "HBO Max Amazon Channel",
-    "Movistar Plus+ Ficción Total "
+    "Movistar Plus+ Ficción Total ",
+    "fuboTV"
    ],
    "enlaces": {
     "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3f53de6b-4d3f-42c2-8f21-dbf813fffa66"
@@ -27925,8 +27715,8 @@
     "Angus Sampson"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 332192,
-   "mirado": "2026-12-11",
+   "imdb_votos": 332205,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-05-24"
    },
@@ -27997,7 +27787,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 57496,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-02-14"
    },
@@ -28060,7 +27850,7 @@
    ],
    "imdb_nota": 6.1,
    "imdb_votos": 326,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-08"
    },
@@ -28125,7 +27915,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 70099,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-02-09"
    },
@@ -28189,8 +27979,8 @@
     "Marisa Berenson"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 24179,
-   "mirado": "2026-12-11",
+   "imdb_votos": 24180,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2024-03-11"
    },
@@ -28246,7 +28036,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 91511,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2023-09-27"
    },
@@ -28302,7 +28092,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 70585,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2023-12-06",
     "digital": "2023-12-20"
@@ -28355,7 +28145,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 1329,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -28409,8 +28199,8 @@
     "Gabriel Polanco"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 230428,
-   "mirado": "2026-12-11",
+   "imdb_votos": 230430,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines_limitado": "2023-10-27",
     "digital": "2023-11-10"
@@ -28463,8 +28253,8 @@
     "Jay Duplass"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 6475,
-   "mirado": "2026-12-11",
+   "imdb_votos": 6476,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -28523,7 +28313,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 13244,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-10-24",
     "cines": "2024-03-27"
@@ -28584,7 +28374,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 14101,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-11-04",
     "cines": "2024-05-01"
@@ -28644,8 +28434,8 @@
     "Adrien Brody"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 148403,
-   "mirado": "2026-12-11",
+   "imdb_votos": 148404,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-06-16"
    },
@@ -28706,7 +28496,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 195369,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2023-09-22",
     "cines": "2024-01-19",
@@ -28770,8 +28560,8 @@
     "Cara Jade Myers"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 317772,
-   "mirado": "2026-12-11",
+   "imdb_votos": 317777,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-10-20",
     "digital": "2024-01-12"
@@ -28838,8 +28628,8 @@
     "D.W. Moffett"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 74764,
-   "mirado": "2026-12-11",
+   "imdb_votos": 74765,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2024-02-23"
    },
@@ -28900,8 +28690,8 @@
     "Gabe McDonnell"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 168724,
-   "mirado": "2026-12-11",
+   "imdb_votos": 168729,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2022-10-11",
     "digital": "2023-06-17",
@@ -28964,7 +28754,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 14079,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-05-26"
    },
@@ -29018,7 +28808,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 66885,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2022-10-10"
    },
@@ -29074,8 +28864,8 @@
     "Antonio Banderas"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 239152,
-   "mirado": "2026-12-11",
+   "imdb_votos": 239161,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-06-28",
     "digital": "2023-12-15"
@@ -29137,7 +28927,7 @@
    ],
    "imdb_nota": 5.4,
    "imdb_votos": 776,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-01-13"
    },
@@ -29178,7 +28968,7 @@
    "poster": "https://images.justwatch.com/poster/118412457/s332/lazzaro-felice.webp",
    "fondo": "https://images.justwatch.com/backdrop/267929991/s1440/lazzaro-felice.webp",
    "sinopsis": "Lazzaro es un joven campesino que, junto a un grupo de gente, vive en una casa de campo, a las órdenes de una marquesa. Pronto, sin embargo, nos daremos cuenta de que en esta historia hay algo extraño, y los avatares de Lazzaro darán un inesperado vuelco hacia lo fantástico. Lazzaro felice recorre el cine italiano de manera libre, para relatar la historia de un hombre bueno: un auténtico milagro cinematográfico.",
-   "duracion": 128,
+   "duracion": 125,
    "generos_jw": [
     "drm",
     "fnt",
@@ -29196,7 +28986,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 23748,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -29258,8 +29048,8 @@
     "Paul Walter Hauser"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 319293,
-   "mirado": "2026-12-11",
+   "imdb_votos": 319295,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-09-26",
     "cines": "2018-10-31"
@@ -29331,8 +29121,8 @@
     "Josh C. Waller"
    ],
    "imdb_nota": 6.1,
-   "imdb_votos": 66979,
-   "mirado": "2026-12-11",
+   "imdb_votos": 66980,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-10-11",
     "cines": "2020-08-07"
@@ -29401,7 +29191,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 45654,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-11-03"
    },
@@ -29461,8 +29251,8 @@
     "Allan Corduner"
    ],
    "imdb_nota": 7.4,
-   "imdb_votos": 111933,
-   "mirado": "2026-12-11",
+   "imdb_votos": 111934,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-01-27"
    },
@@ -29522,8 +29312,8 @@
     "Joan Amargós Rubert"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 2415,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2417,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2022-10-07",
     "cines_limitado": "2022-12-09"
@@ -29585,8 +29375,8 @@
     "Bríd Ní Neachtain"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 304534,
-   "mirado": "2026-12-11",
+   "imdb_votos": 304539,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-02-03"
    },
@@ -29647,7 +29437,7 @@
    ],
    "imdb_nota": 7.1,
    "imdb_votos": 41243,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-07",
     "cines": "2021-10-08"
@@ -29712,8 +29502,8 @@
     "Preston Hudson"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 315161,
-   "mirado": "2026-12-11",
+   "imdb_votos": 315216,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-09-20",
     "cines": "2020-01-10"
@@ -29774,8 +29564,8 @@
     "Matthew Illesley"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 213598,
-   "mirado": "2026-12-11",
+   "imdb_votos": 213597,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-05-31",
     "digital": "2019-09-20",
@@ -29837,7 +29627,7 @@
    ],
    "imdb_nota": 6.3,
    "imdb_votos": 23140,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-07-31",
     "cines": "2021-08-20"
@@ -29902,8 +29692,8 @@
     "Patrick Fischler"
    ],
    "imdb_nota": 6.5,
-   "imdb_votos": 63858,
-   "mirado": "2026-12-11",
+   "imdb_votos": 63860,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -29969,8 +29759,8 @@
     "Elyse Levesque"
    ],
    "imdb_nota": 6.9,
-   "imdb_votos": 272686,
-   "mirado": "2026-12-11",
+   "imdb_votos": 272692,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-10-11"
    },
@@ -30035,8 +29825,8 @@
     "Dominic Applewhite"
    ],
    "imdb_nota": 6.6,
-   "imdb_votos": 119266,
-   "mirado": "2026-12-11",
+   "imdb_votos": 119268,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-11-09"
    },
@@ -30071,7 +29861,8 @@
    "otras_plataformas": [
     "AMC Channels Amazon Channel",
     "Rakuten TV",
-    "Runtime"
+    "Runtime",
+    "Shadowz Amazon Channel"
    ],
    "enlaces": {},
    "digital": [
@@ -30101,7 +29892,7 @@
    ],
    "imdb_nota": 5.8,
    "imdb_votos": 48178,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-09-23"
    },
@@ -30163,7 +29954,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 242237,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-06-24",
     "fisico": "2022-09-22"
@@ -30231,8 +30022,8 @@
     "Allison Altman"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 313927,
-   "mirado": "2026-12-11",
+   "imdb_votos": 313956,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-01-04"
    },
@@ -30295,7 +30086,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 386020,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-05-25"
    },
@@ -30357,7 +30148,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 57725,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2020-10-08",
     "cines": "2020-12-23",
@@ -30419,7 +30210,7 @@
    ],
    "imdb_nota": 6.4,
    "imdb_votos": 2100,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-04-29"
    },
@@ -30482,7 +30273,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 1192,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-12",
     "cines": "2021-11-05",
@@ -30547,7 +30338,7 @@
    ],
    "imdb_nota": 6.2,
    "imdb_votos": 7145,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2023-08-09"
    },
@@ -30599,8 +30390,8 @@
     "Mark Monero"
    ],
    "imdb_nota": 5.1,
-   "imdb_votos": 13791,
-   "mirado": "2026-12-11",
+   "imdb_votos": 13793,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -30660,7 +30451,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 8401,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-12"
    },
@@ -30714,8 +30505,8 @@
     "Andrew Havill"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 24236,
-   "mirado": "2026-12-11",
+   "imdb_votos": 24240,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -30770,7 +30561,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 3592,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-11-18"
    },
@@ -30831,8 +30622,8 @@
     "Peter Stormare"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 2542,
-   "mirado": "2026-12-11",
+   "imdb_votos": 2544,
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -30895,8 +30686,8 @@
     "Fuyumi Sakamoto"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 21237,
-   "mirado": "2026-12-11",
+   "imdb_votos": 21240,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-03-05"
    },
@@ -30956,7 +30747,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 2416,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-08"
    },
@@ -31017,8 +30808,8 @@
     "Sydney Chandler"
    ],
    "imdb_nota": 6.3,
-   "imdb_votos": 183729,
-   "mirado": "2026-12-11",
+   "imdb_votos": 183730,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-09-23"
    },
@@ -31087,7 +30878,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 18505,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-03-15"
    },
@@ -31156,7 +30947,7 @@
    ],
    "imdb_nota": 7.2,
    "imdb_votos": 32162,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-11-06"
    },
@@ -31216,7 +31007,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 76257,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-10-03",
     "digital": "2019-10-04"
@@ -31274,8 +31065,8 @@
     "Algis Arlauskas"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 333494,
-   "mirado": "2026-12-11",
+   "imdb_votos": 333501,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-10-07",
     "cines": "2019-11-08",
@@ -31336,8 +31127,8 @@
     "Myriem Akheddiou"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 68569,
-   "mirado": "2026-12-11",
+   "imdb_votos": 68584,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-10-08"
    },
@@ -31392,7 +31183,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 63749,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-10-09",
     "digital": "2020-05-29"
@@ -31463,8 +31254,8 @@
     "Yoo Seung-mok"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 72509,
-   "mirado": "2026-12-11",
+   "imdb_votos": 72517,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2023-01-20"
    },
@@ -31525,7 +31316,7 @@
    ],
    "imdb_nota": 5.7,
    "imdb_votos": 48507,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2022-12-30"
    },
@@ -31580,8 +31371,8 @@
     "Terence Stamp"
    ],
    "imdb_nota": 7,
-   "imdb_votos": 204373,
-   "mirado": "2026-12-11",
+   "imdb_votos": 204376,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-11-19"
    },
@@ -31641,8 +31432,8 @@
     "Rob Estes"
    ],
    "imdb_nota": 5.1,
-   "imdb_votos": 45611,
-   "mirado": "2026-12-11",
+   "imdb_votos": 45619,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-09-04"
    },
@@ -31704,7 +31495,7 @@
    ],
    "imdb_nota": 6.3,
    "imdb_votos": 45949,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-10",
     "cines": "2021-11-26"
@@ -31766,8 +31557,8 @@
     "Jessica Harper"
    ],
    "imdb_nota": 6.8,
-   "imdb_votos": 77095,
-   "mirado": "2026-12-11",
+   "imdb_votos": 77101,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-11-25"
    },
@@ -31831,7 +31622,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 5519,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2022-10-06",
     "cines": "2022-12-02",
@@ -31891,7 +31682,7 @@
    ],
    "imdb_nota": 6.1,
    "imdb_votos": 11051,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2020-09-18",
     "cines": "2020-10-02"
@@ -31957,8 +31748,8 @@
     "Thomas Mann"
    ],
    "imdb_nota": 5.5,
-   "imdb_votos": 111995,
-   "mirado": "2026-12-11",
+   "imdb_votos": 112008,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-10-22"
    },
@@ -32023,7 +31814,7 @@
    ],
    "imdb_nota": 7.4,
    "imdb_votos": 33154,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-02-07"
    },
@@ -32089,8 +31880,8 @@
     "Park Myung-hoon"
    ],
    "imdb_nota": 8.5,
-   "imdb_votos": 1213429.0,
-   "mirado": "2026-12-11",
+   "imdb_votos": 1213573.0,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2019-09-22",
     "cines": "2019-10-24"
@@ -32151,7 +31942,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 34409,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2020-04-23"
    },
@@ -32215,7 +32006,7 @@
    ],
    "imdb_nota": 6.6,
    "imdb_votos": 5311,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-04-18"
    },
@@ -32277,8 +32068,8 @@
     "Clotilde Courau"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 30983,
-   "mirado": "2026-12-11",
+   "imdb_votos": 30993,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-10-01"
    },
@@ -32347,7 +32138,7 @@
    ],
    "imdb_nota": 5.4,
    "imdb_votos": 104753,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-06-28"
    },
@@ -32405,7 +32196,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 17027,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -32463,7 +32254,7 @@
    ],
    "imdb_nota": 6.9,
    "imdb_votos": 40934,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-09-14"
    },
@@ -32491,7 +32282,7 @@
     "Border"
    ],
    "jw_titulo": "Border: Sentí algo hermoso",
-   "tmdb": "517839",
+   "tmdb": "1046057",
    "imdb": "tt5501104",
    "jw": "https://www.justwatch.com/es/pelicula/border",
    "cines": [],
@@ -32535,7 +32326,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 38106,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-01-11",
     "digital": "2019-05-07"
@@ -32596,7 +32387,7 @@
    ],
    "imdb_nota": 5.4,
    "imdb_votos": 79982,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2022-09-28"
    },
@@ -32651,7 +32442,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 1436,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-10-19"
    },
@@ -32711,7 +32502,7 @@
    ],
    "imdb_nota": 7.5,
    "imdb_votos": 14103,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-02-22"
    },
@@ -32774,7 +32565,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 30969,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-09-30"
    },
@@ -32833,7 +32624,7 @@
    ],
    "imdb_nota": 5,
    "imdb_votos": 23301,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "tv": "2018-05-19",
     "fisico": "2018-10-24"
@@ -32890,7 +32681,7 @@
    ],
    "imdb_nota": 7,
    "imdb_votos": 9713,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-04-29"
    },
@@ -32952,7 +32743,7 @@
    ],
    "imdb_nota": 6.3,
    "imdb_votos": 5882,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-11-04"
    },
@@ -33010,7 +32801,7 @@
    ],
    "imdb_nota": 7.3,
    "imdb_votos": 50437,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2021-12-03",
     "digital": "2021-12-15"
@@ -33068,8 +32859,8 @@
     "Ileana Wilson"
    ],
    "imdb_nota": 5.9,
-   "imdb_votos": 6543,
-   "mirado": "2026-12-11",
+   "imdb_votos": 6544,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-09-23",
     "cines": "2022-01-28"
@@ -33133,8 +32924,8 @@
     "Adam Ferency"
    ],
    "imdb_nota": 7.5,
-   "imdb_votos": 66620,
-   "mirado": "2026-12-11",
+   "imdb_votos": 66622,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-10-05"
    },
@@ -33192,7 +32983,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 64627,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-05-31"
    },
@@ -33250,7 +33041,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 4611,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2019-05-10"
    },
@@ -33320,7 +33111,7 @@
    ],
    "imdb_nota": 6.5,
    "imdb_votos": 171975,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2018-10-26"
    },
@@ -33386,7 +33177,7 @@
    ],
    "imdb_nota": 5.5,
    "imdb_votos": 4255,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2020-10-08",
     "preestreno": "2020-10-15"
@@ -33449,7 +33240,7 @@
    ],
    "imdb_nota": 5.9,
    "imdb_votos": 13626,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {},
    "vistos": {
     "cines": [],
@@ -33506,8 +33297,8 @@
     "Josh Lucas"
    ],
    "imdb_nota": 5,
-   "imdb_votos": 8057,
-   "mirado": "2026-12-11",
+   "imdb_votos": 8059,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2020-10-18",
     "cines": "2020-10-30",
@@ -33565,7 +33356,7 @@
    ],
    "imdb_nota": 6.8,
    "imdb_votos": 95066,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2018-10-08",
     "cines": "2019-01-25",
@@ -33622,8 +33413,8 @@
     "Brian Sichel"
    ],
    "imdb_nota": 7.6,
-   "imdb_votos": 37487,
-   "mirado": "2026-12-11",
+   "imdb_votos": 37488,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-09-30"
    },
@@ -33683,7 +33474,7 @@
    ],
    "imdb_nota": 6,
    "imdb_votos": 81745,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2022-07-22"
    },
@@ -33740,8 +33531,8 @@
     "Tovah Feldshuh"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 18555,
-   "mirado": "2026-12-11",
+   "imdb_votos": 18560,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2022-11-11",
     "cines": "2022-11-18"
@@ -33800,7 +33591,7 @@
    ],
    "imdb_nota": 5.2,
    "imdb_votos": 3730,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2021-10-09",
     "cines": "2022-04-22"
@@ -33866,8 +33657,8 @@
     "Laura Harrier"
    ],
    "imdb_nota": 7.3,
-   "imdb_votos": 204820,
-   "mirado": "2026-12-11",
+   "imdb_votos": 205124,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-04-22"
    },
@@ -33888,7 +33679,6 @@
     "Pedro Almodóvar"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -33929,7 +33719,7 @@
    ],
    "imdb_nota": 6.3,
    "imdb_votos": 6543,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2026-03-19",
     "cines": "2026-03-20",
@@ -33941,15 +33731,7 @@
      "Movistar Plus+"
     ],
     "digital": []
-   },
-   "fuentes": [
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Cannes 2026",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 10
+   }
   },
   "sc:scream 7:2026": {
    "titulo": "Scream 7",
@@ -34001,8 +33783,8 @@
     "Joel McHale"
    ],
    "imdb_nota": 5.4,
-   "imdb_votos": 75047,
-   "mirado": "2026-12-11",
+   "imdb_votos": 75048,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-02-27"
    },
@@ -34074,8 +33856,8 @@
     "Cliff Curtis"
    ],
    "imdb_nota": 7.2,
-   "imdb_votos": 222292,
-   "mirado": "2026-12-11",
+   "imdb_votos": 222394,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-12-19"
    },
@@ -34136,12 +33918,12 @@
     "Murray Bartlett",
     "Noah Jupe",
     "Jade Croot",
-    "Beau Thompson",
-    "Asher de Silva"
+    "Faith Delaney",
+    "Tabitha Smyth"
    ],
    "imdb_nota": 6,
-   "imdb_votos": 29141,
-   "mirado": "2026-12-11",
+   "imdb_votos": 29219,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-07-03"
    },
@@ -34207,8 +33989,8 @@
     "Claire Friesen"
    ],
    "imdb_nota": 5.5,
-   "imdb_votos": 24373,
-   "mirado": "2026-12-11",
+   "imdb_votos": 24378,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-12-19"
    },
@@ -34231,7 +34013,6 @@
     "Bi Gan"
    ],
    "origen": [
-    "fuentes",
     "sensacine"
    ],
    "alias_es": [
@@ -34278,7 +34059,7 @@
    ],
    "imdb_nota": 7.2,
    "imdb_votos": 6319,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2025-10-25",
     "cines": "2026-04-30"
@@ -34293,40 +34074,7 @@
      "Apple TV Store",
      "Rakuten TV"
     ]
-   },
-   "fuentes": [
-    {
-     "tipo": "critica",
-     "texto": "Sight and Sound: las 50 mejores de 2025 (#10)",
-     "peso": 20
-    },
-    {
-     "tipo": "critica",
-     "texto": "The Film Stage: mejores de 2025 (#14)",
-     "peso": 12
-    },
-    {
-     "tipo": "critica",
-     "texto": "Metacritic 87 (25 críticas)",
-     "peso": 12
-    },
-    {
-     "tipo": "festival",
-     "texto": "Competición oficial · Cannes 2025",
-     "peso": 10
-    },
-    {
-     "tipo": "festival",
-     "texto": "Prix Spécial · Cannes 2025",
-     "peso": 10
-    },
-    {
-     "tipo": "critica",
-     "texto": "Tops de los críticos 2025 (#27)",
-     "peso": 10
-    }
-   ],
-   "peso_fuentes": 45
+   }
   },
   "sc:wuthering heights:2026": {
    "titulo": "Wuthering Heights",
@@ -34567,7 +34315,7 @@
    ],
    "imdb_nota": 5.6,
    "imdb_votos": 4711,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2026-03-13"
    },
@@ -36386,8 +36134,8 @@
     "Patsy Ferran"
    ],
    "imdb_nota": 6.7,
-   "imdb_votos": 274993,
-   "mirado": "2026-12-11",
+   "imdb_votos": 275000,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "cines": "2025-03-07"
    },
@@ -36889,7 +36637,7 @@
    ],
    "imdb_nota": 6.7,
    "imdb_votos": 910,
-   "mirado": "2026-12-11",
+   "mirado": "2026-12-12",
    "fechas_es": {
     "preestreno": "2024-09-22",
     "cines": "2024-10-04"
@@ -38721,8 +38469,8 @@
     "David Selvas"
    ],
    "imdb_nota": 6.4,
-   "imdb_votos": 22092,
-   "mirado": "2026-12-11",
+   "imdb_votos": 22095,
+   "mirado": "2026-12-12",
    "fechas_es": {
     "digital": "2020-03-25"
    },
@@ -93594,6 +93342,15 @@
     "2027-01-06"
    ],
    "fecha": "2026-12-11"
+  },
+  {
+   "pelicula": "sc:avengers doomsday:2026",
+   "titulo": "Avengers: Doomsday",
+   "campo": "fecha_cines_es",
+   "nuevo": [
+    "2026-12-17"
+   ],
+   "fecha": "2026-12-12"
   }
  ]
 }

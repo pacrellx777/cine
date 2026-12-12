@@ -19,6 +19,11 @@
 "es_pais": false,
 "pais_principal": "FR"
 },
+"fu:angh:2026": {
+"en": "Angh",
+"es_pais": false,
+"pais_principal": "IN"
+},
 "fu:another day:2026": {
 "en": "Another Day",
 "es_pais": false,
@@ -38,6 +43,11 @@
 "en": "Back to Buenos Aires",
 "es_pais": false,
 "pais_principal": "IT"
+},
+"fu:blknws terms conditions:2025": {
+"en": "BLKNWS: Terms & Conditions",
+"es_pais": false,
+"pais_principal": "US"
 },
 "fu:brace your heart:2026": {
 "en": "Brace Your Heart",
@@ -63,6 +73,27 @@
 "en": "Dao",
 "es_pais": false,
 "pais_principal": "FR"
+},
+"fu:dau:2026": {
+"en": "DAU",
+"es_pais": false,
+"pais_principal": "RU"
+},
+"fu:drunken noodles:2025": {
+"en": "Drunken Noodles",
+"es_pais": false,
+"pais_principal": "US"
+},
+"fu:dry leaf:2025": {
+"en": "Dry Leaf",
+"es": "Hoja seca",
+"es_pais": false,
+"pais_principal": "GE"
+},
+"fu:dust:2026": {
+"en": "Dust",
+"es_pais": false,
+"pais_principal": "BE"
 },
 "fu:elisa:2025": {
 "en": "Elisa",
@@ -95,6 +126,11 @@
 "es_pais": false,
 "pais_principal": "NO"
 },
+"fu:henry fonda for president:2024": {
+"en": "Henry Fonda for President",
+"es_pais": false,
+"pais_principal": "AT"
+},
 "fu:home stories:2026": {
 "en": "Home Stories",
 "es_pais": false,
@@ -117,10 +153,20 @@
 "es_pais": false,
 "pais_principal": "JP"
 },
+"fu:milisuthando:2023": {
+"en": "Milisuthando",
+"es_pais": true,
+"pais_principal": "CO"
+},
 "fu:milo:2026": {
 "en": "Milo",
 "es_pais": false,
 "pais_principal": "FR"
+},
+"fu:mouse:2026": {
+"en": "Mouse",
+"es_pais": false,
+"pais_principal": "US"
 },
 "fu:mr nelson did you kill people:2026": {
 "en": "Mr. Nelson, Did You Kill People?",
@@ -175,6 +221,11 @@
 "es_pais": false,
 "pais_principal": "TR"
 },
+"fu:seeds:2025": {
+"en": "Seeds",
+"es_pais": false,
+"pais_principal": "CA"
+},
 "fu:soumsoum the night of the stars:2026": {
 "en": "Soumsoum, the Night of the Stars",
 "es_pais": false,
@@ -216,6 +267,11 @@
 "es_pais": false,
 "pais_principal": "CN"
 },
+"fu:the unknown:2026": {
+"en": "The Unknown",
+"es_pais": false,
+"pais_principal": "FR"
+},
 "fu:timestamp:2025": {
 "en": "Timestamp",
 "es_pais": false,
@@ -227,10 +283,25 @@
 "es_pais": false,
 "pais_principal": "GR"
 },
+"fu:to the victory:2025": {
+"en": "To the Victory!",
+"es_pais": false,
+"pais_principal": "LT"
+},
 "fu:two pianos:2025": {
 "en": "Two Pianos",
 "es_pais": false,
 "pais_principal": "FR"
+},
+"fu:ungrateful beings eu:2025": {
+"en": "Ungrateful Beings",
+"es_pais": false,
+"pais_principal": "CZ"
+},
+"fu:videoheaven:2025": {
+"en": "Videoheaven",
+"es_pais": false,
+"pais_principal": "US"
 },
 "fu:we are all strangers:2026": {
 "en": "We Are All Strangers",
@@ -241,6 +312,12 @@
 "en": "What Remains",
 "es_pais": false,
 "pais_principal": "BG"
+},
+"fu:with hasan in gaza:2025": {
+"en": "With Hasan in Gaza",
+"es": "Con Hasan en Gaza",
+"es_pais": false,
+"pais_principal": "DE"
 },
 "fu:wolfram:2026": {
 "en": "Wolfram",
@@ -342,6 +419,12 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"sc:de r de enge:1945": {
+"en": "Red Meadows",
+"es": "La tierra será roja",
+"es_pais": false,
+"pais_principal": "DK"
+},
 "sc:designated survivor:2016": {
 "en": "Designated Survivor",
 "es": "Sucesor designado",
@@ -421,6 +504,12 @@
 "es_pais": false,
 "pais_principal": "DE"
 },
+"sc:l enfant:2005": {
+"en": "The Child",
+"es": "El niño",
+"es_pais": false,
+"pais_principal": "BE"
+},
 "sc:la symphonie pastorale:1946": {
 "en": "Pastoral Symphony",
 "es": "Sinfonía pastoral",
@@ -431,6 +520,12 @@
 "en": "La unidad",
 "es_pais": true,
 "pais_principal": "ES"
+},
+"sc:le monde du silence:1956": {
+"en": "The Silent World",
+"es": "El mundo del silencio",
+"es_pais": false,
+"pais_principal": "FR"
 },
 "sc:los anos nuevos:2024": {
 "en": "The New Years",
@@ -503,6 +598,11 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"sc:rosetta:1999": {
+"en": "Rosetta",
+"es_pais": false,
+"pais_principal": "BE"
+},
 "sc:samuel:2024": {
 "en": "Samuel",
 "es_pais": false,
@@ -513,6 +613,12 @@
 "es": "Esto no puede ocurrir aquí",
 "es_pais": false,
 "pais_principal": "SE"
+},
+"sc:seven women:1965": {
+"en": "7 Women",
+"es": "Siete mujeres",
+"es_pais": false,
+"pais_principal": "US"
 },
 "sc:she hulk attorney at law:2022": {
 "en": "She-Hulk: Attorney at Law",
@@ -588,6 +694,12 @@
 "es_pais": false,
 "pais_principal": "FR"
 },
+"sc:velikiy perelom:1945": {
+"en": "The Turning Point",
+"es": "El punto decisivo",
+"es_pais": false,
+"pais_principal": "SU"
+},
 "sc:watchmen:2019": {
 "en": "Watchmen",
 "es_pais": false,
@@ -595,6 +707,17 @@
 },
 "sc:we are who we are:2020": {
 "en": "We Are Who We Are",
+"es_pais": false,
+"pais_principal": "US"
+},
+"sc:yol:1982": {
+"en": "The Road",
+"es": "El camino",
+"es_pais": false,
+"pais_principal": "CH"
+},
+"sc:ziegfeld follies:1945": {
+"en": "Ziegfeld Follies",
 "es_pais": false,
 "pais_principal": "US"
 },
@@ -4725,6 +4848,11 @@
 "es_pais": false,
 "pais_principal": "FR"
 },
+"tt15392132": {
+"en": "Nuisance Bear",
+"es_pais": false,
+"pais_principal": "CA"
+},
 "tt15398776": {
 "en": "Oppenheimer",
 "es_pais": false,
@@ -5757,6 +5885,12 @@
 "es_pais": false,
 "pais_principal": "CN"
 },
+"tt2798920": {
+"en": "Annihilation",
+"es": "Aniquilación",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt28015403": {
 "en": "Heretic",
 "es": "Heretic (Hereje)",
@@ -6297,6 +6431,12 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt32128666": {
+"en": "In His Own Image",
+"es": "La fotógrafa corsa",
+"es_pais": false,
+"pais_principal": "FR"
+},
 "tt32141377": {
 "en": "28 Years Later: The Bone Temple",
 "es": "28 años después: El templo de los huesos",
@@ -6536,6 +6676,12 @@
 "es": "Splitsville: Una comedia poco romántica",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt33255286": {
+"en": "Dog 51",
+"es": "Zona 3",
+"es_pais": false,
+"pais_principal": "BE"
 },
 "tt33269988": {
 "en": "The Birthday Party",
@@ -7238,6 +7384,11 @@
 "es_pais": false,
 "pais_principal": "CA"
 },
+"tt38366786": {
+"en": "Sants",
+"es_pais": true,
+"pais_principal": "ES"
+},
 "tt38551209": {
 "en": "Sheep in the Box",
 "es": "Kakeru (Sheep in the Box)",
@@ -7368,6 +7519,11 @@
 "en": "Making Marie Antoinette",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt43662678": {
+"en": "El mal padre",
+"es_pais": true,
+"pais_principal": "ES"
 },
 "tt44766123": {
 "en": "NAZA",
@@ -7803,6 +7959,11 @@
 "en": "Superman",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt6040806": {
+"en": "Petra",
+"es_pais": true,
+"pais_principal": "ES"
 },
 "tt6053438": {
 "en": "First Reformed",
@@ -8356,6 +8517,12 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt8075192": {
+"en": "Shoplifters",
+"es": "Un asunto de familia",
+"es_pais": false,
+"pais_principal": "JP"
+},
 "tt8079248": {
 "en": "Yesterday",
 "es_pais": false,
@@ -8497,10 +8664,22 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt8785038": {
+"en": "Fixed",
+"es": "Despelote",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt8814476": {
 "en": "Supergirl",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt8850222": {
+"en": "Peninsula",
+"es": "Península",
+"es_pais": false,
+"pais_principal": "KR"
 },
 "tt8936646": {
 "en": "Extraction",
@@ -8612,6 +8791,12 @@
 "es": "Doctor Strange en el multiverso de la locura",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt9421200": {
+"en": "A Perfect Enemy",
+"es": "Cosmética del enemigo",
+"es_pais": false,
+"pais_principal": "DE"
 },
 "tt9484998": {
 "en": "Palm Springs",
