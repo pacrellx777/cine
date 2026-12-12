@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -1239,12 +1239,6 @@
   {
    "slug": "breathless",
    "nombre": "Breathless (1960)",
-   "nota": null,
-   "like": false
-  },
-  {
-   "slug": "rashomon",
-   "nombre": "Rashomon (1950)",
    "nota": null,
    "like": false
   },
@@ -8155,35 +8149,6 @@
    ],
    "media_lb": 3.89,
    "votos_lb": 333023,
-   "v": 2
-  },
-  {
-   "slug": "rashomon",
-   "titulo": "Rashomon",
-   "anio": 1950,
-   "directores": [
-    "Akira Kurosawa"
-   ],
-   "reparto": [
-    "Toshirō Mifune",
-    "Machiko Kyō",
-    "Takashi Shimura",
-    "Masayuki Mori",
-    "Minoru Chiaki",
-    "Kichijirō Ueda",
-    "Noriko Honma",
-    "Daisuke Katō"
-   ],
-   "generos": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "paises": [
-    "Japan"
-   ],
-   "media_lb": 4.19,
-   "votos_lb": 326416,
    "v": 2
   },
   {
