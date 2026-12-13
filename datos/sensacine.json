@@ -91383,6 +91383,72 @@
      "cita": null
     }
    ]
+  },
+  "7Ka5RHV29dQ": {
+   "id": "7Ka5RHV29dQ",
+   "titulo": "TODO lo que necesitas saber antes de 'VENGADORES: DOOMSDAY'",
+   "fecha": "2026-12-13",
+   "publicado": "2026-12-13T17:30:37+00:00",
+   "corto": false,
+   "analizado": "2026-12-13",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 30132,
+   "habla": "Presentador de SensaCine",
+   "resumen": "Repaso a la trayectoria del multiverso de Marvel, el destino de sus personajes y los preparativos argumentales ante el estreno de Vengadores: Doomsday.",
+   "peliculas": [
+    {
+     "titulo_es": "Vengadores: Doomsday",
+     "titulo_original": "Avengers: Doomsday",
+     "anio": 2026,
+     "director": "Anthony Russo, Joe Russo",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "La define como el gran evento del año y analiza con entusiasmo y curiosidad las tramas y personajes que confluirán en el conflicto multiversal.",
+     "tono": "entusiasta",
+     "contexto": "repaso de tramas y teorías previas a su llegada a cines",
+     "estreno_espana": "17 de diciembre",
+     "cita": "El evento del año, pero también hay un volquete de pelis y series necesarias para entender cómo hemos llegado hasta aquí."
+    },
+    {
+     "titulo_es": "Thor: Love and Thunder",
+     "titulo_original": "Thor: Love and Thunder",
+     "anio": 2022,
+     "director": "Taika Waititi",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Evita profundizar en ella con ironía, dejando claro su descontento y poca estima hacia la película.",
+     "tono": "negativo",
+     "contexto": "al hablar del paradero y situación de Thor",
+     "estreno_espana": null,
+     "cita": "una película de la que yo sinceramente prefiero no comentar demasiado"
+    },
+    {
+     "titulo_es": "Ant-Man y la Avispa: Quantumanía",
+     "titulo_original": "Ant-Man and the Wasp: Quantumania",
+     "anio": 2023,
+     "director": "Peyton Reed",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "La califica sin tapujos como un absoluto desastre comercial y creativo que obligó a replantear el futuro de Marvel.",
+     "tono": "negativo",
+     "contexto": "al explicar por qué se descartó la trama de Kang",
+     "estreno_espana": null,
+     "cita": "Ant-Man 3 fue un desastre"
+    },
+    {
+     "titulo_es": "Loki",
+     "titulo_original": "Loki",
+     "anio": 2021,
+     "director": "Michael Waldron, Kate Herron",
+     "tipo": "serie",
+     "papel": "mencion",
+     "opinion": "Valora muy positivamente el desenlace del personaje, considerándolo el sacrificio más impresionante de toda la franquicia.",
+     "tono": "positivo",
+     "contexto": "al explicar el concepto de la TVA y las líneas temporales",
+     "estreno_espana": null,
+     "cita": "el mentiroso oficial de Marvel acabó haciendo el sacrificio más bestia de todo el UCM"
+    }
+   ]
   }
  }
 }
