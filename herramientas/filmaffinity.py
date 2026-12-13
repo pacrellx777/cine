@@ -47,17 +47,34 @@ def norm(s):
     return " ".join(re.findall(r"[^\W_]+", "".join(c for c in s if not unicodedata.combining(c))))
 
 
+def variantes(t):
+    """13-dic-2026: «Cartas de Estado (Yellow Letters)» vale como «Cartas de Estado» y como «Yellow Letters»."""
+    if not isinstance(t, str):
+        return set()
+    return {norm(t), norm(re.sub(r"\([^()]*\)", " ", t))} | {norm(x) for x in re.findall(r"\(([^()]+)\)", t)}
+
+
+def ndir(d):
+    return norm(d).replace(" ", "")  # «Kore-eda» = «Koreeda»
+
+
+def esperados_dir(p):
+    return {ndir(x) for d in p.get("directores") or [] for x in re.split(r",| y | & ", d)} - {""}
+
+
 def coincide(p, r):
-    titulos = {norm(p.get(k)) for k in ("titulo", "titulo_es", "jw_titulo")} - {""}
-    if r.get("serie") or not titulos.intersection(norm(r.get(k)) for k in ("titulo", "titulo_original")):
+    # 13-dic-2026: también el título anterior del catálogo y el de la clave (fu:my wife cries:2026 = «Meine Frau weint»)
+    titulos = set().union(*(variantes(p.get(k)) for k in ("titulo", "titulo_es", "jw_titulo", "titulo_antes", "titulo_clave"))) - {""}
+    de_fa = set().union(*(variantes(r.get(k)) for k in ("titulo", "titulo_original")))
+    if r.get("serie") or not titulos & de_fa:
         return False
     try:
         if abs(int(p["anio"]) - int(r["anio"])) > 1:
             return False
     except (ValueError, KeyError, TypeError):
         return False
-    dirs = {norm(d) for d in r.get("directores") or []} - {""}
-    esperados = {norm(x) for d in p.get("directores") or [] for x in re.split(r",| y | & ", d)}
+    dirs = {ndir(d) for d in r.get("directores") or []} - {""}
+    esperados = esperados_dir(p)
     if dirs and not esperados:
         # 11-dic-2026: el catálogo no trae director (74 con veredicto). Antes se descartaba toda ficha con director, aunque
         # fuera la buena. Ahora vale solo con título y año EXACTO; y elegir() sigue exigiendo que encaje una sola ficha.
@@ -65,13 +82,29 @@ def coincide(p, r):
     return not dirs or bool(dirs & esperados)
 
 
+def mismo_director_anio(p, r):
+    """Último recurso (13-dic-2026): mismo director y MISMO año, sin mirar el título. Nunca una serie."""
+    try:
+        if r.get("serie") or int(p["anio"]) != int(r["anio"]):
+            return False
+    except (ValueError, KeyError, TypeError):
+        return False
+    return bool({ndir(d) for d in r.get("directores") or []} & esperados_dir(p))
+
+
+def valida(p, r, por=None):
+    if por == "wikidata":  # 13-dic-2026: ficha identificada por IMDb -> Wikidata, no por título
+        return True
+    if por == "director-año":
+        return mismo_director_anio(p, r)
+    return coincide(p, r)
+
+
 def oficial(p, h):
     if not h or h.get("dudosa") or not h.get("nota"):
         return False
-    if h.get("por") == "wikidata":  # 13-dic-2026: ficha identificada por IMDb -> Wikidata, no por título
-        return True
-    return coincide(p, {"titulo": h.get("titulo_fa"), "titulo_original": h.get("titulo_original_fa"),
-                        "anio": h.get("anio_fa"), "directores": h.get("directores_fa")})
+    return valida(p, {"titulo": h.get("titulo_fa"), "titulo_original": h.get("titulo_original_fa"),
+                      "anio": h.get("anio_fa"), "directores": h.get("directores_fa")}, h.get("por"))
 
 
 def id_ficha(url):
@@ -206,10 +239,18 @@ def ficha(url, s):
             "ficha": True, "serie": bool(tit and re.search(r"\((?:mini)?serie de TV\)", tit.group(1), re.I))}
 
 
-def elegir(res, p):
+def elegir(res, p, ultimo_recurso=False):
+    res = list(res)
     validas = {r["url"]: r for r in res if coincide(p, r)}
     if len(validas) == 1:
         return next(iter(validas.values()))
+    if validas or not ultimo_recurso:
+        return None  # dos fichas que encajan por título: no se adivina
+    # 13-dic-2026 (sí de Pablo): ninguna casa por título (FA lo da en español: «Soudain» = «De repente»).
+    # Vale UNA sola con el mismo director y el mismo año exacto; se marca para poder revisarla.
+    por_dir = {r["url"]: r for r in res if mismo_director_anio(p, r)}
+    if len(por_dir) == 1:
+        return {**next(iter(por_dir.values())), "por": "director-año"}
     return None
 
 
@@ -228,7 +269,8 @@ def consultar(p):
         elegido = elegir(candidatos.values(), p)
         if elegido:
             return elegido, list(candidatos.values())
-    return None, list(candidatos.values())
+    # el último recurso, solo cuando ya se han buscado todos los títulos
+    return elegir(candidatos.values(), p, ultimo_recurso=True), list(candidatos.values())
 
 
 def prioridad_fa(h, en_veredictos, ultimo_sin, anio, hoy, forzar):
@@ -253,8 +295,10 @@ def prioridad_fa(h, en_veredictos, ultimo_sin, anio, hoy, forzar):
 def peliculas():
     seg = leer("seguimiento.json", {"peliculas": {}}).get("peliculas", {})
     ver = leer("veredictos.json", {"peliculas": {}}).get("peliculas", {})
+    clave = lambda k: k.split(":")[1] if k[:3] in ("fu:", "sc:") and k.count(":") == 2 else None  # fu:my wife cries:2026
     out = {k: {"titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
-               "directores": p.get("directores") or [], "imdb": p.get("imdb")} for k, p in seg.items()}
+               "directores": p.get("directores") or [], "imdb": p.get("imdb"),
+               "titulo_antes": p.get("titulo_antes"), "titulo_clave": clave(k)} for k, p in seg.items()}
     for k, v in ver.items():
         if k.startswith("x:") and k not in out:
             out[k] = {"titulo": v.get("titulo"), "titulo_es": v.get("titulo_es"), "anio": v.get("anio"),
@@ -324,6 +368,31 @@ def top(a):
             g("pull", "-q", "--rebase"); g("push", "-q")
 
 
+def cola_dudosas(todas, hechas, ver, sin_nota, ids, hoy):
+    """La cola de --dudosas: [(prioridad, -año, clave, película)].
+    Primero lo de siempre (fichas a releer, dudosas, sin nota, < 500 votos): en el día a día, unas pocas.
+    13-dic-2026 (sí de Pablo): detrás, hasta que FilmAffinity corte, las que tienen veredicto con nota de FA solo de la
+    búsqueda web (500+ votos, ~900), primero las que tienen ficha en Wikidata (una petición) y las más recientes.
+    Una vez leídas por el PC dejan este grupo. Si el PC no la encuentra, no se marca dudosa: se reintenta a los 30 días."""
+    lista = []
+    for k, p in todas.items():
+        h = hechas.get(k) or {}
+        if h.get("revisar_primero"):
+            lista.append((-2, -(p["anio"] or 0), k, p)); continue
+        if k not in ver: continue
+        c = ver[k].get("consenso") or {}
+        nota_ya = h.get("nota") or c.get("filmaffinity")  # la nota puede venir del veredicto (búsqueda web)
+        votos_ya = max(h.get("votos") or 0, c.get("fa_votos") or 0)
+        web = not h and bool(c.get("filmaffinity")) and votos_ya >= 500
+        if nota_ya and votos_ya >= 500 and not web: continue
+        visto = h.get("fecha") or h.get("ultimo_intento") or sin_nota.get(k) or "2000-01-01"
+        if not h.get("nota"): visto = max(visto, sin_nota.get(k) or "2000-01-01")  # con nota, manda su fecha
+        if (hoy - dt.date.fromisoformat(visto)).days < (30 if web else 3): continue
+        prio = (2 if ficha_wikidata(p, ids) else 3) if web else 0 if nota_ya else 1
+        lista.append((prio, -(p["anio"] or 0), k, p))
+    return lista
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--top", action="store_true")
@@ -353,26 +422,18 @@ def main():
             h["revisar_primero"] = True; mal += 1  # la guardada es de otra película: se relee la buena la primera
     print(f"Wikidata: {sum(1 for p in todas.values() if ficha_wikidata(p, ids))} con ficha conocida; "
           f"{marcadas} confirmadas ahora; {mal} con una ficha guardada distinta (se releen primero).", flush=True)
-    for k, p in todas.items():
-        if a.dudosas and (hechas.get(k) or {}).get("revisar_primero"):
-            lista.append((-2, -(p["anio"] or 0), k, p)); continue
-        if a.dudosas:
-            h = hechas.get(k) or {}
-            c = ver.get(k, {}).get("consenso") or {} if k in ver else {}
-            nota_ya = h.get("nota") or c.get("filmaffinity")  # la nota puede venir del veredicto (búsqueda web)
-            votos_ya = max(h.get("votos") or 0, c.get("fa_votos") or 0)
-            if k not in ver or (nota_ya and votos_ya >= 500): continue
-            visto = h.get("fecha") or h.get("ultimo_intento") or sin_nota.get(k) or "2000-01-01"
-            if not h.get("nota"): visto = max(visto, sin_nota.get(k) or "2000-01-01")  # con nota, manda su fecha
-            if (hoy - dt.date.fromisoformat(visto)).days < 3: continue
-            lista.append((0 if nota_ya else 1, -(p["anio"] or 0), k, p)); continue
-        prio = prioridad_fa(hechas.get(k), k in ver, sin_nota.get(k), p["anio"], hoy, a.todas)
-        if prio is None:
-            continue
-        lista.append((prio, -(p["anio"] or 0), k, p))
+    if a.dudosas:
+        lista = cola_dudosas(todas, hechas, ver, sin_nota, ids, hoy)
+    else:
+        for k, p in todas.items():
+            prio = prioridad_fa(hechas.get(k), k in ver, sin_nota.get(k), p["anio"], hoy, a.todas)
+            if prio is not None:
+                lista.append((prio, -(p["anio"] or 0), k, p))
     lista.sort(key=lambda x: x[:2])
-    print(f"{len(lista)} películas que mirar (de {len(todas)}); hoy, hasta {a.max}.", flush=True)
-    bien = sin = fallos = 0; cortado = False; seguidas = 0
+    solo_web = {k for prio, _, k, _ in lista if prio in (2, 3)}
+    print(f"{len(lista)} películas que mirar (de {len(todas)}; {len(lista) - len(solo_web)} primero, "
+          f"luego {len(solo_web)} con nota solo de la web); hoy, hasta {a.max}.", flush=True)
+    bien = sin = fallos = 0; cortado = False; seguidas = seguidas_web = 0
     for i, (_, _, k, p) in enumerate(lista[:a.max], 1):
         r = None
         try:
@@ -394,11 +455,15 @@ def main():
             elif (anterior.get("revisar_primero") or a.dudosas) and oficial(p, anterior) and id_ficha(anterior.get("url")):
                 r = ficha(*descargar(anterior["url"])) if not w else r
                 time.sleep(18 + 8 * random.random())
-                if not coincide(p, r) or not r.get("nota") or not r.get("votos"):
+                # 13-dic-2026: la ficha confirmada se relee por su URL y se valida como se confirmó (título o director-año)
+                if not valida(p, r, anterior.get("por")) or not r.get("nota") or not r.get("votos"):
                     raise ValueError("la actualización de la ficha confirmada no se pudo validar")
+                if anterior.get("por"): r["por"] = anterior["por"]
                 candidatos = [r]
             else:
                 r, candidatos = consultar(p)
+                if r and r.get("por") == "director-año" and anterior.get("nota") and id_ficha(anterior.get("url")) != id_ficha(r["url"]):
+                    r = None  # una nota guardada no se cambia por otra ficha por esta regla: «no sale ahora», se queda la de antes
         except Exception as e:
             if "429" in str(e) or "403" in str(e):
                 print(f"  FilmAffinity corta ({e}): se para y se guarda lo hecho; sigue otro día.", flush=True)
@@ -407,8 +472,8 @@ def main():
         if r and r["nota"] is not None:
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
                          "anio_fa": r["anio"], "titulo_original_fa": r.get("titulo_original"),
-                         "directores_fa": r["directores"], "fecha": HOY, **({"por": "wikidata"} if r.get("por") else {})}
-            sin_nota.pop(k, None); seguidas = 0
+                         "directores_fa": r["directores"], "fecha": HOY, **({"por": r["por"]} if r.get("por") else {})}
+            sin_nota.pop(k, None); seguidas = seguidas_web = 0
             bien += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> FA {r['nota']} ({r['votos']} votos) {r['titulo']}", flush=True)
         else:
             previo = hechas.get(k, {})
@@ -418,6 +483,14 @@ def main():
                 print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> no sale ahora; se queda la nota de antes", flush=True)
                 if seguidas >= 3:
                     print("  FilmAffinity corta (3 seguidas sin nota que ya la tenían): se para y se guarda lo hecho.", flush=True)
+                    cortado = True; break
+                continue
+            if k in solo_web:
+                # 13-dic-2026: la del veredicto se queda; no se marca dudosa (preparar la pondría en la cola cada día)
+                sin_nota[k] = HOY; sin += 1; seguidas_web += 1
+                print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> no la encuentra; se queda la nota de la web (otra vez en 30 días)", flush=True)
+                if seguidas_web >= 5:
+                    print("  FilmAffinity corta (5 seguidas de nota web sin encontrar): se para y se guarda lo hecho.", flush=True)
                     cortado = True; break
                 continue
             if not r:
