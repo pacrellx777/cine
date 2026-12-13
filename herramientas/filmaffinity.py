@@ -26,6 +26,8 @@ Las que FilmAffinity aún no puntúa se apuntan en ~/cine-fa-sin.json para no bu
 """
 import argparse, datetime as dt, html, json, os, random, re, subprocess, sys, time, unicodedata
 import urllib.parse, urllib.request
+# 13-dic-2026 (sí de Pablo): la ficha de FilmAffinity se identifica por el número de IMDb a través de Wikidata
+# (propiedad P480), sin adivinar por título. Solo si Wikidata no la tiene (estrenos muy recientes) se busca por título.
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda n: os.path.join(RAIZ, "datos", n)
@@ -66,6 +68,8 @@ def coincide(p, r):
 def oficial(p, h):
     if not h or h.get("dudosa") or not h.get("nota"):
         return False
+    if h.get("por") == "wikidata":  # 13-dic-2026: ficha identificada por IMDb -> Wikidata, no por título
+        return True
     return coincide(p, {"titulo": h.get("titulo_fa"), "titulo_original": h.get("titulo_original_fa"),
                         "anio": h.get("anio_fa"), "directores": h.get("directores_fa")})
 
@@ -132,6 +136,40 @@ def buscar(texto, anio=None):
                     "directores": re.findall(r'title="([^"]+)"', dirs[0]) if dirs else [],
                     "serie": "(Serie de TV)" in b or "(Miniserie de TV)" in b})
     return out
+
+
+def wikidata_fa(imdbs):
+    """{imdb: [ids de FilmAffinity]} desde Wikidata (P345 = IMDb, P480 = FilmAffinity). Gratis y sin clave."""
+    out, imdbs = {}, sorted(set(i for i in imdbs if i))
+    for n in range(0, len(imdbs), 400):
+        q = ("SELECT ?imdb ?fa WHERE { VALUES ?imdb { %s } ?f wdt:P345 ?imdb . ?f wdt:P480 ?fa . }"
+             % " ".join(f'"{x}"' for x in imdbs[n:n + 400]))
+        req = urllib.request.Request("https://query.wikidata.org/sparql",
+                                     data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
+                                     headers={"User-Agent": "cine-app/1.0 (app personal de cine)"})
+        r = json.loads(urllib.request.urlopen(req, timeout=120).read())
+        for b in r["results"]["bindings"]:
+            out.setdefault(b["imdb"]["value"], set()).add(b["fa"]["value"])
+        time.sleep(20)
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def actualizar_ids(todas):
+    """Rehace datos/fa_ids.json. Si Wikidata falla, se sigue con el de la última vez."""
+    viejo = leer("fa_ids.json", {"ids": {}})
+    try:
+        ids = wikidata_fa(p.get("imdb") for p in todas.values())
+    except Exception as e:
+        print(f"  Wikidata no responde ({e}); se usa fa_ids.json del {viejo.get('fecha', '?')}.", flush=True)
+        return viejo.get("ids", {})
+    json.dump({"fecha": HOY, "ids": ids}, open(D("fa_ids.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return ids
+
+
+def ficha_wikidata(p, ids):
+    """La URL de la ficha de FilmAffinity según Wikidata, si hay exactamente una."""
+    x = ids.get(p.get("imdb") or "") or []
+    return f"https://www.filmaffinity.com/es/film{x[0]}.html" if len(x) == 1 else None
 
 
 def ficha(url, s):
@@ -216,7 +254,7 @@ def peliculas():
     seg = leer("seguimiento.json", {"peliculas": {}}).get("peliculas", {})
     ver = leer("veredictos.json", {"peliculas": {}}).get("peliculas", {})
     out = {k: {"titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
-               "directores": p.get("directores") or []} for k, p in seg.items()}
+               "directores": p.get("directores") or [], "imdb": p.get("imdb")} for k, p in seg.items()}
     for k, v in ver.items():
         if k.startswith("x:") and k not in out:
             out[k] = {"titulo": v.get("titulo"), "titulo_es": v.get("titulo_es"), "anio": v.get("anio"),
@@ -304,7 +342,20 @@ def main():
     except (OSError, ValueError): sin_nota = {}
     hoy = dt.date.today()
     todas = peliculas(); lista = []
+    ids = actualizar_ids(todas)
+    marcadas = mal = 0
     for k, p in todas.items():
+        w, h = ficha_wikidata(p, ids), hechas.get(k)
+        if not w or not h or not h.get("url") or h.get("dudosa"): continue
+        if id_ficha(h["url"]) == id_ficha(w):
+            if h.get("por") != "wikidata": h["por"] = "wikidata"; marcadas += 1  # confirmada sin pedir nada a FilmAffinity
+        elif not h.get("revisar_primero"):
+            h["revisar_primero"] = True; mal += 1  # la guardada es de otra película: se relee la buena la primera
+    print(f"Wikidata: {sum(1 for p in todas.values() if ficha_wikidata(p, ids))} con ficha conocida; "
+          f"{marcadas} confirmadas ahora; {mal} con una ficha guardada distinta (se releen primero).", flush=True)
+    for k, p in todas.items():
+        if a.dudosas and (hechas.get(k) or {}).get("revisar_primero"):
+            lista.append((-2, -(p["anio"] or 0), k, p)); continue
         if a.dudosas:
             h = hechas.get(k) or {}
             c = ver.get(k, {}).get("consenso") or {} if k in ver else {}
@@ -326,9 +377,22 @@ def main():
         r = None
         try:
             anterior = hechas.get(k, {})
+            w = ficha_wikidata(p, ids)
+            if w:
+                # 13-dic-2026: ficha por IMDb -> Wikidata. Solo se comprueba que el año no esté a más de 1 (error de Wikidata).
+                r = ficha(*descargar(w))
+                time.sleep(18 + 8 * random.random())
+                try: lejos = abs(int(p["anio"]) - int(r["anio"])) > 1
+                except (TypeError, ValueError, KeyError): lejos = False
+                if lejos:
+                    print(f"  {i:>3} {p['titulo']}: Wikidata da {r['titulo']} ({r['anio']}), año lejos; se busca por título", flush=True)
+                    r, candidatos = consultar(p)
+                else:
+                    r["por"] = "wikidata"; candidatos = [r]
             # 11-dic-2026: en --dudosas, si ya se conoce la ficha buena, se relee directamente (una petición, sin buscar)
-            if (anterior.get("revisar_primero") or a.dudosas) and oficial(p, anterior) and id_ficha(anterior.get("url")):
-                r = ficha(*descargar(anterior["url"]))
+            if w: pass
+            elif (anterior.get("revisar_primero") or a.dudosas) and oficial(p, anterior) and id_ficha(anterior.get("url")):
+                r = ficha(*descargar(anterior["url"])) if not w else r
                 time.sleep(18 + 8 * random.random())
                 if not coincide(p, r) or not r.get("nota") or not r.get("votos"):
                     raise ValueError("la actualización de la ficha confirmada no se pudo validar")
@@ -343,7 +407,7 @@ def main():
         if r and r["nota"] is not None:
             hechas[k] = {"nota": r["nota"], "votos": r["votos"], "url": r["url"], "titulo_fa": r["titulo"],
                          "anio_fa": r["anio"], "titulo_original_fa": r.get("titulo_original"),
-                         "directores_fa": r["directores"], "fecha": HOY}
+                         "directores_fa": r["directores"], "fecha": HOY, **({"por": "wikidata"} if r.get("por") else {})}
             sin_nota.pop(k, None); seguidas = 0
             bien += 1; print(f"  {i:>3} {p['titulo']} ({p['anio']}) -> FA {r['nota']} ({r['votos']} votos) {r['titulo']}", flush=True)
         else:
@@ -384,7 +448,7 @@ def guardar(fa):
 
 def subir(n):
     g = lambda *x: subprocess.run(["git", "-C", RAIZ, *x], check=True)
-    g("add", "datos/filmaffinity.json")
+    g("add", "datos/filmaffinity.json", "datos/fa_ids.json")
     if subprocess.run(["git", "-C", RAIZ, "diff", "--cached", "--quiet"]).returncode == 0: return
     g("commit", "-q", "-m", f"FilmAffinity: {n} notas ({HOY}, desde el PC)")
     g("pull", "-q", "--rebase"); g("push", "-q")
