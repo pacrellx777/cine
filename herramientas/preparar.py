@@ -12,7 +12,7 @@ veredictos y los junta con fusionar.py.
 Uso: python3 herramientas/preparar.py [--max 30] [--salida /tmp/candidatos.json] [--clave CLAVE ...]
 Solo usa la biblioteca estándar.
 """
-import argparse, datetime as dt, json, os, re, statistics, unicodedata
+import argparse, datetime as dt, json, os, re, statistics, unicodedata, zlib
 
 from filmaffinity import distinta, oficial, problema_ficha
 
@@ -144,16 +144,30 @@ def revision_fa(v, p, fa):
     return None
 
 
-def pendiente(v, s, ops, fa=None, p=None):
-    """¿Toca (re)hacer el veredicto? Sin veredicto, siempre; las activas cada semana; el resto, cada 60 días;
-    siempre que haya un vídeo de SensaCine nuevo desde el último; y cuando aparece la nota de FilmAffinity
-    (filmaffinity.json, leída desde el PC) o pasa de < 500 a 500+ votos desde el último veredicto."""
+def donde_ahora(p):
+    """Dónde se puede ver ahora: «cines» y cada una de sus plataformas (se guarda en el veredicto como donde_visto)."""
+    return sorted((["cines"] if (p or {}).get("cines") else []) + list((p or {}).get("mis_plataformas") or []))
+
+
+def llegada(v, p):
+    """13-dic-2026 (sí de Pablo): ha llegado a cines o a una de sus plataformas desde el último veredicto."""
+    if not v or "donde_visto" not in v: return None
+    nuevo = [x for x in donde_ahora(p) if x not in v["donde_visto"]]
+    return f"ha llegado a {', '.join(nuevo)}" if nuevo else None
+
+
+def pendiente(v, s, ops, fa=None, p=None, k=""):
+    """¿Toca (re)hacer el veredicto? 13-dic-2026 (sí de Pablo): solo cuando hay novedades, no por calendario.
+    Sin veredicto, siempre; con un vídeo de SensaCine nuevo desde el último; cuando llega, cambia o pasa de
+    500 votos la nota de FilmAffinity (revision_fa); cuando llega a cines o a una de sus plataformas (llegada).
+    Y una revisión de seguridad a los 45-104 días, repartida por película para que no venzan todas el mismo día
+    (antes: las activas cada semana, y el 13-dic vencieron 582 a la vez sin nada nuevo)."""
     if not v: return True
     hecho = fecha(v.get("fecha")) or dt.date(2000, 1, 1)
     if any((fecha(o["analizado"]) or hecho) > hecho for o in ops): return True
-    if revision_fa(v, p or {}, fa):
+    if revision_fa(v, p or {}, fa) or llegada(v, p):
         return True
-    return (HOY - hecho).days >= (7 if s >= 40 else 60)
+    return (HOY - hecho).days >= 45 + zlib.crc32(k.encode("utf-8")) % 60
 
 
 def main():
@@ -197,12 +211,13 @@ def main():
         v = ver.get("peliculas", {}).get(k)
         if a.clave and k not in a.clave: continue
         fa = fas.get(k)
-        if not a.clave and not pendiente(v, s, ops, fa, p): continue
+        if not a.clave and not pendiente(v, s, ops, fa, p, k): continue
         revision = revision_fa(v, p, fa)
-        if revision:
-            motivos.insert(0, revision)
+        lleg = llegada(v, p)
+        for m in (lleg, revision):
+            if m: motivos.insert(0, m)
         cands.append({
-            "clave": k, "prioridad": s, "revision_fa": revision, "motivos": motivos,
+            "clave": k, "prioridad": s, "revision_fa": revision, "llegada": lleg, "motivos": motivos,
             "titulo": p.get("titulo"), "titulo_es": p.get("jw_titulo"), "anio": p.get("anio"),
             "directores": dirs,
             "reparto": (p.get("reparto") or f.get("reparto") or [])[:6],
@@ -219,7 +234,7 @@ def main():
                              f.get("generos"), f.get("paises"), notas, media),
             "veredicto_anterior": {x: v.get(x) for x in ("estado", "fecha", "consenso")} if v else None,
         })
-    cands.sort(key=lambda c: (not c["revision_fa"], -c["prioridad"]))
+    cands.sort(key=lambda c: (not (c["revision_fa"] or c["llegada"]), -c["prioridad"]))
     elegidas = cands[:a.max]
     with open(a.salida, "w", encoding="utf-8") as fh:
         json.dump({"fecha": HOY.isoformat(), "pendientes_total": len(cands), "peliculas": elegidas},

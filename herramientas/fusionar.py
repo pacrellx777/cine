@@ -85,7 +85,9 @@ def main():
         hist = antes.get("historial", [])
         if antes.get("estado") and antes["estado"] != v["estado"]:
             hist = (hist + [{"fecha": antes.get("fecha"), "estado": antes["estado"]}])[-10:]
-        todo["peliculas"][k] = {**v, "fecha": hoy, "historial": hist,
+        # 13-dic-2026: dónde se podía ver al escribirlo, para que preparar.py vea cuándo llega a cines o a sus plataformas
+        donde = sorted((["cines"] if catalogo.get("cines") else []) + list(catalogo.get("mis_plataformas") or []))
+        todo["peliculas"][k] = {**v, "fecha": hoy, "historial": hist, "donde_visto": donde,
                                 "estado_antes": antes.get("estado") if antes.get("estado") != v["estado"] else antes.get("estado_antes")}
         bien += 1
     if manual and mal:
