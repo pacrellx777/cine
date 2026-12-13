@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -22,6 +22,13 @@
    "nota": 3.5,
    "like": false,
    "fecha": "2026-11-21"
+  },
+  {
+   "slug": "wild-horse-nine",
+   "nombre": "Wild Horse Nine (2026)",
+   "nota": 3.5,
+   "like": false,
+   "fecha": "2026-12-12"
   },
   {
    "slug": "the-end-of-oak-street",
@@ -1164,6 +1171,14 @@
    "slug": "psycho",
    "nombre": "Psycho (1960)",
    "nota": 5.0,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-11"
+  },
+  {
+   "slug": "rashomon",
+   "nombre": "Rashomon (1950)",
+   "nota": 3.0,
    "like": false,
    "origen": "diario",
    "fecha": "2026-12-11"
@@ -2996,6 +3011,37 @@
    "votos_lb": 1392011,
    "v": 2,
    "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg"
+  },
+  {
+   "slug": "wild-horse-nine",
+   "titulo": "Wild Horse Nine",
+   "anio": 2026,
+   "poster": "https://image.tmdb.org/t/p/w500/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "reparto": [
+    "John Malkovich",
+    "Sam Rockwell",
+    "Steve Buscemi",
+    "Mariana di Girolamo",
+    "Ailín Salas",
+    "Parker Posey",
+    "Tom Waits",
+    "Paola Giannini"
+   ],
+   "generos": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "media_lb": 4.14,
+   "votos_lb": 426252,
+   "v": 2
   },
   {
    "slug": "the-end-of-oak-street",
@@ -7801,6 +7847,36 @@
    ],
    "media_lb": 4.3,
    "votos_lb": 1536062,
+   "v": 2
+  },
+  {
+   "slug": "rashomon",
+   "titulo": "Rashomon",
+   "anio": 1950,
+   "poster": "https://image.tmdb.org/t/p/w500/hTzw4ectHlJw1gZciFNsemTPARM.jpg",
+   "directores": [
+    "Akira Kurosawa"
+   ],
+   "reparto": [
+    "Toshirō Mifune",
+    "Machiko Kyō",
+    "Takashi Shimura",
+    "Masayuki Mori",
+    "Minoru Chiaki",
+    "Kichijirō Ueda",
+    "Noriko Honma",
+    "Daisuke Katō"
+   ],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "media_lb": 4.19,
+   "votos_lb": 327513,
    "v": 2
   },
   {
