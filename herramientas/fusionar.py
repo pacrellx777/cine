@@ -72,6 +72,11 @@ def main():
                 elif not p:
                     c.update(filmaffinity=fa["nota"], fa_votos=fa["votos"], fa_titulo=fa["titulo_fa"],
                              fa_titulo_original=fa.get("titulo_original_fa"), fa_anio=fa["anio_fa"], fa_url=fa["url"])
+            # 13-dic-2026 (sí de Pablo): la regla de los 500 votos la hace cumplir el programa, no solo el prompt
+            # (Cliff Booth, Husbands y The Experiment se quedaron «En observación» con 554, 1.713 y 28.000 votos).
+            if v.get("estado") == "En observación" and (c.get("fa_votos") or 0) >= 500:
+                p.append(f"con {c['fa_votos']} votos en FilmAffinity (500 o más) no puede ser «En observación»: "
+                         "elige Imprescindible, Probable o Pasa")
             if not p:
                 c.pop("fa_revision", None)
         if p:

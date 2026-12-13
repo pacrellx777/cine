@@ -124,6 +124,10 @@ def revision_fa(v, p, fa):
     c = v.get("consenso") or {}
     if c.get("fa_revision"):
         return "revisar ficha de FilmAffinity"
+    # 13-dic-2026 (sí de Pablo): las que ya se quedaron «En observación» con 500+ votos vuelven a la cola
+    votos = max(c.get("fa_votos") or 0, (fa or {}).get("votos") or 0 if oficial(p, fa) else 0)
+    if v.get("estado") == "En observación" and votos >= 500:
+        return f"con {votos} votos en FilmAffinity ya no puede ser «En observación» (regla de los 500)"
     problema = problema_ficha(p, c, fa)
     if problema:
         return problema
