@@ -142,8 +142,8 @@
    ]
   },
   "sc:the further mis adventures of cliff booth:2026": {
-   "estado": "En observación",
-   "resumen": "Calvo salió «muy contento» y FilmAffinity da 7,3 (554 votos), pero la prensa está dividida: Variety y AZFamily alaban la primera hora; Vague Visages y butwhytho la ven calculada. Fincher te sale a la baja (3,2 de media en 5 películas): verla en Netflix y decidir.",
+   "estado": "Probable",
+   "resumen": "Calvo la defiende con entusiasmo (guion tarantiniano con tensión de Fincher) y FilmAffinity le da 7,3, pero la crítica está dividida y Fincher es tu punto flojo: 5 películas suyas a 3,2★ de media.",
    "sensacine": {
     "linea": "Le ha gustado muchísimo y se lo ha pasado francamente bien. Destaca la perfecta mezcla del guion tarantiniano con la atmósfera tensa y mal sana de Fincher, así como su carga romántica.",
     "contexto": "Crítica hipotética de la secuela centrada en el personaje de Brad Pitt de Érase una vez en... Hollywood",
@@ -157,32 +157,36 @@
     "fa_titulo": "Las nuevas desventuras de Cliff Booth",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film630924.html",
-    "critica": "Crítica mixta-positiva (3,5/5 en Fox19; «divertida pero frustrante»); IMDb 7,7. Sin Metacritic/RT localizados.",
+    "critica": "Crítica dividida: Slashfilm «lo mejor de Fincher en años»; AV Club la ve irregular y The Ringer «un pasatiempo». Boston Globe 3/5.",
     "fuentes": [
-     "https://au.variety.com/2026/film/global/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-42758/",
-     "https://www.fox19.com/2026/12/02/further-mis-adventures-cliff-booth-fun-yet-frustrating/",
-     "https://vaguevisages.com/2026/12/03/the-further-mis-adventures-of-cliff-booth-review-netflix-movie-film-david-fincher/",
-     "https://www.filmaffinity.com/es/film630924.html"
+     "https://www.filmaffinity.com/es/film630924.html",
+     "https://slashfilm.com/2320655/the-further-mis-adventures-of-cliff-booth-review-brad-pitt-netflix-sequel/",
+     "https://www.avclub.com/the-further-mis-adventures-of-cliff-booth-review-quentin-tarantino-sequel-david-fincher-brad-pitt-netflix",
+     "https://theringer.com/2026/11/25/movies/the-further-misadventures-of-cliff-booth-review-brad-pitt-david-fincher-quentin-tarantino"
     ],
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Fincher: 5 películas con 3,2 de media (0,8 por debajo de Letterboxd). Brad Pitt: 4 con 3,5. Pesa en contra.",
+    "texto": "Fincher te ha gustado menos que al resto (3,2★ en 5 películas, 0,8 por debajo de Letterboxd); Brad Pitt va justo por debajo de la media general.",
     "a_favor": [
-     "Guion de Tarantino con Calvo entusiasta",
-     "Yahya Abdul-Mateen II: 2 películas, 3,75"
+     "Yahya Abdul-Mateen II: 2 pelis, media 3.75★ (+0.05 vs Letterboxd)"
     ],
     "en_contra": [
-     "Fincher: 5 películas, 3,2 de media",
-     "Brad Pitt: 4 películas, 3,5"
+     "David Fincher: 5 pelis, media 3.2★ (-0.8 vs Letterboxd)",
+     "Brad Pitt: 4 pelis, media 3.5★ (-0.52 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "estado": "En observación"
+    }
+   ],
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "sc:club kid:2026": {
    "estado": "Imprescindible",
@@ -5168,30 +5172,34 @@
    "donde_visto": []
   },
   "fu:magellan:2025": {
-   "titulo": "Magalhães",
    "estado": "En observación",
-   "resumen": "Lav Diaz y Gael García Bernal desmontan el mito heroico del explorador desde la violencia de la conquista. Sight and Sound destaca esa lectura anticolonial y FilmAffinity marca 6,0 con 331 votos.",
+   "resumen": "Lav Diaz en Cannes 2025 (Première), pero la crítica no se pone de acuerdo: SCMP le da 4,5/5 y The Film Stage la ve «sorprendentemente convencional». FilmAffinity 5,4 con 493 votos: aún poca base.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.0,
-    "fa_votos": 331,
+    "filmaffinity": 5.4,
+    "fa_votos": 493,
     "letterboxd": null,
-    "critica": "Metacritic 89 con 13 críticas. Sight and Sound elogia la revisión anticolonial de la figura de Magallanes.",
+    "fa_titulo": "Magallanes",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film354888.html",
+    "critica": "Cannes 2025 (Première); Metacritic 91 según el seguimiento; SCMP 4,5/5 frente a The Film Stage y The Playlist, más fríos.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film354888.html",
-     "https://www.metacritic.com/movie/magellan/",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/magellan-lav-diaz-lacerates-hero-myth-ferdinand-magellan"
-    ]
+     "https://www.scmp.com/lifestyle/entertainment/article/3310808/cannes-2025-magellan-movie-review-gael-garcia-bernal-plays-explorer-engrossing-epic",
+     "https://thefilmstage.com/cannes-review-lav-diaz-magellan-is-a-hypnotic-unambiguous-exploration-of-the-horrors-of-colonization",
+     "https://theplaylist.net/magellan-review-gael-garcia-bernal-is-lost-at-sea-in-lav-diazs-haunting-historical-epic-cannes-20250521/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que permitan estimar el encaje.",
+    "texto": "No hay notas tuyas a Lav Diaz ni a sus actores; es cine de autor lento (unas 2h40) y decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:familiar touch:2024": {
    "titulo": "Familiar Touch",
@@ -5220,30 +5228,34 @@
    "donde_visto": []
   },
   "fu:cover up:2025": {
-   "titulo": "Cover-Up",
    "estado": "En observación",
-   "resumen": "Laura Poitras y Mark Obenhaus usan los cuadernos de Seymour Hersh para reconstruir cómo investigó My Lai y Abu Ghraib. Sus 19 críticas en Metacritic son positivas y la ficha de FilmAffinity está localizada, con nota y votos pendientes de verificar.",
+   "resumen": "Retrato documental de Seymour Hersh, con Rotten Tomatoes 98 % y Metacritic 86; FilmAffinity 6,8 con solo 268 votos. Buen documental periodístico, pero sin dato tuyo que lo empuje.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 268,
     "letterboxd": null,
-    "critica": "Metacritic 86 con 19 críticas positivas. Rotten Tomatoes destaca el retrato del oficio y la responsabilidad del periodista de investigación.",
+    "fa_titulo": "Cover-Up: Un periodista en las trincheras",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film397994.html",
+    "critica": "Rotten Tomatoes 98 % (56 críticas); AV Club B+; Sight and Sound la incluye entre las 50 mejores de 2025 (#39).",
     "fuentes": [
-     "https://www.filmaffinity.com/es/similar-movies.php?chv=grid&movie-id=397994",
-     "https://www.metacritic.com/movie/cover-up/",
-     "https://www.rottentomatoes.com/m/cover_up_2025"
-    ]
+     "https://www.filmaffinity.com/es/film397994.html",
+     "https://www.irishtimes.com/culture/film/review/2025/12/25/cover-up-review-outstanding-portrait-of-seymour-hershs-half-century-of-investigative-journalism/",
+     "https://www.avclub.com/cover-up-review",
+     "https://static.rottentomatoes.com/m/cover_up_2025"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que permitan estimar el encaje.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:flow:2024": {
    "titulo": "Flow",
@@ -5370,29 +5382,34 @@
    "donde_visto": []
   },
   "fu:predators:2025": {
-   "titulo": "Predators",
    "estado": "En observación",
-   "resumen": "David Osit revisa cómo To Catch a Predator convirtió sus operaciones encubiertas en espectáculo televisivo. Rotten Tomatoes registra 97% de crítica y 38% de público, y no he localizado una ficha de FilmAffinity para este documental.",
+   "resumen": "Documental sobre «To Catch a Predator»: Metacritic 83 y Rotten Tomatoes 97 %, premiado en Sundance. FilmAffinity 6,4 con 161 votos, poca base.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.4,
+    "fa_votos": 161,
     "letterboxd": null,
-    "critica": "Metacritic 83 con 19 críticas. Variety destaca la incomodidad con que el documental cuestiona las certezas del espectador.",
+    "fa_titulo": "Predators",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film381442.html",
+    "critica": "Metacritic 83; Rotten Tomatoes 97 % (32 críticas); estreno en Sundance 2025.",
     "fuentes": [
-     "https://www.metacritic.com/movie/predators-2025/critic-reviews/",
-     "https://www.rottentomatoes.com/m/predators"
-    ]
+     "https://www.filmaffinity.com/es/film381442.html",
+     "https://legacy.prod.metacritic.com/movie/predators-2025/critic-reviews",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/predators-thoughtful-documentary-explores-disturbing-history-true-crime-tv-hit-catch-predator",
+     "https://screendaily.com/reviews/predators-sundance-review/5201278.article"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que permitan estimar el encaje.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:un poeta:2025": {
    "titulo": "Un poeta",
@@ -6866,29 +6883,33 @@
   },
   "fu:the samurai and the prisoner:2026": {
    "estado": "En observación",
-   "resumen": "Kokurōjō convierte una fortaleza sitiada en un misterio criminal dirigido por Kiyoshi Kurosawa. Tiene 84 en Metacritic y 5,8 en FilmAffinity con 122 votos.",
+   "resumen": "Primer samurái de Kiyoshi Kurosawa, en Cannes 2026: Metacritic 84, pero talky (147 min) y «seco» según Screen Daily. FilmAffinity 6,1 con 159 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.8,
-    "fa_votos": 122,
-    "letterboxd": 3.58,
-    "critica": "Metacritic 84 en 22 críticas. Las reseñas destacan cómo Kurosawa aprovecha el encuadre y los movimientos de los actores dentro de la fortaleza.",
+    "filmaffinity": 6.1,
+    "fa_votos": 159,
+    "letterboxd": null,
+    "fa_titulo": "El samurái y el prisionero",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film176931.html",
+    "critica": "Metacritic 84 (22 críticas); SCMP 4/5 «Kurosawa en plena forma»; Roger Ebert la ve hablada; Screen Daily «sitio estático».",
     "fuentes": [
-     "https://www.filmaffinity.com/ar/film176931.html",
-     "https://www.filmaffinity.com/us/film176931.html",
-     "https://www.metacritic.com/movie/the-samurai-and-the-prisoner/critic-reviews/",
-     "https://www.filmdraft.co/movies/the-samurai-and-the-prisoner"
-    ]
+     "https://www.filmaffinity.com/es/film176931.html",
+     "https://www.scmp.com/lifestyle/entertainment/article/3354188/cannes-2026-samurai-and-prisoner-movie-review-kiyoshi-kurosawa-back-top-form",
+     "https://www.avclub.com/the-samurai-and-the-prisoner-review",
+     "https://www.screendaily.com/reviews/the-samurai-and-the-prisoner-review-kiyoshi-kurosawas-handsome-japanese-period-drama-is-a-staid-siege-mystery/5216978.article"
+    ],
+    "fa_titulo_original": "Kokurojo (The Samurai and the Prisoner)"
    },
    "encaje": {
-    "texto": "No hay notas tuyas sobre Kiyoshi Kurosawa.",
+    "texto": "No hay notas tuyas a Kurosawa; cine japonés de autor que encaja con tu criterio, a falta de más votos.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:epic elvis presley in concert:2025": {
    "estado": "Probable",
@@ -7062,29 +7083,31 @@
   },
   "fu:l aventura:2025": {
    "estado": "En observación",
-   "resumen": "L'Aventura reconstruye unas vacaciones familiares en Cerdeña a partir de recuerdos y relatos de los hijos. Entró en el top de Cahiers du cinéma y su media de 3,0★ en Letterboxd apunta a una recepción dividida.",
+   "resumen": "Película de Cahiers du cinéma (top 10 de 2025) con solo 25 votos en FilmAffinity (6,0). Aún no hay base para decidir.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.0,
-    "critica": "Seleccionada en la Semana de la Crítica de Cannes y en el top de Cahiers du cinéma. La crítica en Cannes pone el foco en cómo Sophie Letourneur reconstruye la memoria familiar. Sin ficha en FilmAffinity por ahora.",
+    "filmaffinity": 6.0,
+    "fa_votos": 25,
+    "letterboxd": null,
+    "fa_titulo": "L'aventura",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film387657.html",
+    "critica": "Aparece en el top 10 de 2025 de Cahiers du cinéma.",
     "fuentes": [
-     "https://www.yearendlists.com/visuals/l-aventura-77f752cc-8d61-4015-9559-72f116180c6b",
-     "https://cannes.juryoecumenique.org/actualites/du-cote-des-cinephiles/2025/article/l-aventura",
-     "https://auteurgraph.com/person/carmen-letourneur/ratings",
-     "https://letterboxd.com/film/laventura/"
-    ]
+     "https://www.filmaffinity.com/es/film387657.html",
+     "https://thefilmstage.com/cahiers-du-cinemas-top-10-films-of-2025-includes-afternoons-of-solitude-one-battle-after-another-and-nouvelle-vague"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas sobre Sophie Letourneur.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:7 walks with mark brown:2024": {
    "estado": "En observación",
@@ -7114,30 +7137,29 @@
   },
   "fu:drifting laurent:2025": {
    "estado": "En observación",
-   "resumen": "Laurent dans le vent sigue a un joven que encuentra compañía en una estación de esquí casi vacía. La prensa francesa le da 3,7 sobre 5 en AlloCiné y su 5,5 en FilmAffinity procede de solo 21 votos.",
+   "resumen": "Está en el top 10 de Cahiers du cinéma de 2025 («Laurent dans le vent»), pero sin nota de FilmAffinity ni más reseñas. Hay que esperar.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.5,
-    "fa_votos": 21,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "AlloCiné 3,7 sobre 5 en 16 críticas. Cineuropa reseña la película codirigida por Anton Balekdjian, Léo Couture y Mattéo Eustachon.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Top 10 de 2025 de Cahiers du cinéma (hacia el #9).",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film514758.html",
-     "https://www.allocine.fr/film/fichefilm_gen_cfilm%3D328100.html",
-     "https://cineuropa.org/en/newsdetail/487189/",
-     "https://festivalcinesevilla.eu/peliculas/drifting-laurent",
-     "https://letterboxd.com/film/drifting-laurent/"
+     "https://theplaylist.net/cahiers-du-cinemas-top-10-of-2025-includes-films-by-albert-serra-paul-thomas-anderson-more-20251130/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos facilitados.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:the naked gun:2025": {
    "estado": "Pasa",
@@ -7452,32 +7474,39 @@
    "donde_visto": []
   },
   "fu:2000 meters to andriivka:2025": {
-   "titulo": "2000 метрів до Андріївки",
-   "estado": "En observación",
-   "resumen": "2000 метрів до Андріївки acompaña a un pelotón ucraniano que debe cruzar dos kilómetros de bosque fortificado. Chernov filma la operación desde dentro y el documental reúne un 88 en Metacritic y un 4,3 en Letterboxd.",
+   "estado": "Probable",
+   "resumen": "Chernov (Oscar por «20 Days in Mariupol») rueda, árbol a árbol, la ofensiva ucraniana de 2023: Metacritic 88, FilmAffinity 7,5 con 540 votos e IMDb 8,4. Intensa y dura.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.5,
-    "fa_votos": 435,
-    "letterboxd": 4.3,
-    "critica": "Metacritic 88 con 16 críticas y 94% de 52 críticas en Rotten Tomatoes. Sight and Sound destaca la inmediatez del combate filmado.",
+    "fa_votos": 540,
+    "letterboxd": null,
+    "fa_titulo": "2000 metros hasta Andriivka",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film502452.html",
+    "critica": "Metacritic 88 (16 críticas); estreno en Sundance 2025; Screen Daily «brutal», Time Out «humanidad en los combatientes».",
     "fuentes": [
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=502452",
-     "https://www.metacritic.com/movie/2000-meters-to-andriivka/",
-     "https://www.rottentomatoes.com/m/2000_meters_to_andriivka",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/2000-meters-andriivka-intense-moment-account-russias-war-ukraine",
-     "https://en.wikipedia.org/wiki/2000_Meters_to_Andriivka"
-    ]
+     "https://www.filmaffinity.com/es/film502452.html",
+     "https://screendaily.com/reviews/2000-meters-to-andriivka-sundance-review/5200962.article",
+     "https://www.timeout.com/movies/2000-meters-to-andriivka-review-2025",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/2000-meters-andriivka-intense-moment-account-russias-war-ukraine"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a documentales de guerra; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "fu:mr scorsese:2025": {
    "titulo": "Mr. Scorsese",
@@ -7618,29 +7647,31 @@
   },
   "fu:serpent s path:2024": {
    "estado": "En observación",
-   "resumen": "La Voie du serpent es el thriller de venganza que Kiyoshi Kurosawa rehízo en Francia a partir de su película de 1998. The Film Stage defiende la nueva versión, pero el 5,2 de FilmAffinity con 128 votos aconseja esperar.",
+   "resumen": "Kiyoshi Kurosawa rehace en Francia su thriller de 1998: Rotten Tomatoes 83 %, pero Screen Daily la ve «turbia y larga» y Cineuropa, un «gran intento fallido». Sin nota de FilmAffinity.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.2,
-    "fa_votos": 128,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "The Film Stage destaca cómo Kurosawa transforma su thriller psicológico de 1998 al trasladarlo a Francia.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Rotten Tomatoes 83 % (18 críticas); Screen Daily «turbia y extensa»; The Film Stage más positiva.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film189438.html",
      "https://thefilmstage.com/serpents-path-review-kiyoshi-kurosawa-puts-a-fresh-spin-on-his-psychological-thriller/",
-     "https://cineuropa.org/fr/film/467247/",
-     "https://letterboxd.com/film/serpents-path-2024/"
+     "https://www.screendaily.com/reviews/serpents-path-busan-review/5197437.article",
+     "https://cineuropa.org/en/newsdetail/467684"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Kurosawa.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:como entrenar a tu dragon:2025": {
    "estado": "Pasa",
@@ -8045,30 +8076,31 @@
   },
   "fu:to a land unknown:2025": {
    "estado": "En observación",
-   "resumen": "To a Land Unknown sigue a dos primos palestinos que intentan salir de Atenas con pasaportes falsos. Fleifel filma su huida con el pulso de un thriller callejero, el rasgo que destaca Sight and Sound.",
+   "resumen": "Debut de ficción de Mahdi Fleifel (Quincena de Cannes 2024), con Rotten Tomatoes 97 % y comparaciones con «Ladrones de bicicletas». Sin nota de FilmAffinity aún.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.8,
-    "fa_votos": 219,
-    "letterboxd": 3.8,
-    "critica": "Metacritic 84. Sight and Sound y The Guardian destacan la tensión del relato y la fuerza de sus protagonistas.",
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 84 (16 críticas); Rotten Tomatoes 97 %; Little White Lies «brillantemente interpretada».",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film887846.html",
-     "https://www.metacritic.com/movie/to-a-land-unknown/critic-reviews/",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/land-unknown-intense-thriller-explores-lives-palestinian-exiles",
-     "https://www.theguardian.com/film/2025/feb/12/to-a-land-unknown-review-mahdi-fleifel",
-     "https://pulseofcinema.com/en/film/to-a-land-unknown/"
+     "https://lwlies.com/reviews/to-a-land-unknown",
+     "https://www.rogerebert.com/reviews/to-a-land-unknown-film-review-2025",
+     "https://thefilmstage.com/cannes-review-to-a-land-unknown-tells-a-bitter-poem-of-palestinian-exile"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:la chica zurda:2025": {
    "estado": "Probable",
@@ -8710,30 +8742,32 @@
   },
   "fu:ungrateful beings eu:2025": {
    "estado": "En observación",
-   "resumen": "Nevděčné bytosti convierte unas vacaciones familiares en el Adriático en una intriga cuando acusan de asesinato al chico del que se enamora la hija. Compitió en San Sebastián y The Hollywood Reporter destaca la ironía con la que Omerzu maneja las mentiras familiares.",
+   "resumen": "Competición oficial de San Sebastián 2025 pero con críticas flojas: Cineuropa y MicroPsia lo ven un drama familiar con personajes que no interesan. FilmAffinity 6,0 con 66 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.19,
-    "critica": "Rotten Tomatoes recoge una reseña, de The Hollywood Reporter, favorable al tono irónico. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.0,
+    "fa_votos": 66,
+    "letterboxd": null,
+    "fa_titulo": "Ungrateful Beings",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film147858.html",
+    "critica": "San Sebastián 2025 (Competición); Cineuropa: premisa «deformada»; MicroPsia: «un drama sin nadie que importe».",
     "fuentes": [
      "https://www.filmaffinity.com/es/film147858.html",
-     "https://www.wikidata.org/wiki/Q130739694",
-     "https://www.rottentomatoes.com/m/ungrateful_beings",
-     "https://www.filmdraft.co/movies/ungrateful-beings",
-     "https://www.sansebastianfestival.com/2025/secciones_y_peliculas/seccion_oficial/7/731922/es"
-    ]
+     "https://cineuropa.org/en/newsdetail/484071",
+     "https://www.micropsiacine.com/2025/09/ungrateful-beings-san-sebastian-review-a-family-drama-with-no-one-to-care-about/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Omerzu.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:cactus pears:2025": {
    "estado": "En observación",
@@ -9698,111 +9732,120 @@
    "donde_visto": []
   },
   "fu:videoheaven:2025": {
-   "titulo": "Videoheaven",
    "estado": "En observación",
-   "resumen": "Alex Ross Perry reconstruye la cultura del videoclub estadounidense con fragmentos de películas, anuncios y series narrados por Maya Hawke. El ensayo dura tres horas y tiene un 71 en Metacritic, donde varias reseñas señalan que le habría venido bien un montaje más corto.",
+   "resumen": "Ensayo de casi tres horas de Alex Ross Perry sobre los videoclubes; la crítica lo admira pero lo ve largo (Eye for Film 3,5/5, Oak Cliff 2/5). FilmAffinity 6,6 con 22 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 22,
+    "letterboxd": null,
+    "fa_titulo": "Videoheaven",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film552915.html",
+    "critica": "Eye for Film 3,5/5; The Film Stage «generoso y absorbente»; varias reseñas lo ven demasiado largo.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film552915.html",
+     "https://thefilmstage.com/rotterdam-review-alex-ross-perrys-videoheaven-is-a-whirlwind-tour-through-the-golden-age-of-the-video-store",
+     "https://www.eyeforfilm.co.uk/review/videoheaven-2025-film-review-by-jennie-kermode",
+     "https://screenanarchy.com/2025/07/videoheaven-review.html"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas a Perry.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-13",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:pavements:2024": {
+   "estado": "En observación",
+   "resumen": "Docuficción de Alex Ross Perry sobre Pavement (con Joe Keery): Metacritic 76 y reseñas buenas, pero sin nota de FilmAffinity. Para fans de la banda sobre todo.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": 3.5,
-    "critica": "Metacritic 71 con 4 críticas y Rotten Tomatoes 83% con 35. El montaje de archivo convence más que la duración.",
+    "letterboxd": null,
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 76 (21 críticas); Irish Times «brillantemente inclasificable».",
     "fuentes": [
-     "https://www.metacritic.com/movie/videoheaven/critic-reviews/",
-     "https://www.rottentomatoes.com/m/videoheaven",
-     "https://pulseofcinema.com/en/film/videoheaven/"
+     "https://www.irishtimes.com/culture/film/review/2025/07/09/pavements-review-brilliantly-unclassifiable-salute-to-the-1990s-indie-rock-legends-pavement/",
+     "https://lwlies.com/reviews/pavements",
+     "https://www.rogerebert.com/reviews/pavements-film-review-2025"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Perry.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
-  "fu:pavements:2024": {
-   "titulo": "Pavements",
+  "fu:the encampments:2025": {
    "estado": "En observación",
-   "resumen": "Alex Ross Perry mezcla la gira real de reunión de Pavement con un musical y un falso biopic protagonizado por Joe Keery. El 95% de 61 críticas en Rotten Tomatoes respalda el experimento, aunque FilmAffinity reúne 153 votos.",
+   "resumen": "Documental sobre las acampadas pro-Palestina de Columbia: bien valorado (Little White Lies, Film Stage) pero partidista a propósito. FilmAffinity 6,7 con solo 30 votos.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.7,
-    "fa_votos": 153,
+    "fa_votos": 30,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 95% con 61 críticas. Sight & Sound destaca el cruce entre retrato musical, biopic y parodia.",
+    "fa_titulo": "Los manifestantes",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film109544.html",
+    "critica": "Reseñas favorables en Little White Lies y The Film Stage; Irish Times: «nadie lo confundiría con un documental sin postura».",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film498375.html",
-     "https://www.rottentomatoes.com/m/pavements",
-     "https://letterboxd.com/film/pavements/"
-    ]
+     "https://www.filmaffinity.com/es/film109544.html",
+     "https://lwlies.com/reviews/the-encampments",
+     "https://www.irishtimes.com/culture/film/review/2025/06/04/the-encampments-review-taut-disciplined-documentary-about-palestine-protests-at-columbia-university",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/encampments-timely-documentary-captures-spirit-university-students-pro-palestine-protests"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
-  "fu:the encampments:2025": {
-   "titulo": "The Encampments",
+  "fu:sister midnight:2024": {
    "estado": "En observación",
-   "resumen": "Sigue desde dentro a los organizadores del campamento propalestino de Columbia en 2024, incluida la presión para que la universidad desinvirtiera. IndieWire destacó el acceso a los manifestantes y The Guardian situó el documental en el contexto de la posterior detención de Mahmoud Khalil.",
+   "resumen": "Comedia negra surreal india (Quincena de Cannes 2024) con Radhika Apte: Time Out 4/5, Irish Times muy a favor, pero Variety dice que se le va de las manos el género. Sin nota de FilmAffinity.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
-    "letterboxd": 3.9,
-    "critica": "IndieWire y The Guardian valoraron su acceso a la protesta de Columbia. FilmAffinity tiene ficha, todavía sin nota a la vista.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=109544",
-     "https://www.metacritic.com/movie/the-encampments/",
-     "https://mdblist.com/movies/?q_provider=2377",
-     "https://letterboxd.com/film/the-encampments/"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
-   },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
-  },
-  "fu:sister midnight:2024": {
-   "titulo": "Sister Midnight",
-   "estado": "En observación",
-   "resumen": "Un matrimonio concertado en Bombay deriva en comedia negra y fantasía macabra cuando la esposa, interpretada por Radhika Apte, empieza a transformarse. El 98% de Rotten Tomatoes contrasta con un 5,5 de 77 votos en FilmAffinity.",
-   "sensacine": null,
-   "consenso": {
-    "filmaffinity": 5.5,
-    "fa_votos": 77,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 98% y Metacritic 75. Time Out destaca la ferocidad de la fábula feminista de Karan Kandhari.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Quincena de Realizadores 2024; Time Out 4/5; Irish Times «inventiva»; Variety: pierde el control.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/movieimage.php?imageId=552740584",
-     "https://www.rottentomatoes.com/m/sister_midnight",
-     "https://www.metacritic.com/movie/sister-midnight/critic-reviews/",
+     "https://www.irishtimes.com/culture/film/review/2025/03/13/sister-midnight-review-an-endlessly-inventinve-marriage-of-perfectly-pitched-comedy-and-deranged-ambience/",
      "https://www.timeout.com/movies/sister-midnight-review-2024",
-     "https://letterboxd.com/film/sister-midnight/"
+     "https://www.screendaily.com/reviews/sister-midnight-cannes-review/5193434.article"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:chronovisor:2026": {
    "estado": "En observación",
@@ -9980,33 +10023,32 @@
    "donde_visto": []
   },
   "fu:drunken noodles:2025": {
-   "titulo": "Drunken Noodles",
    "estado": "En observación",
-   "resumen": "Lucio Castro sigue a un joven artista queer por Nueva York con encuentros que saltan entre el presente, el recuerdo y la fantasía. Pasó por la Semana de la Crítica de Cannes y Letterboxd marca 3,2 sobre 5.",
+   "resumen": "No he encontrado reseñas (la búsqueda solo devolvió recetas). FilmAffinity 6,0 con 22 votos; entra en la lista de The Film Stage de 2026 (#49). Hay que esperar más información.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
-    "letterboxd": 3.2,
-    "critica": "Rotten Tomatoes 100% y TheWrap subraya la escala íntima del drama. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "filmaffinity": 6.0,
+    "fa_votos": 22,
+    "letterboxd": null,
+    "fa_titulo": "Drunken Noodles",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film685215.html",
+    "critica": "Sin reseñas encontradas; The Film Stage la sitúa en el puesto 49 de 2026.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film685215.html",
-     "https://www.rottentomatoes.com/m/drunken_noodles",
-     "https://www.thewrap.com/drunken-noodles-review-lucio-castro-cannes/",
-     "https://www.filmlinc.org/nyff2025/films/drunken-noodles/",
-     "https://evenitto.com/nl/nl/movies/drunken-noodles",
-     "https://letterboxd.com/film/drunken-noodles/"
-    ]
+     "https://www.filmaffinity.com/es/film685215.html",
+     "https://www.filmaffinity.com/es/film354888.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Lucio Castro.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:double freedom:2026": {
    "titulo": "La libertad doble",
@@ -10274,29 +10316,31 @@
   },
   "fu:dry leaf:2025": {
    "estado": "En observación",
-   "resumen": "Khmeli potoli (Dry Leaf) es una búsqueda de 186 minutos por campos de fútbol rurales de Georgia, filmada con una cámara de móvil de baja resolución. Sight and Sound la situó novena de 2025 y destacó lo que esa imagen borrosa deja ver de la vida cotidiana.",
+   "resumen": "Koberidze en Locarno 2025 (mención especial), rodada en baja resolución; Variety la llama «extraña y maravillosa». Sin nota de FilmAffinity todavía.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.4,
-    "fa_votos": 95,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "Novena de 2025 para Sight and Sound y en competición en Locarno; la crítica del BFI destaca su observación de lo cotidiano.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Locarno 2025: mención especial; Variety «bizarre and wonderful»; OC Media 4 estrellas; Sight and Sound #9 de 2025.",
     "fuentes": [
-     "https://www.filmaffinity.com/py/film575501.html",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/dry-leaf-alexandre-koberidzes-low-res-road-movie-quietly-political-ode-ordinary",
-     "https://www.librarything.com/award/16822.0.0.2025/Sight-and-Sound-50-best-films-2025",
-     "https://letterboxd.com/film/dry-leaf/"
+     "https://variety.com/2025/film/reviews/dry-leaf-review-1236487253/",
+     "https://www.slantmagazine.com/film/dry-leaf-review-alexandre-koberidze/",
+     "https://oc-media.org/review-dry-leaf-a-georgian-masterclass-on-filming-the-unfilmable"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Koberidze; cine de autor de festival.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:el conde de montecristo:2024": {
    "estado": "Probable",
@@ -10574,29 +10618,33 @@
   },
   "fu:who by fire:2024": {
    "estado": "En observación",
-   "resumen": "En Comme le feu, un adolescente acompaña a la familia de un amigo a una cabaña en Québec, donde las rivalidades entre adultos van tensando la convivencia. Ganó el Gran Premio de Generation 14plus en la Berlinale.",
+   "resumen": "Drama coral de Philippe Lesage (Berlinale, sección Generation): crítica dividida, la ven potente (Variety) o esquemática (In Review). FilmAffinity 6,2 con 119 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 119,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 80 % con 25 críticas. The New Yorker destaca cómo las largas sobremesas dejan aflorar la violencia de los adultos.",
+    "fa_titulo": "Como el fuego",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film650520.html",
+    "critica": "The Film Stage la puso #7 de 2025; Variety «poderoso»; In Review «esquemático».",
     "fuentes": [
-     "https://www.berlinale.de/en/2024/programme/202403456.html",
-     "https://www.rottentomatoes.com/m/who_by_fire",
-     "https://www.newyorker.com/culture/the-current-cinema/philippe-lesage-who-by-fire-is-a-brilliant-drama-of-male-rage-at-its-most-elemental",
-     "https://letterboxd.com/film/who-by-fire/"
-    ]
+     "https://www.filmaffinity.com/es/film650520.html",
+     "https://uk.news.yahoo.com/fire-review-visit-country-turns-000058641.html",
+     "https://inreviewonline.com/2025/3/14/who-by-fire-philippe-lesage/",
+     "https://www.ioncinema.com/reviews/philippe-lesage-comme-le-feu-who-by-fire-review/amp"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Lesage.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:a little prayer:2025": {
    "estado": "En observación",
@@ -10626,57 +10674,61 @@
   },
   "fu:universal language:2025": {
    "estado": "En observación",
-   "resumen": "Une langue universelle imagina un Winnipeg donde se habla persa y dos niños intentan sacar un billete atrapado en el hielo. Su humor absurdo ganó el premio del público de la Quincena de Cineastas de Cannes.",
-   "sensacine": null,
-   "consenso": {
-    "filmaffinity": 6.2,
-    "fa_votos": 380,
-    "letterboxd": null,
-    "critica": "Metacritic 84/100 y Rotten Tomatoes 95 % con 85 críticas. Las reseñas destacan cómo Rankin encuentra humor en las rutinas de una ciudad gris.",
-    "fuentes": [
-     "https://www.filmaffinity.com/en/film712881.html",
-     "https://sinekatalog.com/es/films/universal-language.html",
-     "https://www.rottentomatoes.com/m/universal_language_2024",
-     "https://mubi.com/en/films/universal-language/critics-reviews",
-     "https://www.screendaily.com/news/universal-language-wins-inaugural-cannes-directors-fortnight-audience-award/5193981.article",
-     "https://letterboxd.com/film/universal-language/"
-    ]
-   },
-   "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
-   },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
-  },
-  "fu:henry fonda for president:2024": {
-   "estado": "En observación",
-   "resumen": "Henry Fonda for President recorre 184 minutos de historia política estadounidense a través de los papeles de Fonda, incluido su Lincoln. El ensayo de Alexander Horwath quedó 36.º en la lista anual de The Film Stage.",
+   "resumen": "Comedia absurda canadiense con aire de cine iraní de Matthew Rankin: Premio del público en la Quincena de Cannes 2024 y Metacritic 83-84, pero sin nota de FilmAffinity y con voces frías.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "El País destaca cómo Horwath usa la filmografía de Fonda para leer la historia de EE. UU., de Lincoln a la era Trump.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Metacritic 83-84; Premio del público en la Quincena 2024; AV Club B+; algún crítico «me dejó frío».",
     "fuentes": [
-     "https://cineuropa.org/en/film/456623/",
-     "https://english.elpais.com/usa/elections/2024-10-26/from-lincoln-to-trump-a-guide-to-understanding-us-history-through-the-films-of-henry-fonda.html",
-     "https://thefilmstage.com/the-film-stages-top-50-films-of-2025/",
-     "https://letterboxd.com/film/henry-fonda-for-president/"
+     "https://www.rogerebert.com/reviews/universal-language-film-review-2025",
+     "https://www.avclub.com/universal-language-review",
+     "https://lwlies.com/festivals/universal-language-first-look-review"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Rankin.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:henry fonda for president:2024": {
+   "estado": "En observación",
+   "resumen": "Ensayo de tres horas sobre Henry Fonda (Berlinale 2024): Hoberman en Artforum lo ve erudito, otros demasiado largo. FilmAffinity 7,4 con 25 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 7.4,
+    "fa_votos": 25,
+    "letterboxd": null,
+    "fa_titulo": "Henry Fonda for President",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film555467.html",
+    "critica": "Artforum (Hoberman) «erudito y entretenido»; The Film Stage «tres horas, quizá demasiado»; Dennis Schwartz A-.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film555467.html",
+     "https://www.artforum.com/columns/j-hoberman-henry-fonda-for-president-559591/",
+     "https://thefilmstage.com/henry-fonda-for-president-review-the-dying-dream-of-a-better-america",
+     "https://www.criterion.com/current/posts/8917-alexander-horwath-s-henry-fonda-for-president"
+    ],
+    "fa_titulo_original": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-13",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:apocalypse in the tropics:2024": {
    "estado": "En observación",
@@ -11952,7 +12004,7 @@
   },
   "lb:blade-runner-2049": {
    "estado": "Imprescindible",
-   "resumen": "Secuela de culto con Metacritic 81 y RT «Certified Fresh». Villeneuve te sale alto (4 películas, 4,12 de media). Calvo: la secuela que consolidó la visión autoral en los grandes estudios. Larga, pero compensa.",
+   "resumen": "Secuela de culto: Letterboxd 4,1 con más de 2,4 M de votos y Calvo entusiasta. Villeneuve te gusta (4 películas suyas, 4,1★ de media), aunque en ciencia ficción puntúas por debajo de la media.",
    "sensacine": {
     "linea": "Gran secuela de culto que consolidó la confianza de los grandes estudios en la visión autoral de Villeneuve.",
     "contexto": "Antecedentes de Villeneuve antes de dirigir Dune",
@@ -11960,33 +12012,30 @@
     "video": "ZaBRuz-V0lw"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.0,
+    "fa_votos": 49946,
     "letterboxd": 4.1,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 81 (54 reseñas); RT Certified Fresh; Letterboxd 4,10.",
+    "fa_titulo": "Blade Runner 2049",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film236626.html",
+    "critica": "Letterboxd 4,1 (2,45 M votos); IMDb 8,0; SensaCine: «gran secuela de culto».",
     "fuentes": [
-     "https://legacy.prod.metacritic.com/movie/blade-runner-2049/critic-reviews",
-     "https://rottentomatoes.com/m/blade_runner_2049"
-    ]
+     "https://www.filmaffinity.com/es/film236626.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Denis Villeneuve: 4 películas con 4,12 de media (cerca de lo que da Letterboxd).",
-    "a_favor": [
-     "Villeneuve: 4 películas, 4,12"
-    ],
-    "en_contra": [
-     "Ciencia ficción: 3,53 de media (30 pelis)"
-    ]
+    "texto": "Villeneuve a 4,1★ de media en 4 películas; ciencia ficción algo por debajo de Letterboxd.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "lb:the-shape-of-water": {
    "estado": "Probable",
@@ -19000,38 +19049,46 @@
    "donde_visto": []
   },
   "sc:151:2025": {
-   "estado": "En observación",
-   "resumen": "Chien 51 combina investigación policial, inteligencia artificial y segregación social en un París distópico. Calvo reivindica su violencia seca, pero la crítica cuestiona el guion y aún no llega a 500 votos en FilmAffinity.",
+   "estado": "Pasa",
+   "resumen": "Thriller de IA de Cédric Jimenez que cerró Venecia: la crítica lo ve fórmula (Hollywood Reporter) y FilmAffinity le da 5,4 con 689 votos. Calvo lo defiende por su estilo seco, pero no basta.",
    "sensacine": {
-    "linea": "Calvo destaca su traslado del thriller policial realista a una distopía tecnológica centrada en la lucha de clases.",
+    "linea": "Destaca su estilo seco y realista para trasladar el policiaco noir a una distopía tecnológica sobre la lucha de clases.",
+    "contexto": "Estreno en cines",
     "tono": "positivo",
     "video": "pG_wPrMRDVw"
    },
    "consenso": {
-    "filmaffinity": 5.5,
-    "fa_votos": 480,
+    "filmaffinity": 5.4,
+    "fa_votos": 689,
+    "letterboxd": null,
     "fa_titulo": "Zona 3",
-    "fa_titulo_original": "Chien 51",
     "fa_anio": 2025,
     "fa_url": "https://www.filmaffinity.com/es/film545379.html",
-    "letterboxd": null,
-    "critica": "Nominada a mejor película en Sitges y a dos premios César; Fotogramas y El Periódico le conceden 2/5.",
+    "critica": "Hollywood Reporter: «formulaico, sensación de déjà vu»; Screen Daily más positivo; Le Temps «sin matices».",
     "fuentes": [
      "https://www.filmaffinity.com/es/film545379.html",
-     "https://letterboxd.com/film/dog-51/"
-    ]
+     "https://www.hollywoodreporter.com/movies/movie-reviews/dog-51-review-adele-exarchopoulos-gilles-lellouche-1236363941/",
+     "https://www.screendaily.com/reviews/dog-51-review-cedric-jimenezs-high-octane-thriller-is-set-in-a-near-future-paris/5208641.article",
+     "https://www.letemps.ch/culture/ecrans/chien-51-adele-exarchopoulos-et-gilles-lellouche-face-a-une-ia-omnisciente-dans-un-film-d-anticipation-sans-nuances"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Jimenez.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
    "donde_visto": [
     "Movistar Plus+"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "sc:something terrible is about to happen:2026": {
    "estado": "Probable",
@@ -23514,38 +23571,37 @@
   },
   "sc:rambo last blood:2019": {
    "estado": "Pasa",
-   "resumen": "La violencia extrema de su desenlace puede resultar atractiva, pero Calvo reconoce que la mayor parte del metraje es floja. El 5,5 en FilmAffinity y las críticas negativas limitan su interés.",
+   "resumen": "Calvo: la primera hora y cuarto es floja y solo los últimos 15 minutos de matanza merecen la pena. IMDb 6,1 y sin nota en FilmAffinity.",
    "sensacine": {
-    "linea": "Calvo disfruta de su tramo final extremadamente violento, pero considera deficiente la primera hora larga.",
+    "linea": "Su primera hora y cuarto es floja y de puesta en escena regular, pero los últimos 15 minutos son ultra violentos, salvajes y de una matanza loca tan desquiciada que hace que merezca la pena.",
+    "contexto": "presentada con metraje en Cannes",
     "tono": "mixto",
     "video": "Erzgcva3RW8"
    },
    "consenso": {
-    "filmaffinity": 5.5,
-    "fa_votos": 8817,
-    "fa_titulo": "Rambo: La última misión",
-    "fa_titulo_original": "Rambo: Last Blood",
-    "fa_anio": 2019,
-    "fa_url": "https://www.filmaffinity.com/es/film304456.html",
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": null,
-    "critica": "The Guardian critica su falta de estilo y su tratamiento caricaturesco del conflicto fronterizo.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Calvo: hora y cuarto floja y 15 minutos finales ultra violentos; IMDb 6,1.",
     "fuentes": [
-     "https://www.filmaffinity.com/co/movietopic.php?chv=list&nodoc=&orderby=title&p=42&topic=326213",
-     "https://www.filmaffinity.com/cr/reviews/1/304456.html",
-     "https://www.theguardian.com/film/2019/sep/19/rambo-last-blood-review"
+     "https://www.imdb.com/title/tt1206885/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Grünberg.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
+    "Movistar Plus+",
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "sc:avengers infinity war:2018": {
    "estado": "Probable",
@@ -27530,7 +27586,7 @@
   },
   "sc:the lord of the rings the return of the king:2003": {
    "estado": "Probable",
-   "resumen": "Metacritic 94, RT 94% y 11 Oscars; Calvo entusiasta con la trilogía. Es fantasía épica, y el género te sale a la baja (3,57), así que Probable, no Imprescindible.",
+   "resumen": "Cierre de la trilogía de Jackson: FilmAffinity 8,2 con 190.000 votos e IMDb 9,0. Calvo elogia la trilogía, aunque cree que otras nominadas al Oscar eran mejores.",
    "sensacine": {
     "linea": "la trilogía magnífica del señor de los anillos",
     "contexto": "",
@@ -27538,33 +27594,30 @@
     "video": "oH2YLBKe_2Y"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.2,
+    "fa_votos": 190011,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 94 (41 reseñas); RT 94% (280); 11 Oscars en 2004.",
+    "fa_titulo": "El señor de los anillos: El retorno del rey",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film226427.html",
+    "critica": "FilmAffinity 8,2 (190.011 votos); IMDb 9,0; 11 Oscars.",
     "fuentes": [
-     "https://www.imdb.de/title/tt0167260/criticreviews",
-     "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king"
-    ]
+     "https://www.filmaffinity.com/es/film226427.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Fantasía: 15 películas con 3,57 (0,28 por debajo de Letterboxd).",
-    "a_favor": [
-     "Consenso excepcional"
-    ],
-    "en_contra": [
-     "Fantasía: 3,57 de media"
-    ]
+    "texto": "No hay notas tuyas a Jackson.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "sc:crash:2004": {
    "estado": "Probable",
@@ -42922,37 +42975,31 @@
   },
   "sc:chronique des annees de braise:1975": {
    "estado": "En observación",
-   "resumen": "Una epopeya anticolonial de 177 minutos que reconstruye el despertar revolucionario argelino. Ganó la Palma de Oro y la ha recuperado Criterion.",
-   "sensacine": {
-    "linea": "Recuerda su Palma de Oro de Cannes 1975.",
-    "tono": "sin opinion",
-    "video": "E_3WdtFdDWw"
-   },
+   "resumen": "Palma de Oro 1975, épica argelina de casi tres horas. FilmAffinity 6,9 con 378 votos e IMDb 7,3; pocas reseñas a mano.",
+   "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.9,
+    "fa_votos": 378,
+    "letterboxd": null,
     "fa_titulo": "Crónica de los años de fuego",
-    "fa_titulo_original": "Chronique des années de braise",
     "fa_anio": 1975,
     "fa_url": "https://www.filmaffinity.com/es/film240300.html",
-    "letterboxd": null,
-    "critica": "Criterion la reivindica como un hito del cine árabe. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Palma de Oro de Cannes 1975; IMDb 7,3.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/cinema-guide-entry.php?entry-id=18§ion=11",
-     "https://www.criterion.com/films/35112-chronicle-of-the-years-of-fire",
-     "https://filmotecadegalicia.xunta.gal/es/filmes/cronica-de-los-anos-de-fuego",
-     "https://vinony.com/e/chronicle-of-the-years-of-fire-q2713929"
-    ]
+     "https://www.filmaffinity.com/es/film240300.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas a Lakhdar-Hamina.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:kagemusha:1980": {
    "estado": "Imprescindible",
@@ -44054,74 +44101,76 @@
    ]
   },
   "sc:the hireling:1973": {
-   "estado": "En observación",
-   "resumen": "Drama de clases con Robert Shaw y Sarah Miles; compartió el máximo premio de Cannes 1973 con Scarecrow. Ebert lo ve bien dirigido pero demasiado previsible, y SensaCine discrepa del premio. Sin nota de FilmAffinity ni encaje tuyo: queda en observación.",
+   "estado": "Pasa",
+   "resumen": "Palma de Oro 1973 compartida, pero Calvo discrepa y prefiere claramente a tres competidoras. FilmAffinity 6,6 con 552 votos.",
    "sensacine": {
-    "linea": "Discrepa del premio: prefiere ampliamente a tres de sus competidoras",
-    "contexto": "Debate sobre ganadores de Cannes",
+    "linea": "Discrepa del premio porque prefiere ampliamente tres de sus competidoras.",
+    "contexto": "Máximo premio de Cannes 1973, compartido con Espantapájaros.",
     "tono": "mixto",
     "video": "E_3WdtFdDWw"
    },
    "consenso": {
+    "filmaffinity": 6.6,
+    "fa_votos": 552,
     "letterboxd": null,
-    "critica": "Gran Premio ex aequo en Cannes 1973; Ebert: bien dirigida pero previsible; Winnert 4 estrellas",
+    "fa_titulo": "El equívoco",
+    "fa_anio": 1973,
+    "fa_url": "https://www.filmaffinity.com/es/film808803.html",
+    "critica": "Palma de Oro de Cannes 1973; FilmAffinity 6,6.",
     "fuentes": [
-     "https://www.rogerebert.com/reviews/the-hireling-1973",
-     "https://www.derekwinnert.com/?p=78689"
+     "https://www.filmaffinity.com/es/film808803.html",
+     "https://www.filmaffinity.com/es/film630924.html"
     ],
-    "filmaffinity": null,
-    "fa_votos": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso, que es tibio.",
+    "texto": "No hay notas tuyas a Bridges.",
     "a_favor": [],
-    "en_contra": [
-     "Crítica dividida y SensaCine la ve inferior a sus rivales en Cannes"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-07",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-07",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "sc:fahrenheit 9 11:2004": {
    "estado": "Pasa",
-   "resumen": "Panfleto político de Michael Moore: Metacritic 67 y Palma de Oro en 2004 por el contexto post-11S. SensaCine la considera una mala película y le molesta que ganara frente a Oldboy. Sin encaje con tus notas; puede revisarse.",
+   "resumen": "Palma de Oro 2004 muy discutida. Calvo dice que es mala y que ganó por el contexto político; Tarantino la defendió como mejor película. FilmAffinity 7,0 con 70.000 votos, pero es panfleto más que cine.",
    "sensacine": {
-    "linea": "Mala película que ganó Cannes por el contexto político; prefería Oldboy",
-    "contexto": "Debate sobre Palmas de Oro",
+    "linea": "Expresa su descontento porque ganara la Palma de Oro frente a Oldboy, calificándolo de desastre.",
+    "contexto": "Crítica a las decisiones históricas de los premios de Cannes",
     "tono": "negativo",
     "video": "VjfhapV2ERc"
    },
    "consenso": {
+    "filmaffinity": 7.0,
+    "fa_votos": 70497,
     "letterboxd": null,
-    "critica": "Metacritic 67 (43 reseñas); Rotten Tomatoes ~82%; Palma de Oro 2004 polémica",
+    "fa_titulo": "Fahrenheit 9/11",
+    "fa_anio": 2004,
+    "fa_url": "https://www.filmaffinity.com/es/film216517.html",
+    "critica": "Palma de Oro 2004; Tarantino (presidente del jurado): «la mejor película»; Calvo, negativo.",
     "fuentes": [
-     "https://www.rogerebert.com/festivals/moore-takes-top-award-for-fahrenheit-911",
-     "https://legacy.prod.metacritic.com/movie/fahrenheit-911/critic-reviews"
+     "https://www.filmaffinity.com/es/film216517.html",
+     "https://www.rogerebert.com/festivals/jury-defends-award-to-moore",
+     "https://www.npr.org/2004/05/23/1907089/moores-fahrenheit-9-11-takes-cannes-honors"
     ],
-    "filmaffinity": null,
-    "fa_votos": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan al documental político.",
-    "a_favor": [
-     "Oldboy es de tus 5★ y SensaCine la defiende frente a esta"
-    ],
-    "en_contra": [
-     "Documental unilateral según el consenso de Rotten Tomatoes"
-    ]
+    "texto": "No hay notas tuyas a Moore.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:leaving neverland:2019": {
    "estado": "Pasa",
@@ -45516,31 +45565,33 @@
   },
   "sc:river:2024": {
    "estado": "En observación",
-   "resumen": "River (Joshua Giuliano): slasher; Fangoria lo ve «de verdad aterrador» y IMDb da 6,8 con 285 votos. Poca información y sin FilmAffinity.",
+   "resumen": "Slasher de Midnight Madness (TIFF 2026) con Rotten Tomatoes 83 % (12 críticas), pero reseñas que lo ven artesanal más que original. FilmAffinity 6,8 con 240 votos. Terror: tu género fuerte.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 240,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Fangoria: slasher sobrio que asusta de verdad.",
+    "fa_titulo": "River",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film294617.html",
+    "critica": "Rotten Tomatoes 83 % (12 críticas); TheWrap y Dread Central a favor; Fandomwire «convencional».",
     "fuentes": [
-     "https://www.fangoria.com/review-river-slasher/"
-    ]
+     "https://www.filmaffinity.com/es/film294617.html",
+     "https://www.thewrap.com/creative-content/movies/river-review-jane-levy-horror-movie/",
+     "https://www.dreadcentral.com/reviews/588425/river-review-a-visceral-and-satisfying-drift-into-the-jaws-of-horror-tiff/",
+     "https://fandomwire.com/river-fantastic-fest-review/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Terror 3,65★ (34 películas); sin notas de Giuliano.",
-    "a_favor": [
-     "Terror"
-    ],
+    "texto": "Terror a favor en tu historial (36 películas, ligeramente sobre Letterboxd), pero es un slasher, no de autor.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "x:lejos de los arboles:2026": {
    "estado": "En observación",
@@ -46119,30 +46170,31 @@
   },
   "sc:la coleccionista:2023": {
    "estado": "Pasa",
-   "resumen": "Terror español de 2025 con poca crítica: IMDb 5,8 con 74 votos y 3,0 la crítica de SensaCine; taquilla de 113.510 dólares. No hay motivo para verla.",
+   "resumen": "FilmAffinity 3,8 con 241 votos e IMDb 4,5: consenso flojo y cine español menor.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 3.8,
+    "fa_votos": 241,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "SensaCine: 3,0 de prensa (1 crítica) y 2,2 usuarios; IMDb 5,8 (74 votos).",
+    "fa_titulo": "La coleccionista",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film399190.html",
+    "critica": "FilmAffinity 3,8; IMDb 4,5.",
     "fuentes": [
-     "https://www.sensacine.com/peliculas/pelicula-1000026178/",
-     "https://www.imdb.com/title/tt36459558"
-    ]
+     "https://www.filmaffinity.com/es/film399190.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Cine español: solo si es muy bueno, y aquí no hay señales de ello.",
+    "texto": "No hay notas tuyas a Sanabria.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:barry-lyndon": {
    "estado": "Imprescindible",
@@ -47347,70 +47399,69 @@
   },
   "sc:superman:2025": {
    "estado": "Pasa",
-   "resumen": "Blockbuster de superhéroes sin interés de autor: Metacritic ~68 y RT ~83%, correcto pero no es lo tuyo. SensaCine no la valora. Sin nota de FilmAffinity en tus datos.",
+   "resumen": "Blockbuster de superhéroes: FilmAffinity 5,9 con casi 20.000 votos e IMDb 7,0. Sin interés de autor para ti.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.9,
+    "fa_votos": 19891,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Rotten Tomatoes ~83%, Metacritic ~68 (julio 2025).",
+    "fa_titulo": "Superman",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film811435.html",
+    "critica": "FilmAffinity 5,9 y IMDb 7,0; aparece en el top de críticos 2025 (#38). Sin reseñas leídas hoy.",
     "fuentes": [
-     "https://comicbookmovie.com/superman/supermans-rotten-tomatoes-score-revealed---heres-how-it-compares-to-the-man-of-steels-previous-movies-a222666",
-     "https://beebom.com/superman-2025-rotten-tomatoes-ratings-promises-bright-future-dcu/amp/"
-    ]
+     "https://www.filmaffinity.com/es/film811435.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decide el consenso (bueno, pero comercial).",
+    "texto": "Sin notas tuyas a Gunn; comercial.",
     "a_favor": [],
-    "en_contra": [
-     "Superhéroes comerciales: no es tu perfil"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:zatoichi:2003": {
    "estado": "Probable",
-   "resumen": "Kitano ganó el León de Plata a mejor director en Venecia; Metacritic 75 y RT 87%. Samurái ciego con humor y violencia estilizada. Calvo la valora en positivo.",
+   "resumen": "Kitano en modo chambara musical: Premio al mejor director en Venecia 2003, Metacritic 75 y FilmAffinity 7,2 con casi 30.000 votos. Calvo la llama «cruce delicioso» con humor salvaje y desmembramientos.",
    "sensacine": {
-    "linea": "Valoración positiva sin detalle",
+    "linea": "Un cruce delicioso entre cine musical y Chambara, rico en desmembraciones, humor salvaje y coreografías festivas.",
     "contexto": "",
     "tono": "positivo",
-    "video": "j27zbRXCswY"
+    "video": "wB8ch8zcqxI"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.2,
+    "fa_votos": 29860,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 75 (33 reseñas); RT 87% (127); León de Plata en Venecia 2003.",
+    "fa_titulo": "Zatoichi",
+    "fa_anio": 2003,
+    "fa_url": "https://www.filmaffinity.com/es/film651313.html",
+    "critica": "Metacritic 75 (33 críticas); Rotten Tomatoes 87 %; León de Plata a la mejor dirección en Venecia 2003.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film651313.html",
      "https://en.wikipedia.org/wiki/Zat%C5%8Dichi_(2003_film)",
      "https://www.rottentomatoes.com/m/zatoichi_2003"
-    ]
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas de Kitano.",
-    "a_favor": [
-     "Cine de autor premiado"
-    ],
+    "texto": "No hay notas tuyas a Kitano; cine asiático de autor y de cuerpo violento, encaja con tu criterio.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:ban do:2020": {
    "estado": "Pasa",
-   "resumen": "Secuela de «Train to Busan» más espectáculo que cine de autor: Metacritic 51, RT 55%. Calvo la disfruta como locura tipo Mad Max, pero la crítica la ve «episódica».",
+   "resumen": "Secuela de «Train to Busan»: FilmAffinity 4,7. Calvo se divirtió, pero es espectáculo sin interés de autor.",
    "sensacine": {
     "linea": "Le parece una secuela muy disfrutable y loca que se abre al espectáculo distópico, combinando referencias a '28 semanas después', 'Doomsday' y 'Mad Max 2'.",
     "contexto": "Festival de Sitges 2020",
@@ -47418,31 +47469,28 @@
     "video": "2jGQ3w7i15c"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 4.7,
+    "fa_votos": 5784,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 51 (26 reseñas); RT 55% (132).",
+    "fa_titulo": "Península",
+    "fa_anio": 2020,
+    "fa_url": "https://www.filmaffinity.com/es/film324841.html",
+    "critica": "FilmAffinity 4,7 con 5.784 votos; IMDb 5,5.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/peninsula",
-     "https://www.hollywoodreporter.com/news/peninsula-ban-do-film-review"
-    ]
+     "https://www.filmaffinity.com/es/film324841.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas de Yeon Sang-ho; el cine coreano te sube, pero esta es secuela comercial.",
-    "a_favor": [
-     "Cine coreano"
-    ],
-    "en_contra": [
-     "Crítica tibia"
-    ]
+    "texto": "No hay notas tuyas a Yeon Sang-ho.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:sin-city": {
    "estado": "Probable",
@@ -47476,7 +47524,7 @@
   },
   "lb:the-green-mile": {
    "estado": "Probable",
-   "resumen": "Letterboxd 4,31 (1,5 M votos) e IMDb 8,6: consenso excepcional para un drama carcelario de Darabont sobre Stephen King. Larga (3 h) y sentimental; Calvo la valora en positivo.",
+   "resumen": "Clásico de Darabont y Stephen King: FilmAffinity 7,9, Letterboxd 4,31 con 1,5 M de votos. Calvo la llama «mítica». Es drama sentimental, tu zona más floja.",
    "sensacine": {
     "linea": "Película mítica surgida de la colaboración entre Stephen King y Frank Darabont.",
     "contexto": "Repaso a colaboraciones entre director y autor",
@@ -47484,63 +47532,60 @@
     "video": "P5WDKbX8054"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.9,
+    "fa_votos": 112546,
     "letterboxd": 4.31,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 4,31 (1,57 M votos); IMDb 8,6.",
+    "fa_titulo": "La milla verde",
+    "fa_anio": 1999,
+    "fa_url": "https://www.filmaffinity.com/es/film463120.html",
+    "critica": "Letterboxd 4,31 (1,57 M votos); FilmAffinity 7,9; IMDb 8,6.",
     "fuentes": [
-     "https://letterboxd.com/film/the-green-mile/"
-    ]
+     "https://www.filmaffinity.com/es/film463120.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas de Darabont. Crimen: 3,91; fantasía: 3,57.",
-    "a_favor": [
-     "Consenso excepcional"
-    ],
-    "en_contra": [
-     "Sentimental y larga"
-    ]
+    "texto": "Drama y fantasía algo por debajo de Letterboxd en tus notas.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:thor-the-dark-world": {
    "estado": "Pasa",
-   "resumen": "Peor valorada del MCU (Metacritic 57, RT ~66-74%); Letterboxd 2,34. Relleno de franquicia.",
+   "resumen": "Marvel menor: Metacritic 54, Letterboxd 2,34 y FilmAffinity 5,6.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.6,
+    "fa_votos": 42308,
     "letterboxd": 2.34,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 57; Letterboxd 2,34.",
+    "fa_titulo": "Thor: El mundo oscuro",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film172680.html",
+    "critica": "Metacritic 54; Letterboxd 2,34; FilmAffinity 5,6.",
     "fuentes": [
-     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/",
-     "https://time.com/5531408/best-reviewed-marvel-movies"
-    ]
+     "https://www.filmaffinity.com/es/film172680.html",
+     "https://legacy.prod.metacritic.com/company/marvel-entertainment"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin datos de encaje relevantes; consenso flojo.",
+    "texto": "Aventura y fantasía a la baja en tus notas.",
     "a_favor": [],
-    "en_contra": [
-     "Letterboxd 2,34"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-incredible-hulk": {
    "estado": "Pasa",
-   "resumen": "Letterboxd 2,59. Calvo: un montaje a machetazos recortó a los secundarios. Edward Norton te sale bajo (4 películas, 3,38).",
+   "resumen": "Metacritic 61 y Letterboxd 2,59. Calvo: montaje a machetazos que dejó a los secundarios en nada. Edward Norton te ha bajado (3,4★ en 4 películas).",
    "sensacine": {
     "linea": "Una película perjudicada por un montaje a machetazos que redujo la presencia de grandes secundarios a la mínima expresión.",
     "contexto": "",
@@ -47548,116 +47593,133 @@
     "video": "Go1jFpgGNAI"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.7,
+    "fa_votos": 51457,
     "letterboxd": 2.59,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 2,59; Calvo: montaje a machetazos.",
+    "fa_titulo": "El increíble Hulk",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film182008.html",
+    "critica": "Metacritic 61; Letterboxd 2,59; Calvo: montaje mutilado.",
     "fuentes": [
-     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
-    ]
+     "https://www.filmaffinity.com/es/film182008.html",
+     "https://www.gamespot.com/gallery/every-marvel-universe-film-ranked-from-worst-to-be/2900-133/6/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Edward Norton: 4 películas con 3,38 (0,71 por debajo de Letterboxd).",
-    "a_favor": [],
+    "texto": "Edward Norton a 3,4★ de media (0,7 por debajo de Letterboxd).",
+    "a_favor": [
+     "Tim Roth: 2 pelis, media 4.25★ (+0.07 vs Letterboxd)"
+    ],
     "en_contra": [
-     "Norton: 3,38"
+     "Edward Norton: 4 pelis, media 3.38★ (-0.71 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:iron-man-3": {
    "estado": "Pasa",
-   "resumen": "Letterboxd 3,16; Marvel comercial sin interés de autor. RT 79%.",
+   "resumen": "Marvel: Metacritic 62, Letterboxd 3,16 y FilmAffinity 6,1. Sin interés de autor, aunque Shane Black tiene su gracia.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.1,
+    "fa_votos": 53732,
     "letterboxd": 3.16,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 3,16; RT 79%.",
+    "fa_titulo": "Iron Man 3",
+    "fa_anio": 2013,
+    "fa_url": "https://www.filmaffinity.com/es/film973071.html",
+    "critica": "Metacritic 62; Letterboxd 3,16.",
     "fuentes": [
-     "https://collider.com/mcu-movies-ranked-rotten-tomatoes/"
-    ]
+     "https://www.filmaffinity.com/es/film973071.html",
+     "https://www.cbsnews.com/pictures/marvel-movies-ranked-from-worst-to-best"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Paltrow: 2 películas, 4,25; Kingsley: 3,75. No compensa.",
-    "a_favor": [],
-    "en_contra": [
-     "Marvel comercial"
-    ]
+    "texto": "Acción y aventura algo por debajo de Letterboxd.",
+    "a_favor": [
+     "Gwyneth Paltrow: 2 pelis, media 4.25★ (+0.06 vs Letterboxd)"
+    ],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:iron-man-2": {
    "estado": "Pasa",
-   "resumen": "De lo más flojo del MCU: Metacritic 57, Letterboxd 3,09.",
-   "sensacine": null,
+   "resumen": "Metacritic 57 y Letterboxd 3,09: el eslabón flojo de Iron Man.",
+   "sensacine": {
+    "linea": "Le gusta que Natasha debute en una película de Iron Man igual que debutó en sus cómics. También aprecia la conexión familiar entre los villanos Antón e Iván Vanko.",
+    "contexto": "Primera aparición de Johansson como Natasha, infiltrada en Industrias Stark con el nombre de Natalie Rushman.",
+    "tono": "positivo",
+    "video": "aVAX0eoDPfA"
+   },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.9,
+    "fa_votos": 62158,
     "letterboxd": 3.09,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 57; RT 73-77%; Letterboxd 3,09.",
+    "fa_titulo": "Iron Man 2",
+    "fa_anio": 2010,
+    "fa_url": "https://www.filmaffinity.com/es/film250528.html",
+    "critica": "Metacritic 57; Letterboxd 3,09.",
     "fuentes": [
-     "https://www.cbr.com/mcu-movies-ranked-by-critic-reviews/2/"
-    ]
+     "https://www.filmaffinity.com/es/film250528.html",
+     "https://www.gamespot.com/gallery/every-marvel-universe-film-ranked-from-worst-to-be/2900-133/6/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin encaje destacable.",
-    "a_favor": [],
+    "texto": "Sam Rockwell y Johansson a la baja en tus notas.",
+    "a_favor": [
+     "Gwyneth Paltrow: 2 pelis, media 4.25★ (+0.06 vs Letterboxd)"
+    ],
     "en_contra": [
-     "Letterboxd 3,09"
+     "Sam Rockwell: 2 pelis, media 3.75★ (-0.34 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:captain-america-civil-war": {
    "estado": "Pasa",
-   "resumen": "Metacritic 66, RT 75-80%, Letterboxd 3,71. Correcta pero Marvel de equipo; no es tu cine.",
+   "resumen": "Metacritic 75 y Letterboxd 3,71: lo mejor del lote Marvel, pero sigue siendo cine comercial sin interés de autor para ti.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 43345,
     "letterboxd": 3.71,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 66; Letterboxd 3,71.",
+    "fa_titulo": "Capitán América: Civil War",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film712492.html",
+    "critica": "Metacritic 75; Letterboxd 3,71.",
     "fuentes": [
-     "https://www.cbr.com/mcu-movies-ranked-by-critic-reviews/2/"
-    ]
+     "https://www.filmaffinity.com/es/film712492.html",
+     "https://gamespot.com/gallery/every-mcu-movie-and-tv-show-ranked-by-metacritic/2900-4033/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Johansson: 2 películas, 3,75; el género de acción te sale a 3,75.",
+    "texto": "Acción y ciencia ficción por debajo de Letterboxd en tus notas.",
     "a_favor": [],
     "en_contra": [
-     "Marvel comercial"
+     "Germany: 8 pelis, media 3.5★ (-0.46 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:captain-america-the-winter-soldier": {
    "estado": "Pasa",
-   "resumen": "La mejor de los Capitán América (Metacritic 70, RT 90%, Letterboxd 3,79) y Calvo casi la corona como su favorita del MCU, pero sigue siendo Marvel.",
+   "resumen": "Metacritic 70 y Letterboxd 3,79. Calvo la considera casi su favorita de Marvel, un buen thriller de espías, pero es comercial.",
    "sensacine": {
     "linea": "Considera que es prácticamente su película favorita de todo el Universo Cinematográfico de Marvel.",
     "contexto": "Comparación del tono de espionaje y suspense",
@@ -47665,34 +47727,32 @@
     "video": "DYELvWdB2jE"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.6,
+    "fa_votos": 44732,
     "letterboxd": 3.79,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 70; RT 90%; Letterboxd 3,79.",
+    "fa_titulo": "Capitán América: El Soldado de Invierno",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film654236.html",
+    "critica": "Metacritic 70; Calvo: «posiblemente la mejor de Marvel».",
     "fuentes": [
-     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
-    ]
+     "https://www.filmaffinity.com/es/film654236.html",
+     "https://legacy.prod.metacritic.com/company/marvel-entertainment"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas de los Russo.",
-    "a_favor": [
-     "Thriller político con buena crítica"
-    ],
-    "en_contra": [
-     "Marvel comercial"
-    ]
+    "texto": "Acción y ciencia ficción por debajo de Letterboxd en tus notas.",
+    "a_favor": [],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:captain-america-the-first-avenger": {
    "estado": "Pasa",
-   "resumen": "Letterboxd 3,38; origen de franquicia. Calvo solo elogia el efecto digital de Chris Evans.",
+   "resumen": "FilmAffinity 5,8 y Letterboxd 3,38; Calvo solo elogia el efecto digital de Chris Evans. Comercial.",
    "sensacine": {
     "linea": "Elogia como un logro técnico increíble el efecto digital utilizado para encoger el cuerpo del personaje de Chris Evans.",
     "contexto": "Ejemplo de buenos efectos visuales e innovaciones cuidadas en los inicios de Marvel Studios",
@@ -47700,117 +47760,135 @@
     "video": "ZaBRuz-V0lw"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.8,
+    "fa_votos": 59757,
     "letterboxd": 3.38,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 3,38.",
+    "fa_titulo": "Capitán América: El primer vengador",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film942015.html",
+    "critica": "FilmAffinity 5,8; Letterboxd 3,38.",
     "fuentes": [
-     "https://comicbook.com/marvel/news/every-mcu-marvel-movie-ranked/"
-    ]
+     "https://www.filmaffinity.com/es/film942015.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin encaje destacable.",
+    "texto": "Aventura y acción por debajo de Letterboxd en tus notas.",
     "a_favor": [],
-    "en_contra": [
-     "Marvel comercial"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:spider-man-homecoming": {
    "estado": "Pasa",
-   "resumen": "RT 92% pero Letterboxd 3,51. Jon Watts: viste una suya con un 3,0; Tom Holland te sale bajo (3 películas, 3,17).",
+   "resumen": "Metacritic 73, pero Tom Holland te ha bajado (3,2★ en 3 películas) y es comercial.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.3,
+    "fa_votos": 37031,
     "letterboxd": 3.51,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "RT 92%; Letterboxd 3,51.",
+    "fa_titulo": "Spider-Man: Homecoming",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film478990.html",
+    "critica": "Metacritic 73; Letterboxd 3,51.",
     "fuentes": [
-     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score"
-    ]
+     "https://www.filmaffinity.com/es/film478990.html",
+     "https://legacy.prod.metacritic.com/company/marvel-entertainment"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Tom Holland: 3 películas, 3,17 (0,9 por debajo de Letterboxd).",
-    "a_favor": [],
+    "texto": "Tom Holland y Zendaya claramente por debajo de Letterboxd en tus notas.",
+    "a_favor": [
+     "Gwyneth Paltrow: 2 pelis, media 4.25★ (+0.06 vs Letterboxd)"
+    ],
     "en_contra": [
-     "Holland: 3,17"
+     "Jon Watts: solo viste una (3.0★)",
+     "Tom Holland: 3 pelis, media 3.17★ (-0.9 vs Letterboxd)",
+     "Michael Keaton: 2 pelis, media 3.5★ (-0.57 vs Letterboxd)",
+     "Zendaya: 4 pelis, media 3.38★ (-0.59 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-amazing-spider-man-2": {
    "estado": "Pasa",
-   "resumen": "RT ~52%, Metacritic 53: de lo más flojo de Spider-Man.",
+   "resumen": "Metacritic 53 y Letterboxd 3,29: Spider-Man flojo, y Jamie Foxx te ha bajado.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.7,
+    "fa_votos": 32776,
     "letterboxd": 3.29,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "RT ~52%; Metacritic 53.",
+    "fa_titulo": "The Amazing Spider-Man 2: El poder de Electro",
+    "fa_anio": 2014,
+    "fa_url": "https://www.filmaffinity.com/es/film268783.html",
+    "critica": "Metacritic 53; Letterboxd 3,29.",
     "fuentes": [
-     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score",
-     "https://www.comicbookmovie.com/spider-man/spider-man-every-movie-ranked-according-to-their-rotten-tomatoes-score-a178589"
-    ]
+     "https://www.filmaffinity.com/es/film268783.html",
+     "https://gamespot.com/gallery/every-marvel-movie-ranked-from-worst-to-best/2900-636/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Emma Stone: 3 películas, 4,0, pero no basta.",
-    "a_favor": [],
+    "texto": "Jamie Foxx a 3,25★ (0,66 bajo Letterboxd).",
+    "a_favor": [
+     "Emma Stone: 3 pelis, media 4.0★ (+0.2 vs Letterboxd)"
+    ],
     "en_contra": [
-     "Crítica floja"
+     "Jamie Foxx: 2 pelis, media 3.25★ (-0.66 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-amazing-spider-man": {
    "estado": "Pasa",
-   "resumen": "Reinicio comercial; Letterboxd 3,61. Sin interés de autor.",
-   "sensacine": null,
+   "resumen": "FilmAffinity 5,8 y Letterboxd 3,61. Calvo dice que a la gente no le gustó y era floja.",
+   "sensacine": {
+    "linea": "Comenta que a la gente no le gusta y era muy floja.",
+    "contexto": "",
+    "tono": "negativo",
+    "video": "klspnBb74vg"
+   },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.8,
+    "fa_votos": 52701,
     "letterboxd": 3.61,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 3,61.",
+    "fa_titulo": "The Amazing Spider-Man",
+    "fa_anio": 2012,
+    "fa_url": "https://www.filmaffinity.com/es/film934628.html",
+    "critica": "FilmAffinity 5,8; Letterboxd 3,61.",
     "fuentes": [
-     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score"
-    ]
+     "https://www.filmaffinity.com/es/film934628.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Emma Stone 4,0 (3 pelis), Irrfan Khan 4,0 (2).",
-    "a_favor": [],
-    "en_contra": [
-     "Superhéroes comerciales"
-    ]
+    "texto": "Emma Stone sí te gusta (4,0★), pero no basta.",
+    "a_favor": [
+     "Emma Stone: 3 pelis, media 4.0★ (+0.2 vs Letterboxd)",
+     "Irrfan Khan: 2 pelis, media 4.0★ (+0.12 vs Letterboxd)"
+    ],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:spider-man-3": {
    "estado": "Pasa",
-   "resumen": "Metacritic 59, RT ~62%; fue muy criticada en su estreno (Calvo lo recuerda) y Raimi se alejó de los superhéroes.",
+   "resumen": "FilmAffinity 5,5 y Letterboxd 3,28; muy criticada en su estreno, lo que alejó a Raimi de los superhéroes.",
    "sensacine": {
     "linea": "Recuerda que fue muy criticada en su estreno, lo que motivó que el director se alejase temporalmente de los superhéroes.",
     "contexto": "Repaso a la filmografía de Sam Raimi",
@@ -47818,33 +47896,32 @@
     "video": "XsAqMtj_f0g"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.5,
+    "fa_votos": 76092,
     "letterboxd": 3.28,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 59; RT 62%.",
+    "fa_titulo": "Spider-Man 3",
+    "fa_anio": 2007,
+    "fa_url": "https://www.filmaffinity.com/es/film443483.html",
+    "critica": "FilmAffinity 5,5; Letterboxd 3,28.",
     "fuentes": [
-     "https://screenrant.com/every-spider-man-movie-ranked-rotten-tomatoes-score",
-     "https://www.comicbookmovie.com/spider-man/spider-man-every-movie-ranked-according-to-their-rotten-tomatoes-score-a178589"
-    ]
+     "https://www.filmaffinity.com/es/film443483.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin encaje destacable.",
+    "texto": "Ciencia ficción y acción por debajo de Letterboxd.",
     "a_favor": [],
-    "en_contra": [
-     "Crítica floja"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:spider-man": {
    "estado": "Pasa",
-   "resumen": "Metacritic 73, RT 90%; Calvo elogia la música de Elfman. Buena para su género, pero superhéroes.",
+   "resumen": "Calvo solo elogia la banda sonora de Elfman. FilmAffinity 6,5 y Letterboxd 3,88: bien querida, pero comercial.",
    "sensacine": {
     "linea": "Elogia la banda sonora de Danny Elfman por tener alma, heroísmo, tragedia e identidad sonora propia.",
     "contexto": "Comparativa de bandas sonoras de superhéroes",
@@ -47852,28 +47929,28 @@
     "video": "7YpivYUnMY0"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.5,
+    "fa_votos": 97160,
     "letterboxd": 3.88,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 73; RT 90%; Letterboxd 3,88.",
+    "fa_titulo": "Spider-Man",
+    "fa_anio": 2002,
+    "fa_url": "https://www.filmaffinity.com/es/film218379.html",
+    "critica": "FilmAffinity 6,5; Letterboxd 3,88.",
     "fuentes": [
-     "https://comicbookmovie.com/spider_man/into-the-spider_verse/from-2002s-spider-man-to-across-the-spider-verse-every-movie-ranked-according-to-rotten-tomatoes-a203582"
-    ]
+     "https://www.filmaffinity.com/es/film218379.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Willem Dafoe: 3 películas, 3,83.",
+    "texto": "Willem Dafoe cae en la media de tus notas.",
     "a_favor": [],
-    "en_contra": [
-     "Superhéroes comerciales"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-great-dictator": {
    "estado": "Probable",
@@ -47905,37 +47982,39 @@
   },
   "lb:the-good-the-bad-and-the-ugly": {
    "estado": "Imprescindible",
-   "resumen": "Letterboxd 4,51 (860.564 votos), IMDb 8,8. Italia te sale alto (3 películas, 4,33). Western de Leone de casi 3 h.",
+   "resumen": "Cumbre del western: FilmAffinity 8,2, Letterboxd 4,51 con 860.000 votos e IMDb 8,8. Italia es de tus países fuertes (3 películas a 4,3★).",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.2,
+    "fa_votos": 70197,
     "letterboxd": 4.51,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 4,51 (860.564); IMDb 8,8.",
+    "fa_titulo": "El bueno, el feo y el malo",
+    "fa_anio": 1966,
+    "fa_url": "https://www.filmaffinity.com/es/film277815.html",
+    "critica": "Letterboxd 4,51 (860.564 votos); FilmAffinity 8,2; IMDb 8,8.",
     "fuentes": [
-     "https://letterboxd.com/film/the-good-the-bad-and-the-ugly/"
-    ]
+     "https://www.filmaffinity.com/es/film277815.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Italia: 3 películas con 4,33 (0,28 por encima de Letterboxd).",
+    "texto": "Cine italiano a 4,3★ de media en 3 películas, 0,3 por encima de Letterboxd.",
     "a_favor": [
-     "Italia: 4,33 (3 pelis)"
+     "Italy: 3 pelis, media 4.33★ (+0.28 vs Letterboxd)"
     ],
     "en_contra": [
-     "Casi 3 horas"
+     "Germany: 8 pelis, media 3.5★ (-0.46 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:scarface-1983": {
    "estado": "Probable",
-   "resumen": "Letterboxd 4,16 (1,9 M votos), RT ~87%. Calvo: «superemblemática, más pop y más loca». De Palma; crimen te sale a 3,91.",
+   "resumen": "Clásico de culto: FilmAffinity 8,2, Letterboxd 4,16. Calvo: «superemblemática, más pop y más loca». Violento y excesivo, pero sin notas tuyas a De Palma.",
    "sensacine": {
     "linea": "Es una película superfemblemática, más pop y más loca.",
     "contexto": "",
@@ -47943,62 +48022,69 @@
     "video": "LuPBO1AazAI"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.2,
+    "fa_votos": 96592,
     "letterboxd": 4.16,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "RT ~87%; Letterboxd 4,16.",
+    "fa_titulo": "El precio del poder",
+    "fa_anio": 1983,
+    "fa_url": "https://www.filmaffinity.com/es/film188896.html",
+    "critica": "Letterboxd 4,16 (1,9 M votos); FilmAffinity 8,2; IMDb 8,3.",
     "fuentes": [
-     "https://cis.upenn.edu/~cis110/current/py/lectures/examples/full_rotten.html"
-    ]
+     "https://www.filmaffinity.com/es/film188896.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Crimen: 27 pelis con 3,91. Sin notas de De Palma.",
-    "a_favor": [
-     "Crimen: 3,91"
-    ],
+    "texto": "Cine negro (29 películas) algo por debajo de Letterboxd; no hay notas a De Palma.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:split-2016": {
    "estado": "Probable",
-   "resumen": "Letterboxd 3,55. Viste otra de Shyamalan que puntuaste con 5★ (solo una). Terror/thriller te sale ligeramente alto.",
-   "sensacine": null,
+   "resumen": "Terror en cuatro paredes: Calvo lo compara con un tiro; Letterboxd 3,55, FilmAffinity 6,6. Terror y thriller te han ido bien, y de Shyamalan viste una película que puntuaste con 5★.",
+   "sensacine": {
+    "linea": "Es una película donde está metido Jason Blum que funciona como un tiro de terror en cuatro paredes.",
+    "contexto": "",
+    "tono": "positivo",
+    "video": "EiR4Z1B6lWY"
+   },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.6,
+    "fa_votos": 49224,
     "letterboxd": 3.55,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 3,55 (2 M votos); IMDb 7,3.",
+    "fa_titulo": "Múltiple",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film992586.html",
+    "critica": "Rotten Tomatoes 74 %; Letterboxd 3,55; FilmAffinity 6,6.",
     "fuentes": [
-     "https://letterboxd.com/film/split-2016/"
-    ]
+     "https://www.filmaffinity.com/es/film992586.html",
+     "https://editorial.rottentomatoes.com/gallery/24-blumhouse-movies-ranked-best-to-worst/split-james-mcavoy-2016-universal-picturescourtesy-everett-collection"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Shyamalan: viste una (5★). Terror 3,69 y thriller 3,87.",
+    "texto": "De Shyamalan solo hay una (5★); terror ligeramente por encima de Letterboxd.",
     "a_favor": [
-     "Terror: 3,69 (+0,12)"
+     "M. Night Shyamalan: solo viste una (5.0★)",
+     "Horror: 36 pelis, media 3.69★ (+0.12 vs Letterboxd)",
+     "Thriller: 51 pelis, media 3.86★ (+0.06 vs Letterboxd)"
     ],
-    "en_contra": [
-     "Solo una nota de Shyamalan"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:judas-and-the-black-messiah": {
    "estado": "Probable",
-   "resumen": "Metacritic 84, RT 96%. LaKeith Stanfield (3 películas, 4,33) y Jesse Plemons (3, 4,0) te encajan; Kaluuya, no (3,25). Calvo: gran película con interpretaciones magníficas.",
+   "resumen": "Metacritic 84; Calvo la elogia por el movimiento que retrata y las interpretaciones. LaKeith Stanfield (4,3★ en 3 películas) y Jesse Plemons (4,0★ en 3) te gustan.",
    "sensacine": {
     "linea": "Una gran película que representa el movimiento actual, con una magnífica interpretación de sus protagonistas.",
     "contexto": "",
@@ -48006,35 +48092,37 @@
     "video": "vxBSNpBFcOc"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.5,
+    "fa_votos": 6987,
     "letterboxd": 4.04,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 84 (49 reseñas); RT 96%.",
+    "fa_titulo": "Judas y el mesías negro",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film802772.html",
+    "critica": "Metacritic 84 (49 críticas); Letterboxd 4,04.",
     "fuentes": [
-     "https://imdb.com/title/tt9784798/criticreviews"
-    ]
+     "https://www.filmaffinity.com/es/film802772.html",
+     "https://www.imdb.com/title/tt9784798/criticreviews"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Stanfield: 3 pelis, 4,33. Plemons: 3, 4,0. Kaluuya: 2, 3,25.",
+    "texto": "LaKeith Stanfield y Jesse Plemons por encima de Letterboxd.",
     "a_favor": [
-     "Stanfield 4,33",
-     "Plemons 4,0"
+     "LaKeith Stanfield: 3 pelis, media 4.33★ (+0.32 vs Letterboxd)",
+     "Jesse Plemons: 3 pelis, media 4.0★ (+0.23 vs Letterboxd)"
     ],
     "en_contra": [
-     "Kaluuya 3,25"
+     "Daniel Kaluuya: 2 pelis, media 3.25★ (-0.65 vs Letterboxd)"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-post-2017": {
    "estado": "Pasa",
-   "resumen": "Spielberg te sale en la media (4 películas, 3,75) y la película es un drama político correcto (Letterboxd 3,51). Sin gancho especial.",
+   "resumen": "FilmAffinity 6,7 y Letterboxd 3,51: Spielberg prestigioso pero menor; sin interés de autor.",
    "sensacine": {
     "linea": "Modelo de cine político americano distinto, aunque no exactamente comparable por el contexto.",
     "contexto": "comparación de modelos de cine político",
@@ -48042,28 +48130,30 @@
     "video": "J8FOCTNjSaE"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.7,
+    "fa_votos": 22568,
     "letterboxd": 3.51,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 3,51.",
+    "fa_titulo": "Los archivos del Pentágono",
+    "fa_anio": 2017,
+    "fa_url": "https://www.filmaffinity.com/es/film244589.html",
+    "critica": "FilmAffinity 6,7; Letterboxd 3,51.",
     "fuentes": [
-     "https://letterboxd.com/film/the-post-2017/"
-    ]
+     "https://www.filmaffinity.com/es/film244589.html",
+     "https://www.filmaffinity.com/es/film630924.html"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Spielberg: 4 películas con 3,75.",
-    "a_favor": [],
-    "en_contra": [
-     "Drama menor"
-    ]
+    "texto": "Spielberg a 3,75★ en 4 películas, ligeramente sobre Letterboxd.",
+    "a_favor": [
+     "Steven Spielberg: 4 pelis, media 3.75★ (+0.06 vs Letterboxd)"
+    ],
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-13",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:battleship-potemkin": {
    "estado": "Probable",
@@ -49740,11 +49830,11 @@
    "donde_visto": []
   }
  },
- "actualizado": "2026-12-12 07:14",
+ "actualizado": "2026-12-13 07:14",
  "cuenta": {
   "Imprescindible": 317,
-  "Probable": 534,
-  "En observación": 230,
-  "Pasa": 373
+  "Probable": 536,
+  "En observación": 226,
+  "Pasa": 375
  }
 }
