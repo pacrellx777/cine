@@ -1597,7 +1597,8 @@
    "url": "https://www.filmaffinity.com/es/film198916.html",
    "titulo_fa": "Scott Pilgrim contra el mundo",
    "anio_fa": 2010,
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-05",
+   "por": "wikidata"
   },
   "lb:rec": {
    "nota": 6.6,
@@ -2368,15 +2369,15 @@
   },
   "sc:the incomer:2026": {
    "nota": 6.8,
-   "votos": 225,
+   "votos": 230,
    "url": "https://www.filmaffinity.com/es/film243788.html",
    "titulo_fa": "The Incomer",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Incomer",
    "directores_fa": [
     "Louis Paxton"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "sc:the social reckoning:2026": {
    "nota": 6.4,
@@ -2419,11 +2420,11 @@
    "url": "https://www.filmaffinity.com/es/film870640.html",
    "titulo_fa": "Búnker",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Bunker",
    "directores_fa": [
     "Florian Zeller"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "sc:bucking bastard:2026": {
    "nota": 5.9,
@@ -2431,11 +2432,11 @@
    "url": "https://www.filmaffinity.com/es/film916397.html",
    "titulo_fa": "Bucking Fastard",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Bucking Fastard",
    "directores_fa": [
     "Werner Herzog"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "sc:wild horse nine:2026": {
    "nota": 7.6,
@@ -2448,15 +2449,15 @@
   },
   "sc:ink:2026": {
    "nota": 6.6,
-   "votos": 107,
+   "votos": 114,
    "url": "https://www.filmaffinity.com/es/film527623.html",
    "titulo_fa": "Ink. El escándalo es noticia",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ink",
    "directores_fa": [
     "Danny Boyle"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "sc:supergirl:2026": {
@@ -2497,15 +2498,15 @@
   },
   "sc:paper tiger:2026": {
    "nota": 6.9,
-   "votos": 122,
+   "votos": 130,
    "url": "https://www.filmaffinity.com/es/film740724.html",
    "titulo_fa": "Paper Tiger. Negocios de familia",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Paper Tiger",
    "directores_fa": [
     "James Gray"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "sc:hopeu:2026": {
@@ -2545,15 +2546,15 @@
   },
   "sc:rosebush pruning:2024": {
    "nota": 4.8,
-   "votos": 291,
+   "votos": 293,
    "url": "https://www.filmaffinity.com/es/film565823.html",
    "titulo_fa": "Rosebush Pruning",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Rosebush Pruning",
    "directores_fa": [
     "Karim Aïnouz"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "sc:the furious:2024": {
    "nota": 6.6,
@@ -2654,41 +2655,41 @@
   },
   "os:the debut": {
    "nota": 7.2,
-   "votos": 190,
+   "votos": 195,
    "url": "https://www.filmaffinity.com/es/film902267.html",
    "titulo_fa": "El debut",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Debut",
    "directores_fa": [
     "Jesse Eisenberg"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "os:i play rocky": {
    "nota": 7.6,
-   "votos": 240,
+   "votos": 251,
    "url": "https://www.filmaffinity.com/es/film416737.html",
    "titulo_fa": "Yo soy Rocky",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "I Play Rocky",
    "directores_fa": [
     "Peter Farrelly"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "os:elsinore": {
    "nota": 7.6,
-   "votos": 125,
+   "votos": 130,
    "url": "https://www.filmaffinity.com/es/film855331.html",
    "titulo_fa": "Elsinor",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Elsinore",
    "directores_fa": [
     "Simon Stone"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "sc:laponia:2026": {
    "nota": 6.1,
@@ -2737,7 +2738,7 @@
   },
   "os:being heumann": {
    "nota": 6.2,
-   "votos": 187,
+   "votos": 195,
    "url": "https://www.filmaffinity.com/es/film123837.html",
    "titulo_fa": "Siendo Heumann",
    "anio_fa": 2026,
@@ -2745,7 +2746,7 @@
    "directores_fa": [
     "Siân Heder"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "os:behemoth": {
    "nota": 6.1,
@@ -2761,28 +2762,28 @@
   },
   "os:once upon a time in harlem": {
    "nota": 6.7,
-   "votos": 30,
+   "votos": 32,
    "url": "https://www.filmaffinity.com/es/film330293.html",
    "titulo_fa": "Once Upon a Time in Harlem",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Once Upon a Time in Harlem",
    "directores_fa": [
     "David Greaves",
     "William Greaves"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "os:minotaur": {
    "nota": 7.3,
-   "votos": 390,
+   "votos": 400,
    "url": "https://www.filmaffinity.com/es/film979095.html",
    "titulo_fa": "Minotauro",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Minotaur",
    "directores_fa": [
     "Andrey Zvyagintsev"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "os:wicker": {
    "nota": 6.7,
@@ -2816,15 +2817,15 @@
   },
   "os:ray gunn": {
    "nota": 7.5,
-   "votos": 91,
+   "votos": 104,
    "url": "https://www.filmaffinity.com/es/film276777.html",
    "titulo_fa": "Ray Gunn",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ray Gunn",
    "directores_fa": [
     "Brad Bird"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "os:iron boy": {
    "nota": 7.5,
@@ -2839,16 +2840,16 @@
    "fecha": "2026-12-11"
   },
   "os:coward": {
-   "nota": 7.2,
-   "votos": 341,
+   "nota": 7.1,
+   "votos": 359,
    "url": "https://www.filmaffinity.com/es/film833055.html",
    "titulo_fa": "Cobarde",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Coward",
    "directores_fa": [
     "Lukas Dhont"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "os:the only living pickpocket in new york": {
@@ -2912,116 +2913,101 @@
    "por": "wikidata"
   },
   "fu:another day:2026": {
-   "nota": 6.5,
-   "votos": 35,
+   "nota": 6.4,
+   "votos": 36,
    "url": "https://www.filmaffinity.com/es/film782283.html",
    "titulo_fa": "Another Day",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Garance",
    "directores_fa": [
     "Jeanne Herry"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:the birthday party:2026": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-11",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film228271.html",
-     "titulo": "Historias de la noche (The Birthday Party)",
-     "anio": 2026,
-     "nota": 5.6,
-     "votos": 53,
-     "directores": [
-      "Léa Mysius"
-     ],
-     "serie": false
-    },
-    {
-     "url": "https://www.filmaffinity.com/es/film423203.html",
-     "titulo": "El anfitrión",
-     "anio": 2025,
-     "nota": 4.6,
-     "votos": 189,
-     "directores": [
-      "Miguel Ángel Jiménez"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 4.6,
+   "votos": 191,
+   "url": "https://www.filmaffinity.com/es/film423203.html",
+   "titulo_fa": "El anfitrión",
+   "anio_fa": 2025,
+   "titulo_original_fa": "The Birthday Party",
+   "directores_fa": [
+    "Miguel Ángel Jiménez"
+   ],
+   "fecha": "2026-12-14",
+   "por": "wikidata"
   },
   "fu:the dreamed adventure:2026": {
    "nota": 6.5,
-   "votos": 37,
+   "votos": 39,
    "url": "https://www.filmaffinity.com/es/film754051.html",
    "titulo_fa": "The Dreamed Adventure",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Das geträumte Abenteuer (The Dreamed Adventure)",
    "directores_fa": [
     "Valeska Grisebach"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:gentle monster:2026": {
    "nota": 5.8,
-   "votos": 169,
+   "votos": 179,
    "url": "https://www.filmaffinity.com/es/film337091.html",
    "titulo_fa": "Un monstruo amable",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Gentle Monster",
    "directores_fa": [
     "Marie Kreutzer"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:the man i love:2026": {
    "nota": 6.3,
-   "votos": 168,
+   "votos": 169,
    "url": "https://www.filmaffinity.com/es/film512979.html",
    "titulo_fa": "The Man I Love",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Man I Love",
    "directores_fa": [
     "Ira Sachs"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:a man of his time:2026": {
    "nota": 6.1,
-   "votos": 97,
+   "votos": 99,
    "url": "https://www.filmaffinity.com/es/film264455.html",
    "titulo_fa": "Un hombre de nuestro tiempo",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Notre salut",
    "directores_fa": [
     "Emmanuel Marre"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:moulin:2026": {
    "nota": 6.8,
-   "votos": 39,
+   "votos": 40,
    "url": "https://www.filmaffinity.com/es/film955519.html",
    "titulo_fa": "Moulin",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Moulin",
    "directores_fa": [
     "László Nemes"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:nagi notes:2026": {
    "nota": 6.1,
-   "votos": 25,
+   "votos": 26,
    "url": "https://www.filmaffinity.com/es/film412925.html",
    "titulo_fa": "Nagi Notes",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Nagi Notes",
    "directores_fa": [
     "Kôji Fukada"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:parallel tales:2026": {
    "nota": 5.6,
@@ -3033,7 +3019,7 @@
    "directores_fa": [
     "Asghar Farhadi"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:sheep in the box:2026": {
    "dudosa": true,
@@ -3099,7 +3085,7 @@
    "directores_fa": [
     "Charline Bourgeois-Tacquet"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "fu:a bit of light:2026": {
@@ -3112,7 +3098,7 @@
    "directores_fa": [
     "Ali Asgari"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:company:2026": {
    "nota": 6.1,
@@ -3124,7 +3110,7 @@
    "directores_fa": [
     "Casey Affleck"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:the echo chamber:2026": {
    "nota": 4.9,
@@ -3136,7 +3122,7 @@
    "directores_fa": [
     "Andrea Pallaoro"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "fu:a good little soldier:2026": {
@@ -3152,8 +3138,8 @@
    "fecha": "2026-12-13"
   },
   "fu:it will happen tonight:2026": {
-   "nota": 6.3,
-   "votos": 132,
+   "nota": 6.2,
+   "votos": 133,
    "url": "https://www.filmaffinity.com/es/film822886.html",
    "titulo_fa": "Sucederá esta noche",
    "anio_fa": 2026,
@@ -3161,7 +3147,7 @@
    "directores_fa": [
     "Nanni Moretti"
    ],
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "por": "wikidata"
   },
   "fu:look back:2026": {
@@ -3214,11 +3200,11 @@
    "directores_fa": [
     "Shinya Tsukamoto"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:the spiral:2026": {
-   "nota": 7.1,
-   "votos": 335,
+   "nota": 7.0,
+   "votos": 346,
    "url": "https://www.filmaffinity.com/es/film292944.html",
    "titulo_fa": "The Spiral",
    "anio_fa": 2026,
@@ -3226,7 +3212,7 @@
    "directores_fa": [
     "Paolo Strippoli"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:woman unknown:2026": {
    "dudosa": true,
@@ -3247,7 +3233,7 @@
   },
   "fu:dao:2026": {
    "nota": 6.0,
-   "votos": 56,
+   "votos": 58,
    "url": "https://www.filmaffinity.com/es/film165732.html",
    "titulo_fa": "Dao",
    "anio_fa": 2026,
@@ -3255,7 +3241,7 @@
    "directores_fa": [
     "Alain Gomis"
    ],
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-14"
   },
   "fu:everybody digs bill evans:2026": {
    "nota": 6.6,
@@ -17560,7 +17546,8 @@
    "directores_fa": [
     "Scott Cooper"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:fixated:2025": {
    "nota": 5.4,
@@ -17705,7 +17692,8 @@
    "directores_fa": [
     "Ari Aster"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:napoleon:2023": {
    "nota": 5.7,
@@ -17717,7 +17705,8 @@
    "directores_fa": [
     "Ridley Scott"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:apollo 10 1 2 a space age childhood:2022": {
    "nota": 6.8,
@@ -17777,7 +17766,8 @@
    "directores_fa": [
     "Carlota Pereda"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:the stranger:2022": {
    "nota": 6.2,
@@ -17909,7 +17899,8 @@
    "directores_fa": [
     "J.A. Bayona"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:l enfant:2005": {
    "nota": 7.1,
@@ -18040,5 +18031,5 @@
    "fecha": "2026-12-13"
   }
  },
- "actualizado": "2026-12-13 08:42"
+ "actualizado": "2026-12-14 05:21"
 }
