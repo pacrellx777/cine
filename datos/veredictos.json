@@ -40,41 +40,42 @@
   },
   "sc:avengers doomsday:2026": {
    "estado": "En observación",
-   "resumen": "Avengers: Doomsday cruza tres universos de Marvel y devuelve a Robert Downey Jr. como Doctor Doom.\nArio cuestiona el acabado visual del material promocional. Todavía faltan reseñas de la película completa.",
+   "resumen": "Aún no hay reseñas: el embargo se levanta el 15 de diciembre. Los dos vídeos de Ario cuestionan su acabado visual (400 millones y aspecto «plano y artificial»); SensaCine y Calvo la tratan como el evento del año. Marvel comercial, que sueles puntuar a la baja.",
    "sensacine": {
-    "linea": "Ario critica la imagen plana y artificiosa al comparar los efectos con Dune: Part Three. En CinemaCon, Calvo se entusiasma con el duelo de taquilla.",
+    "linea": "Calvo y SensaCine: «el evento del año»; Ario, artista VFX, critica el acabado visual pese a 400 millones de presupuesto.",
+    "contexto": "Previa al estreno; sin crítica aún",
     "tono": "mixto",
-    "video": "NruelxBQCEg"
+    "video": "JrnYgIrBnO0"
    },
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes todavía no reúne reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Sin reseñas hasta el 15-dic; solo reacciones de pases de prueba, muy positivas.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film302450.html",
-     "https://www.rottentomatoes.com/m/avengers_doomsday",
-     "https://letterboxd.com/film/avengers-doomsday/"
+     "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-review-embargo-has-been-revealed-heres-when-the-first-reviews-will-drop-a231219"
     ]
    },
    "encaje": {
-    "texto": "Florence Pugh promedia 4,33★ en tres títulos, con 5★ para Midsommar y 3★ para Spider-Man: Brand New Day.",
+    "texto": "Florence Pugh: 3 películas tuyas, 4,33★ (la única fuera de Marvel con 5★ dos veces).",
     "a_favor": [
-     "Florence Pugh: 4,33★ de media en 3 títulos."
+     "Pugh 4,33★"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Marvel comercial"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-14",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "Pasa"
     }
    ],
-   "estado_antes": "Pasa",
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:ink:2026": {
    "estado": "En observación",
@@ -6800,29 +6801,32 @@
   },
   "fu:misericordia:2024": {
    "estado": "Probable",
-   "resumen": "Miséricorde arranca con el funeral de un panadero y deriva hacia una desaparición, un cura de intenciones extrañas y humor negro rural. El 83 de Metacritic se apoya en 24 reseñas positivas de 25.",
+   "resumen": "Guiraudie mezcla comedia negra y suspense rural. Metacritic 83 y puesto 14 en las mejores de 2025 de Sight and Sound. FilmAffinity es más tibia (6,0), así que es cine de autor sin garantías de gustarte.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 592,
+    "filmaffinity": 6.0,
+    "fa_votos": 2481,
     "letterboxd": null,
-    "critica": "Metacritic: 83 con 25 reseñas. La crítica destaca la mezcla de humor y suspense. FilmAffinity: 6,6 con unos 590 votos.",
+    "critica": "Metacritic 83 (24 críticas positivas de 25); Rotten Tomatoes 94% con 110 reseñas; Premiere de Cannes 2024.",
     "fuentes": [
-     "https://www.metacritic.com/movie/misericordia/critic-reviews/",
-     "https://www.europeanfilmacademy.org/misericordia/",
-     "https://letterboxd.com/film/misericordia-2024/",
-     "https://www.filmaffinity.com/es/film535701.html"
-    ]
+     "https://legacy.prod.metacritic.com/movie/misericordia/critic-reviews",
+     "https://www.rottentomatoes.com/m/misericorde/",
+     "https://variety.com/2024/film/reviews/misericordia-review-1236017021"
+    ],
+    "fa_titulo": "Misericordia",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film535701.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables. Pesa el consenso crítico.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:mouse:2026": {
    "estado": "En observación",
@@ -7619,31 +7623,38 @@
    "donde_visto": []
   },
   "fu:nirvanna the band the show the movie:2025": {
-   "titulo": "Nirvanna the Band the Show the Movie",
-   "estado": "En observación",
-   "resumen": "Nirvanna the Band the Show the Movie convierte el empeño de dos amigos por tocar en el Rivoli en una comedia de viajes en el tiempo rodada como falso documental. Tiene 4,20 en Letterboxd y 80 en Metacritic, con un 6,3 en FilmAffinity.",
+   "estado": "Probable",
+   "resumen": "Comedia absurda canadiense de culto: falso documental y musical. Rotten Tomatoes 95% (128 reseñas) e IMDb 7,6, aunque FilmAffinity es más fría (6,3, 502 votos). Humor muy de nicho, en inglés.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.3,
-    "fa_votos": 461,
-    "letterboxd": 4.2,
-    "critica": "95% en Rotten Tomatoes y 80 en Metacritic. Variety destaca su homenaje a la cultura popular y al vídeo casero.",
+    "fa_votos": 502,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 95% (128 reseñas); Empire: «bonkers, brillante y blisteringly funny»; Time Out 4/5; The Film Stage #12 de 2026.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/reviews/1/902126.html",
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=902126",
      "https://www.rottentomatoes.com/m/nirvanna_the_band_the_show_the_movie",
-     "https://www.filmdraft.co/movies/nirvanna-the-band-the-show-the-movie/reviews"
-    ]
+     "https://www.empireonline.com/movies/reviews/nirvanna-the-band-the-show-the-movie/",
+     "https://www.timeout.com/movies/nirvanna-the-band-the-show-the-movie-review-2026"
+    ],
+    "fa_titulo": "Nirvanna the Band the Show the Movie",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film902126.html",
+    "fa_titulo_original": "Nirvanna the Band the Show the Movie"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-14",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "fu:serpent s path:2024": {
    "estado": "En observación",
@@ -14933,42 +14944,40 @@
   },
   "sc:a star is born:2018": {
    "estado": "Probable",
-   "resumen": "Debut de Bradley Cooper como director, especialmente reconocido por sus interpretaciones y retrato de las adicciones. Su componente romántico puede jugar en contra, pero el tratamiento de la música y el deterioro personal tiene suficiente interés.",
+   "resumen": "Calvo la defendió en cuatro vídeos («peliculón», «una de las mejores sorpresas del año»). Metacritic 88, 8 nominaciones al Oscar y FilmAffinity 6,6. Es romance musical, un género que sueles puntuar a la baja.",
    "sensacine": {
-    "linea": "Una de las grandes sorpresas del año por su sutileza, romanticismo, retrato de las adicciones y Lady Gaga.",
+    "linea": "Le maravilló como una de las mejores sorpresas del año, destacando el ejercicio de sutileza, belleza y romanticismo, el gran retrato de las adicciones de Bradley Cooper y la maravillosa interpretación de Lady Gaga.",
+    "contexto": "Vista tras su estreno; nominada a los Oscar de 2019",
     "tono": "entusiasta",
     "video": "s3-tYrp_tUc"
    },
    "consenso": {
     "filmaffinity": 6.6,
-    "fa_votos": 32431,
-    "fa_titulo": "Ha nacido una estrella",
-    "fa_titulo_original": "A Star Is Born",
-    "fa_anio": 2018,
-    "fa_url": "https://www.filmaffinity.com/es/film121822.html",
+    "fa_votos": 32439,
     "letterboxd": null,
-    "critica": "Ocho nominaciones al Oscar y premio a mejor canción; RogerEbert.com destaca la fuerza de sus primeras actuaciones musicales.",
+    "critica": "Metacritic 88; Rotten Tomatoes 90% (538 reseñas); 8 nominaciones al Oscar, ganó Mejor Canción.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/awards3.php?award_id=academy_awards&decade=2010",
-     "https://www.filmaffinity.com/es/filmimages.php?movie_id=121822",
-     "https://www.rogerebert.com/reviews/a-star-is-born-2018"
-    ]
+     "https://en.wikipedia.org/wiki/List_of_accolades_received_by_A_Star_Is_Born_(2018_film)",
+     "https://www.rottentomatoes.com/m/a_star_is_born_2018"
+    ],
+    "fa_titulo": "Ha nacido una estrella",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film684177.html",
+    "fa_titulo_original": "A Star Is Born"
    },
    "encaje": {
-    "texto": "La relación entre música, identidad y adicciones conecta parcialmente con Sound of Metal (4,5★), aunque aquí predomina el melodrama romántico.",
-    "a_favor": [
-     "Drama musical y deterioro personal"
-    ],
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso. Ojo: bajas el romance.",
+    "a_favor": [],
     "en_contra": [
-     "Componente romántico central"
+     "Romance"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Movistar Plus+"
-   ]
+   ],
+   "estado_antes": null
   },
   "sc:superlopez:2018": {
    "estado": "Pasa",
@@ -23571,7 +23580,7 @@
   },
   "sc:rambo last blood:2019": {
    "estado": "Pasa",
-   "resumen": "Calvo: la primera hora y cuarto es floja y solo los últimos 15 minutos de matanza merecen la pena. IMDb 6,1 y sin nota en FilmAffinity.",
+   "resumen": "Metacritic 29 y Rotten Tomatoes 27%; FilmAffinity 5,5. Hasta Calvo dice que la primera hora y cuarto es floja y solo salva los últimos 15 minutos de matanza.",
    "sensacine": {
     "linea": "Su primera hora y cuarto es floja y de puesta en escena regular, pero los últimos 15 minutos son ultra violentos, salvajes y de una matanza loca tan desquiciada que hace que merezca la pena.",
     "contexto": "presentada con metraje en Cannes",
@@ -23579,23 +23588,25 @@
     "video": "Erzgcva3RW8"
    },
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.5,
+    "fa_votos": 8842,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Calvo: hora y cuarto floja y 15 minutos finales ultra violentos; IMDb 6,1.",
+    "critica": "Metacritic 29; Rotten Tomatoes 27% con 100 reseñas; público 85%, CinemaScore B.",
     "fuentes": [
-     "https://www.imdb.com/title/tt1206885/"
-    ]
+     "https://www.cbr.com/rambo-last-blood-is-being-massacred-on-rotten-tomatoes/",
+     "https://legacy.prod.metacritic.com/movie/rambo-last-blood/critic-reviews"
+    ],
+    "fa_titulo": "Rambo: Last Blood",
+    "fa_anio": 2019,
+    "fa_url": "https://www.filmaffinity.com/es/film304456.html",
+    "fa_titulo_original": "Rambo: Last Blood"
    },
    "encaje": {
-    "texto": "No hay notas tuyas a Grünberg.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "historial": [],
    "donde_visto": [
     "Movistar Plus+",
@@ -34077,38 +34088,38 @@
   },
   "sc:thor love and thunder:2022": {
    "estado": "Pasa",
-   "resumen": "La comedia extravagante de Taika Waititi choca con la tragedia del villano interpretado por Christian Bale. Su 5,2 en FilmAffinity refleja una secuela irregular sin especial interés autoral.",
+   "resumen": "Metascore 57, Rotten Tomatoes 63% y FilmAffinity 5,2. Calvo la ve «petarda» pero con humor y villano que no encajan. Vista una película de Waititi (Jojo Rabbit, 4★), no es dato para más.",
    "sensacine": {
-    "linea": "Calvo disfruta algunos momentos cómicos, pero considera incompatible su humor disparatado con la oscuridad de Gorr.",
+    "linea": "Le parece una comedia muy petarda y disfrutable en ciertos momentos de humor, pero crítica que no encaje la comedia disparatada con la trama oscura y tétrica del villano Gorr.",
+    "contexto": "Estreno de la cuarta entrega del superhéroe de Marvel",
     "tono": "mixto",
     "video": "-XdWXb50XVM"
    },
    "consenso": {
     "filmaffinity": 5.2,
-    "fa_votos": 19102,
+    "fa_votos": 19157,
+    "letterboxd": null,
+    "critica": "Metascore 57; Rotten Tomatoes 63%.",
+    "fuentes": [
+     "https://gamerant.com/every-mcu-movie-worst-best-ranked-rotten-tomatoes/",
+     "https://www.cbsnews.com/pictures/marvel-movies-ranked-from-worst-to-best"
+    ],
     "fa_titulo": "Thor: Love and Thunder",
-    "fa_titulo_original": "Thor: Love and Thunder",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film255760.html",
-    "letterboxd": null,
-    "critica": "The Guardian reconoce la personalidad cómica de Waititi, dentro de una recepción desigual por sus excesos tonales.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
-     "https://www.filmaffinity.com/es/film255760.html",
-     "https://www.theguardian.com/film/2022/jul/09/thor-love-and-thunder-review-taika-waititi-chris-hemsworth-natalie-portman-sentimental-multimillion-dollar-romp"
-    ]
+    "fa_titulo_original": "Thor: Love and Thunder"
    },
    "encaje": {
-    "texto": "Viste una película dirigida por Waititi, Jojo Rabbit (4★), pero eso no garantiza afinidad con su vertiente superheroica.",
-    "a_favor": [
-     "Jojo Rabbit: 4★"
-    ],
-    "en_contra": []
+    "texto": "Viste una de Waititi (Jojo Rabbit, 4★); un solo dato.",
+    "a_favor": [],
+    "en_contra": [
+     "Marvel comercial"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:avatar the way of water:2022": {
    "estado": "Probable",
@@ -34507,35 +34518,36 @@
   },
   "sc:ant man and the wasp quantumania:2023": {
    "estado": "Pasa",
-   "resumen": "Aventura de ciencia ficción de Marvel cuyo principal atractivo es Jonathan Majors como Kang. Su 5,1 en FilmAffinity y la dependencia de escenarios digitales limitan el interés de la propuesta.",
+   "resumen": "Metascore 48, Rotten Tomatoes 46% y FilmAffinity 5,1. Calvo la disfrutó en su estreno, pero SensaCine la califica ahora de desastre. Marvel menor.",
    "sensacine": {
-    "linea": "Calvo disfrutó mucho su concepción de aventura clásica de ciencia ficción y destacó especialmente la interpretación de Jonathan Majors.",
+    "linea": "La disfrutó mucho; valora su tono de aventura clásica de ciencia ficción con buen ritmo cómico y destaca especialmente la gran interpretación de Jonathan Majors como Kang.",
+    "contexto": "crítica tras pase de prensa",
     "tono": "positivo",
     "video": "Mj8_F0CfNH4"
    },
    "consenso": {
     "filmaffinity": 5.1,
-    "fa_votos": 12760,
+    "fa_votos": 12921,
+    "letterboxd": null,
+    "critica": "Metascore 48; Rotten Tomatoes 46%.",
+    "fuentes": [
+     "https://gamerant.com/every-mcu-movie-worst-best-ranked-rotten-tomatoes/",
+     "https://www.cinemablend.com/news/2491622/the-5-lowest-rated-mcu-movies-so-far"
+    ],
     "fa_titulo": "Ant-Man y la Avispa: Quantumanía",
-    "fa_titulo_original": "Ant-Man and The Wasp: Quantumania",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film603309.html",
-    "letterboxd": null,
-    "critica": "The Guardian cuestiona la incoherencia narrativa y los excesos digitales; 16 críticas positivas de 48 en FilmAffinity.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/film603309.html",
-     "https://www.theguardian.com/film/2023/feb/19/ant-man-and-the-wasp-quantumania-review-incoherent-special-effects-dump-jonathan-majors"
-    ]
+    "fa_titulo_original": "Ant-Man and The Wasp: Quantumania"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:65:2023": {
    "estado": "Pasa",
@@ -48224,33 +48236,32 @@
   },
   "lb:spiral-from-the-book-of-saw": {
    "estado": "Pasa",
-   "resumen": "Letterboxd 2,04, IMDb 5,2: secuela de Saw sin interés.",
+   "resumen": "Letterboxd 2,04, FilmAffinity 4,5 e IMDb 5,2: de las más flojas de la saga. Terror comercial sin interés de autor.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 4.5,
+    "fa_votos": 5580,
     "letterboxd": 2.04,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 2,04; IMDb 5,2.",
+    "critica": "Fue la entrega menos taquillera de la saga; notas muy bajas en todas las webs.",
     "fuentes": [
-     "https://letterboxd.com/film/spiral-from-the-book-of-saw/"
-    ]
+     "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
+    ],
+    "fa_titulo": "Spiral: Saw",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film637149.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Terror te sube, pero esta es floja.",
+    "texto": "Terror: 36 películas tuyas, 3,69★; no basta para esta.",
     "a_favor": [],
-    "en_contra": [
-     "Consenso muy flojo"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "lb:yi-yi": {
    "estado": "Imprescindible",
@@ -48289,11 +48300,11 @@
    "donde_visto": []
   },
   "lb:husbands": {
-   "estado": "En observación",
-   "resumen": "Cassavetes: FilmAffinity 6,8 (1.713 votos), Letterboxd 3,78. Cine de actores muy áspero; no hay señales claras de encaje.",
+   "estado": "Probable",
+   "resumen": "Cassavetes en su faceta más áspera: Letterboxd 3,78 y FilmAffinity 6,8, pero polarizó desde el estreno (Ebert la vio fallida; BFI, «auténtica y desordenada»). Metacritic: 9 positivas y 7 mixtas. Es cine de autor puro, de ritmo lento.",
    "sensacine": {
-    "linea": "La menciona simplemente como parte del grupo de películas que transcurren en una noche.",
-    "contexto": "Lista de cine de 'una sola noche'",
+    "linea": "Solo la menciona en una lista de películas de una sola noche; sin opinión.",
+    "contexto": "Lista de cine de «una sola noche»",
     "tono": "sin opinion",
     "video": "dzt4jdSQYRk"
    },
@@ -48301,26 +48312,33 @@
     "filmaffinity": 6.8,
     "fa_votos": 1713,
     "letterboxd": 3.78,
+    "critica": "Metacritic: 9 reseñas positivas, 7 mixtas; Ebert negativa, Jonathan Rosenbaum «la más irritante» de Cassavetes, BFI positiva.",
+    "fuentes": [
+     "https://en.wikipedia.org/wiki/Husbands_(film)",
+     "https://legacy.prod.metacritic.com/movie/husbands/critic-reviews",
+     "https://www.bfi.org.uk/features/life-nothing-but-cassavetes-husbands"
+    ],
     "fa_titulo": "Maridos",
     "fa_anio": 1970,
     "fa_url": "https://www.filmaffinity.com/es/film146204.html",
-    "critica": "FilmAffinity 6,8; Letterboxd 3,78.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/film146204.html"
-    ],
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas de Cassavetes.",
+    "texto": "Comedia (29, 3,71★) y drama (100, 3,77★) a la par con tu media; sin notas a Cassavetes.",
     "a_favor": [],
     "en_contra": [
-     "Muy áspera"
+     "Críticas divididas"
     ]
    },
-   "fecha": "2026-12-11",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-14",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "lb:possession": {
    "estado": "Imprescindible",
@@ -48750,33 +48768,37 @@
   },
   "lb:leon-the-professional": {
    "estado": "Probable",
-   "resumen": "Besson: Letterboxd 4,0 (1,56 M votos), IMDb 8,5. Thriller comercial de culto; sin interés de autor fuerte, pero buen consenso.",
+   "resumen": "Clásico de Besson: FilmAffinity 7,6 (75 mil votos), Letterboxd 4,0 y Metacritic 64. Es un thriller de acción más emotivo que de autor; el crimen te funciona bien (29 películas, media 3,86★).",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.6,
+    "fa_votos": 75379,
     "letterboxd": 4,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Letterboxd 4,0; IMDb 8,5.",
+    "critica": "Metacritic 64; Rotten Tomatoes 74-76%; destacan el debut de Natalie Portman.",
     "fuentes": [
-     "https://letterboxd.com/film/leon-the-professional/"
-    ]
+     "https://www.rottentomatoes.com/m/leon_the_professional",
+     "https://tv.apple.com/us/movie/umc.cmc.70xcem3uzcezoza6lczyya6ej"
+    ],
+    "fa_titulo": "El profesional (Léon)",
+    "fa_anio": 1994,
+    "fa_url": "https://www.filmaffinity.com/es/film629496.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Crimen 3,91; acción 3,75.",
+    "texto": "Crimen (29 películas, 3,86★) y Francia (16, 3,78★) a la par con tu media.",
     "a_favor": [
-     "Consenso fuerte"
+     "Crimen: 3,86★ de media en 29"
     ],
     "en_contra": [
-     "Comercial"
+     "Francia queda 0,18 por debajo de Letterboxd"
     ]
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:a-thousand-words": {
    "estado": "Pasa",
@@ -49168,28 +49190,30 @@
   },
   "lb:saw-v": {
    "estado": "Pasa",
-   "resumen": "Quinta entrega: Rotten Tomatoes 13% y Letterboxd 2,77. De las peores de la saga según la crítica.",
+   "resumen": "Rotten Tomatoes 13%, Letterboxd 2,77, FilmAffinity 5,4: de las peores de la saga.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.4,
+    "fa_votos": 25661,
     "letterboxd": 2.77,
-    "critica": "Rotten Tomatoes 13%; Letterboxd 2,77",
+    "critica": "Rotten Tomatoes 13%. Saw (2004) 50% como referencia de la saga.",
     "fuentes": [
      "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
-    ]
+    ],
+    "fa_titulo": "Saw V",
+    "fa_anio": 2008,
+    "fa_url": "https://www.filmaffinity.com/es/film245530.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Género crimen: 3,91★, pero esta secuela no tiene nada de autor.",
+    "texto": "Terror: 36 películas tuyas, 3,69★; aun así consenso flojo.",
     "a_favor": [],
-    "en_contra": [
-     "Rotten Tomatoes 13%"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:saw-iv": {
    "estado": "Pasa",
@@ -49222,53 +49246,57 @@
   },
   "lb:saw-iii": {
    "estado": "Pasa",
-   "resumen": "Tercera entrega: Rotten Tomatoes 30%, Letterboxd 3,08. Sube la violencia sin que suba la película.",
+   "resumen": "Rotten Tomatoes 30%, Letterboxd 3,08, FilmAffinity 5,7. Terror comercial, repetitivo.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.7,
+    "fa_votos": 32046,
     "letterboxd": 3.08,
-    "critica": "Rotten Tomatoes 30%; Letterboxd 3,08",
+    "critica": "Rotten Tomatoes 30%. Saw (2004) 50% como referencia de la saga.",
     "fuentes": [
      "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
-    ]
+    ],
+    "fa_titulo": "Saw III",
+    "fa_anio": 2006,
+    "fa_url": "https://www.filmaffinity.com/es/film192074.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas comparables.",
+    "texto": "Terror: 36 películas tuyas, 3,69★; aun así consenso flojo.",
     "a_favor": [],
-    "en_contra": [
-     "Rotten Tomatoes 30%"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:saw-ii": {
    "estado": "Pasa",
-   "resumen": "Segunda entrega: Rotten Tomatoes 37%, Letterboxd 3,3. Mejor que las siguientes, pero secuela de franquicia. Si te interesa la saga, empieza por la primera.",
+   "resumen": "La mejor de las secuelas según Letterboxd (3,3), pero Rotten Tomatoes solo 37% y FilmAffinity 6,2. Terror comercial sin interés de autor.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 55165,
     "letterboxd": 3.3,
-    "critica": "Rotten Tomatoes 37%; Letterboxd 3,3",
+    "critica": "Rotten Tomatoes 37%. Saw (2004) 50% como referencia de la saga.",
     "fuentes": [
      "https://screenrant.com/saw-every-movie-horror-franchise-ranked-rotten-tomatoes/"
-    ]
+    ],
+    "fa_titulo": "Saw II",
+    "fa_anio": 2005,
+    "fa_url": "https://www.filmaffinity.com/es/film697332.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Sin notas tuyas comparables.",
+    "texto": "Terror: 36 películas tuyas, 3,69★; aun así consenso flojo.",
     "a_favor": [],
-    "en_contra": [
-     "Rotten Tomatoes 37%"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:saw": {
    "estado": "Probable",
@@ -49334,28 +49362,32 @@
   },
   "lb:thor": {
    "estado": "Pasa",
-   "resumen": "Marvel de 2011 con Letterboxd 2,9 (casi 2 M de votos). Cine de franquicia sin interés de autor.",
+   "resumen": "Letterboxd 2,9 y FilmAffinity 5,6: la peor valorada de las primeras Marvel en crítica (Metacritic por debajo de 60). Viste una de Branagh (Belfast, 3,5★), un solo dato.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 5.6,
+    "fa_votos": 64047,
     "letterboxd": 2.9,
-    "critica": "Letterboxd 2,9",
+    "critica": "Metacritic por debajo de 60 (cifra exacta no confirmada).",
     "fuentes": [
-     "https://letterboxd.com/film/thor/"
-    ]
+     "https://www.cinemablend.com/news/2491622/the-5-lowest-rated-mcu-movies-so-far"
+    ],
+    "fa_titulo": "Thor",
+    "fa_anio": 2011,
+    "fa_url": "https://www.filmaffinity.com/es/film358790.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Acción y aventura te funcionan en películas de autor; esto es Marvel.",
+    "texto": "Viste una de Branagh (Belfast, 3,5★); un solo dato. Fantasía: 3,57★ en 15.",
     "a_favor": [],
     "en_contra": [
-     "Letterboxd 2,9"
+     "Marvel comercial"
     ]
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-14",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-mole-agent": {
    "estado": "Probable",
@@ -49568,35 +49600,37 @@
    "donde_visto": []
   },
   "lb:the-experiment": {
-   "estado": "En observación",
-   "resumen": "Thriller alemán de 2001 sobre una cárcel simulada: FilmAffinity ~7,2, IMDb 7,7, Letterboxd 3,7. Reseñas divididas (para unos, «rígida y repetitiva»; para otros, terror creciente). Cine alemán: 3,5★ de media.",
+   "estado": "Probable",
+   "resumen": "Thriller alemán sobre un experimento carcelario: Letterboxd 3,7, IMDb 7,7, Rotten Tomatoes ~72%. El thriller es de lo que mejor puntúas (51 películas, 3,86★). No tengo la nota de FilmAffinity.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.2,
-    "fa_votos": 28000,
+    "filmaffinity": null,
+    "fa_votos": null,
     "letterboxd": 3.7,
-    "critica": "FilmAffinity ~7,2 (~28.000 votos); reseñas divididas",
+    "critica": "Rotten Tomatoes ~72% (fuente secundaria); críticas divididas: Toronto Star 3/5, Entertainment Weekly negativa.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film156441.html"
-    ],
-    "fa_titulo": "El experimento",
-    "fa_anio": 2001,
-    "fa_url": "https://www.filmaffinity.com/us/film156441.html"
-   },
-   "encaje": {
-    "texto": "Cine alemán: 8 películas, 3,5★ (-0,46).",
-    "a_favor": [
-     "IMDb 7,7"
-    ],
-    "en_contra": [
-     "Críticas divididas",
-     "Alemania: 3,5★"
+     "https://www.rottentomatoes.com/m/1116582-experiment",
+     "https://www.austinchronicle.com/screens/das-experiment-11917693/"
     ]
    },
-   "fecha": "2026-12-12",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "encaje": {
+    "texto": "Thriller: 3,86★ en 51 películas. Alemania queda más baja (8 películas, 3,5★).",
+    "a_favor": [
+     "Thriller 3,86★"
+    ],
+    "en_contra": [
+     "Cine alemán 3,5★"
+    ]
+   },
+   "fecha": "2026-12-14",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "lb:the-girl-who-kicked-the-hornets-nest": {
    "estado": "Pasa",
@@ -49656,31 +49690,42 @@
    "donde_visto": []
   },
   "lb:creepy": {
-   "estado": "En observación",
-   "resumen": "Kurosawa (Kiyoshi) en modo thriller sobre un vecino inquietante: Letterboxd 3,5. No he encontrado reseñas ni nota de FilmAffinity, así que lo dejo en observación.",
+   "estado": "Probable",
+   "resumen": "Thriller de Kiyoshi Kurosawa: Rotten Tomatoes 91% (53 reseñas), Metacritic 79, Letterboxd 3,5; FilmAffinity 6,0 con 708 votos. Misterio lento y turbio; tu nota media a cine japonés es baja (3 películas, 3,17★).",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.0,
+    "fa_votos": 708,
     "letterboxd": 3.5,
-    "critica": "Letterboxd 3,5; sin reseñas localizadas",
+    "critica": "Rotten Tomatoes 91% (53 reseñas); Metacritic ~79; pasó por Berlín; Time Out y Little White Lies 3/5.",
     "fuentes": [
-     "https://letterboxd.com/film/creepy/"
-    ]
+     "https://www.rottentomatoes.com/m/creepy_2016",
+     "https://variety.com/2016/film/reviews/creepy-review-kiyoshi-kurosawa-1201715993",
+     "https://thefilmstage.com/reviews/berlin-review-creepy/"
+    ],
+    "fa_titulo": "Creepy",
+    "fa_anio": 2016,
+    "fa_url": "https://www.filmaffinity.com/es/film529300.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Crimen: 3,91★ (27). No hay notas tuyas a Kurosawa.",
+    "texto": "Terror, crimen y drama te funcionan; cine japonés no (3 películas, 3,17★).",
     "a_favor": [
-     "Cine japonés de suspense"
+     "Crimen 3,86★ en 29"
     ],
     "en_contra": [
-     "No he podido leer críticas"
+     "Japón 3,17★ en 3 películas"
     ]
    },
-   "fecha": "2026-12-12",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-14",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "En observación"
   },
   "lb:the-invitation-2015": {
    "estado": "Probable",
@@ -49828,13 +49873,38 @@
    "historial": [],
    "estado_antes": null,
    "donde_visto": []
+  },
+  "fu:a useful ghost:2025": {
+   "estado": "En observación",
+   "resumen": "Ganó el Gran Premio de la Semana de la Crítica de Cannes 2025, primera película tailandesa en lograrlo. Comedia fantasmal sobre una aspiradora embrujada; Eye for Film 4,5/5. Sin nota de FilmAffinity ni reparto en datos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Gran Premio Semana de la Crítica de Cannes 2025; Eye for Film 4,5/5, Outlook India 4/5, Ion Cinema 3,5/5; The Film Stage #50 de 2026.",
+    "fuentes": [
+     "https://variety.com/2025/film/reviews/a-useful-ghost-review-haunted-vacuum-cannes-1236406073",
+     "https://www.eyeforfilm.co.uk/review/a-useful-ghost-2025-film-review-by-edin-custo",
+     "https://www.screendaily.com/reviews/a-useful-ghost-review-a-haunted-vacuum-cleaner-collides-with-thailands-recent-past/5204534.article"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-14",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-13 07:14",
+ "actualizado": "2026-12-14 07:13",
  "cuenta": {
   "Imprescindible": 317,
-  "Probable": 536,
-  "En observación": 226,
+  "Probable": 540,
+  "En observación": 223,
   "Pasa": 375
  }
 }
