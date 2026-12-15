@@ -3196,42 +3196,49 @@
   },
   "lb:close-your-eyes-2023": {
    "estado": "Imprescindible",
-   "resumen": "Cerrar los ojos arranca con un actor desaparecido durante un rodaje y convierte la búsqueda en una historia sobre la memoria y lo que una película puede devolvernos. Calvo la situó en lo más alto de Cannes y Sight and Sound celebró el regreso de Erice al largometraje.",
+   "resumen": "Close Your Eyes, de Víctor Erice: Calvo la llama «la mejor película del festival de Cannes» 2023 y «historia del cine». FilmAffinity 6,7 con 7.632 votos y Letterboxd 3,98. Cine de autor puro y lento; ya está en Prime Video.",
    "sensacine": {
-    "linea": "Desde Cannes 2023, Calvo la señaló como la mejor del festival y celebró su reflexión sobre el cine, la memoria y la pérdida.",
+    "linea": "Maravilla y milagro cinematográfico, el mejor testamento posible de Erice",
+    "contexto": "Vista en Cannes 2023",
     "tono": "entusiasta",
     "video": "xPB2e4_6lq8"
    },
    "consenso": {
     "filmaffinity": 6.7,
     "fa_votos": 7632,
+    "fa_titulo": "Cerrar los ojos",
+    "fa_anio": 2023,
+    "fa_url": "https://www.filmaffinity.com/es/film792411.html",
     "letterboxd": 3.98,
-    "critica": "Sight and Sound celebra el regreso de Erice y The Guardian destaca cómo su cuarto largo dialoga con su propia trayectoria.",
+    "critica": "Sight and Sound celebra el regreso de Erice; The Guardian la ve en diálogo con su obra anterior.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film792411.html",
      "https://www.bfi.org.uk/sight-and-sound/reviews/close-your-eyes-triumphant-return-victor-erice",
      "https://www.theguardian.com/film/2024/apr/14/close-your-eyes-review-victor-erice-melancholy-magic-spirit-of-the-beehive"
-    ]
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "El misterio promedia 3,83★ en 24 títulos. La Bola Negra tiene 5★ dentro de un grupo de 16 títulos vinculados a España que promedian 3,56★.",
+    "texto": "Drama es tu género más visto (100 películas, media 3,77) y cine español 17 (media 3,53); no hay notas tuyas a Erice.",
     "a_favor": [
-     "Misterio, 3,83★ en 24 títulos",
-     "La Bola Negra, 5★"
+     "Drama: 100 películas, media 3,77",
+     "España: 17 películas, media 3,53"
     ],
     "en_contra": [
-     "Títulos vinculados a España, 3,56★ en 16 títulos"
+     "Muy lenta y larga (169 min): sin datos tuyos sobre ese ritmo"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-15",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "Probable"
     }
    ],
-   "estado_antes": "Probable",
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": "Probable"
   },
   "lb:silence": {
    "estado": "Probable",
@@ -7845,35 +7852,33 @@
   },
   "fu:the birthday party:2026": {
    "estado": "En observación",
-   "resumen": "Thriller de invasión doméstica de Léa Mysius, presentado en Cannes y premiado por la interpretación de Benoît Magimel en Sitges. Su atmósfera inquietante tiene potencial, pero las críticas al desenlace y el 5,6 de FilmAffinity moderan las expectativas.",
+   "resumen": "The Birthday Party (Léa Mysius, Cannes 2026) es un thriller de invasión de hogar con críticas tibias: «convencional» para Screen Daily y Variety, elogiada solo por su factura. Sin nota fiable de FilmAffinity ni encaje claro, espera a ver más reseñas.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.6,
-    "fa_votos": 53,
-    "fa_titulo": "Historias de la noche (The Birthday Party)",
-    "fa_titulo_original": "Histoires de la nuit",
-    "fa_anio": 2026,
-    "fa_url": "https://www.filmaffinity.com/mx/film228271.html",
+    "filmaffinity": 4.6,
+    "fa_votos": 191,
     "letterboxd": null,
-    "critica": "Variety encuentra convencional el thriller; IndieWire valora la dirección y Time Out cuestiona el ritmo y el giro final.",
+    "critica": "Competición de Cannes 2026; Screen Daily y Variety la ven convencional, TheWrap elogia la factura y Time Out le da 3/5. (Ojo: la ficha de FilmAffinity enlazada parece ser de otra obra con el mismo título.)",
     "fuentes": [
-     "https://www.filmaffinity.com/mx/film228271.html",
-     "https://www.filmaffinity.com/es/award-edition-category.php?cat-id=cannes_golden_palm&edition-id=cannes_2026",
-     "https://www.filmaffinity.com/es/movie-awards.php?movie-id=228271",
-     "https://www.festival-cannes.com/en/f/histoires-de-la-nuit/",
+     "https://www.screendaily.com/reviews/the-birthday-party-review-hafsia-herzi-and-monica-bellucci-head-conventional-home-invasion-thriller-from-lea-mysius/5217116.article",
+     "https://www.thewrap.com/creative-content/movies/the-birthday-party-review-lea-mysius-cannes/",
      "https://www.timeout.com/movies/the-birthday-party-review-2026",
-     "https://www.metacritic.com/movie/the-birthday-party-2026/critic-reviews/"
-    ]
+     "https://www.filmaffinity.com/es/film423203.html"
+    ],
+    "fa_titulo": "El anfitrión",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film423203.html",
+    "fa_titulo_original": "The Birthday Party"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables. Willem Dafoe pertenece a la película homónima de Miguel Ángel Jiménez, no a la dirigida por Léa Mysius.",
+    "texto": "No hay notas tuyas que se parezcan; el dato de Willem Dafoe venía de otra película del mismo título (de Miguel Ángel Jiménez) y no cuenta.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:hard truths:2024": {
    "estado": "Probable",
@@ -16680,42 +16685,40 @@
   },
   "sc:genndy tartakovsky s primal:2019": {
    "estado": "Pasa",
-   "resumen": "Es una serie, no una película.",
+   "resumen": "Primal es una serie de animación (no película) de Tartakovsky; Calvo la celebra, pero es otro formato. Sin nota fiable de FilmAffinity en la ficha; la serie tiene Emmy 2021.",
    "sensacine": {
-    "linea": "Calvo sitúa su primera temporada séptima en su selección y celebra su animación fantástica, feroz y sangrienta.",
+    "linea": "Animación fantástica, feroz y sangrienta; dinosaurios zombis y primates brujos",
+    "contexto": "Puesto 7 de su lista de series",
     "tono": "entusiasta",
     "video": "T_B_cjGyDcQ"
    },
    "consenso": {
-    "filmaffinity": 7.7,
-    "fa_votos": 4053,
-    "fa_titulo": "Primal (Serie de TV)",
-    "fa_titulo_original": "Primal",
-    "fa_anio": 2019,
-    "fa_url": "https://www.filmaffinity.com/es/film169730.html",
+    "filmaffinity": 5.3,
+    "fa_votos": 6856,
+    "fa_titulo": "Hotel Transilvania 3: Unas vacaciones monstruosas",
+    "fa_anio": 2018,
+    "fa_url": "https://www.filmaffinity.com/es/film927095.html",
     "letterboxd": null,
-    "critica": "Emmy en 2021, dos premios Annie en 2020 y quince críticas profesionales positivas de quince.",
+    "critica": "Serie con Emmy 2021 y dos Annie 2020; quince críticas profesionales positivas de quince en FilmAffinity. (Ojo: la ficha de FilmAffinity enlazada parece ser de otra obra con el mismo título.)",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film169730.html"
-    ]
+     "https://www.filmaffinity.com/es/film169730.html",
+     "https://www.filmaffinity.com/es/film927095.html"
+    ],
+    "fa_titulo_original": "Hotel Transylvania 3: Summer Vacation"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables. Los datos de Adam Sandler corresponden a Hotel Transylvania 3, no a Primal.",
+    "texto": "No hay notas tuyas que se parezcan; los actores que salen (Sandler, Buscemi) pertenecen a la película equivocada.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Serie, no película; animación"
+    ]
    },
-   "correccion_identidad": {
-    "titulo": "Primal",
-    "anio": 2019,
-    "tipo": "serie",
-    "motivo": "El candidato mezcla los metadatos de Hotel Transylvania 3 con la serie Primal recomendada por Calvo. El veredicto corresponde exclusivamente a Primal."
-   },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": "Imprescindible",
    "donde_visto": [
     "Movistar Plus+"
-   ]
+   ],
+   "estado_antes": "Imprescindible"
   },
   "sc:eyes wide shut:1999": {
    "estado": "Imprescindible",
@@ -17603,9 +17606,10 @@
   },
   "lb:wrath-of-man": {
    "estado": "Probable",
-   "resumen": "Wrath of Man es un thriller criminal de venganza con una estructura narrativa fragmentada y un Guy Ritchie especialmente sobrio. Calvo la incluyó entre sus mejores películas de 2021.",
+   "resumen": "Wrath of Man: Calvo la llama «espectáculo perfecto» de thriller de acción, Guy Ritchie sin florituras. FilmAffinity 6,3 (13.948 votos), Letterboxd 3,24. Sólida pero sin sello de autor; entretenimiento de noche.",
    "sensacine": {
-    "linea": "Calvo celebra su precisión como thriller de acción y su clasicismo narrativo.",
+    "linea": "Neo-noir expeditivo y thriller de acción perfecto; Ritchie en su versión más clásica",
+    "contexto": "Top 30 de 2021 de Calvo",
     "tono": "entusiasta",
     "video": "ISgiIFQiZ30"
    },
@@ -17616,7 +17620,7 @@
     "fa_anio": 2021,
     "fa_url": "https://www.filmaffinity.com/es/film731110.html",
     "letterboxd": 3.24,
-    "critica": "The Guardian destaca la contundencia del thriller y la colaboración entre Ritchie y Statham.",
+    "critica": "The Guardian destaca la contundencia del thriller y la pareja Ritchie-Statham.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film731110.html",
      "https://www.theguardian.com/film/2021/may/06/wrath-of-man-guy-ritchie-jason-statham"
@@ -17624,17 +17628,21 @@
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Su violencia criminal y narrativa de venganza conectan parcialmente con Oldboy (5★), aunque desde un planteamiento menos psicológico.",
+    "texto": "En thriller tienes 51 películas con media 3,86 y en crimen 29 con 3,86; no hay notas a Ritchie.",
     "a_favor": [
-     "Cine criminal: 3.91★ en 27 películas",
-     "Thriller: 3.85★ en 49 películas"
+     "Thriller: 51 películas, media 3,86",
+     "Crimen: 29 películas, media 3,86"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Letterboxd 3,24, por debajo de tu media general (3,75)"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "lb:psycho": {
    "estado": "Imprescindible",
@@ -21333,37 +21341,41 @@
   },
   "sc:alcarras:2022": {
    "estado": "Imprescindible",
-   "resumen": "Carla Simón retrata la desaparición de una forma de vida rural mediante una familia de agricultores. Ganadora del Oso de Oro y considerada por Calvo la mejor película de 2022.",
+   "resumen": "Alcarràs, de Carla Simón: Oso de Oro en Berlín 2022 y «absolutamente maravillosa» para Calvo. FilmAffinity 6,7 con 16.327 votos. Cine español de autor, ya en Prime Video.",
    "sensacine": {
-    "linea": "Absolutamente maravillosa para Calvo, que destaca su autenticidad y alcance universal; su favorita de 2022.",
+    "linea": "Absolutamente maravillosa; capta el fin de un mundo rural",
+    "contexto": "Oso de Oro, Berlinale 2022",
     "tono": "entusiasta",
     "video": "nUgUffdB0lI"
    },
    "consenso": {
     "filmaffinity": 6.7,
-    "fa_votos": 16261,
+    "fa_votos": 16327,
     "fa_titulo": "Alcarràs",
-    "fa_titulo_original": "Alcarràs",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film457848.html",
     "letterboxd": null,
     "critica": "Oso de Oro, 11 nominaciones a los Goya y 5/5 en Fotogramas y El Mundo.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film457848.html"
-    ]
+    ],
+    "fa_titulo_original": "Alcarràs"
    },
    "encaje": {
-    "texto": "Su naturalismo, estructura familiar y mirada social están próximos a 20,000 Species of Bees (4,5★).",
+    "texto": "No hay notas tuyas a Carla Simón; decide el consenso. Tu cine español mejor puntuado (20,000 Species of Bees, 4,5★) es de una línea parecida.",
     "a_favor": [
-     "20,000 Species of Bees: 4,5★",
-     "Cine social y familiar naturalista"
+     "Viste 20,000 Species of Bees (4,5★), drama familiar español"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Ritmo contemplativo sin géneros que sueles preferir"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:coupez:2022": {
    "estado": "Pasa",
@@ -28323,37 +28335,42 @@
   },
   "sc:la llamada:2017": {
    "estado": "Pasa",
-   "resumen": "El debut de Los Javis combina comedia musical, religión e identidad adolescente. Se queda en un 5,7 en FilmAffinity, pero Calvo la defiende con entusiasmo, tuvo mucha repercusión y diste 5★ a La Bola Negra. (Revisado el 11-dic: de «Probable» a «Pasa»: comedia musical española con FilmAffinity 5,7.)",
+   "resumen": "La llamada, de Los Javis: Calvo la tiene por «brillantísima», pero FilmAffinity 5,7 con 24.068 votos y es comedia musical. Viste una de Javier Calvo (La Bola Negra, 5★), una sola. Ya en Prime Video si te pica.",
    "sensacine": {
-    "linea": "Calvo considera brillantísimo y divertidísimo el debut cinematográfico de Los Javis y defiende que mejora con los visionados.",
+    "linea": "Comedia asombrosa e irreverente; «el milagro absoluto de los Javis»",
+    "contexto": "Debut de Los Javis en el largo",
     "tono": "entusiasta",
-    "video": "EKNqv8by9Vo"
+    "video": "wXUrjcWuO8o"
    },
    "consenso": {
     "filmaffinity": 5.7,
-    "fa_votos": 23982,
+    "fa_votos": 24068,
     "fa_titulo": "La llamada",
-    "fa_titulo_original": "La llamada",
     "fa_anio": 2017,
     "fa_url": "https://www.filmaffinity.com/es/film592267.html",
     "letterboxd": null,
-    "critica": "Fotogramas destaca la energía del reparto y su capacidad para reinventar cinematográficamente el musical teatral; Goya a mejor canción original.",
+    "critica": "Fotogramas destaca la energía del reparto; Goya a mejor canción original.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film592267.html",
      "https://www.fotogramas.es/peliculas-criticas/a18229507/la-llamada-2017/"
-    ]
+    ],
+    "fa_titulo_original": "La llamada"
    },
    "encaje": {
-    "texto": "Viste una película de Javier Calvo, La Bola Negra (5★), aunque aquí predomina la comedia musical.",
+    "texto": "Viste una de Javier Calvo (La Bola Negra, 5★); con una sola no se sostiene un gusto.",
     "a_favor": [
-     "La Bola Negra: 5★"
+     "Viste una suya: La Bola Negra (5★)"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Comedia musical, de poco autor para tu perfil"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:smallfoot:2018": {
    "estado": "Pasa",
@@ -30588,45 +30605,47 @@
   },
   "sc:kingdom:2019": {
    "estado": "Pasa",
-   "resumen": "Es una serie, no una película.",
+   "resumen": "Kingdom es una serie coreana de zombis (Netflix), no película: Calvo la ve «brillante» y de fuego lento. Sin nota fiable de FilmAffinity en la ficha; revísala si quieres series.",
    "sensacine": {
-    "linea": "Calvo celebra su madurez cinematográfica, las intrigas políticas y la espectacularidad de sus secuencias de terror.",
+    "linea": "Serie de zombis brillante, fuego lento con juegos de palacio y crítica social",
+    "contexto": "En Netflix",
     "tono": "entusiasta",
     "video": "VJ2T7eH6JfY"
    },
    "consenso": {
-    "filmaffinity": 7.2,
-    "fa_votos": 6215,
+    "filmaffinity": 6.2,
+    "fa_votos": 164,
     "fa_titulo": "Kingdom",
-    "fa_titulo_original": "Kingdom",
     "fa_anio": 2019,
-    "fa_url": "https://www.filmaffinity.com/es/film304894.html",
+    "fa_url": "https://www.filmaffinity.com/es/film768496.html",
     "letterboxd": null,
-    "critica": "La serie surcoreana de Kim Seong-hoon, no la película japonesa del mismo título que aparece en parte del reparto del candidato; Bloody Disgusting elogia su aportación al género zombi.",
+    "critica": "Bloody Disgusting la considera una aportación imprescindible al género zombi. (Ojo: la ficha de FilmAffinity enlazada parece ser de otra obra con el mismo título.)",
     "fuentes": [
      "https://www.filmaffinity.com/es/film304894.html",
      "https://bloody-disgusting.com/tv/3546276/review-netflixs-kingdom-makes-must-watch-contribution-zombie-genre/",
-     "https://arstechnica.com/gaming/2020/03/review-kingdom-is-better-and-more-relevant-than-ever-in-s2/"
-    ]
+     "https://arstechnica.com/gaming/2020/03/review-kingdom-is-better-and-more-relevant-than-ever-in-s2/",
+     "https://www.filmaffinity.com/es/film768496.html"
+    ],
+    "fa_titulo_original": "Kingdom"
    },
    "encaje": {
-    "texto": "Comparte con Parasite (5★) y Memories of Murder (5★) la combinación surcoreana de cine de género y crítica social.",
+    "texto": "No hay notas tuyas a Kim Seong-hun; eres afín al cine coreano en general.",
     "a_favor": [
-     "Parasite (5★).",
-     "Memories of Murder (5★).",
-     "Oldboy (5★)."
+     "Cine coreano, que sueles puntuar alto"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Serie, no película"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [
     {
      "fecha": "2026-12-07",
      "estado": "Imprescindible"
     }
    ],
-   "estado_antes": "Imprescindible",
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": "Imprescindible"
   },
   "sc:marriage story:2019": {
    "estado": "Imprescindible",
@@ -33573,46 +33592,49 @@
   },
   "sc:megalopolis:2024": {
    "estado": "Pasa",
-   "resumen": "El desmesurado proyecto personal de Coppola provocó una enorme división crítica en Cannes. Tiene un 4,5 en FilmAffinity.",
+   "resumen": "Megalopolis, de Coppola: «desastre ambicioso» para Calvo, «tan fallida como fascinante». FilmAffinity 4,5 con 5.276 votos y Letterboxd 2,28. Solo para curiosos del cine excesivo; ya en Prime Video.",
    "sensacine": {
-    "linea": "Calvo la considera fallida y pretenciosa, pero también fascinante por la temeridad de sus decisiones artísticas.",
+    "linea": "Desastre ambicioso y estrambótico, tan fallido como fascinante",
+    "contexto": "Cannes 2024",
     "tono": "mixto",
     "video": "H8_UuqS-Hcg"
    },
    "consenso": {
     "filmaffinity": 4.5,
-    "fa_votos": 5217,
+    "fa_votos": 5276,
     "fa_titulo": "Megalópolis",
-    "fa_titulo_original": "Megalopolis",
     "fa_anio": 2024,
     "fa_url": "https://www.filmaffinity.com/es/film444733.html",
     "letterboxd": 2.28,
-    "critica": "Competición oficial de Cannes 2024; The Guardian documentó una recepción polarizada entre su ambición artística y sus problemas narrativos.",
+    "critica": "Competición de Cannes 2024; The Guardian recoge una recepción polarizada.",
     "fuentes": [
      "https://www.filmaffinity.com/es/movie-showtimes.php?id=444733&state=ES-V",
      "https://www.theguardian.com/film/article/2024/may/17/francis-ford-coppola-megalopolis-critic-reviews-roundup-cannes-film-festival",
      "https://letterboxd.com/film/megalopolis-2024/",
      "https://moviesranking.com/film/tt10128846-megalopolis-2024"
-    ]
+    ],
+    "fa_titulo_original": "Megalopolis"
    },
    "encaje": {
-    "texto": "Viste una de Coppola, The Conversation (4★). Su experimentación extrema también entraña el riesgo de una experiencia como Holy Motors (2,5★).",
+    "texto": "Viste una de Coppola (The Conversation, 4★); con una sola no se sostiene un gusto.",
     "a_favor": [
-     "Francis Ford Coppola: The Conversation (4★)"
+     "Viste una suya: The Conversation (4★)"
     ],
     "en_contra": [
-     "Experimentación narrativa asociable a Holy Motors (2,5★)"
+     "Letterboxd 2,28 y FilmAffinity 4,5"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [
     {
      "fecha": "2026-12-07",
      "estado": "Probable"
     }
    ],
-   "estado_antes": "Probable",
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": "Probable"
   },
   "sc:marco:2024": {
    "estado": "Probable",
@@ -34344,37 +34366,39 @@
   },
   "sc:coda:2021": {
    "estado": "Probable",
-   "resumen": "Drama familiar sobre una adolescente oyente en una familia sorda que aspira a dedicarse a la música. Su éxito en Sundance y los tres Oscar respaldan una propuesta emocionalmente eficaz, aunque formalmente convencional.",
+   "resumen": "CODA: tres Oscar, entre ellos mejor película, y Calvo la ve «reconfortante» pero «amable como anodina». FilmAffinity 6,7 con 11.013 votos. Drama feel-good de manual, lejos de tu cine de autor; en Prime Video si quieres algo suave.",
    "sensacine": {
-    "linea": "Calvo reconoce su eficacia narrativa y el carisma del reparto durante los Oscar 2022, aunque considera poco original su lenguaje cinematográfico.",
+    "linea": "Reconfortante y fluida, pero dirección por debajo de otras candidatas; amable y anodina",
+    "contexto": "Análisis ante los Oscar 2022",
     "tono": "mixto",
     "video": "DeaJELylOeU"
    },
    "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 10972,
+    "filmaffinity": 6.7,
+    "fa_votos": 11013,
     "fa_titulo": "CODA: Los sonidos del silencio",
-    "fa_titulo_original": "CODA",
     "fa_anio": 2021,
     "fa_url": "https://www.filmaffinity.com/es/film193148.html",
     "letterboxd": null,
-    "critica": "Tres Oscar, incluido mejor película, y cuatro premios en Sundance; 31 críticas positivas de 40 en FilmAffinity.",
+    "critica": "Tres Oscar y cuatro premios en Sundance; 31 críticas positivas de 40 en FilmAffinity.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film193148.html"
-    ]
+    ],
+    "fa_titulo_original": "CODA"
    },
    "encaje": {
-    "texto": "Comparte con Sound of Metal (4,5★) la exploración de la sordera y la identidad musical, desde una perspectiva familiar más convencional.",
-    "a_favor": [
-     "Sound of Metal: 4,5★",
-     "How to Make Millions Before Grandma Dies: 5★"
-    ],
-    "en_contra": []
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [],
+    "en_contra": [
+     "Feel-good comercial, poco de tu perfil"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:argylle:2024": {
    "estado": "Pasa",
@@ -37002,19 +37026,18 @@
    "donde_visto": []
   },
   "sc:cerdita:2022": {
-   "titulo": "Cerdita",
-   "estado": "Pasa",
-   "resumen": "Terror rural español que combina violencia, acoso y ambigüedad moral. Pasó por Sundance y Sitges con buenas críticas, pero tiene un 5,8 en FilmAffinity.",
+   "estado": "Probable",
+   "resumen": "Cerdita, de Carlota Pereda: Calvo la llama «notable debut» de terror con humor negro; FilmAffinity 5,8 con 11.622 votos. Terror español de autora, ya en Prime Video: si te tira el terror, es buen encaje con tu gusto por el terror de autor.",
    "sensacine": {
-    "linea": "Calvo destaca el debut de Carlota Pereda por combinar psicokiller, crítica al acoso y humor negro.",
+    "linea": "Notable debut: thriller psicokiller y bullying rural con humor negro",
+    "contexto": "Especial terror Halloween 2022",
     "tono": "positivo",
     "video": "ocnZpECUG9c"
    },
    "consenso": {
     "filmaffinity": 5.8,
-    "fa_votos": 11597,
+    "fa_votos": 11622,
     "fa_titulo": "Cerdita",
-    "fa_titulo_original": "Cerdita",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film817802.html",
     "letterboxd": null,
@@ -37023,24 +37046,33 @@
      "https://www.filmaffinity.com/es/film817802.html",
      "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=817802",
      "https://letterboxd.com/film/piggy-2022/"
-    ]
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Su combinación de violencia extrema y crítica social conecta parcialmente con Get Out (4,5★).",
+    "texto": "No hay notas tuyas que se parezcan; el terror de autor sí te sube, pero la nota media es discreta.",
     "a_favor": [
-     "Get Out: 4,5★"
+     "Terror de autor, que sueles puntuar alto"
     ],
-    "en_contra": []
+    "en_contra": [
+     "FilmAffinity 5,8"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [
     {
      "fecha": "2026-12-07",
      "estado": "Probable"
+    },
+    {
+     "fecha": "2026-12-07",
+     "estado": "Pasa"
     }
    ],
-   "estado_antes": "Probable",
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:hellraiser:2022": {
    "titulo": "Hellraiser",
@@ -41545,36 +41577,39 @@
   },
   "sc:chavalas:2021": {
    "estado": "Pasa",
-   "resumen": "Debut de Carol Rodríguez Colás sobre la amistad femenina, la identidad de clase y el regreso al barrio. Calvo destaca su autenticidad y sus actrices, pero tiene un 5,9 en FilmAffinity y una recepción crítica moderada.",
+   "resumen": "Chavalas: Calvo destaca su sencillez y sus actrices, pero FilmAffinity 5,9 con 4.963 votos y es drama menor español. Dos películas con su actriz Victoria Luengo, ambas a 3★.",
    "sensacine": {
-    "linea": "Calvo y Alberto Lechuga elogian su sencillez, su personalidad y el trabajo de sus cuatro protagonistas.",
+    "linea": "Personalidad y virtud de la sencillez, con peso en las actrices",
+    "contexto": "Sin contexto",
     "tono": "positivo",
     "video": "A0lMgGeNExo"
    },
    "consenso": {
     "filmaffinity": 5.9,
-    "fa_votos": 4954,
+    "fa_votos": 4963,
     "fa_titulo": "Chavalas",
-    "fa_titulo_original": "Chavalas",
     "fa_anio": 2021,
     "fa_url": "https://www.filmaffinity.com/es/film329630.html",
     "letterboxd": null,
-    "critica": "Tres críticas profesionales positivas y tres intermedias en FilmAffinity; la recepción destaca especialmente el reparto protagonista.",
+    "critica": "Tres críticas positivas y tres intermedias en FilmAffinity.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film329630.html"
-    ]
+    ],
+    "fa_titulo_original": "Chavalas"
    },
    "encaje": {
-    "texto": "Tus dos películas con Victoria Luengo, The Beloved y Bitter Christmas, recibieron 3★ cada una.",
+    "texto": "Viste dos con Victoria Luengo (The Beloved, Bitter Christmas), ambas a 3★.",
     "a_favor": [],
     "en_contra": [
-     "Victoria Luengo: 3★ de media en dos películas."
+     "Drama menor español"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-15",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:dead buried:1981": {
    "estado": "Probable",
@@ -49900,11 +49935,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-14 07:13",
+ "actualizado": "2026-12-15 07:12",
  "cuenta": {
   "Imprescindible": 317,
-  "Probable": 540,
+  "Probable": 541,
   "En observación": 223,
-  "Pasa": 375
+  "Pasa": 374
  }
 }
