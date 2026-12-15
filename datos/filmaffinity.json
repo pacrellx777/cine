@@ -899,21 +899,17 @@
    "por": "wikidata"
   },
   "lb:the-experiment": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-09",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film156441.html",
-     "titulo": "El experimento",
-     "anio": 2001,
-     "nota": 7.2,
-     "votos": 28460,
-     "directores": [
-      "Oliver Hirschbiegel"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 7.2,
+   "votos": 28462,
+   "url": "https://www.filmaffinity.com/es/film156441.html",
+   "titulo_fa": "El experimento",
+   "anio_fa": 2001,
+   "titulo_original_fa": "Das experiment",
+   "directores_fa": [
+    "Oliver Hirschbiegel"
+   ],
+   "fecha": "2026-12-15",
+   "por": "wikidata"
   },
   "lb:mirror": {
    "nota": 7.7,
@@ -17754,7 +17750,8 @@
    "directores_fa": [
     "Laura Citarella"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:cerdita:2022": {
    "nota": 5.8,
@@ -18016,7 +18013,8 @@
    "directores_fa": [
     "Orson Welles"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-13",
+   "por": "wikidata"
   },
   "sc:maria candelaria:1944": {
    "nota": 7.2,
@@ -18029,7 +18027,24 @@
     "Emilio Fernández"
    ],
    "fecha": "2026-12-13"
+  },
+  "fu:a useful ghost:2025": {
+   "dudosa": true,
+   "ultimo_intento": "2026-12-15",
+   "candidatos": [
+    {
+     "url": "https://www.filmaffinity.com/es/film659941.html",
+     "titulo": "Un fantasma útil",
+     "anio": 2025,
+     "nota": 5.6,
+     "votos": 485,
+     "directores": [
+      "Ratchapoom Boonbunchachoke"
+     ],
+     "serie": false
+    }
+   ]
   }
  },
- "actualizado": "2026-12-14 05:21"
+ "actualizado": "2026-12-15 02:59"
 }
