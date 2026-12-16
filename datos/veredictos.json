@@ -634,38 +634,44 @@
   },
   "os:fjord": {
    "estado": "Probable",
-   "resumen": "Fjord merece hueco por la Palma de Oro: Cristian Mungiu convierte un conflicto entre una familia religiosa y los servicios de protección infantil noruegos en un drama sobre quién decide qué es cuidar bien de un hijo.",
+   "resumen": "Palma de Oro en Cannes 2026, de Cristian Mungiu, con Sebastian Stan y Renate Reinsve. La crítica está dividida (Time Out 3/5, Tom's Guide 2/5, Little White Lies la ve dura y mal lograda), pero FilmAffinity le da 7,0 con 531 votos. Cine de festival y de autor: merece verla, sin esperar una obra maestra.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.0,
-    "fa_votos": 502,
-    "letterboxd": 3.71,
-    "critica": "Palma de Oro en Cannes 2026, 91 % en Rotten Tomatoes y 78 en Metacritic.",
+    "fa_votos": 531,
+    "letterboxd": null,
+    "fa_titulo": "Fjord",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film986738.html",
+    "critica": "Palma de Oro en Cannes 2026; crítica dividida: Variety y SCMP (4/5) a favor, Tom's Guide 2/5 y BFI «poco desarrollada».",
     "fuentes": [
-     "https://www.filmaffinity.com/mx/movie-showtimes.php?id=986738",
-     "https://www.festival-cannes.com/en/f/fjord/",
-     "https://www.rottentomatoes.com/m/fjord",
-     "https://www.metacritic.com/movie/fjord/",
-     "https://www.filmdraft.co/movies/fjord"
-    ]
+     "https://www.filmaffinity.com/es/film986738.html",
+     "https://www.timeout.com/movies/fjord-review-2026",
+     "https://au.variety.com/2026/film/reviews/fjord-review-sebastian-stan-renate-reinsve-36724/",
+     "https://www.screendaily.com/reviews/fjord-review-sebastian-stan-and-renate-reinsve-intrigue-in-cristian-mungius-underpowered-norway-set-drama/5216920.article"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Tus dos películas con Renate Reinsve promedian 3,25★ frente a tu media de 3,76★.",
-    "a_favor": [],
+    "texto": "Solo hay un dato: viste dos películas con Renate Reinsve (Sentimental Value 3,5★, Backrooms 3,0★), por debajo de tu media. No hay notas tuyas a Mungiu.",
+    "a_favor": [
+     "Palma de Oro y cine de festival"
+    ],
     "en_contra": [
-     "Sentimental Value, 3,5★",
-     "Backrooms, 3★"
+     "Reinsve: dos películas, media 3,25★ (tu media general 3,75)"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-16",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación",
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "os:naza": {
    "estado": "Probable",
@@ -28231,39 +28237,50 @@
    "donde_visto": []
   },
   "sc:sen to chihiro no kamikakushi:2001": {
-   "estado": "Probable",
-   "resumen": "La gran fábula fantástica de Miyazaki sobre la identidad, el crecimiento y la codicia. Ganó el Oso de Oro y el Óscar, aunque tu experiencia previa con Miyazaki no fue especialmente buena.",
+   "estado": "Imprescindible",
+   "resumen": "Para Calvo (SensaCine) es «la mejor película de animación del siglo XXI». Metacritic 96, Rotten Tomatoes 96 %, FilmAffinity 8,1 con más de 117.000 votos y Oso de Oro en Berlín. Ojo: solo viste de Miyazaki The Boy and the Heron (2,5★), así que tu encaje es incierto; el consenso es tan fuerte que merece verla igualmente.",
    "sensacine": {
-    "linea": "Calvo la considera la mejor película de animación del siglo XXI por su imaginación, humanismo y sensibilidad ecologista.",
-    "tono": "entusiasta",
+    "linea": "La mejor película de animación del siglo XXI, obra de un humanista y ecologista con imaginación sin límites.",
+    "contexto": "Calvo en un vídeo de SensaCine; en otros tres solo la menciona sin opinión.",
+    "tono": "positivo",
     "video": "wB8ch8zcqxI"
    },
    "consenso": {
     "filmaffinity": 8.1,
-    "fa_votos": 117394,
+    "fa_votos": 117417,
+    "letterboxd": null,
     "fa_titulo": "El viaje de Chihiro",
-    "fa_titulo_original": "Sen to Chihiro no Kamikakushi",
     "fa_anio": 2001,
     "fa_url": "https://www.filmaffinity.com/es/film759533.html",
-    "letterboxd": null,
-    "critica": "Oso de Oro en Berlín y Óscar a mejor animación; Roger Ebert le concede su máxima valoración.",
+    "critica": "Metacritic 96 y Rotten Tomatoes 96 %; Oso de Oro en Berlín y Óscar a mejor animación.",
     "fuentes": [
-     "https://www.filmaffinity.com/en/film759533.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.filmaffinity.com/es/film759533.html",
+     "https://www.rottentomatoes.com/m/spirited_away",
+     "https://m.imdb.com/title/tt0245429/criticreviews",
      "https://www.rogerebert.com/reviews/spirited-away-2002"
-    ]
+    ],
+    "fa_titulo_original": "Sen to Chihiro no kamikakushi"
    },
    "encaje": {
-    "texto": "Viste una película de Miyazaki, The Boy and the Heron (2,5★), que comparte su fantasía simbólica y onírica.",
-    "a_favor": [],
+    "texto": "Viste una sola película de Miyazaki (The Boy and the Heron, 2,5★), así que no hay base para decir que te guste su cine.",
+    "a_favor": [
+     "Consenso excepcional"
+    ],
     "en_contra": [
-     "The Boy and the Heron (2,5★)"
+     "Una sola nota de Miyazaki: 2,5★ (1,4 por debajo de Letterboxd)"
     ]
    },
-   "fecha": "2026-12-07",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-16",
+   "historial": [
+    {
+     "fecha": "2026-12-07",
+     "estado": "Probable"
+    }
+   ],
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "Probable"
   },
   "sc:godzilla king of the monsters:2019": {
    "estado": "Pasa",
@@ -48895,32 +48912,38 @@
   },
   "lb:flipped": {
    "estado": "Pasa",
-   "resumen": "Comedia romántica adolescente con críticas flojas (Metacritic 45, Rotten Tomatoes 54%). Es romance, un género donde sueles puntuar por debajo de la media. No hay motivo para priorizarla.",
+   "resumen": "Comedia romántica juvenil de Rob Reiner: Metacritic 45 y Rotten Tomatoes 54 % con 76 reseñas, aunque el público la quiere (Letterboxd 3,81; FilmAffinity 6,9). Romance suave sin interés de autor; tu media en romance es 3,5★, por debajo de tu media general.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.9,
     "fa_votos": 9480,
     "letterboxd": 3.81,
-    "critica": "Metacritic 45 (24 reseñas); Rotten Tomatoes 54%",
-    "fuentes": [
-     "https://www.rottentomatoes.com/m/flipped"
-    ],
     "fa_titulo": "Flipped",
-    "fa_titulo_original": null,
     "fa_anio": 2010,
-    "fa_url": "https://www.filmaffinity.com/es/film562428.html"
+    "fa_url": "https://www.filmaffinity.com/es/film562428.html",
+    "critica": "Metacritic 45 y Rotten Tomatoes 54 % (76 reseñas): crítica tibia, público mucho más favorable.",
+    "fuentes": [
+     "https://www.rottentomatoes.com/m/flipped",
+     "https://www.rogerebert.com/reviews/flipped-2010",
+     "https://m.imdb.com/title/tt0817177/criticreviews"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Romance: tu media es 3,5★ (11 películas), 0,47 por debajo de Letterboxd.",
-    "a_favor": [],
+    "texto": "Tu media en romance (11 películas) es 3,5★, por debajo de tu media general de 3,75; en drama estás en 3,77.",
+    "a_favor": [
+     "Drama: media 3,77★ (100 películas)"
+    ],
     "en_contra": [
-     "Romance: 3,5★ de media, por debajo de la media general"
+     "Romance: media 3,5★, 0,47 por debajo de Letterboxd"
     ]
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-16",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:lady-bird": {
    "estado": "Pasa",
@@ -49935,10 +49958,10 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-15 07:12",
+ "actualizado": "2026-12-16 07:12",
  "cuenta": {
-  "Imprescindible": 317,
-  "Probable": 541,
+  "Imprescindible": 318,
+  "Probable": 540,
   "En observación": 223,
   "Pasa": 374
  }
