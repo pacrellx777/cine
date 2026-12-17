@@ -18335,39 +18335,44 @@
   },
   "lb:the-godfather": {
    "estado": "Imprescindible",
-   "resumen": "La gran tragedia familiar del cine de gánsters, con una construcción de personajes extraordinaria. Prioridad máxima por tu 5★ a GoodFellas y su excepcional consenso.",
+   "resumen": "The Godfather es la referencia del cine de gánsters: FilmAffinity 9,0 con 179.000 votos y Metacritic 100. Si no la has visto, es el momento. Encaja con tu gusto por el crimen de autor (GoodFellas 5★) y con The Conversation de Coppola (4★).",
    "sensacine": {
-    "linea": "Calvo la considera una obra maestra inapelable por su equilibrio entre melodrama y cine criminal.",
+    "linea": "«Una obra maestra inapelable»: Calvo la ve como clasicismo insólito en los años 70, en una revisión retrospectiva.",
+    "contexto": "Revisión retrospectiva de la película",
     "tono": "entusiasta",
     "video": "pSKWXLAWL_c"
    },
    "consenso": {
     "filmaffinity": 9.0,
-    "fa_votos": 179192,
+    "fa_votos": 179215,
+    "letterboxd": 4.51,
     "fa_titulo": "El padrino",
-    "fa_titulo_original": "The Godfather",
     "fa_anio": 1972,
     "fa_url": "https://www.filmaffinity.com/es/film809297.html",
-    "letterboxd": 4.51,
-    "critica": "Tres Óscar, incluido mejor película; Roger Ebert le otorgó 4/4 y destacó su perspectiva interna de la mafia.",
+    "critica": "Metacritic 100 (16 reseñas) y Rotten Tomatoes 97%; tres Óscar, incluido mejor película.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film809297.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.wikidata.org/wiki/Q47703",
      "https://www.rogerebert.com/reviews/great-movie-the-godfather-1972"
-    ]
+    ],
+    "fa_titulo_original": "The Godfather"
    },
    "encaje": {
-    "texto": "GoodFellas (5★) comparte su universo criminal. Viste una película de Coppola, The Conversation (4★).",
+    "texto": "Viste una sola película de Coppola (The Conversation, 4★). El género sí te pega: en crimen tu media es 3,86 con cinco 5★ (GoodFellas, Memories of Murder).",
     "a_favor": [
-     "Cine criminal: 3.91★ en 27 películas",
-     "GoodFellas: 5★"
+     "Crimen: 29 películas, media 3,86",
+     "Drama: 100 películas, media 3,77"
     ],
-    "en_contra": []
+    "en_contra": [
+     "De Coppola solo viste The Conversation (4★), una sola película"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-17",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:zack-snyders-justice-league": {
    "estado": "Probable",
@@ -49958,7 +49963,7 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-16 07:12",
+ "actualizado": "2026-12-17 07:07",
  "cuenta": {
   "Imprescindible": 318,
   "Probable": 540,
