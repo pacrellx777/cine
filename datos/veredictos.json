@@ -1545,34 +1545,41 @@
   },
   "sc:together:2024": {
    "estado": "Probable",
-   "resumen": "Alison Brie y Dave Franco interpretan a una pareja cuya dependencia se vuelve física. The Guardian celebró la premisa en Sundance, Calvo y Ángel Sala destacaron los efectos prácticos y FilmAffinity le da un 6,2.",
+   "resumen": "Body horror con comedia romántica de Michael Shanks: Metacritic 76, Rotten Tomatoes 89% y FilmAffinity 6,2 con 7.483 votos. Calvo la vio en Sitges y la defiende por los efectos prácticos y el tono. Buen terror de autor pequeño, no una obra mayor; sin notas tuyas que se parezcan, decide el consenso.",
    "sensacine": {
-    "linea": "En su comentario de festival, Calvo y Ángel Sala celebraron la combinación de comedia romántica y terror corporal, los efectos prácticos y la pareja protagonista.",
+    "linea": "Comedia romántica fusionada con body horror, con efectos prácticos y buena pareja protagonista",
+    "contexto": "Vista en el Festival de Sitges 2024",
     "tono": "entusiasta",
     "video": "1eW-K_lsjRw"
    },
    "consenso": {
     "filmaffinity": 6.2,
-    "fa_votos": 7314,
+    "fa_votos": 7483,
     "letterboxd": null,
-    "critica": "The Guardian valora en Sundance cómo Michael Shanks convierte la codependencia en terror corporal con Alison Brie y Dave Franco.",
+    "fa_titulo": "Together",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film781511.html",
+    "critica": "Metacritic 76 (13 reseñas); Rotten Tomatoes 89% (244); estrenada en Sundance.",
     "fuentes": [
-     "https://www.filmaffinity.com/co/film781511.html",
-     "https://letterboxd.com/film/together-2025/",
-     "https://www.theguardian.com/film/2025/jan/28/together-review-sundance-horror-film"
-    ]
+     "https://rottentomatoes.com/m/together_2025",
+     "https://m.imdb.com/title/tt31184028/criticreviews"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "No hay notas tuyas que se parezcan a esta película; se decide por el consenso.",
+    "a_favor": [
+     "Terror de autor con body horror, un género que te gusta"
+    ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-18",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "sc:good luck have fun don t die:2026": {
    "estado": "Probable",
@@ -11429,10 +11436,10 @@
   },
   "lb:harakiri": {
    "estado": "Imprescindible",
-   "resumen": "Harakiri (1962), de Masaki Kobayashi: samurái contra un clan entero; Cannes 1963, RT 100% y Letterboxd 4,68 (la más alta de hoy). Calvo la cita como cuarta recomendación y obra definitiva sobre el honor.",
+   "resumen": "Obra maestra de Masaki Kobayashi: Metacritic 85, Rotten Tomatoes 100%, FilmAffinity 8,5 con 15.982 votos y Premio Especial del Jurado en Cannes 1963. Calvo la llama «una de las mejores películas de la historia». Es cine japonés clásico, con tus notas al país algo bajas (media 3,17, n=3), pero el consenso es casi unánime.",
    "sensacine": {
-    "linea": "Una de las mejores de la historia; obra definitiva sobre el honor del samurái caído",
-    "contexto": "Cuarta recomendación de la retrospectiva",
+    "linea": "Una de las mejores películas de la historia; reflexión dura sobre honor y venganza",
+    "contexto": "Cuarta recomendación de la retrospectiva de Calvo",
     "tono": "entusiasta",
     "video": "64-9R7-JSCg"
    },
@@ -11440,23 +11447,34 @@
     "filmaffinity": 8.5,
     "fa_votos": 15982,
     "letterboxd": 4.68,
-    "critica": "RT 100% (10 reseñas); Metacritic 85; selección oficial de Cannes 1963.",
+    "fa_titulo": "Harakiri",
+    "fa_anio": 1962,
+    "fa_url": "https://www.filmaffinity.com/es/film209631.html",
+    "critica": "Metacritic 85; RT 100% (10 reseñas); Premio Especial del Jurado en Cannes 1963; Ebert la pone entre sus Great Movies.",
     "fuentes": [
      "https://rottentomatoes.com/m/harakiri",
-     "https://www.imdb.com/title/tt0056058/criticreviews/"
-    ]
+     "https://legacy.prod.metacritic.com/movie/harakiri/critic-reviews",
+     "https://rogerebert.com/reviews/great-movie-harakiri-1962/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No tienes notas del director. Drama 3,79 (n=98).",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "Tus notas a Japón son bajas (3,17 de media con 3 películas, Rashomon 3★), pero el consenso es muy fuerte.",
+    "a_favor": [
+     "Drama: 100 películas, media 3,77"
+    ],
+    "en_contra": [
+     "Japón: media 3,17, 0,66 por debajo de Letterboxd (n=3)",
+     "Rashomon (1950) 3★"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-18",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "lb:mandy-2018": {
    "estado": "Probable",
@@ -49963,7 +49981,7 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-17 07:07",
+ "actualizado": "2026-12-18 07:06",
  "cuenta": {
   "Imprescindible": 318,
   "Probable": 540,
