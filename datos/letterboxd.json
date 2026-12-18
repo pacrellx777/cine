@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-19",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -1182,6 +1182,22 @@
    "like": false,
    "origen": "diario",
    "fecha": "2026-12-11"
+  },
+  {
+   "slug": "mulholland-drive",
+   "nombre": "Mulholland Drive (2001)",
+   "nota": 2.5,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-16"
+  },
+  {
+   "slug": "avengers-doomsday",
+   "nombre": "Avengers: Doomsday (2026)",
+   "nota": 3.5,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-17"
   }
  ],
  "watchlist": [
@@ -1494,12 +1510,6 @@
   {
    "slug": "a-most-violent-year",
    "nombre": "A Most Violent Year (2014)",
-   "nota": null,
-   "like": false
-  },
-  {
-   "slug": "mulholland-drive",
-   "nombre": "Mulholland Drive (2001)",
    "nota": null,
    "like": false
   },
@@ -7880,6 +7890,68 @@
    "v": 2
   },
   {
+   "slug": "mulholland-drive",
+   "titulo": "Mulholland Drive",
+   "anio": 2001,
+   "poster": "https://image.tmdb.org/t/p/w500/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
+   "directores": [
+    "David Lynch"
+   ],
+   "reparto": [
+    "Naomi Watts",
+    "Laura Harring",
+    "Justin Theroux",
+    "Ann Miller",
+    "Mark Pellegrino",
+    "Robert Forster",
+    "Dan Hedaya",
+    "Angelo Badalamenti"
+   ],
+   "generos": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "paises": [
+    "France",
+    "USA"
+   ],
+   "media_lb": 4.26,
+   "votos_lb": 1476033,
+   "v": 2
+  },
+  {
+   "slug": "avengers-doomsday",
+   "titulo": "Avengers: Doomsday",
+   "anio": 2026,
+   "poster": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "reparto": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Paul Rudd",
+    "Anthony Mackie",
+    "Florence Pugh",
+    "Vanessa Kirby"
+   ],
+   "generos": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "media_lb": 3.02,
+   "votos_lb": 875067,
+   "v": 2
+  },
+  {
    "slug": "fermats-room",
    "titulo": "Fermat's Room",
    "anio": 2007,
@@ -9362,36 +9434,6 @@
    ],
    "media_lb": 3.55,
    "votos_lb": 85676,
-   "v": 2
-  },
-  {
-   "slug": "mulholland-drive",
-   "titulo": "Mulholland Drive",
-   "anio": 2001,
-   "directores": [
-    "David Lynch"
-   ],
-   "reparto": [
-    "Naomi Watts",
-    "Laura Harring",
-    "Justin Theroux",
-    "Ann Miller",
-    "Mark Pellegrino",
-    "Robert Forster",
-    "Dan Hedaya",
-    "Angelo Badalamenti"
-   ],
-   "generos": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "paises": [
-    "France",
-    "USA"
-   ],
-   "media_lb": 4.26,
-   "votos_lb": 1463410,
    "v": 2
   },
   {

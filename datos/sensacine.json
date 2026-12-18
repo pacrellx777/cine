@@ -91449,6 +91449,115 @@
      "cita": "el mentiroso oficial de Marvel acabó haciendo el sacrificio más bestia de todo el UCM"
     }
    ]
+  },
+  "RaE8ITvJCyw": {
+   "id": "RaE8ITvJCyw",
+   "titulo": "",
+   "fecha": null,
+   "corto": false,
+   "analizado": "2026-12-19",
+   "modelo": "gemini-3.8-flash",
+   "tokens": 47750,
+   "habla": "Alejandro G. Calvo",
+   "resumen": "Crítica ficticia de broma sobre la futura 'Vengadores: Doomsday' parodiando el rumbo del Universo Cinematográfico de Marvel y el exceso de cameos.",
+   "peliculas": [
+    {
+     "anio": 2026,
+     "cita": "Es probablemente la película más fea de todas las que ha hecho Marvel.",
+     "contexto": "Crítica satírica y ficticia de la futura película del UCM",
+     "director": "Anthony Russo, Joe Russo",
+     "estreno_espana": null,
+     "opinion": "Considera que es visualmente muy fea, confusa y sobrecargada de cameos sin sustancia narrativa, aunque rescata momentos puntuales como las apariciones de Magneto o Gambito.",
+     "papel": "principal",
+     "tipo": "pelicula",
+     "titulo_es": "Vengadores: Doomsday",
+     "titulo_original": "Avengers: Doomsday"
+    },
+    {
+     "anio": 2014,
+     "cita": "A mí me parece la mejor película de Marvel... Para mí es el peak de Marvel.",
+     "contexto": "Repasando la filmografía de los hermanos Russo en Marvel",
+     "director": "Anthony Russo, Joe Russo",
+     "estreno_espana": null,
+     "opinion": "La califica como la mejor película de toda la historia de Marvel, superior incluso a Infinity War.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Capitán América: El Soldado de Invierno",
+     "titulo_original": "Captain America: The Winter Soldier"
+    },
+    {
+     "anio": 2018,
+     "cita": "La Infinity War se veía mucho mejor... Toda la pelea en Wakanda alucinante.",
+     "contexto": "Comparación visual con Endgame y Doomsday",
+     "director": "Anthony Russo, Joe Russo",
+     "estreno_espana": null,
+     "opinion": "Le gusta mucho, elogiando su clímax dramático y que visualmente lucía mucho mejor que las batallas posteriores.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Vengadores: Infinity War",
+     "titulo_original": "Avengers: Infinity War"
+    },
+    {
+     "anio": 2019,
+     "cita": null,
+     "contexto": "Mención del cierre de la gran etapa de Marvel",
+     "director": "Anthony Russo, Joe Russo",
+     "estreno_espana": null,
+     "opinion": "Le parece una culminación épica y muy bien estructurada, aunque su batalla final pecaba de una estética visualmente oscura.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Vengadores: Endgame",
+     "titulo_original": "Avengers: Endgame"
+    },
+    {
+     "anio": 2021,
+     "cita": "WandaVision es un ejemplo de serie buena.",
+     "contexto": "Evaluando las series del UCM tras Endgame",
+     "director": "Matt Shakman",
+     "estreno_espana": null,
+     "opinion": "La destaca positivamente como un claro ejemplo de buena serie producida por Marvel tras Endgame.",
+     "papel": "mencion",
+     "tipo": "serie",
+     "titulo_es": "Bruja Escarlata y Visión",
+     "titulo_original": "WandaVision"
+    },
+    {
+     "anio": 2022,
+     "cita": null,
+     "contexto": "Mencionado en el repaso de la fase del multiverso",
+     "director": "Sam Raimi",
+     "estreno_espana": null,
+     "opinion": "Aprecia el toque de autor de Sam Raimi y considera que contenía ideas interesantes dentro del multiverso.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Doctor Strange en el multiverso de la locura",
+     "titulo_original": "Doctor Strange in the Multiverse of Madness"
+    },
+    {
+     "anio": 2021,
+     "cita": null,
+     "contexto": "Comparando el uso de cameos entre películas multiversales",
+     "director": "Jon Watts",
+     "estreno_espana": null,
+     "opinion": "Valora positivamente la conexión emocional del público y la integración orgánica de los distintos Spider-Man.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Spider-Man: No Way Home",
+     "titulo_original": "Spider-Man: No Way Home"
+    },
+    {
+     "anio": 2023,
+     "cita": null,
+     "contexto": "Ejemplo de cómo no integrar cameos de forma forzada",
+     "director": "Andy Muschietti",
+     "estreno_espana": null,
+     "opinion": "La utiliza como contraejemplo negativo de cameos colocados por mero despacho sin peso narrativo.",
+     "papel": "mencion",
+     "tipo": "pelicula",
+     "titulo_es": "Flash",
+     "titulo_original": "The Flash"
+    }
+   ]
   }
  }
 }
