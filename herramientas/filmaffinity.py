@@ -524,7 +524,15 @@ def subir(n):
     g("add", "datos/filmaffinity.json", "datos/fa_ids.json")
     if subprocess.run(["git", "-C", RAIZ, "diff", "--cached", "--quiet"]).returncode == 0: return
     g("commit", "-q", "-m", f"FilmAffinity: {n} notas ({HOY}, desde el PC)")
-    g("pull", "-q", "--rebase"); g("push", "-q")
+    # 19-dic-2026 (sí de Pablo): el 15-dic un corte de red en el pull tumbó la subida y el commit se quedó en el PC.
+    # Ahora se reintenta 3 veces (1, 2 y 4 min) y, si no sube, no rompe: la próxima tanda lo sube (cine-fa-semanal.ps1).
+    for espera in (60, 120, 240, None):
+        ok = subprocess.run(["git", "-C", RAIZ, "pull", "-q", "--rebase", "--autostash"]).returncode == 0 and \
+             subprocess.run(["git", "-C", RAIZ, "push", "-q"]).returncode == 0
+        if ok: print("Subido a GitHub.", flush=True); return
+        if espera is None: break
+        print(f"  la subida a GitHub falló; reintento en {espera // 60} min", flush=True); time.sleep(espera)
+    print("SIN SUBIR: GitHub no respondió; se sube en la próxima tanda.", flush=True)
 
 
 if __name__ == "__main__":
