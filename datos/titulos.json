@@ -5420,6 +5420,9 @@
 "es_pais": true,
 "pais_principal": "AR"
 },
+"tt21378970": {
+"en": "Trenque Lauquen"
+},
 "tt21823606": {
 "en": "A Real Pain",
 "es_pais": false,
@@ -6095,6 +6098,11 @@
 "tt29567915": {
 "en": "Nuremberg",
 "es": "Núremberg",
+"es_pais": false,
+"pais_principal": "US"
+},
+"tt29572774": {
+"en": "The Munsters: Return to Mockingbird Lane",
 "es_pais": false,
 "pais_principal": "US"
 },
