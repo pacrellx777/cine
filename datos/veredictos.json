@@ -10771,29 +10771,31 @@
   },
   "fu:apocalypse in the tropics:2024": {
    "estado": "En observación",
-   "resumen": "En Apocalipse nos Trópicos, Petra Costa sigue al televangelista Silas Malafaia para explicar cómo el movimiento evangélico ganó influencia en la política de Bolsonaro. Tiene un 91 % de aprobación crítica y 218 votos en FilmAffinity.",
+   "resumen": "Documental de Petra Costa sobre el poder de los líderes evangélicos en la política de Brasil, con Metacritic 82 y 91 % en Rotten Tomatoes. Aún tiene solo 221 votos en FilmAffinity (6,7), así que el consenso del público español no está claro. Sin notas tuyas de documentales o de Costa: decide por la crítica.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.7,
-    "fa_votos": 218,
+    "fa_votos": 221,
     "letterboxd": 3.7,
-    "critica": "Rotten Tomatoes 91 % con 45 críticas. Chris Barsanti destaca el acceso de Costa a los protagonistas de la política brasileña.",
+    "fa_titulo": "Apocalipsis en los trópicos",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film128385.html",
+    "critica": "Metacritic 82 (16 críticas) y Rotten Tomatoes 91 %; IndieWire (50) la ve unilateral; pasó por Venecia fuera de concurso.",
     "fuentes": [
+     "https://www.metacritic.com/movie/apocalypse-in-the-tropics/",
      "https://www.filmaffinity.com/es/film128385.html",
-     "https://www.rottentomatoes.com/m/apocalypse_in_the_tropics",
-     "https://www.metacritic.com/movie/apocalypse-in-the-tropics/critic-reviews/",
-     "https://mdblist.com/movie/3jumk-apocalypse-in-the-tropics"
+     "https://www.rottentomatoes.com/m/apocalypse_in_the_tropics"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan: ningún dato de encaje con esta directora ni con documentales políticos.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:by the stream:2024": {
    "estado": "En observación",
@@ -23298,36 +23300,40 @@
   },
   "sc:king richard:2021": {
    "estado": "Pasa",
-   "resumen": "Biopic deportivo convencional centrado en la figura del padre de Venus y Serena Williams. Pese al Óscar de Will Smith y su 6,5 en FilmAffinity, la contundente oposición de Calvo a su planteamiento moral reduce considerablemente su interés para ti.",
+   "resumen": "Biopic deportivo comercial sobre el padre de Venus y Serena Williams. FilmAffinity 6,5 con más de 18.000 votos e IMDb 7,5: correcta, sin interés de autor. Calvo la rechaza («éticamente no puedo estar más alejado de esta película») y no hay notas tuyas que la apoyen.",
    "sensacine": {
-    "linea": "Calvo rechaza su estética de melodrama televisivo y la legitimación narrativa de los métodos autoritarios del padre.",
+    "linea": "Melodrama televisivo que premia el sufrimiento y la dominación de un padre absolutista; nominada a los Óscar 2022",
+    "contexto": "nominada a los Óscar 2022",
     "tono": "negativo",
     "video": "rbcLZ3XW3kk"
    },
    "consenso": {
     "filmaffinity": 6.5,
-    "fa_votos": 18665,
+    "fa_votos": 18687,
+    "letterboxd": null,
     "fa_titulo": "El método Williams",
-    "fa_titulo_original": "King Richard",
     "fa_anio": 2021,
     "fa_url": "https://www.filmaffinity.com/es/film580527.html",
-    "letterboxd": null,
-    "critica": "Seis nominaciones al Óscar y victoria de Will Smith como mejor actor; The Guardian elogia su interpretación, en contraste con el rechazo de Calvo.",
+    "critica": "Seis nominaciones al Óscar y premio a Will Smith como mejor actor; The Guardian elogia su interpretación, Calvo la rechaza.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=580527",
-     "https://www.theguardian.com/film/2021/oct/15/king-richard-review-will-smith-serves-up-tennis-stardom-for-venus-and-serena",
-     "https://www.theguardian.com/film/2021/nov/21/king-richard-richard-williams-biopic-will-smith-tennis-coach-father-serena-venus"
-    ]
+     "https://www.filmaffinity.com/es/film580527.html",
+     "https://www.theguardian.com/film/2021/oct/15/king-richard-review-will-smith-serves-up-tennis-stardom-for-venus-and-serena"
+    ],
+    "fa_titulo_original": "King Richard"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan (ni de Reinaldo Marcus Green ni del reparto); decide el consenso.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Biopic comercial, lejos del cine de autor que sueles puntuar alto"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "sc:no time to die:2021": {
    "estado": "Probable",
@@ -50004,7 +50010,7 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-19 01:21",
+ "actualizado": "2026-12-19 07:06",
  "cuenta": {
   "Imprescindible": 317,
   "Probable": 543,
