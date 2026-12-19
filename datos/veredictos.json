@@ -1,42 +1,50 @@
 {
  "peliculas": {
   "sc:dune part three:2026": {
-   "titulo": "Dune: Part Three",
-   "estado": "En observación",
-   "resumen": "La historia vuelve a Paul Atreides para mostrar las consecuencias de su reinado. Le diste 5★ a Dune: Part Two y promedias 4,12★ en cuatro películas de Villeneuve.\nArio destaca el naturalismo de los avances y Calvo espera que Bardem vuelva a destacar. Metacritic todavía no recoge reseñas profesionales.",
+   "estado": "Probable",
+   "resumen": "Dune: Part Three llega con críticas buenas pero las más bajas de la trilogía (RT 78 %, Metacritic ~66) y sin nota aún en FilmAffinity. Tú diste 5★ a Dune: Part Two y a Villeneuve le pones 4,12 de media: merece cine, pero ve con expectativas más contenidas.",
    "sensacine": {
-    "linea": "En su análisis de los avances, Ario elogia la continuidad visual y el aspecto naturalista de los efectos.",
-    "tono": "positivo",
-    "video": "ZaBRuz-V0lw"
+    "linea": "Calvo: «increíble», épica visual apabullante y arranque brutal, aunque algo confusa en las escenas del desierto.",
+    "tono": "entusiasta",
+    "video": "DP2f0kNIwKE"
    },
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "FilmAffinity tiene ficha, todavía sin nota a la vista. Metacritic aún no recoge reseñas profesionales.",
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null,
+    "critica": "Rotten Tomatoes 78 % y Metacritic ~66: espectáculo visual notable, guion más flojo y poco partido a Zendaya; Rolling Stone en Español la ve de lo mejor del año.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film766877.html",
-     "https://www.metacritic.com/movie/dune-part-three/",
-     "https://letterboxd.com/film/dune-part-three/ratings/"
+     "https://totallythebomb.com/dune-part-three-reviews/",
+     "https://es.rollingstone.com/critica-duna-parte-tres/",
+     "https://donporque.com/dune-parte-tres-estreno-criticas-claves/"
     ]
    },
    "encaje": {
-    "texto": "Villeneuve promedia 4,12★ en cuatro películas y Chalamet 4,5★ en tres. Diste 5★ a Dune: Part Two y 3,5★ a Dune.",
+    "texto": "Buen encaje: viste 4 de Villeneuve (media 4,12★) y Dune: Part Two te encantó (5★).",
     "a_favor": [
-     "Dune: Part Two · 5★",
-     "Denis Villeneuve · 4,12★ en cuatro películas",
-     "Timothée Chalamet · 4,5★ en tres películas"
+     "Villeneuve: media 4,12 en 4 películas",
+     "Dune: Part Two 5★",
+     "Florence Pugh: media 4,12 en 4"
     ],
     "en_contra": [
-     "Dune · 3,5★, por debajo de tu media general de 3,76★"
+     "Zendaya: media 3,38 en 4",
+     "Dune (2021) solo 3,5★"
     ]
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2026-12-19",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "sc:avengers doomsday:2026": {
    "estado": "En observación",
@@ -3820,38 +3828,35 @@
    "donde_visto": []
   },
   "fu:yellow letters:2026": {
-   "titulo": "Yellow Letters",
    "estado": "En observación",
-   "resumen": "Oso de Oro de Berlín 2026 y un prometedor 7,0 en FilmAffinity. Explora cómo la represión política destruye la estabilidad económica y familiar de una pareja de artistas turcos.",
+   "resumen": "Yellow Letters (Oso de Oro en Berlín 2026) es un drama político sobre una pareja bajo presión en Turquía. Metacritic 66 con 10 críticas y FilmAffinity 6,9 con solo 310 votos: premio grande, pero consenso aún corto y desigual.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.0,
-    "fa_votos": 180,
+    "filmaffinity": 6.9,
+    "fa_votos": 310,
+    "letterboxd": null,
     "fa_titulo": "Cartas de Estado (Yellow Letters)",
-    "fa_titulo_original": "Gelbe Briefe",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film487202.html",
-    "letterboxd": 3.5,
-    "critica": "Oso de Oro en Berlín. Screen Daily destaca su atmósfera claustrofóbica e IndieWire su contundencia política; Slant encuentra irregular su desarrollo.",
+    "critica": "Oso de Oro en Berlín; Metacritic 66 (10 críticas), Far Out 3,5/5 y algo menos tensa que The Teachers' Lounge.",
     "fuentes": [
-     "https://www.filmaffinity.com/en/film487202.html",
-     "https://www.filmaffinity.com/es/topcat.php?id=upc_th_es&page=2",
-     "https://iff.day/film/yellow-letters-2026"
-    ]
+     "https://www.filmaffinity.com/es/film487202.html",
+     "https://www.metacritic.com/movie/yellow-letters/",
+     "https://faroutmagazine.co.uk/ilker-catak-yellow-letters-movie-review/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "El conflicto familiar atravesado por problemas sociales y éticos presenta afinidades con Querer (4,5★), aunque desde una perspectiva política.",
-    "a_favor": [
-     "Drama social y dilemas morales"
-    ],
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso (festival de primer nivel, nota media).",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": null
   },
   "fu:belen:2025": {
    "titulo": "Belén",
@@ -4693,30 +4698,33 @@
    "donde_visto": []
   },
   "fu:flies:2026": {
-   "titulo": "Moscas",
    "estado": "En observación",
-   "resumen": "Fernando Eimbcke lleva a la competición de Berlín una comedia seca sobre una jubilada solitaria y un niño de nueve años. Sight and Sound destaca la complicidad entre ambos. En FilmAffinity lleva 6,9 con 416 votos.",
+   "resumen": "Flies, de Fernando Eimbcke (Berlín 2026): comedia seca en blanco y negro sobre una jubilada y un niño. FilmAffinity 6,9 con 434 votos; Variety la llama encantadora, Awards Watch (B-) la ve tímida. Cine pequeño y sereno, sin riesgo formal.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.9,
-    "fa_votos": 416,
+    "fa_votos": 434,
     "letterboxd": null,
-    "critica": "Sight and Sound y Screen destacan el humor seco y la interpretación de Teresa Sánchez.",
+    "fa_titulo": "Moscas",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film120073.html",
+    "critica": "Variety: «lovely, lingering charmer»; IndieWire: comedia seca y sin sentimentalismo; Awards Watch B-: sugiere más que arriesga.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film120073.html",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/flies-lonely-retiree-9-year-old-boy-find-kinship-this-charmingly-downbeat-comedy",
-     "https://www.screendaily.com/reviews/flies-review-fernando-eimbckes-deadpan-mexico-city-comedy-stars-a-commanding-teresita-sanchez/5214021.article"
-    ]
+     "https://variety.com/2026/film/reviews/flies-review-1236666171/",
+     "https://awardswatch.com/flies-moscas-review-to-be-a-fly-on-the-wall-is-to-see-all-in-fernando-eimbckes-quiet-family-drama-b-berlinale/"
+    ],
+    "fa_titulo_original": "Moscas"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos aportados.",
+    "texto": "No hay notas tuyas del director ni del reparto; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:train-dreams": {
    "titulo": "Train Dreams",
@@ -8470,32 +8478,34 @@
   },
   "fu:mother s baby:2025": {
    "estado": "En observación",
-   "resumen": "Mother's Baby lleva la paranoia posparto al terror psicológico cuando una madre empieza a dudar de que el bebé que le han entregado sea suyo. Fotogramas encuentra ecos de Polanski y FilmAffinity suma 130 votos.",
+   "resumen": "Mother's Baby, thriller postparto de Johanna Moder (Berlín 2025, Sitges): RT 73 % con 15 críticas, pero FilmAffinity 5,7 con 194 votos. Variety elogia el tono y critica el final; Sight and Sound dice que no llega al terror pleno.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.0,
-    "fa_votos": 130,
-    "letterboxd": 3.1,
-    "critica": "Rotten Tomatoes 73 % (15 críticas). Pasó por Berlín y Sitges, y Fotogramas destaca el cruce entre thriller psicológico y terror.",
+    "filmaffinity": 5.7,
+    "fa_votos": 194,
+    "letterboxd": null,
+    "fa_titulo": "Mother's Baby (La semilla)",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film899398.html",
+    "critica": "Rotten Tomatoes 73 % (15 críticas); Variety: tono magistral pero final flojo; Sight and Sound: tensión sin llegar al terror.",
     "fuentes": [
-     "https://www.filmaffinity.com/cl/film899398.html",
-     "https://www.filmaffinity.com/es/award-edition-movie.php?edition-id=sitges_2025&movie-id=899398",
-     "https://www.rottentomatoes.com/m/mothers_baby",
-     "https://www.fotogramas.es/peliculas-criticas/a73680519/mothers-baby-la-semilla-critica-pelicula-terror/",
-     "https://www.flicks.com.au/movie/mothers-baby/"
-    ]
+     "https://www.filmaffinity.com/es/film899398.html",
+     "https://variety.com/2025/film/reviews/mothers-baby-review-1236312316/",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/mothers-baby-eerie-study-maternal-anxiety-never-fully-commits-genre-movie-weirdness"
+    ],
+    "fa_titulo_original": "Mother's Baby"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas del equipo; solo encaja de lejos con tu gusto por el terror de autor.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "fu:the safe house:2025": {
    "estado": "En observación",
@@ -21935,41 +21945,37 @@
   },
   "sc:doctor strange in the multiverse of madness:2022": {
    "estado": "Probable",
-   "resumen": "Sam Raimi introduce terror, humor negro y personalidad visual dentro de Marvel. Tiene un 6,4 en FilmAffinity y Calvo la recibió con entusiasmo.",
+   "resumen": "Doctor Strange in the Multiverse of Madness: Raimi mete terror lúdico en Marvel; Calvo la disfrutó «un montonazo». FilmAffinity 6,4 (24.058 votos) y RT 73 %. Más madness que horror, según Cumberbatch. Para ver si quieres Marvel con sello de autor.",
    "sensacine": {
-    "linea": "Disfrutó enormemente del sello de terror y comedia negra de Raimi; vista en pase de prensa.",
+    "linea": "Calvo la disfrutó «un montonazo» por el terror lúdico y la comedia negra de Raimi; vista en pase de prensa.",
     "tono": "entusiasta",
     "video": "Bt6nzLkkM-0"
    },
    "consenso": {
     "filmaffinity": 6.4,
-    "fa_votos": 23966,
+    "fa_votos": 24058,
+    "letterboxd": null,
     "fa_titulo": "Doctor Strange en el multiverso de la locura",
-    "fa_titulo_original": "Doctor Strange in the Multiverse of Madness",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film563654.html",
-    "letterboxd": null,
-    "critica": "Rotten Tomatoes 73%; Financial Times reconoce la personalidad de Raimi dentro de las restricciones de Marvel.",
+    "critica": "Rotten Tomatoes 73 %; Financial Times reconoce la personalidad de Raimi dentro de las restricciones de Marvel.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film563654.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=129",
      "https://www.rottentomatoes.com/m/doctor_strange_in_the_multiverse_of_madness"
-    ]
+    ],
+    "fa_titulo_original": "Doctor Strange in the Multiverse of Madness"
    },
    "encaje": {
-    "texto": "Su vertiente de terror autoral suma, aunque Spider-Man: No Way Home recibió 3★ y Cumberbatch promedia 3,5★ en tres películas.",
-    "a_favor": [
-     "Terror con personalidad autoral"
-    ],
+    "texto": "Cumberbatch te sale a 3,5★ de media en 3 películas, por debajo de Letterboxd (-0,44); sin notas de Raimi.",
+    "a_favor": [],
     "en_contra": [
-     "Benedict Cumberbatch: 3,5★ en 3 películas",
-     "Spider-Man: No Way Home (3★)"
+     "Cumberbatch: media 3,5 en 3"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:top gun maverick:2022": {
    "estado": "Imprescindible",
@@ -23657,40 +23663,39 @@
   },
   "sc:avengers infinity war:2018": {
    "estado": "Probable",
-   "resumen": "Un acontecimiento cinematográfico que culminó diez años de construcción narrativa de Marvel. Tiene un 7,5 en FilmAffinity y su desenlace tuvo un gran impacto, aunque domina el espectáculo comercial.",
+   "resumen": "Avengers: Infinity War: FilmAffinity 7,5 (47.838 votos), Metacritic 68 y Calvo alaba a Thanos y su final. Es Marvel de espectáculo, no de autor; a Josh Brolin le pones 3,88 de media. Buena, pero sin señal fuerte de que sea lo tuyo.",
    "sensacine": {
-    "linea": "Calvo la destaca como una de las grandes propuestas del fantástico épico de 2018 y elogia el desarrollo dramático de Thor.",
-    "tono": "positivo",
-    "video": "jyBk0mED2ug"
+    "linea": "Calvo: Thanos es un villano impresionante y el final es de lo mejor del cine de superhéroes.",
+    "tono": "entusiasta",
+    "video": "HLw_O8VeSIc"
    },
    "consenso": {
     "filmaffinity": 7.5,
-    "fa_votos": 47768,
+    "fa_votos": 47838,
+    "letterboxd": null,
     "fa_titulo": "Vengadores: Infinity War",
-    "fa_titulo_original": "Avengers: Infinity War",
     "fa_anio": 2018,
     "fa_url": "https://www.filmaffinity.com/es/film827414.html",
-    "letterboxd": null,
-    "critica": "Metacritic 68; Peter Bradshaw le concede 4/5 y reconoce la eficacia de su espectáculo multitudinario.",
+    "critica": "Metacritic 68; Peter Bradshaw le da 4/5 por la eficacia de su espectáculo multitudinario.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film827414.html?mobile-app=true&theme=wiki",
+     "https://www.filmaffinity.com/es/film827414.html",
      "https://www.imdb.com/title/tt4154756/criticreviews/"
-    ]
+    ],
+    "fa_titulo_original": "Avengers: Infinity War"
    },
    "encaje": {
-    "texto": "Josh Brolin registra 3,88★ en cuatro películas, pero tus notas a Spider-Man: No Way Home y Spider-Man: Brand New Day son de 3★.",
+    "texto": "Viste Avengers: Doomsday (3,5★), de los mismos Russo: una sola película, sin patrón claro.",
     "a_favor": [
-     "Josh Brolin: 3,88★ en cuatro películas"
+     "Josh Brolin: media 3,88 en 4"
     ],
     "en_contra": [
-     "Spider-Man: No Way Home: 3★",
-     "Spider-Man: Brand New Day: 3★"
+     "Los Russo: solo viste Doomsday (3,5★)"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:pokemon detective pikachu:2019": {
    "estado": "Pasa",
@@ -24121,41 +24126,45 @@
    ]
   },
   "sc:avengers endgame:2019": {
-   "estado": "Imprescindible",
-   "resumen": "Uno de los mayores acontecimientos cinematográficos del siglo XXI, con un 7,3 en FilmAffinity y una defensa entusiasta de Calvo. Su relevancia cultural y su ambiciosa resolución brillan sobre todo si conoces las entregas anteriores.",
+   "estado": "Probable",
+   "resumen": "Avengers: Endgame: FilmAffinity 7,3 (43.045 votos) y The Guardian celebra su ambición; Calvo habla de «cierre casi perfecto» de diez años de Marvel. Sin embargo, tu encaje con los Russo se apoya en una sola película (Doomsday, 3,5★), así que no pasa de Probable.",
    "sensacine": {
-    "linea": "Calvo celebra su transformación del universo Marvel; Faty Martin destaca su condición de acontecimiento generacional.",
+    "linea": "Calvo: relectura sorprendente del universo Marvel y «cierre casi perfecto» de diez años; Faty Martin la ve un acontecimiento generacional.",
     "tono": "entusiasta",
     "video": "h1lD7SFjS3U"
    },
    "consenso": {
     "filmaffinity": 7.3,
-    "fa_votos": 42931,
+    "fa_votos": 43045,
+    "letterboxd": null,
     "fa_titulo": "Vengadores: Endgame",
-    "fa_titulo_original": "Avengers: Endgame",
     "fa_anio": 2019,
     "fa_url": "https://www.filmaffinity.com/es/film993884.html",
-    "letterboxd": null,
-    "critica": "The Guardian celebró su ambición y su capacidad para culminar más de una década de narración cinematográfica.",
+    "critica": "The Guardian celebró su ambición al cerrar más de una década de narración cinematográfica.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film993884.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=126",
      "https://www.theguardian.com/film/2019/apr/23/avengers-endgame-review-unconquerable-brilliance-takes-marvel-to-new-heights"
-    ]
+    ],
+    "fa_titulo_original": "Avengers: Endgame"
    },
    "encaje": {
-    "texto": "El reparto ofrece señales moderadas: Josh Brolin promedia 3,88★ y Mark Ruffalo 3,5★. Su recomendación descansa principalmente en el consenso y su impacto cultural.",
+    "texto": "Viste una de los Russo (Avengers: Doomsday, 3,5★); Chris Evans te sale a 3,75★ en 2.",
     "a_favor": [
-     "Josh Brolin: media de 3,88★ en 4 películas"
+     "Chris Evans: media 3,75 en 2"
     ],
     "en_contra": [
-     "Mark Ruffalo: media de 3,5★ en 3 películas"
+     "Mark Ruffalo: media 3,5 en 3, -0,62 frente a Letterboxd"
     ]
    },
-   "fecha": "2026-12-07",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-19",
+   "historial": [
+    {
+     "fecha": "2026-12-07",
+     "estado": "Imprescindible"
+    }
+   ],
+   "donde_visto": [],
+   "estado_antes": "Imprescindible"
   },
   "sc:bohemian rhapsody:2018": {
    "estado": "Probable",
@@ -34931,39 +34940,38 @@
   },
   "sc:the flash:2023": {
    "estado": "Pasa",
-   "resumen": "The Flash combina viajes temporales, nostalgia superheroica y comedia, pero depende excesivamente de los cameos y los efectos digitales. Calvo encuentra momentos disfrutables sin defender su concepción del multiverso.",
+   "resumen": "The Flash: FilmAffinity 5,9 (14.977 votos). Calvo la llama «despropósito» que funciona, con CGI espantoso y exceso de fan service; The Guardian y Time Out critican sus efectos. Marvel/DC comercial sin interés de autor.",
    "sensacine": {
-    "linea": "Disfruta su humor y algunos momentos dramáticos, pero critica los efectos digitales y la explotación del multiverso.",
+    "linea": "Calvo: «un despropósito pero funciona»; CGI espantoso y fan service, pero comedia y drama sorprendentemente eficaces.",
     "tono": "mixto",
     "video": "YZzA7bquexU"
    },
    "consenso": {
     "filmaffinity": 5.9,
-    "fa_votos": 14811,
+    "fa_votos": 14977,
+    "letterboxd": null,
     "fa_titulo": "Flash",
-    "fa_titulo_original": "The Flash",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film325218.html",
-    "letterboxd": null,
-    "critica": "The Guardian y Time Out cuestionan sus efectos digitales y la acumulación de elementos propios de las franquicias superheroicas.",
+    "critica": "The Guardian y Time Out cuestionan los efectos digitales y la acumulación de franquicia.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film325218.html",
-     "https://www.filmaffinity.com/es/movieimage.php?imageId=885063225",
      "https://www.theguardian.com/film/2023/jun/18/the-flash-review-ezra-miller-michael-keaton-dc-comics",
      "https://www.timeout.com/movies/the-flash-2023"
-    ]
+    ],
+    "fa_titulo_original": "The Flash"
    },
    "encaje": {
-    "texto": "Michael Keaton promedia 3,5★ entre Spotlight y Birdman.",
+    "texto": "Michael Keaton te sale a 3,5★ en 2 películas, por debajo de Letterboxd (-0,57); no hay más señales a favor.",
     "a_favor": [],
     "en_contra": [
-     "Michael Keaton: 3,5★ en 2 títulos"
+     "Keaton: media 3,5 en 2"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-19",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:black panther wakanda forever:2022": {
    "estado": "Pasa",
@@ -47805,13 +47813,12 @@
    "estado_antes": null
   },
   "lb:captain-america-the-winter-soldier": {
-   "estado": "Pasa",
-   "resumen": "Metacritic 70 y Letterboxd 3,79. Calvo la considera casi su favorita de Marvel, un buen thriller de espías, pero es comercial.",
+   "estado": "Probable",
+   "resumen": "Captain America: The Winter Soldier: thriller de espías y conspiración dentro de Marvel; Calvo la llama «posiblemente la mejor de Marvel» y Metacritic le da 70. Letterboxd 3,79 pero FilmAffinity 6,6. Tu media en thriller y acción (3,84 y 3,73) la hace llevadera.",
    "sensacine": {
-    "linea": "Considera que es prácticamente su película favorita de todo el Universo Cinematográfico de Marvel.",
-    "contexto": "Comparación del tono de espionaje y suspense",
+    "linea": "Calvo: «posiblemente la mejor de Marvel», thriller político con cine negro y acción.",
     "tono": "entusiasta",
-    "video": "DYELvWdB2jE"
+    "video": "vlB5btpQNa4"
    },
    "consenso": {
     "filmaffinity": 6.6,
@@ -47828,14 +47835,24 @@
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Acción y ciencia ficción por debajo de Letterboxd en tus notas.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "Acción 3,73★ y ciencia ficción 3,53★ de media; de los Russo solo viste Doomsday (3,5★).",
+    "a_favor": [
+     "Acción: media 3,73 en 15",
+     "Scarlett Johansson: 3,75 en 2"
+    ],
+    "en_contra": [
+     "Ciencia ficción: 3,53 en 31"
+    ]
    },
-   "fecha": "2026-12-13",
-   "historial": [],
+   "fecha": "2026-12-19",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "estado": "Pasa"
+    }
+   ],
    "donde_visto": [],
-   "estado_antes": null
+   "estado_antes": "Pasa"
   },
   "lb:captain-america-the-first-avenger": {
    "estado": "Pasa",
@@ -49682,28 +49699,34 @@
   },
   "lb:the-experiment": {
    "estado": "Probable",
-   "resumen": "Thriller alemán sobre un experimento carcelario: Letterboxd 3,7, IMDb 7,7, Rotten Tomatoes ~72%. El thriller es de lo que mejor puntúas (51 películas, 3,86★). No tengo la nota de FilmAffinity.",
+   "resumen": "The Experiment (Hirschbiegel, 2001): thriller carcelario con FilmAffinity 7,2 (28.462 votos) y Letterboxd 3,7. La crítica anglosajona se divide (RT ~72 %), pero el boca a boca es fuerte. Encaja con tu media en thriller (3,84★).",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 7.2,
+    "fa_votos": 28462,
     "letterboxd": 3.7,
-    "critica": "Rotten Tomatoes ~72% (fuente secundaria); críticas divididas: Toronto Star 3/5, Entertainment Weekly negativa.",
+    "fa_titulo": "El experimento",
+    "fa_anio": 2001,
+    "fa_url": "https://www.filmaffinity.com/es/film156441.html",
+    "critica": "Rotten Tomatoes ~72 %; críticas divididas: Toronto Star 3/5, Entertainment Weekly negativa.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film156441.html",
      "https://www.rottentomatoes.com/m/1116582-experiment",
      "https://www.austinchronicle.com/screens/das-experiment-11917693/"
-    ]
+    ],
+    "fa_titulo_original": "Das experiment"
    },
    "encaje": {
-    "texto": "Thriller: 3,86★ en 51 películas. Alemania queda más baja (8 películas, 3,5★).",
+    "texto": "Thriller y drama te dan buena media (3,84★ y 3,76★); cine alemán algo por debajo (3,5★).",
     "a_favor": [
-     "Thriller 3,86★"
+     "Thriller: media 3,84 en 52",
+     "Drama: 3,76 en 101"
     ],
     "en_contra": [
-     "Cine alemán 3,5★"
+     "Cine alemán: 3,5 en 8, -0,46 frente a Letterboxd"
     ]
    },
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-19",
    "historial": [
     {
      "fecha": "2026-12-12",
@@ -49981,11 +50004,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-18 07:06",
+ "actualizado": "2026-12-19 01:21",
  "cuenta": {
-  "Imprescindible": 318,
-  "Probable": 540,
-  "En observación": 223,
-  "Pasa": 374
+  "Imprescindible": 317,
+  "Probable": 543,
+  "En observación": 222,
+  "Pasa": 373
  }
 }
