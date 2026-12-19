@@ -87,12 +87,33 @@ def opiniones_sc(sc):
     for vid, v in sc.get("videos", {}).items():
         for p in v.get("peliculas", []):
             op = {"video": vid, "habla": v.get("habla"), "analizado": v.get("analizado"), "papel": p.get("papel"),
+                  "publicado": str(v.get("fecha") or "")[:10],
                   "titulo_es": p.get("titulo_es"), "opinion": p.get("opinion"), "tono": p.get("tono"),
                   "contexto": p.get("contexto"), "estreno_espana": p.get("estreno_espana"), "cita": p.get("cita"),
                   "director": p.get("director"), "anio": p.get("anio")}
             for t in {norm(p.get("titulo_original")), norm(p.get("titulo_es"))} - {""}:
                 out.setdefault(t, []).append(op)
     return out
+
+
+def mismo_anio(o, p):
+    """¿La opinión es de esta película? Mismo título y año a ±1. 19-dic-2026 (sí de Pablo): Gemini puso 2028 a la
+    crítica de «Dune: Parte Tres» (vídeo del 10-dic) y se perdió. Si el año que da Gemini es POSTERIOR al de la
+    película pero el vídeo es de su época (±1 año), también vale: nadie critica en 2026 una película de 2028.
+    Un año ANTERIOR sigue sin valer (la «Dune» de 1984 que se menciona en la crítica de la de 2021)."""
+    a, b = o.get("anio"), p.get("anio")
+    if not a or not b or abs(a - b) <= 1: return True
+    try: pub = int((o.get("publicado") or "")[:4])
+    except ValueError: return False
+    return a > b and abs(pub - b) <= 1
+
+
+def estreno(v, p):
+    """19-dic-2026 (sí de Pablo): se ha estrenado en cines en España desde el último veredicto (Dune 3: veredicto del
+    6-dic con la preventa, estreno el 18-dic y nadie la volvió a mirar)."""
+    if not v: return None
+    c, hecho = fecha(((p or {}).get("fechas_es") or {}).get("cines")), fecha(v.get("fecha"))
+    return f"se ha estrenado en cines ({c})" if c and hecho and hecho < c <= HOY else None
 
 
 def prioridad(p, ops, fechas):
@@ -165,7 +186,7 @@ def pendiente(v, s, ops, fa=None, p=None, k=""):
     if not v: return True
     hecho = fecha(v.get("fecha")) or dt.date(2000, 1, 1)
     if any((fecha(o["analizado"]) or hecho) > hecho for o in ops): return True
-    if revision_fa(v, p or {}, fa) or llegada(v, p):
+    if revision_fa(v, p or {}, fa) or llegada(v, p) or estreno(v, p):
         return True
     return (HOY - hecho).days >= 45 + zlib.crc32(k.encode("utf-8")) % 60
 
@@ -205,7 +226,7 @@ def main():
         ops = []
         for t in {norm(p.get("titulo")), norm(p.get("jw_titulo")), norm(f.get("titulo"))} - {""}:
             ops += [o for o in por_titulo.get(t, []) if o not in ops and
-                    (not o["anio"] or not p.get("anio") or abs(o["anio"] - p["anio"]) <= 1)]
+                    mismo_anio(o, p)]
         fechas = p.get("fechas_es") or {}
         s, motivos = prioridad(p, ops, fechas)
         v = ver.get("peliculas", {}).get(k)
@@ -213,7 +234,7 @@ def main():
         fa = fas.get(k)
         if not a.clave and not pendiente(v, s, ops, fa, p, k): continue
         revision = revision_fa(v, p, fa)
-        lleg = llegada(v, p)
+        lleg = llegada(v, p) or estreno(v, p)
         for m in (lleg, revision):
             if m: motivos.insert(0, m)
         cands.append({
@@ -229,7 +250,10 @@ def main():
             # nota leída directamente de FilmAffinity (desde el PC): si viene, no hace falta buscarla
             "filmaffinity": {x: fa.get(x) for x in ("nota", "votos", "url", "fecha", "titulo_fa", "titulo_original_fa", "anio_fa")} if oficial(p, fa) else None,
             "imdb": {"nota": p.get("imdb_nota"), "votos": p.get("imdb_votos")} if p.get("imdb_nota") else None,
-            "sensacine": ops[:4],
+            # 19-dic-2026: primero las que hablan de ella como película principal y las más recientes (la crítica de
+            # Dune 3 del 10-dic era la 5.ª y se quedaba fuera de las 4)
+            "sensacine": sorted(sorted(ops, key=lambda o: o.get("publicado") or "", reverse=True),
+                                key=lambda o: o.get("papel") != "principal")[:4],
             "encaje": encaje(dirs, p.get("reparto") or f.get("reparto"),
                              f.get("generos"), f.get("paises"), notas, media),
             "veredicto_anterior": {x: v.get(x) for x in ("estado", "fecha", "consenso")} if v else None,

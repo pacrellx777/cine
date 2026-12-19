@@ -168,41 +168,44 @@ function donde(p, dia = HOY) {
 /* Generador pseudoaleatorio con la fecha como semilla: la selección cambia cada día y no al recargar */
 function semilla(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => ((h = Math.imul(h ^ h >>> 15, 2246822507), h = Math.imul(h ^ h >>> 13, 3266489909), (h ^= h >>> 16) >>> 0) / 4294967296); }
 
+/* 19-dic-2026 (sí de Pablo): turnos en vez de reconstruir los días anteriores. Del 8 al 18-dic salían casi siempre
+   las mismas (Train Dreams, Nouvelle Vague, Sirat): las primeras empataban, el «no repetir» se rehacía con solo 6 días
+   y dependía de los datos de cada día, y las de 2025-26 ganaban siempre (+25). Ahora cada película tiene UN día de
+   turno en cada tanda de TURNO días (cambia de tanda en tanda, así los compañeros también cambian), y solo puede salir
+   ese día: no se repite en ~10 días, sin historial. Además, nunca la misma que ayer (cambio de tanda). */
+const TURNO = 10;
+const diaN = d => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+function turnoDe(k, n) { const t = Math.floor(n / TURNO); return Math.floor(semilla(k + "|" + t)() * TURNO) === n - t * TURNO; }
+
+function eleccionDe(dia, candidatas, excluir) {
+  const n = diaN(dia), rnd = semilla(ISO(dia)), pool = [];
+  for (const p of candidatas) {
+    if (!turnoDe(p.k, n) || excluir.has(p.k)) continue;
+    const tipo = donde(p, dia)?.tipo;
+    if (!tipo) continue;
+    const puntos = PESO[estadoDe(p)] + (p.anio >= dia.getFullYear() - 1 ? 10 : 0) + (p.fa?.nota || 6) * 1.5 + rnd() * 18;
+    pool.push({ p, tipo, puntos });
+  }
+  pool.sort((a, b) => b.puntos - a.puntos);
+  const elegidas = [], tipos = new Map();
+  function tomar(filtro) {
+    const item = pool.find(({ p, tipo }) => !elegidas.includes(p) && (tipos.get(tipo) || 0) < 2 && filtro(p));
+    if (!item) return;
+    elegidas.push(item.p);
+    tipos.set(item.tipo, (tipos.get(item.tipo) || 0) + 1);
+  }
+  tomar(p => p.origen?.includes("watchlist"));
+  tomar(p => !p.origen?.includes("watchlist"));
+  for (let i = elegidas.length; i < 4; i++) tomar(() => true);
+  return elegidas;
+}
+
 function sesionDeHoy() {
   const vistas = local.vistas;
   const candidatas = PELIS.filter(p => !vistas[p.k] && PESO[estadoDe(p)] >= 8);
-  const recientes = [];
-  let elegidas = [];
-  // Reproducir la rotación de los últimos días para no repetir. 11-dic-2026 (Pablo): solo 6 días hacia atrás (basta
-  // para el «no repetir» de 5 días); antes iba desde el 7-dic y cada día tardaba un poco más en abrir.
-  const dia = new Date(Math.max(new Date(2026, 11, 7), new Date(HOY.getFullYear(), HOY.getMonth(), HOY.getDate() - 6)));
-  for (; dia <= HOY; dia.setDate(dia.getDate() + 1)) {
-    const rnd = semilla(ISO(dia));
-    const repetidas = new Set(recientes.flat());
-    const pool = [];
-    for (const p of candidatas) {
-      const tipo = donde(p, dia)?.tipo;
-      if (!tipo) continue;
-      const puntos = PESO[estadoDe(p)] + (p.anio >= dia.getFullYear() - 1 ? 25 : 0)
-        + (p.fa?.nota || 6) * 1.5 + rnd() * 18 - (repetidas.has(p.k) ? 28 : 0);
-      pool.push({ p, tipo, puntos });
-    }
-    pool.sort((a, b) => b.puntos - a.puntos);
-    elegidas = [];
-    const tipos = new Map();
-    function tomar(filtro) {
-      const item = pool.find(({ p, tipo }) => !elegidas.includes(p) && (tipos.get(tipo) || 0) < 2 && filtro(p));
-      if (!item) return;
-      elegidas.push(item.p);
-      tipos.set(item.tipo, (tipos.get(item.tipo) || 0) + 1);
-    }
-    tomar(p => p.origen?.includes("watchlist"));
-    tomar(p => !p.origen?.includes("watchlist"));
-    for (let i = elegidas.length; i < 4; i++) tomar(() => true);
-    recientes.push(elegidas.map(p => p.k));
-    if (recientes.length > 5) recientes.shift();
-  }
-  return elegidas;
+  const ayer = new Date(HOY.getFullYear(), HOY.getMonth(), HOY.getDate() - 1);
+  const deAyer = new Set(eleccionDe(ayer, candidatas, new Set()).map(p => p.k));
+  return eleccionDe(HOY, candidatas, deAyer);
 }
 
 /* ---------- Piezas ---------- */
