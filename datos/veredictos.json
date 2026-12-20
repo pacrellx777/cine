@@ -34630,36 +34630,42 @@
   },
   "sc:65:2023": {
    "estado": "Pasa",
-   "resumen": "Serie B de supervivencia protagonizada por Adam Driver que enfrenta ciencia ficción y dinosaurios durante 93 minutos. Tiene un 4,6 en FilmAffinity y la crítica señala su falta de inventiva.",
+   "resumen": "Serie B de supervivencia con dinosaurios, sin ambición de autor. Rotten Tomatoes 35% y Metacritic 40; FilmAffinity 4,6 con 9.069 votos. Hasta Calvo la llama «regulín» en otro vídeo. No hay notas tuyas que se parezcan.",
    "sensacine": {
-    "linea": "Calvo valoró inicialmente su modestia y eficacia, aunque posteriormente la describió como una película bastante regular.",
+    "linea": "Aventura modesta y efectiva de 90 minutos; en otro vídeo la llama «regulín»",
+    "contexto": "Reseña; opinión mixta en un repaso a los directores de Heretic",
     "tono": "mixto",
     "video": "NhexknXtIyY"
    },
    "consenso": {
     "filmaffinity": 4.6,
-    "fa_votos": 9003,
+    "fa_votos": 9069,
+    "letterboxd": null,
     "fa_titulo": "65",
-    "fa_titulo_original": "65",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film628492.html",
-    "letterboxd": null,
-    "critica": "The Guardian: 2/5; RogerEbert.com critica su falta de emoción, mientras Espinof reivindica su eficacia como serie B.",
+    "critica": "Rotten Tomatoes 35% (130 reseñas), Metacritic 40; la peor película de Adam Driver para la crítica.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film628492.html",
-     "https://www.theguardian.com/film/2023/mar/09/65-review-adam-driver-dinosaurs",
-     "https://www.rogerebert.com/reviews/65-movie-review-2023"
-    ]
+     "https://rottentomatoes.com/m/65",
+     "https://legacy.prod.metacritic.com/movie/65/critic-reviews"
+    ],
+    "fa_titulo_original": "65"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, que es flojo.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Rotten Tomatoes 35%",
+     "FilmAffinity 4,6"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-20",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "sc:wildlife:2018": {
    "estado": "Probable",
@@ -34701,42 +34707,43 @@
   },
   "sc:juror 2:2024": {
    "estado": "Imprescindible",
-   "resumen": "Juror #2 plantea un dilema moral judicial mediante el clasicismo de Clint Eastwood. Su debate sobre la culpabilidad y la responsabilidad individual conecta directamente con lo que funciona en 12 Angry Men.",
+   "resumen": "Thriller judicial clásico de Eastwood: un jurado descubre que pudo causar el crimen que juzga. Rotten Tomatoes 93%, FilmAffinity 6,8 con 27.256 votos. Calvo la ve «modélica» y un error que quedara fuera de los premios. Has puntuado a Toni Collette con 4,12 de media (4 películas).",
    "sensacine": {
-    "linea": "Elogia su extraordinaria sencillez narrativa, su pulso clásico y su reflexión sobre la culpa; lamenta su ausencia en los premios.",
+    "linea": "Drama judicial de intriga moral con «sencillez pasmosa»; error que no entrara en premios",
+    "contexto": "Reseña tras el pase en cines; mencionada en dos vídeos más",
     "tono": "positivo",
     "video": "NzupPwrpw8c"
    },
    "consenso": {
     "filmaffinity": 6.8,
-    "fa_votos": 27220,
+    "fa_votos": 27256,
+    "letterboxd": 3.4,
     "fa_titulo": "Jurado Nº 2",
-    "fa_titulo_original": "Juror #2",
     "fa_anio": 2024,
     "fa_url": "https://www.filmaffinity.com/es/film775563.html",
-    "letterboxd": 3.4,
-    "critica": "Excelente recepción crítica; The Guardian establece paralelismos con 12 Angry Men, aunque cuestiona la verosimilitud de su premisa.",
+    "critica": "Rotten Tomatoes 93% (184 reseñas); Variety: «engaging»; Mubi recoge críticas a un guion de primer borrador.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film775563.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=162",
-     "https://www.theguardian.com/film/2024/nov/03/juror-2-review-clint-eastwood-nicholas-hoult-12-angry-men-remake",
-     "https://letterboxd.com/film/juror-2/",
-     "https://iff.day/film/juror-2-2024",
-     "https://www.rottentomatoes.com/m/juror_2"
-    ]
+     "https://rottentomatoes.com/m/juror_2",
+     "https://letterboxd.com/film/juror-2/"
+    ],
+    "fa_titulo_original": "Juror #2"
    },
    "encaje": {
-    "texto": "Su conflicto judicial recuerda a 12 Angry Men (5★). Toni Collette promedia 4,12★ en cuatro títulos vistos.",
+    "texto": "Toni Collette sale en el reparto y la has puntuado alto; no hay notas tuyas de Eastwood.",
     "a_favor": [
-     "12 Angry Men: 5★",
-     "Toni Collette: 4,12★ en 4 títulos"
+     "Toni Collette: media 4,12 en 4 películas (Hereditary 4★, The Sixth Sense 5★)"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Cine clásico, lejos de tu cine de autor extremo"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-20",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:bloodshot:2020": {
    "estado": "Pasa",
@@ -46159,33 +46166,37 @@
   },
   "lb:the-usual-suspects": {
    "estado": "Probable",
-   "resumen": "Clásico del thriller con giro final: FilmAffinity 8,0 (88.797 votos), Letterboxd 4,08 e IMDb 8,5. Encaja con tu gusto por el crimen.",
+   "resumen": "Clásico de giro final: FilmAffinity 8,0 con casi 90.000 votos, Letterboxd 4,08, Metacritic 76 y dos Oscars (guion original y Spacey). En thriller tu media es 3,84 con 52 películas, pero no hay notas tuyas de Singer.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 8.0,
-    "fa_votos": 88797,
+    "fa_votos": 89961,
     "letterboxd": 4.08,
     "fa_titulo": "Sospechosos habituales",
     "fa_anio": 1995,
     "fa_url": "https://www.filmaffinity.com/es/film408515.html",
-    "critica": "FilmAffinity 8,0 con casi 89.000 votos, Letterboxd 4,08, IMDb 8,5.",
+    "critica": "Metacritic 76; Oscar a guion original (McQuarrie) y actor de reparto (Spacey).",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film408515.html"
-    ]
+     "https://www.filmaffinity.com/es/film408515.html",
+     "https://rottentomatoes.com/m/usual_suspects",
+     "https://en.wikipedia.com/wiki/The_Usual_Suspects"
+    ],
+    "fa_titulo_original": "The Usual Suspects"
    },
    "encaje": {
-    "texto": "Tu media en crimen es 3,91 (27 películas); sin notas tuyas a Singer.",
+    "texto": "Encaja por género (thriller 3,84 en 52 películas y crimen 3,86 en 29), sin datos de su director.",
     "a_favor": [
-     "Crimen 3,91 (27)"
+     "Thriller: media 3,84 (52 películas)",
+     "Crimen: media 3,86 (29)"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-20",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:superman-returns": {
    "estado": "Pasa",
@@ -50010,7 +50021,7 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-19 07:06",
+ "actualizado": "2026-12-20 07:06",
  "cuenta": {
   "Imprescindible": 317,
   "Probable": 543,
