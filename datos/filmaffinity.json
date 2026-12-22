@@ -243,21 +243,17 @@
    "por": "wikidata"
   },
   "lb:man-with-a-movie-camera": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film289269.html",
-     "titulo": "El hombre de la cámara",
-     "anio": 1929,
-     "nota": 8.1,
-     "votos": 6612,
-     "directores": [
-      "Dziga Vertov"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 8.1,
+   "votos": 6614,
+   "url": "https://www.filmaffinity.com/es/film289269.html",
+   "titulo_fa": "El hombre de la cámara",
+   "anio_fa": 1929,
+   "titulo_original_fa": "Chelovek s kino-apparatom (The Man with a Movie Camera)",
+   "directores_fa": [
+    "Dziga Vertov"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "lb:battleship-potemkin": {
    "nota": 8.0,
@@ -333,7 +329,7 @@
   },
   "lb:i-only-rest-in-the-storm": {
    "nota": 7.3,
-   "votos": 333,
+   "votos": 338,
    "url": "https://www.filmaffinity.com/es/film299216.html",
    "titulo_fa": "La risa y la navaja",
    "anio_fa": 2025,
@@ -341,24 +337,20 @@
    "directores_fa": [
     "Pedro Pinho"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "lb:ordet": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film489524.html",
-     "titulo": "Ordet (La palabra)",
-     "anio": 1955,
-     "nota": 8.2,
-     "votos": 12599,
-     "directores": [
-      "Carl Theodor Dreyer"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 8.2,
+   "votos": 12606,
+   "url": "https://www.filmaffinity.com/es/film489524.html",
+   "titulo_fa": "Ordet (La palabra)",
+   "anio_fa": 1955,
+   "titulo_original_fa": "Ordet",
+   "directores_fa": [
+    "Carl Theodor Dreyer"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "lb:rapture-1979": {
    "nota": 7.1,
@@ -380,15 +372,15 @@
   },
   "lb:all-of-a-sudden-2026": {
    "nota": 7.6,
-   "votos": 268,
+   "votos": 285,
    "url": "https://www.filmaffinity.com/es/film982123.html",
    "titulo_fa": "De repente",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Soudain",
    "directores_fa": [
     "Ryûsuke Hamaguchi"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "lb:fatherland-2026": {
@@ -1448,21 +1440,17 @@
    "por": "wikidata"
   },
   "lb:the-girl-with-the-dragon-tattoo": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film675920.html",
-     "titulo": "Millennium: Los hombres que no amaban a las mujeres",
-     "anio": 2009,
-     "nota": 6.7,
-     "votos": 45513,
-     "directores": [
-      "Niels Arden Oplev"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.7,
+   "votos": 45517,
+   "url": "https://www.filmaffinity.com/es/film675920.html",
+   "titulo_fa": "Millennium: Los hombres que no amaban a las mujeres",
+   "anio_fa": 2009,
+   "titulo_original_fa": "Män som hatar kvinnor (Millennium I)",
+   "directores_fa": [
+    "Niels Arden Oplev"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "lb:the-gentlemen": {
    "nota": 7.2,
@@ -2350,7 +2338,7 @@
   },
   "sc:the incomer:2026": {
    "nota": 6.8,
-   "votos": 232,
+   "votos": 237,
    "url": "https://www.filmaffinity.com/es/film243788.html",
    "titulo_fa": "The Incomer",
    "anio_fa": 2026,
@@ -2358,7 +2346,7 @@
    "directores_fa": [
     "Louis Paxton"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:the social reckoning:2026": {
    "nota": 6.4,
@@ -2371,15 +2359,15 @@
   },
   "sc:tender loving care:2026": {
    "nota": 7.2,
-   "votos": 196,
+   "votos": 204,
    "url": "https://www.filmaffinity.com/es/film782578.html",
    "titulo_fa": "Todo va a salir bien",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Tender Loving Care",
    "directores_fa": [
     "Mike Leigh"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:heart of the beast:2026": {
    "nota": 6.2,
@@ -2400,7 +2388,7 @@
    "directores_fa": [
     "Florian Zeller"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:bucking bastard:2026": {
    "nota": 5.9,
@@ -2412,7 +2400,7 @@
    "directores_fa": [
     "Werner Herzog"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:wild horse nine:2026": {
    "nota": 7.6,
@@ -2425,7 +2413,7 @@
   },
   "sc:ink:2026": {
    "nota": 6.5,
-   "votos": 134,
+   "votos": 136,
    "url": "https://www.filmaffinity.com/es/film527623.html",
    "titulo_fa": "Ink. El escándalo es noticia",
    "anio_fa": 2026,
@@ -2433,7 +2421,7 @@
    "directores_fa": [
     "Danny Boyle"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:supergirl:2026": {
@@ -2473,8 +2461,8 @@
    "por": "wikidata"
   },
   "sc:paper tiger:2026": {
-   "nota": 6.9,
-   "votos": 222,
+   "nota": 6.8,
+   "votos": 364,
    "url": "https://www.filmaffinity.com/es/film740724.html",
    "titulo_fa": "Paper Tiger. Negocios de familia",
    "anio_fa": 2026,
@@ -2482,7 +2470,7 @@
    "directores_fa": [
     "James Gray"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:hopeu:2026": {
@@ -2522,7 +2510,7 @@
   },
   "sc:rosebush pruning:2024": {
    "nota": 4.8,
-   "votos": 293,
+   "votos": 294,
    "url": "https://www.filmaffinity.com/es/film565823.html",
    "titulo_fa": "Rosebush Pruning",
    "anio_fa": 2026,
@@ -2530,7 +2518,7 @@
    "directores_fa": [
     "Karim Aïnouz"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:the furious:2024": {
    "nota": 6.6,
@@ -2631,7 +2619,7 @@
   },
   "os:the debut": {
    "nota": 7.2,
-   "votos": 206,
+   "votos": 209,
    "url": "https://www.filmaffinity.com/es/film902267.html",
    "titulo_fa": "El debut",
    "anio_fa": 2026,
@@ -2639,12 +2627,12 @@
    "directores_fa": [
     "Jesse Eisenberg"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "os:i play rocky": {
-   "nota": 7.5,
-   "votos": 444,
+   "nota": 7.4,
+   "votos": 635,
    "url": "https://www.filmaffinity.com/es/film416737.html",
    "titulo_fa": "Yo soy Rocky",
    "anio_fa": 2026,
@@ -2652,12 +2640,12 @@
    "directores_fa": [
     "Peter Farrelly"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "os:elsinore": {
    "nota": 7.6,
-   "votos": 135,
+   "votos": 138,
    "url": "https://www.filmaffinity.com/es/film855331.html",
    "titulo_fa": "Elsinor",
    "anio_fa": 2026,
@@ -2665,7 +2653,7 @@
    "directores_fa": [
     "Simon Stone"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:laponia:2026": {
    "nota": 6.1,
@@ -2714,7 +2702,7 @@
   },
   "os:being heumann": {
    "nota": 6.2,
-   "votos": 204,
+   "votos": 210,
    "url": "https://www.filmaffinity.com/es/film123837.html",
    "titulo_fa": "Siendo Heumann",
    "anio_fa": 2026,
@@ -2722,11 +2710,11 @@
    "directores_fa": [
     "Siân Heder"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "os:behemoth": {
-   "nota": 6.1,
-   "votos": 73,
+   "nota": 6.2,
+   "votos": 75,
    "url": "https://www.filmaffinity.com/es/film845337.html",
    "titulo_fa": "¡Behemoth!",
    "anio_fa": 2026,
@@ -2734,11 +2722,11 @@
    "directores_fa": [
     "Tony Gilroy"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "os:once upon a time in harlem": {
    "nota": 6.7,
-   "votos": 33,
+   "votos": 35,
    "url": "https://www.filmaffinity.com/es/film330293.html",
    "titulo_fa": "Once Upon a Time in Harlem",
    "anio_fa": 2026,
@@ -2747,11 +2735,11 @@
     "David Greaves",
     "William Greaves"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "os:minotaur": {
    "nota": 7.3,
-   "votos": 411,
+   "votos": 422,
    "url": "https://www.filmaffinity.com/es/film979095.html",
    "titulo_fa": "Minotauro",
    "anio_fa": 2026,
@@ -2759,7 +2747,7 @@
    "directores_fa": [
     "Andrey Zvyagintsev"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "os:wicker": {
    "nota": 6.7,
@@ -2792,8 +2780,8 @@
    "fecha": "2026-12-11"
   },
   "os:ray gunn": {
-   "nota": 7.4,
-   "votos": 242,
+   "nota": 7.1,
+   "votos": 1122,
    "url": "https://www.filmaffinity.com/es/film276777.html",
    "titulo_fa": "Ray Gunn",
    "anio_fa": 2026,
@@ -2801,7 +2789,8 @@
    "directores_fa": [
     "Brad Bird"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "os:iron boy": {
    "nota": 7.5,
@@ -2816,8 +2805,8 @@
    "fecha": "2026-12-11"
   },
   "os:coward": {
-   "nota": 7.1,
-   "votos": 383,
+   "nota": 7.2,
+   "votos": 401,
    "url": "https://www.filmaffinity.com/es/film833055.html",
    "titulo_fa": "Cobarde",
    "anio_fa": 2026,
@@ -2825,7 +2814,7 @@
    "directores_fa": [
     "Lukas Dhont"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "os:the only living pickpocket in new york": {
@@ -2890,7 +2879,7 @@
   },
   "fu:another day:2026": {
    "nota": 6.4,
-   "votos": 36,
+   "votos": 37,
    "url": "https://www.filmaffinity.com/es/film782283.html",
    "titulo_fa": "Another Day",
    "anio_fa": 2026,
@@ -2898,11 +2887,11 @@
    "directores_fa": [
     "Jeanne Herry"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the birthday party:2026": {
    "nota": 4.6,
-   "votos": 195,
+   "votos": 196,
    "url": "https://www.filmaffinity.com/es/film423203.html",
    "titulo_fa": "El anfitrión",
    "anio_fa": 2025,
@@ -2910,12 +2899,12 @@
    "directores_fa": [
     "Miguel Ángel Jiménez"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:the dreamed adventure:2026": {
    "nota": 6.5,
-   "votos": 39,
+   "votos": 40,
    "url": "https://www.filmaffinity.com/es/film754051.html",
    "titulo_fa": "The Dreamed Adventure",
    "anio_fa": 2026,
@@ -2923,11 +2912,11 @@
    "directores_fa": [
     "Valeska Grisebach"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:gentle monster:2026": {
    "nota": 5.8,
-   "votos": 194,
+   "votos": 199,
    "url": "https://www.filmaffinity.com/es/film337091.html",
    "titulo_fa": "Un monstruo amable",
    "anio_fa": 2026,
@@ -2935,7 +2924,7 @@
    "directores_fa": [
     "Marie Kreutzer"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the man i love:2026": {
    "nota": 6.3,
@@ -2947,11 +2936,11 @@
    "directores_fa": [
     "Ira Sachs"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:a man of his time:2026": {
-   "nota": 6.1,
-   "votos": 99,
+   "nota": 6.2,
+   "votos": 100,
    "url": "https://www.filmaffinity.com/es/film264455.html",
    "titulo_fa": "Un hombre de nuestro tiempo",
    "anio_fa": 2026,
@@ -2959,7 +2948,7 @@
    "directores_fa": [
     "Emmanuel Marre"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:moulin:2026": {
    "nota": 6.8,
@@ -2971,7 +2960,7 @@
    "directores_fa": [
     "László Nemes"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:nagi notes:2026": {
    "nota": 6.1,
@@ -2983,7 +2972,7 @@
    "directores_fa": [
     "Kôji Fukada"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:parallel tales:2026": {
    "nota": 5.6,
@@ -2995,11 +2984,11 @@
    "directores_fa": [
     "Asghar Farhadi"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:sheep in the box:2026": {
    "nota": 5.7,
-   "votos": 347,
+   "votos": 351,
    "url": "https://www.filmaffinity.com/es/film448187.html",
    "titulo_fa": "Kakeru",
    "anio_fa": 2026,
@@ -3007,7 +2996,7 @@
    "directores_fa": [
     "Hirokazu Koreeda"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:the unknown:2026": {
@@ -3016,16 +3005,16 @@
    "url": "https://www.filmaffinity.com/es/film287165.html",
    "titulo_fa": "La desconocida",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "L'inconnue",
    "directores_fa": [
     "Arthur Harari"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "fu:a woman s life:2026": {
    "nota": 6.2,
-   "votos": 126,
+   "votos": 128,
    "url": "https://www.filmaffinity.com/es/film172492.html",
    "titulo_fa": "La vida de una mujer",
    "anio_fa": 2026,
@@ -3033,7 +3022,7 @@
    "directores_fa": [
     "Charline Bourgeois-Tacquet"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:a bit of light:2026": {
@@ -3046,7 +3035,7 @@
    "directores_fa": [
     "Ali Asgari"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:company:2026": {
    "nota": 6.1,
@@ -3058,7 +3047,7 @@
    "directores_fa": [
     "Casey Affleck"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the echo chamber:2026": {
    "nota": 4.9,
@@ -3070,7 +3059,7 @@
    "directores_fa": [
     "Andrea Pallaoro"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:a good little soldier:2026": {
@@ -3083,11 +3072,11 @@
    "directores_fa": [
     "Stéphane Brizé"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:it will happen tonight:2026": {
    "nota": 6.2,
-   "votos": 157,
+   "votos": 159,
    "url": "https://www.filmaffinity.com/es/film822886.html",
    "titulo_fa": "Sucederá esta noche",
    "anio_fa": 2026,
@@ -3095,48 +3084,8 @@
    "directores_fa": [
     "Nanni Moretti"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
-  },
-  "fu:look back:2026": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film836737.html",
-     "titulo": "Oasis: Don't Look Back in Anger",
-     "anio": 2026,
-     "nota": 7.4,
-     "votos": 628,
-     "directores": [
-      "Dylan Southern",
-      "Will Lovelace"
-     ],
-     "serie": false
-    },
-    {
-     "url": "https://www.filmaffinity.com/es/film754740.html",
-     "titulo": "Euphoria: Echando la vista atrás",
-     "anio": 2026,
-     "nota": 6.2,
-     "votos": 74,
-     "directores": [
-      "Sam Levinson"
-     ],
-     "serie": false
-    },
-    {
-     "url": "https://www.filmaffinity.com/es/film483992.html",
-     "titulo": "Look Back",
-     "anio": 2026,
-     "nota": null,
-     "votos": 0,
-     "directores": [
-      "Hirokazu Koreeda"
-     ],
-     "serie": false
-    }
-   ]
   },
   "fu:mr nelson did you kill people:2026": {
    "nota": 5.6,
@@ -3148,7 +3097,7 @@
    "directores_fa": [
     "Shinya Tsukamoto"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the spiral:2026": {
    "nota": 7.0,
@@ -3172,7 +3121,7 @@
    "directores_fa": [
     "May el-Toukhy"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:dao:2026": {
@@ -3185,11 +3134,11 @@
    "directores_fa": [
     "Alain Gomis"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:everybody digs bill evans:2026": {
    "nota": 6.6,
-   "votos": 126,
+   "votos": 127,
    "url": "https://www.filmaffinity.com/es/film381682.html",
    "titulo_fa": "Todo el mundo quiere a Bill Evans",
    "anio_fa": 2026,
@@ -3197,7 +3146,7 @@
    "directores_fa": [
     "Grant Gee"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:in a whisper:2026": {
    "nota": 6.8,
@@ -3209,12 +3158,12 @@
    "directores_fa": [
     "Leyla Bouzid"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:josephine:2026": {
    "nota": 7.2,
-   "votos": 198,
+   "votos": 204,
    "url": "https://www.filmaffinity.com/es/film443239.html",
    "titulo_fa": "Josephine",
    "anio_fa": 2026,
@@ -3222,7 +3171,7 @@
    "directores_fa": [
     "Beth de Araújo"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:the loneliest man in town:2026": {
@@ -3231,17 +3180,17 @@
    "url": "https://www.filmaffinity.com/es/film187238.html",
    "titulo_fa": "El hombre más solitario de la ciudad",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Loneliest Man in Town",
    "directores_fa": [
     "Tizza Covi",
     "Rainer Frimmel"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "fu:flies:2026": {
    "nota": 6.9,
-   "votos": 434,
+   "votos": 447,
    "url": "https://www.filmaffinity.com/es/film120073.html",
    "titulo_fa": "Moscas",
    "anio_fa": 2026,
@@ -3249,12 +3198,12 @@
    "directores_fa": [
     "Fernando Eimbcke"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:my wife cries:2026": {
    "nota": 6.2,
-   "votos": 39,
+   "votos": 41,
    "url": "https://www.filmaffinity.com/es/film750798.html",
    "titulo_fa": "My Wife Cries",
    "anio_fa": 2026,
@@ -3262,7 +3211,7 @@
    "directores_fa": [
     "Angela Schanelec"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:nightborn:2026": {
    "nota": 5.4,
@@ -3282,11 +3231,11 @@
    "directores_fa": [
     "Geneviève Dulude-De Celles"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:queen at sea:2026": {
    "nota": 7.1,
-   "votos": 129,
+   "votos": 136,
    "url": "https://www.filmaffinity.com/es/film103019.html",
    "titulo_fa": "Queen at Sea",
    "anio_fa": 2026,
@@ -3294,7 +3243,7 @@
    "directores_fa": [
     "Lance Hammer"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:salvation:2026": {
    "nota": 6.5,
@@ -3302,24 +3251,24 @@
    "url": "https://www.filmaffinity.com/es/film113234.html",
    "titulo_fa": "Salvación",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Kurtulus",
    "directores_fa": [
     "Emin Alper"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "fu:yellow letters:2026": {
    "nota": 6.9,
-   "votos": 310,
+   "votos": 331,
    "url": "https://www.filmaffinity.com/es/film487202.html",
    "titulo_fa": "Cartas de Estado (Yellow Letters)",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Gelbe Briefe",
    "directores_fa": [
     "Ilker Çatak"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:we are all strangers:2026": {
    "nota": 7.0,
@@ -3331,7 +3280,7 @@
    "directores_fa": [
     "Anthony Chen"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:5 more minutes:2026": {
    "dudosa": true,
@@ -3368,7 +3317,7 @@
    "directores_fa": [
     "Amanda Kernell"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:ghost song:2026": {
    "nota": 6.2,
@@ -3380,7 +3329,7 @@
    "directores_fa": [
     "Fatih Akin"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:glaxo:2026": {
    "nota": 6.2,
@@ -3392,7 +3341,7 @@
    "directores_fa": [
     "Benjamín Naishtat"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:growth of the soil:2026": {
    "nota": 7.4,
@@ -3400,11 +3349,11 @@
    "url": "https://www.filmaffinity.com/es/film687752.html",
    "titulo_fa": "La bendición de la tierra",
    "anio_fa": 2026,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Markens grøde",
    "directores_fa": [
     "Hans Petter Moland"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "fu:in my father s room:2026": {
@@ -3417,7 +3366,7 @@
    "directores_fa": [
     "Maha Harada"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:krux:2026": {
    "nota": 6.2,
@@ -3437,7 +3386,7 @@
    "directores_fa": [
     "Nicole García"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:les miserables:2026": {
    "nota": 7.1,
@@ -3449,11 +3398,11 @@
    "directores_fa": [
     "Fred Cavayé"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:on behalf of my son:2026": {
    "nota": 5.4,
-   "votos": 65,
+   "votos": 68,
    "url": "https://www.filmaffinity.com/es/film722331.html",
    "titulo_fa": "Las disculpas de Vicentina",
    "anio_fa": 2026,
@@ -3461,7 +3410,7 @@
    "directores_fa": [
     "Gabriel Martins"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:saints:2026": {
    "nota": 4.6,
@@ -3473,7 +3422,7 @@
    "directores_fa": [
     "Mikel Gurrea"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:what remains:2026": {
    "nota": 5.4,
@@ -3485,7 +3434,7 @@
   },
   "fu:blue heron:2025": {
    "nota": 6.7,
-   "votos": 382,
+   "votos": 386,
    "url": "https://www.filmaffinity.com/es/film490840.html",
    "titulo_fa": "Blue Heron",
    "anio_fa": 2025,
@@ -3493,12 +3442,12 @@
    "directores_fa": [
     "Sophy Romvari"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:rose of nevada:2025": {
    "nota": 6.0,
-   "votos": 482,
+   "votos": 487,
    "url": "https://www.filmaffinity.com/es/film213808.html",
    "titulo_fa": "Rose of Nevada",
    "anio_fa": 2025,
@@ -3506,7 +3455,7 @@
    "directores_fa": [
     "Mark Jenkin"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:our land:2025": {
@@ -3527,7 +3476,7 @@
   },
   "fu:la gradiva:2026": {
    "nota": 7.2,
-   "votos": 356,
+   "votos": 381,
    "url": "https://www.filmaffinity.com/es/film269502.html",
    "titulo_fa": "La Gradiva",
    "anio_fa": 2026,
@@ -3535,7 +3484,7 @@
    "directores_fa": [
     "Marine Atlan"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:nirvanna the band the show the movie:2025": {
    "nota": 6.3,
@@ -3560,7 +3509,7 @@
   },
   "fu:the samurai and the prisoner:2026": {
    "nota": 6.1,
-   "votos": 163,
+   "votos": 167,
    "url": "https://www.filmaffinity.com/es/film176931.html",
    "titulo_fa": "El samurái y el prisionero",
    "anio_fa": 2026,
@@ -3568,7 +3517,7 @@
    "directores_fa": [
     "Kiyoshi Kurosawa"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:chronovisor:2026": {
@@ -3596,8 +3545,8 @@
    "fecha": "2026-12-06"
   },
   "fu:mouse:2026": {
-   "nota": 7.1,
-   "votos": 32,
+   "nota": 6.9,
+   "votos": 43,
    "url": "https://www.filmaffinity.com/es/film675594.html",
    "titulo_fa": "Mouse",
    "anio_fa": 2026,
@@ -3606,11 +3555,11 @@
     "Alex Thompson",
     "Kelly O'Sullivan"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:making marie antoinette:2026": {
-   "nota": 6.8,
-   "votos": 33,
+   "nota": 6.7,
+   "votos": 35,
    "url": "https://www.filmaffinity.com/es/film254717.html",
    "titulo_fa": "Making Marie Antoinette",
    "anio_fa": 2026,
@@ -3618,11 +3567,11 @@
    "directores_fa": [
     "Eleanor Coppola"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:your mother your mother your mother:2026": {
-   "nota": 5.8,
-   "votos": 276,
+   "nota": 5.7,
+   "votos": 327,
    "url": "https://www.filmaffinity.com/es/film134458.html",
    "titulo_fa": "Your Mother Your Mother Your Mother",
    "anio_fa": 2026,
@@ -3630,7 +3579,7 @@
    "directores_fa": [
     "Bassam Tariq"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:double freedom:2026": {
@@ -4117,7 +4066,7 @@
    "directores_fa": [
     "Mario Martone"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:the little sister:2025": {
@@ -4175,7 +4124,7 @@
   },
   "fu:at work:2025": {
    "nota": 6.1,
-   "votos": 397,
+   "votos": 401,
    "url": "https://www.filmaffinity.com/es/film467009.html",
    "titulo_fa": "Por la mañana escribo",
    "anio_fa": 2025,
@@ -4183,12 +4132,12 @@
    "directores_fa": [
     "Valérie Donzelli"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:below the clouds:2025": {
    "nota": 6.4,
-   "votos": 87,
+   "votos": 88,
    "url": "https://www.filmaffinity.com/es/film518148.html",
    "titulo_fa": "Pompeya: Bajo las nubes",
    "anio_fa": 2025,
@@ -4196,11 +4145,11 @@
    "directores_fa": [
     "Gianfranco Rosi"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:duse:2025": {
    "nota": 5.9,
-   "votos": 227,
+   "votos": 226,
    "url": "https://www.filmaffinity.com/es/film548536.html",
    "titulo_fa": "Eleonora Duse, la divina",
    "anio_fa": 2025,
@@ -4208,12 +4157,12 @@
    "directores_fa": [
     "Pietro Marcello"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:girl:2025": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-19",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film993535.html",
@@ -4231,7 +4180,7 @@
      "titulo": "Baby Doll",
      "anio": 2026,
      "nota": 5.7,
-     "votos": 404,
+     "votos": 405,
      "directores": [
       "Laura Way",
       "Bindu De Stoppani"
@@ -4243,7 +4192,7 @@
      "titulo": "La timonel",
      "anio": 2026,
      "nota": 5.2,
-     "votos": 231,
+     "votos": 233,
      "directores": [
       "Vivian Lin",
       "Morwyn Brebner"
@@ -4470,7 +4419,7 @@
    "directores_fa": [
     "László Nemes"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the stranger:2025": {
    "nota": 6.4,
@@ -4483,7 +4432,7 @@
   },
   "fu:the sun rises on us all:2025": {
    "nota": 6.6,
-   "votos": 23,
+   "votos": 24,
    "url": "https://www.filmaffinity.com/es/film205713.html",
    "titulo_fa": "The Sun Rises on Us All",
    "anio_fa": 2025,
@@ -4491,7 +4440,7 @@
    "directores_fa": [
     "Cai Shangjun"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the testament of ann lee:2025": {
    "nota": 5.5,
@@ -4512,7 +4461,7 @@
    "directores_fa": [
     "Léonor Serraille"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the blue trail:2025": {
    "nota": 6.4,
@@ -4524,7 +4473,7 @@
   },
   "fu:dreams:2025": {
    "nota": 5.8,
-   "votos": 473,
+   "votos": 474,
    "url": "https://www.filmaffinity.com/es/film629009.html",
    "titulo_fa": "Dreams",
    "anio_fa": 2025,
@@ -4532,20 +4481,20 @@
    "directores_fa": [
     "Michel Franco"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:hot milk:2025": {
    "nota": 4.9,
-   "votos": 285,
+   "votos": 296,
    "url": "https://www.filmaffinity.com/es/film939594.html",
    "titulo_fa": "Agua salada",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Hot Milk",
    "directores_fa": [
     "Rebecca Lenkiewicz"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:the ice tower:2025": {
    "nota": 5.5,
@@ -4557,7 +4506,7 @@
    "directores_fa": [
     "Lucile Hadzihalilovic"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:if i had legs i d kick you:2025": {
    "dudosa": true,
@@ -4587,20 +4536,20 @@
   },
   "fu:living the land:2025": {
    "nota": 6.9,
-   "votos": 403,
+   "votos": 404,
    "url": "https://www.filmaffinity.com/es/film330727.html",
    "titulo_fa": "Vivir la tierra",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Sheng xi zhi di",
    "directores_fa": [
     "Huo Meng"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "director-año"
   },
   "fu:the message:2025": {
-   "nota": 5.4,
-   "votos": 132,
+   "nota": 5.3,
+   "votos": 135,
    "url": "https://www.filmaffinity.com/es/film352798.html",
    "titulo_fa": "El mensaje",
    "anio_fa": 2025,
@@ -4608,12 +4557,12 @@
    "directores_fa": [
     "Iván Fund"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:mother s baby:2025": {
    "nota": 5.7,
-   "votos": 194,
+   "votos": 212,
    "url": "https://www.filmaffinity.com/es/film899398.html",
    "titulo_fa": "Mother's Baby (La semilla)",
    "anio_fa": 2025,
@@ -4621,7 +4570,8 @@
    "directores_fa": [
     "Johanna Moder"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "fu:reflection in a dead diamond:2025": {
    "nota": 5.4,
@@ -4642,7 +4592,7 @@
    "directores_fa": [
     "Frédéric Hambalek"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:what does that nature say to you:2025": {
@@ -4655,7 +4605,7 @@
    "directores_fa": [
     "Hong Sang-soo"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:yunan:2025": {
@@ -4668,7 +4618,7 @@
    "directores_fa": [
     "Ameer Fakher Eldin"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:27 nights:2025": {
@@ -4700,7 +4650,7 @@
   },
   "fu:the currents:2025": {
    "nota": 6.0,
-   "votos": 484,
+   "votos": 488,
    "url": "https://www.filmaffinity.com/es/film783422.html",
    "titulo_fa": "Las corrientes",
    "anio_fa": 2025,
@@ -4708,7 +4658,7 @@
    "directores_fa": [
     "Milagros Mumenthaler"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:the fence:2025": {
@@ -4721,7 +4671,7 @@
    "directores_fa": [
     "Claire Denis"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:franz:2025": {
    "nota": 5.6,
@@ -4761,11 +4711,11 @@
     "Yutaro Seki",
     "Hirase Kentaro"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:six days in spring:2025": {
    "nota": 5.7,
-   "votos": 173,
+   "votos": 174,
    "url": "https://www.filmaffinity.com/es/film120329.html",
    "titulo_fa": "Seis días en primavera",
    "anio_fa": 2025,
@@ -4773,7 +4723,7 @@
    "directores_fa": [
     "Joachim Lafosse"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:los tigres:2025": {
@@ -4791,15 +4741,15 @@
    "url": "https://www.filmaffinity.com/es/film152370.html",
    "titulo_fa": "Deux pianos",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Deux pianos",
    "directores_fa": [
     "Arnaud Desplechin"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:atropia:2025": {
    "nota": 4.6,
-   "votos": 175,
+   "votos": 177,
    "url": "https://www.filmaffinity.com/es/film589738.html",
    "titulo_fa": "Atropia",
    "anio_fa": 2025,
@@ -4807,7 +4757,7 @@
    "directores_fa": [
     "Hailey Gates"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:cactus pears:2025": {
    "nota": 6.6,
@@ -4862,7 +4812,7 @@
    "directores_fa": [
     "Dea Kulumbegashvili"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:the love that remains:2025": {
    "nota": 6.1,
@@ -4883,7 +4833,7 @@
   },
   "fu:my father s shadow:2025": {
    "nota": 6.9,
-   "votos": 344,
+   "votos": 347,
    "url": "https://www.filmaffinity.com/es/film124261.html",
    "titulo_fa": "La sombra de mi padre",
    "anio_fa": 2025,
@@ -4891,7 +4841,7 @@
    "directores_fa": [
     "Akinola Davies"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:soudain:2026": {
@@ -4943,7 +4893,7 @@
   },
   "fu:our land nuestra tierra:2026": {
    "nota": 7.3,
-   "votos": 282,
+   "votos": 283,
    "url": "https://www.filmaffinity.com/es/film111829.html",
    "titulo_fa": "Nuestra tierra",
    "anio_fa": 2025,
@@ -4951,19 +4901,19 @@
    "directores_fa": [
     "Lucrecia Martel"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:kabul jan:2025": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-19",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film684829.html",
      "titulo": "No hay hombres buenos",
      "anio": 2026,
      "nota": 7.2,
-     "votos": 30,
+     "votos": 31,
      "directores": [
       "Shahrbanoo Sadat"
      ],
@@ -4981,7 +4931,7 @@
    "directores_fa": [
     "Amélie Bonnin"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:151:2025": {
@@ -5007,52 +4957,48 @@
    "directores_fa": [
     "Lino Escalera"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:dry leaf:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film575501.html",
-     "titulo": "Hoja seca",
-     "anio": 2025,
-     "nota": 6.4,
-     "votos": 96,
-     "directores": [
-      "Alexandre Koberidze"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.4,
+   "votos": 98,
+   "url": "https://www.filmaffinity.com/es/film575501.html",
+   "titulo_fa": "Hoja seca",
+   "anio_fa": 2025,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Alexandre Koberidze"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "fu:remake:2025": {
    "nota": 7.2,
-   "votos": 28,
+   "votos": 29,
    "url": "https://www.filmaffinity.com/es/film170408.html",
    "titulo_fa": "Remake",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Remake",
    "directores_fa": [
     "Ross McElwee"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:yes:2025": {
    "nota": 5.6,
-   "votos": 217,
+   "votos": 220,
    "url": "https://www.filmaffinity.com/es/film535385.html",
    "titulo_fa": "Yes!",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ken",
    "directores_fa": [
     "Nadav Lapid"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:drifting laurent:2025": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film514758.html",
@@ -5071,44 +5017,44 @@
   },
   "fu:eephus:2024": {
    "nota": 6.2,
-   "votos": 206,
+   "votos": 207,
    "url": "https://www.filmaffinity.com/es/film129136.html",
    "titulo_fa": "Eephus",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Eephus",
    "directores_fa": [
     "Carson Lund"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:magellan:2025": {
    "nota": 5.4,
-   "votos": 493,
+   "votos": 496,
    "url": "https://www.filmaffinity.com/es/film354888.html",
    "titulo_fa": "Magallanes",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Magalhaes",
    "directores_fa": [
     "Lav Diaz"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:familiar touch:2024": {
    "nota": 6.8,
-   "votos": 136,
+   "votos": 138,
    "url": "https://www.filmaffinity.com/es/film758997.html",
    "titulo_fa": "Familiar Touch",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Familiar Touch",
    "directores_fa": [
     "Sarah Friedland"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:pavements:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film498375.html",
@@ -5125,14 +5071,14 @@
   },
   "fu:sister midnight:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film848627.html",
      "titulo": "Sister Midnight",
      "anio": 2024,
      "nota": 5.5,
-     "votos": 77,
+     "votos": 78,
      "directores": [
       "Karan Kandhari"
      ],
@@ -5142,27 +5088,27 @@
   },
   "fu:lurker:2025": {
    "nota": 6.3,
-   "votos": 305,
+   "votos": 306,
    "url": "https://www.filmaffinity.com/es/film946062.html",
    "titulo_fa": "Lurker",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Lurker",
    "directores_fa": [
     "Alex Russell"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:hedda:2025": {
-   "nota": 5.0,
-   "votos": 335,
+   "nota": 5.1,
+   "votos": 337,
    "url": "https://www.filmaffinity.com/es/film572982.html",
    "titulo_fa": "Hedda",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Hedda",
    "directores_fa": [
     "Nia DaCosta"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:peter hujar s day:2025": {
@@ -5171,11 +5117,11 @@
    "url": "https://www.filmaffinity.com/es/film725768.html",
    "titulo_fa": "Un día con Peter Hujar",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Peter Hujar's Day",
    "directores_fa": [
     "Ira Sachs"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:one of them days:2025": {
@@ -5184,24 +5130,24 @@
    "url": "https://www.filmaffinity.com/es/film519505.html",
    "titulo_fa": "Un día de esos",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "One of Them Days",
    "directores_fa": [
     "Lawrence Lamont"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:two seasons two strangers:2025": {
    "nota": 6.3,
-   "votos": 90,
+   "votos": 97,
    "url": "https://www.filmaffinity.com/es/film761558.html",
    "titulo_fa": "Two Seasons, Two Strangers",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Tabi to Hibi",
    "directores_fa": [
     "Shô Miyake"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:2000 meters to andriivka:2025": {
    "nota": 7.5,
@@ -5221,39 +5167,24 @@
    "url": "https://www.filmaffinity.com/es/film262233.html",
    "titulo_fa": "Aggro Dr1ft",
    "anio_fa": 2023,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Aggro Dr1ft",
    "directores_fa": [
     "Harmony Korine"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:a son giu:2024": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film799661.html",
-     "titulo": "La fotógrafa corsa",
-     "anio": 2024,
-     "nota": 5.8,
-     "votos": 125,
-     "directores": [
-      "Thierry de Peretti"
-     ],
-     "serie": false
-    },
-    {
-     "url": "https://www.filmaffinity.com/es/film947355.html",
-     "titulo": "Catherine Deneuve: a su manera",
-     "anio": 2023,
-     "nota": 5.9,
-     "votos": 53,
-     "directores": [
-      "Claire Laborey"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 5.8,
+   "votos": 126,
+   "url": "https://www.filmaffinity.com/es/film799661.html",
+   "titulo_fa": "La fotógrafa corsa",
+   "anio_fa": 2024,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Thierry de Peretti"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "fu:apocalypse in the tropics:2024": {
    "nota": 6.7,
@@ -5269,28 +5200,28 @@
   },
   "fu:by the stream:2024": {
    "nota": 6.6,
-   "votos": 403,
+   "votos": 404,
    "url": "https://www.filmaffinity.com/es/film803309.html",
    "titulo_fa": "En la corriente",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Suyoocheon",
    "directores_fa": [
     "Hong Sang-soo"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:viet and nam:2024": {
-   "nota": 6.2,
-   "votos": 166,
+   "nota": 6.3,
+   "votos": 168,
    "url": "https://www.filmaffinity.com/es/film140001.html",
    "titulo_fa": "Viet and Nam",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Viet and Nam",
    "directores_fa": [
     "Trương Minh Quý"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:on becoming a guinea fowl:2024": {
    "nota": 6.4,
@@ -5298,129 +5229,117 @@
    "url": "https://www.filmaffinity.com/es/film925157.html",
    "titulo_fa": "On Becoming a Guinea Fowl",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "On Becoming a Guinea Fowl",
    "directores_fa": [
     "Rungano Nyoni"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:serpent s path:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "fu:to a land unknown:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film887846.html",
-     "titulo": "Destino desconocido",
-     "anio": 2024,
-     "nota": 6.8,
-     "votos": 236,
-     "directores": [
-      "Mahdi Fleifel"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.8,
+   "votos": 236,
+   "url": "https://www.filmaffinity.com/es/film887846.html",
+   "titulo_fa": "Destino desconocido",
+   "anio_fa": 2024,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Mahdi Fleifel"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "fu:universal language:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film712881.html",
-     "titulo": "El idioma universal",
-     "anio": 2024,
-     "nota": 6.2,
-     "votos": 383,
-     "directores": [
-      "Matthew Rankin"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.2,
+   "votos": 386,
+   "url": "https://www.filmaffinity.com/es/film712881.html",
+   "titulo_fa": "El idioma universal",
+   "anio_fa": 2024,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Matthew Rankin"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "fu:grand theft hamlet:2025": {
-   "nota": 6.5,
-   "votos": 167,
+   "nota": 6.4,
+   "votos": 169,
    "url": "https://www.filmaffinity.com/es/film448070.html",
    "titulo_fa": "Grand Theft Hamlet",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Grand Theft Hamlet",
    "directores_fa": [
     "Sam Crane",
     "Pinny Grylls"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:laif a seil:2023": {
    "nota": 5.8,
-   "votos": 363,
+   "votos": 366,
    "url": "https://www.filmaffinity.com/es/film835578.html",
    "titulo_fa": "Cenizas a las cenizas",
    "anio_fa": 2023,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Läif a Séil",
    "directores_fa": [
     "Loïc Tanson"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:a little prayer:2025": {
    "nota": 6.6,
-   "votos": 33,
+   "votos": 34,
    "url": "https://www.filmaffinity.com/es/film651702.html",
    "titulo_fa": "A Little Prayer",
    "anio_fa": 2023,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "A Little Prayer",
    "directores_fa": [
     "Angus MacLachlan"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:stars at noon:2022": {
    "nota": 5.3,
-   "votos": 361,
+   "votos": 362,
    "url": "https://www.filmaffinity.com/es/film454046.html",
    "titulo_fa": "Las estrellas al mediodía",
    "anio_fa": 2022,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Stars at Noon",
    "directores_fa": [
     "Claire Denis"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:elvis:1979": {
    "nota": 6.1,
-   "votos": 305,
+   "votos": 306,
    "url": "https://www.filmaffinity.com/es/film314469.html",
    "titulo_fa": "Elvis",
    "anio_fa": 1979,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Elvis",
    "directores_fa": [
     "John Carpenter"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:harry and tonto:1974": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film832479.html",
-     "titulo": "Harry y Tonto",
-     "anio": 1974,
-     "nota": 6.6,
-     "votos": 321,
-     "directores": [
-      "Paul Mazursky"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.6,
+   "votos": 321,
+   "url": "https://www.filmaffinity.com/es/film832479.html",
+   "titulo_fa": "Harry y Tonto",
+   "anio_fa": 1974,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Paul Mazursky"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:skidoo:1968": {
    "nota": 4.7,
@@ -5428,128 +5347,104 @@
    "url": "https://www.filmaffinity.com/es/film695020.html",
    "titulo_fa": "Skidoo",
    "anio_fa": 1968,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Skidoo",
    "directores_fa": [
     "Otto Preminger"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:samurai:1965": {
    "nota": 6.9,
-   "votos": 343,
+   "votos": 344,
    "url": "https://www.filmaffinity.com/es/film463525.html",
    "titulo_fa": "Samurai Assassin",
    "anio_fa": 1965,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Samurai",
    "directores_fa": [
     "Kihachi Okamoto"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:une aussi longue absence:1961": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film813789.html",
-     "titulo": "Una larga ausencia",
-     "anio": 1961,
-     "nota": 6.9,
-     "votos": 416,
-     "directores": [
-      "Henri Colpi"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.9,
+   "votos": 417,
+   "url": "https://www.filmaffinity.com/es/film813789.html",
+   "titulo_fa": "Una larga ausencia",
+   "anio_fa": 1961,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Henri Colpi"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:le monde du silence:1956": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film939233.html",
-     "titulo": "El mundo del silencio",
-     "anio": 1956,
-     "nota": 6.8,
-     "votos": 468,
-     "directores": [
-      "Jacques-Yves Cousteau",
-      "Louis Malle"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.8,
+   "votos": 469,
+   "url": "https://www.filmaffinity.com/es/film939233.html",
+   "titulo_fa": "El mundo del silencio",
+   "anio_fa": 1956,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Jacques-Yves Cousteau",
+    "Louis Malle"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:due soldi di speranza:1952": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film350933.html",
-     "titulo": "Dos centavos de esperanza",
-     "anio": 1952,
-     "nota": 7.3,
-     "votos": 284,
-     "directores": [
-      "Renato Castellani"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 7.3,
+   "votos": 285,
+   "url": "https://www.filmaffinity.com/es/film350933.html",
+   "titulo_fa": "Dos centavos de esperanza",
+   "anio_fa": 1952,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Renato Castellani"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:froken julie:1951": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film633264.html",
-     "titulo": "La señorita Julie",
-     "anio": 1951,
-     "nota": 6.7,
-     "votos": 288,
-     "directores": [
-      "Alf Sjöberg"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.7,
+   "votos": 289,
+   "url": "https://www.filmaffinity.com/es/film633264.html",
+   "titulo_fa": "La señorita Julie",
+   "anio_fa": 1951,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Alf Sjöberg"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:sant hander inte har:1950": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film948946.html",
-     "titulo": "Esto no puede ocurrir aquí",
-     "anio": 1950,
-     "nota": 5.4,
-     "votos": 174,
-     "directores": [
-      "Ingmar Bergman"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 5.4,
+   "votos": 174,
+   "url": "https://www.filmaffinity.com/es/film948946.html",
+   "titulo_fa": "Esto no puede ocurrir aquí",
+   "anio_fa": 1950,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Ingmar Bergman"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:antoine et antoinette:1947": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film997803.html",
-     "titulo": "Se escapó la suerte",
-     "anio": 1947,
-     "nota": 7.0,
-     "votos": 438,
-     "directores": [
-      "Jacques Becker"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 7.0,
+   "votos": 438,
+   "url": "https://www.filmaffinity.com/es/film997803.html",
+   "titulo_fa": "Se escapó la suerte",
+   "anio_fa": 1947,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Jacques Becker"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:les maudits:1947": {
    "nota": 6.8,
@@ -5557,91 +5452,75 @@
    "url": "https://www.filmaffinity.com/es/film833442.html",
    "titulo_fa": "Los malditos",
    "anio_fa": 1947,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Les Maudits (The Damned)",
    "directores_fa": [
     "René Clément"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:neecha nagar:1946": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "sc:la symphonie pastorale:1946": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film895829.html",
-     "titulo": "Sinfonía pastoral",
-     "anio": 1946,
-     "nota": 7.1,
-     "votos": 89,
-     "directores": [
-      "Jean Delannoy"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 7.1,
+   "votos": 89,
+   "url": "https://www.filmaffinity.com/es/film895829.html",
+   "titulo_fa": "Sinfonía pastoral",
+   "anio_fa": 1946,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Jean Delannoy"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:muzi bez kridel:1946": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film540758.html",
-     "titulo": "Los hombres sin alas",
-     "anio": 1946,
-     "nota": 6.0,
-     "votos": 27,
-     "directores": [
-      "Frantisek Cáp"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.0,
+   "votos": 27,
+   "url": "https://www.filmaffinity.com/es/film540758.html",
+   "titulo_fa": "Los hombres sin alas",
+   "anio_fa": 1946,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Frantisek Cáp"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:de r de enge:1945": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film734691.html",
-     "titulo": "La tierra será roja",
-     "anio": 1945,
-     "nota": 6.3,
-     "votos": 62,
-     "directores": [
-      "Bodil Ipsen",
-      "Lau Lauritzen"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.3,
+   "votos": 62,
+   "url": "https://www.filmaffinity.com/es/film734691.html",
+   "titulo_fa": "La tierra será roja",
+   "anio_fa": 1945,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Bodil Ipsen",
+    "Lau Lauritzen"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:velikiy perelom:1945": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "sc:die letzte chance:1945": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film697418.html",
-     "titulo": "La última oportunidad",
-     "anio": 1945,
-     "nota": 6.4,
-     "votos": 68,
-     "directores": [
-      "Leopold Lindtberg"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.4,
+   "votos": 68,
+   "url": "https://www.filmaffinity.com/es/film697418.html",
+   "titulo_fa": "La última oportunidad",
+   "anio_fa": 1945,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Leopold Lindtberg"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "sc:ziegfeld follies:1945": {
    "nota": 6.3,
@@ -5649,13 +5528,17 @@
    "url": "https://www.filmaffinity.com/es/film936728.html",
    "titulo_fa": "Ziegfeld Follies",
    "anio_fa": 1945,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ziegfeld Follies",
    "directores_fa": [
     "Vincente Minnelli",
     "Lemuel Ayers",
-    "Roy Del Ruth"
+    "Roy Del Ruth",
+    "Robert Lewis",
+    "George Sidney",
+    "Merrill Pye",
+    "Charles Walters"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:watch on the rhine:1943": {
    "nota": 6.4,
@@ -5663,37 +5546,37 @@
    "url": "https://www.filmaffinity.com/es/film181134.html",
    "titulo_fa": "Alarma en el Rhin",
    "anio_fa": 1943,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Watch on the Rhine",
    "directores_fa": [
     "Herman Shumlin"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:the story of louis pasteur:1936": {
    "nota": 6.8,
-   "votos": 371,
+   "votos": 373,
    "url": "https://www.filmaffinity.com/es/film297530.html",
    "titulo_fa": "La tragedia de Louis Pasteur",
    "anio_fa": 1936,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Story of Louis Pasteur",
    "directores_fa": [
     "William Dieterle"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:a free soul:1931": {
    "nota": 6.2,
-   "votos": 260,
+   "votos": 261,
    "url": "https://www.filmaffinity.com/es/film786516.html",
    "titulo_fa": "Un alma libre",
    "anio_fa": 1931,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "A Free Soul",
    "directores_fa": [
     "Clarence Brown"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:disraeli:1929": {
@@ -5702,11 +5585,11 @@
    "url": "https://www.filmaffinity.com/es/film750109.html",
    "titulo_fa": "Disraeli",
    "anio_fa": 1929,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Disraeli",
    "directores_fa": [
     "Alfred E. Green"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:in old arizona:1928": {
    "nota": 5.5,
@@ -5714,12 +5597,12 @@
    "url": "https://www.filmaffinity.com/es/film660458.html",
    "titulo_fa": "En el viejo Arizona",
    "anio_fa": 1928,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "In Old Arizona",
    "directores_fa": [
     "Irving Cummings",
     "Raoul Walsh"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:river:2024": {
@@ -5732,16 +5615,16 @@
    "directores_fa": [
     "Joshua Giuliano"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "fu:back to buenos aires:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "fu:dau:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film977861.html",
@@ -5791,17 +5674,17 @@
   },
   "fu:the fire within you:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "fu:one minute to midnight:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "fu:a new dawn:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film633791.html",
@@ -5818,17 +5701,17 @@
   },
   "fu:soumsoum the night of the stars:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "fu:my undesirable friends part i last air in moscow:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "x:lejos de los arboles:2026": {
-   "nota": 6.0,
-   "votos": 98,
+   "nota": 6.1,
+   "votos": 104,
    "url": "https://www.filmaffinity.com/es/film385436.html",
    "titulo_fa": "Lejos de los árboles",
    "anio_fa": 2026,
@@ -5836,7 +5719,7 @@
    "directores_fa": [
     "Meritxell Colell"
    ],
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-22"
   },
   "sc:la coleccionista:2023": {
    "nota": 3.8,
@@ -5848,7 +5731,7 @@
    "directores_fa": [
     "Manuel Sanabria"
    ],
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:superman:2025": {
@@ -5864,110 +5747,44 @@
    "fecha": "2026-12-13",
    "por": "wikidata"
   },
-  "fu:woman and child:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film791400.html",
-     "titulo": "Mother and Child",
-     "anio": 2025,
-     "nota": null,
-     "votos": 0,
-     "directores": [
-      "Saeed Roustayi"
-     ],
-     "serie": false
-    }
-   ]
-  },
-  "fu:bravo bene:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film683181.html",
-     "titulo": "Un film fatto per Bene",
-     "anio": 2025,
-     "nota": null,
-     "votos": 0,
-     "directores": [
-      "Franco Maresco"
-     ],
-     "serie": false
-    }
-   ]
-  },
-  "fu:elisa:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film265238.html",
-     "titulo": "Elisa: investigación de un crimen",
-     "anio": 2026,
-     "nota": 6.2,
-     "votos": 22,
-     "directores": [
-      "Ángel Barroso"
-     ],
-     "serie": false
-    },
-    {
-     "url": "https://www.filmaffinity.com/es/film308094.html",
-     "titulo": "El caso Elisa",
-     "anio": 2025,
-     "nota": null,
-     "votos": 0,
-     "directores": [
-      "Leonardo di Costanzo"
-     ],
-     "serie": false
-    }
-   ]
-  },
   "fu:ungrateful beings eu:2025": {
-   "nota": 6.0,
-   "votos": 66,
+   "nota": 6.1,
+   "votos": 67,
    "url": "https://www.filmaffinity.com/es/film147858.html",
    "titulo_fa": "Ungrateful Beings",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ungrateful Beings",
    "directores_fa": [
     "Olmo Omerzu"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:cover up:2025": {
    "nota": 6.8,
-   "votos": 268,
+   "votos": 269,
    "url": "https://www.filmaffinity.com/es/film397994.html",
    "titulo_fa": "Cover-Up: Un periodista en las trincheras",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Cover-Up",
    "directores_fa": [
     "Mark Obenhaus",
     "Laura Poitras"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "fu:with hasan in gaza:2025": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film968717.html",
-     "titulo": "Con Hasan en Gaza",
-     "anio": 2025,
-     "nota": 6.3,
-     "votos": 64,
-     "directores": [
-      "Kamal Aljafari"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 6.3,
+   "votos": 65,
+   "url": "https://www.filmaffinity.com/es/film968717.html",
+   "titulo_fa": "Con Hasan en Gaza",
+   "anio_fa": 2025,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Kamal Aljafari"
+   ],
+   "fecha": "2026-12-22",
+   "por": "director-año"
   },
   "fu:l aventura:2025": {
    "nota": 6.0,
@@ -5975,15 +5792,15 @@
    "url": "https://www.filmaffinity.com/es/film387657.html",
    "titulo_fa": "L'aventura",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "L'aventura",
    "directores_fa": [
     "Sophie Letourneur"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:7 walks with mark brown:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film178422.html",
@@ -6005,11 +5822,11 @@
    "url": "https://www.filmaffinity.com/es/film552915.html",
    "titulo_fa": "Videoheaven",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Videoheaven",
    "directores_fa": [
     "Alex Ross Perry"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:predators:2025": {
    "nota": 6.4,
@@ -6017,15 +5834,15 @@
    "url": "https://www.filmaffinity.com/es/film381442.html",
    "titulo_fa": "Predators",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Predators",
    "directores_fa": [
     "David Osit"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:vulcanizadora:2024": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film470150.html",
@@ -6041,29 +5858,29 @@
    ]
   },
   "fu:the encampments:2025": {
-   "nota": 6.7,
-   "votos": 30,
+   "nota": 6.8,
+   "votos": 31,
    "url": "https://www.filmaffinity.com/es/film109544.html",
    "titulo_fa": "Los manifestantes",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "The Encampments",
    "directores_fa": [
     "Kei Pritsker",
     "Michael T Workman"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:drunken noodles:2025": {
    "nota": 6.0,
-   "votos": 22,
+   "votos": 23,
    "url": "https://www.filmaffinity.com/es/film685215.html",
    "titulo_fa": "Drunken Noodles",
    "anio_fa": 2025,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Drunken Noodles",
    "directores_fa": [
     "Lucio Castro"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:who by fire:2024": {
    "nota": 6.2,
@@ -6071,11 +5888,11 @@
    "url": "https://www.filmaffinity.com/es/film650520.html",
    "titulo_fa": "Como el fuego",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Comme le feu",
    "directores_fa": [
     "Philippe Lesage"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "fu:henry fonda for president:2024": {
    "nota": 7.4,
@@ -6083,15 +5900,15 @@
    "url": "https://www.filmaffinity.com/es/film555467.html",
    "titulo_fa": "Henry Fonda for President",
    "anio_fa": 2024,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Henry Fonda for President",
    "directores_fa": [
     "Alexander Horwath"
    ],
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-22"
   },
   "sc:historia de lo oculto:2020": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "lb:spiral-from-the-book-of-saw": {
@@ -6122,14 +5939,14 @@
   },
   "sc:them:2021": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film761907.html",
      "titulo": "Animales fantásticos: Los secretos de Dumbledore",
      "anio": 2022,
      "nota": 5.3,
-     "votos": 12186,
+     "votos": 12205,
      "directores": [
       "David Yates"
      ],
@@ -6140,7 +5957,7 @@
      "titulo": "Who Invited Them",
      "anio": 2022,
      "nota": 4.9,
-     "votos": 190,
+     "votos": 191,
      "directores": [
       "Duncan Birmingham"
      ],
@@ -6163,7 +5980,7 @@
      "titulo": "They/Them",
      "anio": 2022,
      "nota": 4.0,
-     "votos": 814,
+     "votos": 816,
      "directores": [
       "John Logan"
      ],
@@ -6218,7 +6035,7 @@
      "titulo": "Ellos",
      "anio": 2021,
      "nota": 6.5,
-     "votos": 3623,
+     "votos": 3627,
      "directores": [
       "Little Marvin",
       "Nelson Cragg"
@@ -6230,7 +6047,7 @@
      "titulo": "Mieruko-chan",
      "anio": 2021,
      "nota": 6.4,
-     "votos": 158,
+     "votos": 159,
      "directores": [
       "Yuki Ogawa",
       "Shunichi Kato",
@@ -6342,7 +6159,7 @@
      "titulo": "Déjales hablar",
      "anio": 2020,
      "nota": 5.2,
-     "votos": 1793,
+     "votos": 1795,
      "directores": [
       "Steven Soderbergh"
      ],
@@ -6352,7 +6169,7 @@
   },
   "fu:angh:2026": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": []
   },
   "sc:ban do:2020": {
@@ -6541,7 +6358,7 @@
   },
   "sc:paranormal activity:2007": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-13",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film208451.html",
@@ -6559,7 +6376,7 @@
      "titulo": "Paranormal Activity 2: Tokyo Night",
      "anio": 2010,
      "nota": 4.5,
-     "votos": 783,
+     "votos": 784,
      "directores": [
       "Toshikazu Nagae"
      ],
@@ -6729,11 +6546,11 @@
    "url": "https://www.filmaffinity.com/es/film240300.html",
    "titulo_fa": "Crónica de los años de fuego",
    "anio_fa": 1975,
-   "titulo_original_fa": null,
+   "titulo_original_fa": "Ahdat sanawovach el-djamr",
    "directores_fa": [
     "Mohammed Lakhdar-Hamina"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:the hireling:1973": {
@@ -6763,21 +6580,17 @@
    "por": "wikidata"
   },
   "lb:the-great-dictator": {
-   "dudosa": true,
-   "ultimo_intento": "2026-12-13",
-   "candidatos": [
-    {
-     "url": "https://www.filmaffinity.com/es/film155010.html",
-     "titulo": "El gran dictador",
-     "anio": 1940,
-     "nota": 8.6,
-     "votos": 87840,
-     "directores": [
-      "Charles Chaplin"
-     ],
-     "serie": false
-    }
-   ]
+   "nota": 8.6,
+   "votos": 87849,
+   "url": "https://www.filmaffinity.com/es/film155010.html",
+   "titulo_fa": "El gran dictador",
+   "anio_fa": 1940,
+   "titulo_original_fa": "The Great Dictator",
+   "directores_fa": [
+    "Charles Chaplin"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   },
   "sc:leviticus:2024": {
    "nota": 6.1,
@@ -11114,7 +10927,7 @@
   },
   "sc:kingdom:2019": {
    "nota": 6.2,
-   "votos": 164,
+   "votos": 165,
    "url": "https://www.filmaffinity.com/es/film768496.html",
    "titulo_fa": "Kingdom",
    "anio_fa": 2019,
@@ -11122,7 +10935,7 @@
    "directores_fa": [
     "Shinsuke Sato"
    ],
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-22",
    "por": "wikidata"
   },
   "sc:marriage story:2019": {
@@ -17898,21 +17711,48 @@
   },
   "fu:a useful ghost:2025": {
    "dudosa": true,
-   "ultimo_intento": "2026-12-15",
+   "ultimo_intento": "2026-12-22",
    "candidatos": [
     {
      "url": "https://www.filmaffinity.com/es/film659941.html",
      "titulo": "Un fantasma útil",
      "anio": 2025,
      "nota": 5.6,
-     "votos": 485,
+     "votos": 490,
      "directores": [
       "Ratchapoom Boonbunchachoke"
      ],
      "serie": false
     }
    ]
+  },
+  "sc:dune part three:2026": {
+   "nota": 7.0,
+   "votos": 3936,
+   "url": "https://www.filmaffinity.com/es/film766877.html",
+   "titulo_fa": "Dune: Parte Tres",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Dune: Part Three",
+   "directores_fa": [
+    "Denis Villeneuve"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
+  },
+  "sc:avengers doomsday:2026": {
+   "nota": 6.2,
+   "votos": 4552,
+   "url": "https://www.filmaffinity.com/es/film302450.html",
+   "titulo_fa": "Vengadores: Doomsday",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Avengers: Doomsday",
+   "directores_fa": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "fecha": "2026-12-22",
+   "por": "wikidata"
   }
  },
- "actualizado": "2026-12-19 02:12"
+ "actualizado": "2026-12-22 19:18"
 }
