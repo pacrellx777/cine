@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -1198,6 +1198,14 @@
    "like": false,
    "origen": "diario",
    "fecha": "2026-12-17"
+  },
+  {
+   "slug": "a-poet",
+   "nombre": "A Poet (2025)",
+   "nota": 4.5,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-21"
   }
  ],
  "watchlist": [
@@ -7949,6 +7957,37 @@
    ],
    "media_lb": 3.02,
    "votos_lb": 875067,
+   "v": 2
+  },
+  {
+   "slug": "a-poet",
+   "titulo": "A Poet",
+   "anio": 2025,
+   "poster": "https://image.tmdb.org/t/p/w500/jd2p3fdosgWgsZh558TQ1lbGbjl.jpg",
+   "directores": [
+    "Simón Mesa Soto"
+   ],
+   "reparto": [
+    "Ubeimar Rios",
+    "Rebeca Andrade",
+    "Guillermo Cardona",
+    "Alisson Correa",
+    "Humberto Restrepo",
+    "Margarita Soto",
+    "Hilda Gutíerrez Lodoño",
+    "Emmanuel Garcés Botero"
+   ],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "Colombia",
+    "Germany",
+    "Sweden"
+   ],
+   "media_lb": 4.12,
+   "votos_lb": 99231,
    "v": 2
   },
   {
