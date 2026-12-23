@@ -92222,6 +92222,111 @@
      "cita": "Es la respuesta más categórica a qué es el cine. Es el milagro del cine. Y es que ahora sí, puedes verlo todo."
     }
    ]
+  },
+  "SJGdfL2PfO4": {
+   "id": "SJGdfL2PfO4",
+   "titulo": "Por qué 'Solo en casa' cambia por completo al crecer",
+   "fecha": "2026-12-23",
+   "publicado": "2026-12-23T18:00:23+00:00",
+   "corto": false,
+   "analizado": "2026-12-23",
+   "modelo": "gemini-3-flash-preview",
+   "tokens": 36498,
+   "habla": "Lume",
+   "resumen": "Análisis de la creación, curiosidades y el impacto emocional de las dos primeras películas de la saga 'Solo en casa'.",
+   "peliculas": [
+    {
+     "titulo_es": "Solo en casa",
+     "titulo_original": "Home Alone",
+     "anio": 1990,
+     "director": "Chris Columbus",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Considerada una película imprescindible que cambia según se vea de niño o de adulto, centrada en Kevin venciendo sus miedos internos.",
+     "tono": "entusiasta",
+     "contexto": "Análisis principal sobre su origen y rodaje.",
+     "estreno_espana": null,
+     "cita": "Ambas son imprescindibles."
+    },
+    {
+     "titulo_es": "Solo en casa 2: Perdido en Nueva York",
+     "titulo_original": "Home Alone 2: Lost in New York",
+     "anio": 1992,
+     "director": "Chris Columbus",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Aunque es prácticamente la misma película, la ambientación en Nueva York le sienta genial y mantiene el corazón de la historia.",
+     "tono": "positivo",
+     "contexto": "Análisis de la secuela y su repetición de fórmula.",
+     "estreno_espana": null,
+     "cita": "Nueva York le sienta genial."
+    },
+    {
+     "titulo_es": "Por fin solo en casa",
+     "titulo_original": "Home Sweet Home Alone",
+     "anio": 2021,
+     "director": "Dan Mazer",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Expresa escepticismo y pereza ante la idea de Disney de seguir explotando la saga sin una idea que lo justifique.",
+     "tono": "negativo",
+     "contexto": "Mención a las nuevas versiones y secuelas desarrolladas por Disney.",
+     "estreno_espana": null,
+     "cita": "Me da un poco de pereza que toquen estas cosas si no hay una idea que lo justifique."
+    },
+    {
+     "titulo_es": "Uno de los nuestros",
+     "titulo_original": "Goodfellas",
+     "anio": 1990,
+     "director": "Martin Scorsese",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Le resulta muy divertido el contraste de ver a Joe Pesci como un ladrón torpe justo después de su papel de tipo duro.",
+     "tono": "positivo",
+     "contexto": "Comparación del registro actoral de Joe Pesci.",
+     "estreno_espana": null,
+     "cita": "Me hace mucha gracia ver a Joe Pesci haciendo de ladrón torpe justo después de lo duro que es."
+    },
+    {
+     "titulo_es": "Solo con nuestro tío",
+     "titulo_original": "Uncle Buck",
+     "anio": 1989,
+     "director": "John Hughes",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Película donde John Hughes trabajó por primera vez con Macaulay Culkin.",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Socorro, ya es Navidad",
+     "titulo_original": "National Lampoon's Christmas Vacation",
+     "anio": 1989,
+     "director": "Jeremiah S. Chechik",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Proyecto que Chris Columbus iba a dirigir antes de Solo en casa.",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Psicosis",
+     "titulo_original": "Psycho",
+     "anio": 1960,
+     "director": "Alfred Hitchcock",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": null,
+     "tono": "sin opinion",
+     "contexto": "Referencia al homenaje que rinde el grito de Marv a la famosa escena de la ducha.",
+     "estreno_espana": null,
+     "cita": null
+    }
+   ]
   }
  }
 }
