@@ -500,32 +500,46 @@
    "donde_visto": []
   },
   "os:i play rocky": {
-   "estado": "En observación",
-   "resumen": "I Play Rocky cuenta cómo Stallone insistió en protagonizar el guion de Rocky, con Anthony Ippolito como principal reclamo según las primeras críticas.\nTus 4★ a Green Book dan una referencia de Farrelly y Metacritic marca 68 con 46 reseñas.",
+   "estado": "Probable",
+   "resumen": "Gusta mucho al público (7,4 en FA; 8,1 en IMDb con 31.000 votos) y está en el top 10 del año de la National Board of Review y del AFI. La crítica se divide: Metacritic 68, y Time Out y Screen Daily la ven sentimentaloide.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.4,
-    "fa_votos": 77,
+    "fa_votos": 635,
     "letterboxd": 3.84,
-    "critica": "Metacritic 68 en 46 reseñas. Las primeras críticas de Rotten Tomatoes destacan la interpretación de Anthony Ippolito como Stallone.",
+    "critica": "Metacritic 68; top 10 de NBR y AFI; elogio general a Anthony Ippolito, con críticas duras de Screen Daily y Time Out.",
     "fuentes": [
-     "https://www.filmaffinity.com/ar/film416737.html",
-     "https://www.imdb.com/title/tt11995650/criticreviews/",
-     "https://editorial.rottentomatoes.com/article/i-play-rocky-first-reviews/",
-     "https://filmdraft.co/movies/i-play-rocky/reviews"
-    ]
+     "https://en.wikipedia.org/wiki/I_Play_Rocky",
+     "https://www.rogerebert.com/reviews/i-play-rocky-peter-farrelly-movie-review-2026",
+     "https://www.screendaily.com/reviews/i-play-rocky-review-peter-farrelly-turns-story-behind-sylvester-stallones-breakout-into-a-sentimental-uninspiring-pastiche/5220366.article",
+     "https://www.timeout.com/movies/i-play-rocky-review-2026",
+     "https://www.filmaffinity.com/es/film416737.html"
+    ],
+    "fa_titulo": "Yo soy Rocky",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film416737.html",
+    "fa_titulo_original": "I Play Rocky"
    },
    "encaje": {
-    "texto": "Viste una de Peter Farrelly (Green Book, 4★). P. J. Byrne promedia 3,5★ en dos títulos.",
+    "texto": "Viste una de Farrelly (Green Book, 4★): es poco para hablar de gusto.",
     "a_favor": [
-     "Green Book: 4★."
+     "Green Book (2018) 4★, la única que has visto de Farrelly"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Cine comercial y sentimental según parte de la crítica"
+    ]
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-23",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "lb:fatherland-2026": {
    "estado": "Imprescindible",
@@ -879,41 +893,45 @@
    ]
   },
   "os:ray gunn": {
-   "estado": "En observación",
-   "resumen": "Brad Bird en animación para adultos con aire noir: FilmAffinity 7,5 pero con solo 91 votos y la crítica está dividida (RT 93% con 15 reseñas, otros hablan de «más promesa que resultado»). Espera a que haya más votos; llega a Netflix el 18-dic.",
+   "estado": "Probable",
+   "resumen": "Noir de ciencia ficción animado de Brad Bird, no es cine infantil. Muy bien recibido: RT 91% con 160 reseñas, 3,81 en Letterboxd y 7,1 en FA. La pega repetida: deslumbra más en lo visual que en las ideas.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.5,
-    "fa_votos": 91,
-    "letterboxd": null,
+    "filmaffinity": 7.1,
+    "fa_votos": 1122,
+    "letterboxd": 3.81,
+    "critica": "RT 91% (160 reseñas), Metacritic 73; algunas reseñas critican ideas y giros previsibles.",
+    "fuentes": [
+     "https://www.nacionale.com/en/articles/ray-gunn-rotten-tomatoes-score-critics-audience-brad-bird-netflix",
+     "https://25yearslatersite.com/film/reviews/ray-gunn-is-a-dazzling-noir-with-an-empty-chamber/",
+     "https://letterboxd.com/film/ray-gunn/",
+     "https://www.filmaffinity.com/es/film276777.html"
+    ],
     "fa_titulo": "Ray Gunn",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film276777.html",
-    "critica": "RT 93% (15 reseñas); Laughing Place: «más promesa que resultado»; RogerEbert.com y Time Out la celebran.",
-    "fuentes": [
-     "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review",
-     "https://www.laughingplace.com/entertainment/ray-gunn-review-brad-bird-netflix/",
-     "https://www.cinemablend.com/movies/netflix-ray-gunn-reviews-mixed-big-reason-brad-bird-pixar-incredibles-ratatouille",
-     "https://www.filmaffinity.com/es/film276777.html"
-    ],
-    "fa_titulo_original": null
+    "fa_titulo_original": "Ray Gunn"
    },
    "encaje": {
-    "texto": "Solo Scarlett Johansson (2 películas, 3,75). Sin notas tuyas de Brad Bird.",
+    "texto": "Sin notas tuyas sobre Brad Bird; las voces de Rockwell y Johansson pesan poco.",
     "a_favor": [
-     "Imaginación retrofuturista elogiada"
+     "Rockwell y Johansson: Jojo Rabbit 4★"
     ],
     "en_contra": [
-     "Guion estirado según parte de la crítica",
-     "Solo 91 votos en FilmAffinity"
+     "A las de Rockwell y Johansson les pusiste algo menos que Letterboxd (2 cada uno)"
     ]
    },
-   "fecha": "2026-12-11",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2026-12-23",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "estado": "En observación"
+    }
+   ],
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "sc:the monkey:2025": {
    "estado": "Pasa",
@@ -2739,37 +2757,48 @@
   },
   "sc:send help:2026": {
    "estado": "Probable",
-   "resumen": "Send Help deja a una empleada y a su jefe en una isla, donde ella tiene las habilidades para sobrevivir y Raimi convierte el cambio de poder en comedia sangrienta. Calvo celebró ese regreso al gore y Richard Roeper destacó especialmente a Rachel McAdams.",
+   "resumen": "Comedia gore de supervivencia con la que Sam Raimi vuelve a su lado salvaje; Calvo la encontró divertidísima. RT 93% y Metacritic 73, aunque el público es más frío: 6,0 en FA y 3,29 en Letterboxd.",
    "sensacine": {
-    "linea": "Tras el pase de prensa, Calvo celebró el ritmo y el regreso de Raimi a la comedia salvaje y sangrienta.",
+    "linea": "Tremendamente divertida: el regreso de Raimi a la comedia salvaje y sangrienta (pase de prensa).",
+    "contexto": "Vista en pase de prensa de Disney",
     "tono": "entusiasta",
     "video": "XsAqMtj_f0g"
    },
    "consenso": {
     "filmaffinity": 6.0,
-    "fa_votos": 9810,
-    "letterboxd": null,
-    "critica": "Richard Roeper situó a McAdams entre sus mejores actuaciones. The Guardian valoró el arranque y cuestionó los giros y el uso del gore.",
+    "fa_votos": 9832,
+    "letterboxd": 3.29,
+    "critica": "RT 93% (primeras 55 reseñas), Metacritic 73; The Guardian cuestiona los giros y el gore.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film537467.html",
-     "https://www.rogerebert.com/reviews/send-help-film-review-2026",
-     "https://www.theguardian.com/film/2026/jan/26/send-help-review-sam-raimi-rachel-mcadams-gore-laced-plane-crash-survival-story"
-    ]
+     "https://rottentomatoes.com/m/send_help",
+     "https://legacy.prod.metacritic.com/movie/send-help/critic-reviews",
+     "https://www.theguardian.com/film/2026/jan/26/send-help-review-sam-raimi-rachel-mcadams-gore-laced-plane-crash-survival-story",
+     "https://letterboxd.com/film/send-help/",
+     "https://www.filmaffinity.com/es/film537467.html"
+    ],
+    "fa_titulo": "Send Help (Enviad ayuda)",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film537467.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "No hay notas tuyas de Raimi ni del reparto; decide Calvo y la crítica.",
+    "a_favor": [
+     "Calvo la vio con entusiasmo"
+    ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-23",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación",
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "sc:is this thing on:2026": {
    "estado": "Probable",
@@ -8210,28 +8239,33 @@
   },
   "fu:to a land unknown:2025": {
    "estado": "En observación",
-   "resumen": "Debut de ficción de Mahdi Fleifel (Quincena de Cannes 2024), con Rotten Tomatoes 97 % y comparaciones con «Ladrones de bicicletas». Sin nota de FilmAffinity aún.",
+   "resumen": "Dos refugiados palestinos varados intentan salir adelante, en un drama con aire de thriller estrenado en la Quincena de Cannes 2024. Crítica muy buena (Metacritic 84, RT 97%), pero en FA aún son 236 votos (6,8).",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.8,
+    "fa_votos": 236,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 84 (16 críticas); Rotten Tomatoes 97 %; Little White Lies «brillantemente interpretada».",
+    "critica": "Metacritic 84 (16 críticas), RT 97%; Film Stage B+ y AwardsWatch A-.",
     "fuentes": [
      "https://lwlies.com/reviews/to-a-land-unknown",
      "https://www.rogerebert.com/reviews/to-a-land-unknown-film-review-2025",
-     "https://thefilmstage.com/cannes-review-to-a-land-unknown-tells-a-bitter-poem-of-palestinian-exile"
-    ]
+     "https://thefilmstage.com/cannes-review-to-a-land-unknown-tells-a-bitter-poem-of-palestinian-exile",
+     "https://screendaily.com/reviews/to-a-land-unknown-cannes-review/5193874.article",
+     "https://www.filmaffinity.com/es/film887846.html"
+    ],
+    "fa_titulo": "Destino desconocido",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film887846.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
-    "a_favor": [],
+    "texto": "No hay notas tuyas que se parezcan; el consenso apunta alto.",
+    "a_favor": [
+     "Metacritic 84 y paso por Cannes"
+    ],
     "en_contra": []
    },
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-23",
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
@@ -10452,28 +10486,33 @@
   },
   "fu:dry leaf:2025": {
    "estado": "En observación",
-   "resumen": "Koberidze en Locarno 2025 (mención especial), rodada en baja resolución; Variety la llama «extraña y maravillosa». Sin nota de FilmAffinity todavía.",
+   "resumen": "Road movie georgiana de 186 minutos, grabada con imagen de baja resolución. Sight and Sound la puso 9.ª de 2025 y tuvo mención en Locarno, pero Peter Bradshaw (Guardian) le dio 2/5. FA 6,4 con 98 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.4,
+    "fa_votos": 98,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Locarno 2025: mención especial; Variety «bizarre and wonderful»; OC Media 4 estrellas; Sight and Sound #9 de 2025.",
+    "critica": "Sight and Sound #9 de 2025; mención especial en Locarno; Variety a favor, The Guardian 2/5.",
     "fuentes": [
      "https://variety.com/2025/film/reviews/dry-leaf-review-1236487253/",
-     "https://www.slantmagazine.com/film/dry-leaf-review-alexandre-koberidze/",
-     "https://oc-media.org/review-dry-leaf-a-georgian-masterclass-on-filming-the-unfilmable"
-    ]
+     "https://rottentomatoes.com/m/dry_leaf",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/dry-leaf-alexandre-koberidzes-low-res-road-movie-quietly-political-ode-ordinary",
+     "https://oc-media.org/review-dry-leaf-a-georgian-masterclass-on-filming-the-unfilmable",
+     "https://www.filmaffinity.com/es/film575501.html"
+    ],
+    "fa_titulo": "Hoja seca",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film575501.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas a Koberidze; cine de autor de festival.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, que está dividido.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "186 minutos y muy experimental"
+    ]
    },
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-23",
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
@@ -10509,29 +10548,33 @@
   },
   "fu:with hasan in gaza:2025": {
    "estado": "En observación",
-   "resumen": "With Hasan in Gaza recupera cintas MiniDV de 2001 en las que Kamal Aljafari recorre Gaza con un guía mientras busca a un antiguo compañero de prisión. La International Documentary Association destaca cómo ese viaje personal acaba preservando un retrato de la vida cotidiana.",
+   "resumen": "Kamal Aljafari monta cintas que grabó en Gaza en 2001 y que acababa de recuperar. La crítica la recibe bien (Locarno, BFI Londres, IDFA), pero avisan de que puede hacerse repetitiva. FA 6,3 con solo 65 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.3,
+    "fa_votos": 65,
     "letterboxd": 3.6,
-    "critica": "Presentada en Locarno; la International Documentary Association destaca el valor de las imágenes como memoria de la ciudad y sus habitantes. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Reseñas favorables (Screen: «cruda pero conmovedora»; RogerEbert, Slant); compitió en Locarno.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film968717.html",
-     "https://letterboxd.com/filmfestlocarno/film/with-hasan-in-gaza/",
-     "https://embed.letterboxd.com/idaorg/film/with-hasan-in-gaza/",
-     "https://evenitto.com/es/es/movies/with-hasan-in-gaza"
-    ]
+     "https://www.rogerebert.com/reviews/with-hasan-in-gaza-palestine-documentary-film-review-2026",
+     "https://slantmagazine.com/film/with-hasan-in-gaza-review/",
+     "https://loudandclearreviews.com/with-hazan-in-gaza-review",
+     "https://www.filmaffinity.com/es/film968717.html"
+    ],
+    "fa_titulo": "Con Hasan en Gaza",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film968717.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:on becoming a guinea fowl:2024": {
    "estado": "En observación",
@@ -10810,28 +10853,34 @@
   },
   "fu:universal language:2025": {
    "estado": "En observación",
-   "resumen": "Comedia absurda canadiense con aire de cine iraní de Matthew Rankin: Premio del público en la Quincena de Cannes 2024 y Metacritic 83-84, pero sin nota de FilmAffinity y con voces frías.",
+   "resumen": "Comedia absurda de Matthew Rankin que mezcla Canadá con el cine iraní; Premio del público de la Quincena de Cannes 2024. La crítica la quiere (Metacritic 84), el público menos: 6,2 en FA con 386 votos.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.2,
+    "fa_votos": 386,
     "letterboxd": null,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "Metacritic 83-84; Premio del público en la Quincena 2024; AV Club B+; algún crítico «me dejó frío».",
+    "critica": "Metacritic 84 (24 críticas); candidata canadiense al Oscar; algún crítico se quedó frío.",
     "fuentes": [
      "https://www.rogerebert.com/reviews/universal-language-film-review-2025",
      "https://www.avclub.com/universal-language-review",
-     "https://lwlies.com/festivals/universal-language-first-look-review"
-    ]
+     "https://en.wikipedia.org/wiki/Universal_Language_(2024_film)",
+     "https://www.filmaffinity.com/es/film712881.html"
+    ],
+    "fa_titulo": "El idioma universal",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film712881.html",
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas a Rankin.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "No hay notas tuyas que se parezcan; señales mezcladas entre crítica y público.",
+    "a_favor": [
+     "Metacritic 84"
+    ],
+    "en_contra": [
+     "6,2 en FA y 6,8 en IMDb"
+    ]
    },
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-23",
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
@@ -39218,37 +39267,45 @@
    "donde_visto": []
   },
   "sc:the sound of music:1965": {
-   "titulo": "The Sound of Music",
    "estado": "Probable",
-   "resumen": "Uno de los musicales más influyentes del Hollywood clásico, sostenido por Julie Andrews y las composiciones de Rodgers y Hammerstein. Ganó cinco Óscar, incluido el de mejor película, aunque predomina el sentimentalismo familiar.",
+   "resumen": "Clásico musical con cinco Oscar y 6,9 en FA con casi 60.000 votos. La crítica es más tibia (Metacritic 63) y ya al estrenarse se le reprochó la cursilería.",
    "sensacine": {
-    "linea": "Calvo recuerda su victoria frente a Doctor Zhivago y la nominación de Julie Andrews.",
+    "linea": "Sin opinión propia: Calvo cuenta que ganó el Oscar a Doctor Zhivago, que partía como favorita.",
+    "contexto": "Historia de los Oscar",
     "tono": "sin opinion",
     "video": "J_BmOXX8bNk"
    },
    "consenso": {
     "filmaffinity": 6.9,
-    "fa_votos": 59594,
+    "fa_votos": 59660,
+    "letterboxd": null,
+    "critica": "RT 83%, Metacritic 63; cinco Oscar, incluido mejor película.",
+    "fuentes": [
+     "https://rottentomatoes.com/m/sound_of_music",
+     "https://time.com/3717463/sound-of-music-50-review/",
+     "https://www.theguardian.com/film/2020/mar/26/the-sound-of-music-reviewed-1965",
+     "https://www.filmaffinity.com/es/film760003.html"
+    ],
     "fa_titulo": "Sonrisas y lágrimas",
-    "fa_titulo_original": "The Sound of Music",
     "fa_anio": 1965,
     "fa_url": "https://www.filmaffinity.com/es/film760003.html",
-    "letterboxd": null,
-    "critica": "Cinco Oscar y enorme legado popular; la crítica original de The Guardian reconoció su eficacia comercial, aunque cuestionó su sentimentalismo.",
-    "fuentes": [
-     "https://www.filmaffinity.com/es/film760003.html",
-     "https://www.theguardian.com/film/2020/mar/26/the-sound-of-music-reviewed-1965"
-    ]
+    "fa_titulo_original": "The Sound of Music"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "No hay notas tuyas que se parezcan; se sostiene por su peso histórico.",
+    "a_favor": [
+     "59.000 votos en FA y 8,1 en IMDb"
+    ],
+    "en_contra": [
+     "Metacritic 63 y fama de sentimental"
+    ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": null
   },
   "sc:oliver:1968": {
    "titulo": "Oliver!",
@@ -44670,43 +44727,44 @@
   },
   "lb:carol-2015": {
    "estado": "Probable",
-   "resumen": "Todd Haynes: Metacritic 94 y Rotten Tomatoes 94%; compitió por la Palma de Oro 2015 y Rooney Mara ganó mejor actriz. SensaCine la pone entre las historias de amor más emocionantes del siglo. Es romance, que sueles puntuar más bajo.",
+   "resumen": "El gran melodrama de Todd Haynes: Metacritic 94, mejor actriz en Cannes 2015 y 4,03 en Letterboxd. Calvo la daba como Palma de Oro. La única reserva: el romance es un terreno donde puntúas más bajo.",
    "sensacine": {
-    "linea": "Mencionada como uno de los grandes y fabulosos melodramas de Todd Haynes.",
-    "contexto": "Repaso a la filmografía de Todd Haynes",
+    "linea": "«La Palma de Oro era para Carol»: una de las historias de amor más emocionantes del siglo.",
+    "contexto": "Repasos a Haynes y a Cannes 2015",
     "tono": "entusiasta",
-    "video": "PAfYduQZSbo"
+    "video": "E_3WdtFdDWw"
    },
    "consenso": {
-    "letterboxd": 4.03,
-    "critica": "Metacritic 94; Rotten Tomatoes 94% (323 reseñas); Cannes 2015: mejor actriz",
-    "fuentes": [
-     "https://m.imdb.com/title/tt2402927/criticreviews/",
-     "https://www.yahoo.com/movies/s/cannes-film-review-carol-221559628.html"
-    ],
     "filmaffinity": 7.0,
     "fa_votos": 23861,
+    "letterboxd": 4.03,
+    "critica": "Metacritic 94, RT 94%; premio a Rooney Mara en Cannes 2015; película, dirección y guion del círculo de críticos de Nueva York.",
+    "fuentes": [
+     "https://m.imdb.com/title/tt2402927/criticreviews/",
+     "https://www.awardsdaily.com/2015/11/19/review-roundup-critics-embrace-carol/",
+     "https://www.filmaffinity.com/es/film584711.html"
+    ],
     "fa_titulo": "Carol",
     "fa_anio": 2015,
     "fa_url": "https://www.filmaffinity.com/es/film584711.html",
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Romance: 11 películas, media 3,5; drama: 98, media 3,79.",
+    "texto": "Drama te va (102 notas), pero en romance (11) puntúas 0,47 por debajo de Letterboxd.",
     "a_favor": [
-     "Consenso excelente",
-     "Estilo muy cuidado"
+     "Consenso muy alto y Calvo entusiasta"
     ],
     "en_contra": [
-     "Romance: bajas 0,47 respecto a Letterboxd"
+     "Romance: tu media 3,5 en 11 películas"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "lb:hell-or-high-water": {
    "estado": "Probable",
@@ -48169,31 +48227,35 @@
   },
   "lb:the-great-dictator": {
    "estado": "Probable",
-   "resumen": "Clásico de Chaplin: RT 92% y Letterboxd 4,33 (212.762 votos). Sátira de Hitler con el discurso final famoso. Corta de leer, fácil de ver.",
+   "resumen": "La sátira de Chaplin contra Hitler y su primera película hablada: 8,6 en FA con 88.000 votos y 4,33 en Letterboxd. De lo más sólido de tu watchlist.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.6,
+    "fa_votos": 87849,
     "letterboxd": 4.33,
-    "fa_titulo": null,
-    "fa_anio": null,
-    "fa_url": null,
-    "critica": "RT 92% (52 reseñas); Letterboxd 4,33.",
+    "critica": "RT 92%; cinco nominaciones al Oscar; Roger Ebert la incluyó en sus «Great Movies».",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/great_dictator"
-    ]
+     "https://www.rottentomatoes.com/m/great_dictator",
+     "https://www.rogerebert.com/reviews/great-movie-the-great-dictator-1940",
+     "https://www.filmaffinity.com/es/film155010.html"
+    ],
+    "fa_titulo": "El gran dictador",
+    "fa_anio": 1940,
+    "fa_url": "https://www.filmaffinity.com/es/film155010.html",
+    "fa_titulo_original": "The Great Dictator"
    },
    "encaje": {
-    "texto": "Comedia 3,71; bélico 3,93. Sin notas de Chaplin.",
+    "texto": "Comedia (30) y guerra (7) las puntúas en línea con Letterboxd.",
     "a_favor": [
-     "Bélico 3,93"
+     "Consenso excepcional",
+     "Cine bélico: tu media 3,93 en 7"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-good-the-bad-and-the-ugly": {
    "estado": "Imprescindible",
@@ -49724,31 +49786,34 @@
   },
   "lb:man-with-a-movie-camera": {
    "estado": "Probable",
-   "resumen": "Vertov, 1929: Sight & Sound lo eligió el mejor documental de la historia y quedó 8.º en su lista general de 2012. Cine mudo experimental de 68 minutos; Letterboxd 4,25. Sin nota FilmAffinity.",
+   "resumen": "Documental mudo de Vertov sin trama, puro montaje: 9.º en la encuesta de Sight and Sound de 2022, 8,1 en FA y 4,25 en Letterboxd. Imprescindible como historia del cine, exigente como plan.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.1,
+    "fa_votos": 6614,
     "letterboxd": 4.25,
-    "critica": "Sight & Sound: n.º 1 documental (2014); 8.º en la lista de 2012; Letterboxd 4,25",
+    "critica": "Sight and Sound 2022: puesto 9 de la historia; 8,3 en IMDb.",
     "fuentes": [
-     "https://www.bfi.org.uk/sight-and-sound/critics-50-greatest-documentaries-all-time",
-     "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012"
-    ]
+     "https://en.wikipedia.com/wiki/The_Sight_%26_Sound_Greatest_Films_of_All_Time_2022",
+     "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time-2012",
+     "https://www.filmaffinity.com/es/film289269.html"
+    ],
+    "fa_titulo": "El hombre de la cámara",
+    "fa_anio": 1929,
+    "fa_url": "https://www.filmaffinity.com/es/film289269.html",
+    "fa_titulo_original": "Chelovek s kino-apparatom (The Man with a Movie Camera)"
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [
-     "Referencia absoluta del cine experimental"
+     "Puesto 9 en Sight and Sound 2022"
     ],
-    "en_contra": [
-     "Mudo y sin trama"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:last-year-at-marienbad": {
    "estado": "Probable",
@@ -49783,30 +49848,36 @@
   },
   "lb:ordet": {
    "estado": "Probable",
-   "resumen": "Dreyer, 1955: drama rural con un milagro final. Letterboxd 4,33 e IMDb 8,2. Muy lento y religioso; Dinamarca: tu media es 3,67★ (3). Sin nota FilmAffinity.",
+   "resumen": "Drama de fe de Dreyer, 48.º en la encuesta de Sight and Sound de 2022: 8,2 en FA con 12.600 votos y 4,33 en Letterboxd. Lento y austero.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 8.2,
+    "fa_votos": 12606,
     "letterboxd": 4.33,
-    "critica": "Letterboxd 4,33; IMDb 8,2",
+    "critica": "Sight and Sound 2022: puesto 48 (30 entre directores); 8,2 en IMDb.",
     "fuentes": [
-     "https://letterboxd.com/film/ordet/"
-    ]
+     "https://player.bfi.org.uk/subscription/film/watch-ordet-1955-online",
+     "https://letterboxd.com/film/ordet/",
+     "https://www.filmaffinity.com/es/film489524.html"
+    ],
+    "fa_titulo": "Ordet (La palabra)",
+    "fa_anio": 1955,
+    "fa_url": "https://www.filmaffinity.com/es/film489524.html",
+    "fa_titulo_original": "Ordet"
    },
    "encaje": {
-    "texto": "Cine danés: 3 películas, 3,67★ (-0,48 frente a Letterboxd).",
+    "texto": "Drama te va (102 notas); las tres danesas que has visto quedan 0,48 bajo Letterboxd.",
     "a_favor": [
-     "Consenso altísimo"
+     "Consenso muy alto"
     ],
     "en_contra": [
-     "Dinamarca: 3,67★, por debajo de Letterboxd"
+     "Cine danés: tu media 3,67 en 3"
     ]
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:the-experiment": {
    "estado": "Probable",
@@ -49878,31 +49949,37 @@
   },
   "lb:the-girl-with-the-dragon-tattoo": {
    "estado": "Probable",
-   "resumen": "La versión sueca original: Rotten Tomatoes ~86%, Letterboxd 3,85, IMDb 7,8. Thriller criminal con Noomi Rapace; el consenso alaba su interpretación, aunque avisa de violencia gráfica y duración.",
+   "resumen": "La adaptación sueca, con una Noomi Rapace muy elogiada: Metacritic 76, 6,7 en FA y 7,8 en IMDb. Thriller de investigación sólido, más oficio que cine de autor.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": null,
-    "fa_votos": null,
+    "filmaffinity": 6.7,
+    "fa_votos": 45517,
     "letterboxd": 3.85,
-    "critica": "Rotten Tomatoes ~86%; Letterboxd 3,85",
+    "critica": "Metacritic 76 (36 reseñas), RT 86%; consenso en torno a la interpretación de Rapace.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/the_girl_with_the_dragon_tattoo_2009"
-    ]
+     "https://www.imdb.de/title/tt1132620/criticreviews/",
+     "https://www.rottentomatoes.com/m/the_girl_with_the_dragon_tattoo_2009",
+     "https://www.filmaffinity.com/es/film675920.html"
+    ],
+    "fa_titulo": "Millennium: Los hombres que no amaban a las mujeres",
+    "fa_anio": 2009,
+    "fa_url": "https://www.filmaffinity.com/es/film675920.html",
+    "fa_titulo_original": "Män som hatar kvinnor (Millennium I)"
    },
    "encaje": {
-    "texto": "Crimen: 3,91★ (27); misterio: 3,87★ (27).",
+    "texto": "Thriller (52) y cine sueco (7) son terreno bueno para ti.",
     "a_favor": [
-     "Crimen: 27 películas, 3,91★",
-     "Misterio: 27, 3,87★"
+     "Cine sueco: tu media 4,21 en 7",
+     "Thriller: 3,84 en 52"
     ],
     "en_contra": [
-     "Violencia gráfica y duración, según el consenso"
+     "Cine alemán: 0,37 bajo Letterboxd en 9"
     ]
    },
-   "fecha": "2026-12-12",
+   "fecha": "2026-12-23",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:creepy": {
    "estado": "Probable",
@@ -50632,12 +50709,83 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:a long winter:2026": {
+   "estado": "En observación",
+   "resumen": "Andrew Haigh rueda la desaparición de una madre en las Rocosas de 1951, estrenada en Telluride. Metacritic 75 y 5/5 en The Guardian, pero hay reseñas que la ven fría. FA 6,3 con 49 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 49,
+    "letterboxd": null,
+    "critica": "Metacritic 75 (16 críticas); The Guardian 5/5; Variety a favor; Eye for Film e ICS tibios.",
+    "fuentes": [
+     "https://www.metacritic.com/movie/a-long-winter/",
+     "https://variety.com/2026/film/reviews/a-long-winter-review-andrew-haigh-1236850173/",
+     "https://www.eyeforfilm.co.uk/review/a-long-winter-2026-film-review-by-paul-risker",
+     "https://m.filmaffinity.com/es/moviereviews.php?id=226257"
+    ],
+    "fa_titulo": "Un largo invierno",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film226257.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; de momento, señales mezcladas.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "titulo": "A Long Winter",
+   "titulo_es": "Un largo invierno",
+   "anio": 2026,
+   "directores": [
+    "Andrew Haigh"
+   ],
+   "fecha_cines_es": "2027-02-19",
+   "fecha": "2026-12-23",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "x:the sea:2025": {
+   "estado": "En observación",
+   "resumen": "Un niño palestino de 12 años cruza controles para ver el mar. Ganó cinco premios Ophir, incluido mejor película, y fue la candidata de Israel al Oscar, con protesta del Gobierno. Aún hay pocas reseñas y no vi nota en FA.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Cinco premios Ophir; Variety la describe como un emotivo relato de padre e hijo cercano a «Ladrón de bicicletas».",
+    "fuentes": [
+     "https://en.wikipedia.org/wiki/The_Sea_(2025_film)",
+     "https://www.aol.com/entertainment/sea-review-israel-oscar-entry-060000491.html",
+     "https://cinemagavia.es/el-mar-pelicula-estreno-cine/"
+    ],
+    "fa_titulo": null,
+    "fa_anio": null,
+    "fa_url": null
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; falta consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "titulo": "The Sea",
+   "titulo_es": "El mar",
+   "anio": 2025,
+   "directores": [
+    "Shai Carmeli-Pollak"
+   ],
+   "fecha_cines_es": "2027-01-01",
+   "fecha": "2026-12-23",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-22 07:09",
+ "actualizado": "2026-12-23 07:08",
  "cuenta": {
   "Imprescindible": 321,
-  "Probable": 543,
+  "Probable": 545,
   "En observación": 227,
   "Pasa": 379
  }
