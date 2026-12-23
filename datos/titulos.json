@@ -6149,6 +6149,11 @@
 "es_pais": false,
 "pais_principal": "GB"
 },
+"tt30096221": {
+"en": "Ella McCay",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt30144839": {
 "en": "One Battle After Another",
 "es": "Una batalla tras otra",
@@ -7336,6 +7341,11 @@
 "es_pais": true,
 "pais_principal": "ES"
 },
+"tt37676226": {
+"en": "La luz",
+"es_pais": true,
+"pais_principal": "ES"
+},
 "tt3778644": {
 "en": "Solo: A Star Wars Story",
 "es": "Han Solo: Una historia de Star Wars",
@@ -7399,6 +7409,11 @@
 "es_pais": false,
 "pais_principal": "CA"
 },
+"tt38349235": {
+"en": "This Solitude",
+"es_pais": true,
+"pais_principal": "ES"
+},
 "tt38366786": {
 "en": "Sants",
 "es_pais": true,
@@ -7420,6 +7435,12 @@
 "en": "Baby Driver",
 "es_pais": false,
 "pais_principal": "GB"
+},
+"tt39094466": {
+"en": "Look Back",
+"es": "Look Back",
+"es_pais": false,
+"pais_principal": "JP"
 },
 "tt39143902": {
 "en": "Leviticus",
@@ -7529,6 +7550,11 @@
 "es": "El último duelo",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt43621154": {
+"en": "Jaleos",
+"es_pais": true,
+"pais_principal": "ES"
 },
 "tt43656794": {
 "en": "Making Marie Antoinette",
