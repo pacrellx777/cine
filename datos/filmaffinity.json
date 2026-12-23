@@ -17752,7 +17752,199 @@
    ],
    "fecha": "2026-12-22",
    "por": "wikidata"
+  },
+  "sc:esta soledad:2026": {
+   "nota": 5.9,
+   "votos": 251,
+   "url": "https://www.filmaffinity.com/es/film209702.html",
+   "titulo_fa": "Esta soledad",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Esta soledad",
+   "directores_fa": [
+    "Javier Giner"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:blue heron:2025": {
+   "nota": 6.7,
+   "votos": 389,
+   "url": "https://www.filmaffinity.com/es/film490840.html",
+   "titulo_fa": "Blue Heron",
+   "anio_fa": 2025,
+   "titulo_original_fa": "Blue Heron",
+   "directores_fa": [
+    "Sophy Romvari"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:moscas:2026": {
+   "nota": 6.9,
+   "votos": 452,
+   "url": "https://www.filmaffinity.com/es/film120073.html",
+   "titulo_fa": "Moscas",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Moscas",
+   "directores_fa": [
+    "Fernando Eimbcke"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:jaleos:2026": {
+   "nota": 7.4,
+   "votos": 123,
+   "url": "https://www.filmaffinity.com/es/film897230.html",
+   "titulo_fa": "Jaleos",
+   "anio_fa": 2026,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Isaki Lacuesta"
+   ],
+   "fecha": "2026-12-23"
+  },
+  "x:i see buildings fall like lightning:2026": {
+   "nota": 6.9,
+   "votos": 60,
+   "url": "https://www.filmaffinity.com/es/film149328.html",
+   "titulo_fa": "Veo caer edificios como rayos",
+   "anio_fa": 2026,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Clio Barnard"
+   ],
+   "fecha": "2026-12-23"
+  },
+  "x:the man i love:2026": {
+   "nota": 6.3,
+   "votos": 169,
+   "url": "https://www.filmaffinity.com/es/film512979.html",
+   "titulo_fa": "The Man I Love",
+   "anio_fa": 2026,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Ira Sachs"
+   ],
+   "fecha": "2026-12-23"
+  },
+  "x:a long winter:2026": {
+   "nota": 6.3,
+   "votos": 52,
+   "url": "https://www.filmaffinity.com/es/film226257.html",
+   "titulo_fa": "Un largo invierno",
+   "anio_fa": 2026,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Andrew Haigh"
+   ],
+   "fecha": "2026-12-23"
+  },
+  "sc:ella mckay:2025": {
+   "nota": 5.0,
+   "votos": 483,
+   "url": "https://www.filmaffinity.com/es/film726232.html",
+   "titulo_fa": "Ella McCay",
+   "anio_fa": 2025,
+   "titulo_original_fa": "Ella McCay",
+   "directores_fa": [
+    "James L. Brooks"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:coyote vs acme:2026": {
+   "nota": 6.6,
+   "votos": 3956,
+   "url": "https://www.filmaffinity.com/es/film523116.html",
+   "titulo_fa": "Coyote vs. Acme",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Coyote vs. Acme",
+   "directores_fa": [
+    "Dave Green"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:naza:2026": {
+   "nota": 7.9,
+   "votos": 2008,
+   "url": "https://www.filmaffinity.com/es/film105520.html",
+   "titulo_fa": "Naza",
+   "anio_fa": 2026,
+   "titulo_original_fa": "Naza",
+   "directores_fa": [
+    "Yuval Abraham",
+    "Rachel Szor"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:reflet dans un diamant mort:2025": {
+   "nota": 5.4,
+   "votos": 607,
+   "url": "https://www.filmaffinity.com/es/film280639.html",
+   "titulo_fa": "Reflejo en un diamante muerto",
+   "anio_fa": 2025,
+   "titulo_original_fa": "Reflet dans un diamant mort",
+   "directores_fa": [
+    "Hélène Cattet",
+    "Bruno Forzani"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:pillion:2025": {
+   "nota": 6.6,
+   "votos": 4519,
+   "url": "https://www.filmaffinity.com/es/film363348.html",
+   "titulo_fa": "Pillion",
+   "anio_fa": 2025,
+   "titulo_original_fa": "Pillion",
+   "directores_fa": [
+    "Harry Lighton"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:in die sonne schauen:2025": {
+   "nota": 6.4,
+   "votos": 1229,
+   "url": "https://www.filmaffinity.com/es/film188033.html",
+   "titulo_fa": "El sonido de la caída",
+   "anio_fa": 2025,
+   "titulo_original_fa": "In die Sonne schauen",
+   "directores_fa": [
+    "Mascha Schilinski"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:o agente secreto:2025": {
+   "nota": 6.6,
+   "votos": 9436,
+   "url": "https://www.filmaffinity.com/es/film457500.html",
+   "titulo_fa": "El agente secreto",
+   "anio_fa": 2025,
+   "titulo_original_fa": "O Agente Secreto",
+   "directores_fa": [
+    "Kleber Mendonça Filho"
+   ],
+   "fecha": "2026-12-23",
+   "por": "wikidata"
+  },
+  "sc:epic elvis presley in concert:2025": {
+   "nota": 7.7,
+   "votos": 591,
+   "url": "https://www.filmaffinity.com/es/film630582.html",
+   "titulo_fa": "EPiC: Elvis Presley in Concert",
+   "anio_fa": 2025,
+   "titulo_original_fa": null,
+   "directores_fa": [
+    "Baz Luhrmann"
+   ],
+   "fecha": "2026-12-23"
   }
  },
- "actualizado": "2026-12-22 19:18"
+ "actualizado": "2026-12-23 18:27"
 }
