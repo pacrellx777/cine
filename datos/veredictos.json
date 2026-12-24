@@ -610,33 +610,44 @@
    "donde_visto": []
   },
   "os:werwulf": {
-   "estado": "En observación",
-   "resumen": "Apunta Werwulf. Eggers vuelve al terror de época y reúne de nuevo a Willem Dafoe y Ralph Ineson. Tus tres películas de Eggers promedian 4,17★, con 5★ para The Lighthouse.",
+   "estado": "Probable",
+   "resumen": "Te conviene: es Eggers y a sus tres películas que viste les das 4,17★ de media (The Lighthouse, 5★). Primeras críticas buenas pero divididas (Metacritic 67, Rotten Tomatoes 79% con 103 reseñas): es muy sombría y violenta.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
     "letterboxd": null,
-    "critica": "Metacritic aún no reúne reseñas. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "fa_titulo": "Licántropo",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film399436.html",
+    "critica": "Metacritic 67 y Rotten Tomatoes 79% (103 reseñas): elogian atmósfera y oficio; una parte la ve cruel y la más floja de Eggers en notas.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film399436.html",
-     "https://www.metacritic.com/movie/werwulf/",
-     "https://www.rottentomatoes.com/m/werwulf",
-     "https://letterboxd.com/film/werwulf/reviews/"
+     "https://www.darkhorizons.com/the-werwulf-reviews-are-in/",
+     "https://www.worldofreel.com/blog/2026/12/23/werwulf-robert-eggers-hits-career-low-64-on-metacritic-78-on-rotten-tomatoes-merciless-horror-film-is-going-to-piss-many-people-off",
+     "https://www.thewrap.com/creative-content/movies/werwulf-review-aaron-taylor-johnson-willem-dafoe-robert-eggers/",
+     "https://www.filmaffinity.com/us/film399436.html"
     ]
    },
    "encaje": {
-    "texto": "Eggers promedia 4,17★ en tres películas frente a tu media de 3,76★. Con Dafoe promedias 3,83★ en tres.",
+    "texto": "A Eggers le das 4,17★ en tres películas (+0,3 sobre Letterboxd). Con Dafoe promedias 3,83★ en tres.",
     "a_favor": [
-     "The Lighthouse, 5★",
-     "The Witch, 4★"
+     "The Lighthouse 5★",
+     "The Witch 4★",
+     "The Northman 3,5★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "fecha": "2026-12-24",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "os:hoppers": {
    "estado": "Pasa",
@@ -21047,42 +21058,45 @@
   },
   "sc:crimes of the future:2022": {
    "estado": "Probable",
-   "resumen": "David Cronenberg regresa al horror corporal para reflexionar sobre la evolución humana, el arte y la tecnología. Se queda en un 5,6 en FilmAffinity, pero la crítica la defiende y Calvo la recibió con entusiasmo.",
+   "resumen": "Cronenberg vuelve al horror corporal y Calvo la recibió con entusiasmo en Cannes 2022. Ojo: divide (FilmAffinity 5,6; Metacritic 68) y es muy hablada.",
    "sensacine": {
-    "linea": "Considera su regreso al horror corporal un avance extraordinario en la filmografía de Cronenberg, pese a la dureza de algunas imágenes.",
+    "linea": "«Un paso hacia adelante alucinante» de Cronenberg a sus 79 años, aunque algunas imágenes le sobrepasaron (Cannes 2022).",
+    "contexto": "Festival de Cannes 2022",
     "tono": "entusiasta",
     "video": "AwYeXluersM"
    },
    "consenso": {
     "filmaffinity": 5.6,
-    "fa_votos": 6676,
+    "fa_votos": 6707,
+    "letterboxd": null,
     "fa_titulo": "Crímenes del futuro",
-    "fa_titulo_original": "Crimes of the Future",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film640793.html",
-    "letterboxd": null,
-    "critica": "Competición oficial de Cannes 2022; The Guardian celebró su regreso al horror corporal y su continuidad con las inquietudes de Crash.",
+    "critica": "Competición de Cannes 2022; Metacritic 68 (55 reseñas): gusta su humor negro, le reprochan exceso de charla.",
     "fuentes": [
-     "https://www.filmaffinity.com/en/film640793.html",
-     "https://www.filmaffinity.com/es/filmimages.php?movie_id=640793",
+     "https://www.filmaffinity.com/es/film640793.html",
+     "https://legacy.prod.metacritic.com/movie/crimes-of-the-future/critic-reviews",
+     "https://rottentomatoes.com/m/crimes_of_the_future_2022",
      "https://www.theguardian.com/film/2022/may/23/crimes-of-the-future-review-cronenbergs-post-pain-post-sex-body-horror-sensation"
-    ]
+    ],
+    "fa_titulo_original": "Crimes of the Future"
    },
    "encaje": {
-    "texto": "Su combinación de terror autoral, sexualidad perturbadora y simbolismo conecta parcialmente con Titulares estéticos como The Lighthouse (5★) y Midsommar (5★).",
+    "texto": "No hay notas tuyas de su director ni reparto; decide que te va el terror extremo de autor.",
     "a_favor": [
-     "Horror corporal",
-     "Cine extremo de autor",
-     "Ciencia ficción filosófica"
+     "Horror corporal de autor",
+     "Competición de Cannes"
     ],
     "en_contra": [
-     "Recepción popular discreta"
+     "FilmAffinity 5,6"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-24",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:elvis:2022": {
    "estado": "Probable",
@@ -46380,31 +46394,40 @@
   },
   "lb:the-intouchables": {
    "estado": "Probable",
-   "resumen": "Comedia dramática muy popular (FilmAffinity 8,0 con 115.205 votos, Letterboxd 4,16) pero comercial y sin conexión con tu perfil; por eso no sube más. (Revisado el 11-dic: de «En observación» a «Probable»: con 115.205 votos ya no está «en observación»: FilmAffinity 8,0.)",
+   "resumen": "Comedia dramática muy querida por el público (FilmAffinity 8,0 con 115.273 votos, Letterboxd 4,16), pero la crítica es tibia (Metacritic 57). No es tu cine de autor.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 8.0,
-    "fa_votos": 115205,
+    "fa_votos": 115273,
     "letterboxd": 4.16,
     "fa_titulo": "Intocable",
     "fa_anio": 2011,
     "fa_url": "https://www.filmaffinity.com/es/film217719.html",
-    "critica": "FilmAffinity 8,0 (115.205 votos), Letterboxd 4,16, IMDb 8,5: éxito de público.",
+    "critica": "Metacritic 57: cálida y entretenida; parte de la crítica de EE. UU. le reprocha los estereotipos raciales.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film217719.html"
-    ]
+     "https://www.filmaffinity.com/es/film217719.html",
+     "https://legacy.prod.metacritic.com/movie/the-intouchables/critic-reviews",
+     "https://www.rottentomatoes.com/m/the_intouchables"
+    ],
+    "fa_titulo_original": "Intouchables"
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decide el consenso, alto pero de público general.",
-    "a_favor": [],
-    "en_contra": []
+    "texto": "A lo francés le das 3,71★ en 17 películas (0,27 por debajo de Letterboxd) y a la comedia 3,73★ en 30.",
+    "a_favor": [
+     "Público entusiasta"
+    ],
+    "en_contra": [
+     "Francia: puntúas por debajo de Letterboxd",
+     "Crítica tibia"
+    ]
    },
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-24",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "sc:lords of war:2025": {
    "estado": "En observación",
@@ -50780,13 +50803,86 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "sc:home alone:1990": {
+   "estado": "Pasa",
+   "resumen": "Clásico navideño familiar que en SensaCine llaman imprescindible, pero el consenso es discreto (FilmAffinity 5,8; Metacritic 63). Solo si te apetece verla por Navidad.",
+   "sensacine": {
+    "linea": "Imprescindible, y cambia según la veas de niño o de adulto.",
+    "contexto": "Análisis sobre su origen y rodaje",
+    "tono": "entusiasta",
+    "video": "SJGdfL2PfO4"
+   },
+   "consenso": {
+    "filmaffinity": 5.8,
+    "fa_votos": 124103,
+    "letterboxd": null,
+    "fa_titulo": "Solo en casa",
+    "fa_anio": 1990,
+    "fa_url": "https://www.filmaffinity.com/es/film783311.html",
+    "critica": "Metacritic 63 y Rotten Tomatoes 66% (116 reseñas): correcta, sin entusiasmo crítico.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film783311.html",
+     "https://rottentomatoes.com/m/home_alone",
+     "https://www.rogerebert.com/reviews/home-alone-1990"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [
+     "SensaCine entusiasta"
+    ],
+    "en_contra": [
+     "Comercial familiar"
+    ]
+   },
+   "fecha": "2026-12-24",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "sc:home alone 2 lost in new york:1992": {
+   "estado": "Pasa",
+   "resumen": "Repite casi la fórmula de la primera y el consenso es flojo (FilmAffinity 5,3; Metacritic 46). En SensaCine, Lume salva la ambientación en Nueva York.",
+   "sensacine": {
+    "linea": "Casi la misma película, pero Nueva York le sienta genial.",
+    "contexto": "Análisis de la secuela",
+    "tono": "positivo",
+    "video": "SJGdfL2PfO4"
+   },
+   "consenso": {
+    "filmaffinity": 5.3,
+    "fa_votos": 35448,
+    "letterboxd": null,
+    "fa_titulo": "Solo en casa 2: Perdido en Nueva York",
+    "fa_anio": 1992,
+    "fa_url": "https://www.filmaffinity.com/es/film114770.html",
+    "critica": "Metacritic 46 y Rotten Tomatoes 35%: la crítica la ve un calco de la primera.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film114770.html",
+     "https://legacy.prod.metacritic.com/movie/home-alone-2-lost-in-new-york/critic-reviews",
+     "https://editorial.rottentomatoes.com/article/rotten-tomatoes-is-wrong-about-home-alone-2-lost-in-new-york"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [],
+    "en_contra": [
+     "Secuela comercial",
+     "Consenso flojo"
+    ]
+   },
+   "fecha": "2026-12-24",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-23 07:08",
+ "actualizado": "2026-12-24 07:07",
  "cuenta": {
   "Imprescindible": 321,
-  "Probable": 545,
-  "En observación": 227,
-  "Pasa": 379
+  "Probable": 546,
+  "En observación": 226,
+  "Pasa": 381
  }
 }
