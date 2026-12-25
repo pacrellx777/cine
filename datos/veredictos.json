@@ -1752,45 +1752,49 @@
    "donde_visto": []
   },
   "sc:the life of chuck:2024": {
-   "titulo": "The Life of Chuck",
    "estado": "Imprescindible",
-   "resumen": "Flanagan cuenta la vida de un hombre en tres actos y en orden inverso. Ganó el premio del público en Toronto y emocionó a Calvo en Sitges. Tu única referencia del director es The Haunting of Hill House, a la que diste 5★.",
+   "resumen": "Calvo, que la vio en Sitges, la llama «absolutamente preciosa». Premio del público en Toronto 2024, FA 6,8 (10.824 votos) e IMDb 7,3. Ojo: hay quien la ve sentimental (Metacritic 64).",
    "sensacine": {
-    "linea": "Calvo salió emocionado de Sitges 2025 por cómo Flanagan une la ternura de Stephen King con la idea de Whitman de que cada persona contiene multitudes.",
+    "linea": "«Absolutamente preciosa»: tierna, conmovedora y poética.",
+    "contexto": "Vista en Sitges 2025",
     "tono": "entusiasta",
     "video": "u7sJDjOL8D0"
    },
    "consenso": {
     "filmaffinity": 6.8,
-    "fa_votos": 10636,
+    "fa_votos": 10824,
+    "fa_titulo": "La vida de Chuck",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film871528.html",
     "letterboxd": null,
-    "critica": "Premio del público en Toronto 2024 y 80 % en Rotten Tomatoes. Sight and Sound celebra la afinidad de Flanagan con King.",
+    "critica": "Premio del público en Toronto; Rotten Tomatoes en torno al 80-87 %, Metacritic 64 (Time y Slant, demasiado sentimental).",
     "fuentes": [
      "https://www.filmaffinity.com/es/film871528.html",
-     "https://www.theguardian.com/film/2024/sep/15/life-of-chuck-wins-toronto-film-festival-award",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/life-chuck-soft-edged-big-hearted-stephen-king-adaptation",
-     "https://www.rottentomatoes.com/m/the_life_of_chuck",
-     "https://www.youtube.com/watch?v=u7sJDjOL8D0"
-    ]
+     "https://rottentomatoes.com/m/the_life_of_chuck",
+     "https://legacy.prod.metacritic.com/movie/the-life-of-chuck/critic-reviews",
+     "https://time.com/7290587/the-life-of-chuck-review/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Viste una de Mike Flanagan, The Haunting of Hill House, y le diste 5★.",
+    "texto": "Viste una de Flanagan (The Haunting of Hill House, 5★); aquí no hace terror.",
     "a_favor": [
-     "The Haunting of Hill House, 5★."
+     "Viste una suya: The Haunting of Hill House, 5★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación",
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "sc:lee cronin s the mummy:2026": {
    "estado": "Pasa",
@@ -3797,36 +3801,40 @@
    ]
   },
   "fu:it will happen tonight:2026": {
-   "titulo": "Succederà questa notte",
    "estado": "Pasa",
-   "resumen": "Le diste 4★ a Il sol dell’avvenire, pero dejaría esta de Moretti para más adelante. De las 10 críticas que recoge Rotten Tomatoes, solo 4 son favorables, y Variety encuentra predecibles los reencuentros amorosos de Garrel y Trinca.",
+   "resumen": "Moretti en Venecia con un romance que convence poco: FA 6,2 (159 votos) e IMDb 6,4. The Film Stage lo ve sin la inventiva habitual de Moretti; solo destacan Garrel y Trinca.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 6.3,
-    "fa_votos": 115,
+    "filmaffinity": 6.2,
+    "fa_votos": 159,
+    "fa_titulo": "Sucederá esta noche",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film822886.html",
     "letterboxd": 3.1,
-    "critica": "40 % de críticas favorables en Rotten Tomatoes. En Venecia, Variety reprochó al romance sus situaciones repetidas y Screen Daily sí le encontró encanto al melodrama.",
+    "critica": "Venecia en competición, críticas divididas: The Film Stage y LWLies lo ven flojo; Screen Daily, encantador a ratos.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/topcat.php?id=upc_th_es&page=2",
-     "https://www.rottentomatoes.com/m/it_will_happen_tonight",
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=822886",
-     "https://letterboxd.com/film/it-will-happen-tonight/",
-     "https://www.filmdraft.co/movies/it-will-happen-tonight?m=it-will-happen-tonight"
-    ]
+     "https://www.filmaffinity.com/es/film822886.html",
+     "https://thefilmstage.com/venice-review-it-will-happen-tonight-shows-none-of-nanni-morettis-typical-vitality-and-inventiveness/",
+     "https://www.lwlies.com/venice-film-festival/it-will-happen-tonight-first-look-review",
+     "https://www.screendaily.com/reviews/it-will-happen-tonight-review-nanni-morettis-latest-is-unashamedly-melodramatic-italian-romance/5220068.article"
+    ],
+    "fa_titulo_original": "Succederà questa notte"
    },
    "encaje": {
-    "texto": "Has puntuado una sola de Moretti, Il sol dell’avvenire, con 4★ frente a tu media de 3,76★.",
+    "texto": "Viste una suya (A Brighter Tomorrow, 4★); el romance es un género que sueles puntuar bajo.",
     "a_favor": [
-     "Il sol dell’avvenire (4★), del mismo director."
+     "Viste una de Moretti: A Brighter Tomorrow, 4★"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Es un romance"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": null
   },
   "fu:the blue trail:2025": {
    "titulo": "O Último Azul",
@@ -3984,37 +3992,40 @@
    "estado_antes": null
   },
   "fu:belen:2025": {
-   "titulo": "Belén",
    "estado": "Probable",
-   "resumen": "Dolores Fonzi lleva al terreno del thriller judicial el caso real de una joven argentina encarcelada tras una emergencia obstétrica.\nCamila Plaate ganó la Concha de Plata de reparto y el 95 % de las críticas de Rotten Tomatoes son positivas.",
+   "resumen": "Drama judicial de Dolores Fonzi sobre un caso real: 95 % en Rotten Tomatoes (39 críticas) y Concha de Plata en San Sebastián para Camila Plaate. FA 6,8 (1.516 votos), IMDb 7,0.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.8,
-    "fa_votos": 1501,
+    "fa_votos": 1516,
+    "fa_titulo": "Belén",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film936849.html",
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 95 % (40 reseñas) y Concha de Plata a Camila Plaate por su interpretación de reparto.",
+    "critica": "Rotten Tomatoes 95 % (39 reseñas); Concha de Plata a Camila Plaate; candidata de Argentina al Oscar.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film936849.html",
      "https://www.rottentomatoes.com/m/belen",
-     "https://www.rtve.es/rtve/20250928/domingos-alauda-ruiz-azua-participada-por-rtve-concha-oro-festival-cine-san-sebastian/16747551.shtml"
-    ]
+     "https://es.wikipedia.org/wiki/Bel%C3%A9n_(pel%C3%ADcula)"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, que es bueno.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [
     {
      "fecha": "2026-12-06",
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación",
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "fu:everybody digs bill evans:2026": {
    "titulo": "Everybody Digs Bill Evans",
@@ -4795,32 +4806,36 @@
    "donde_visto": []
   },
   "fu:parallel tales:2026": {
-   "titulo": "Histoires parallèles",
    "estado": "Pasa",
-   "resumen": "Isabelle Huppert interpreta a una escritora que espía a sus vecinos buscando material. La premisa de voyeurismo llegó a la competición de Cannes, pero se quedó en 41 en Metacritic y 19 % en Rotten Tomatoes.",
+   "resumen": "Farhadi en francés con Huppert, Efira y Cassel, pero la crítica de Cannes fue fría: Metacritic 41 y 19 % en Rotten Tomatoes. FA 5,6 (72 votos), IMDb 6,0.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 5.6,
-    "fa_votos": 66,
+    "fa_votos": 72,
+    "fa_titulo": "Historias paralelas",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film970843.html",
     "letterboxd": 2.94,
-    "critica": "Metacritic 41 y Rotten Tomatoes 19 % de 32 críticas. Sight and Sound destaca el juego entre ficción y realidad y objeta la opacidad de la trama.",
+    "critica": "Metacritic 41, Rotten Tomatoes 19 %; en Cannes la vieron confusa y alargada.",
     "fuentes": [
-     "https://www.filmaffinity.com/ec/film970843.html",
-     "https://www.filmdraft.co/movies/parallel-tales/reviews",
+     "https://www.filmaffinity.com/es/film970843.html",
      "https://www.metacritic.com/movie/parallel-tales/critic-reviews/",
-     "https://www.rottentomatoes.com/m/parallel_tales",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/parallel-tales-asghar-farhadi-plays-with-ideas-artistic-voyeurism-frustratingly-opaque-french-language-drama"
-    ]
+     "https://cineuropa.org/es/newsdetail/491457/",
+     "https://www.micropsiacine.com/2026/05/cannes-2026-critica-de-historias-paralelas-histoires-paralleles-de-asghar-farhadi-competicion/"
+    ],
+    "fa_titulo_original": "Histoires parallèles"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables en los datos del candidato.",
+    "texto": "No hay notas tuyas que se parezcan; el consenso es flojo.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Consenso de Cannes muy flojo"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:flies:2026": {
    "estado": "En observación",
@@ -11258,9 +11273,10 @@
   },
   "sc:caught stealing:2025": {
    "estado": "Probable",
-   "resumen": "Darren Aronofsky dirige un thriller criminal violento y acelerado ambientado en el Nueva York de los noventa. El protagonista, Austin Butler, y su espiral de problemas encajan con tus preferencias, aunque Calvo considera que la película pierde fuerza y personalidad en su segunda mitad.",
+   "resumen": "Thriller de Aronofsky con Austin Butler: Rotten Tomatoes 85 % y Metacritic 65. Para Calvo es «la menos Aronofsky»: primera media hora divertida y final decepcionante.",
    "sensacine": {
-    "linea": "Alejandro G. Calvo la considera la película menos personal de Aronofsky, cercana al cine menor de Guy Ritchie, con un comienzo divertido y un desenlace decepcionante.",
+    "linea": "La menos Aronofsky: empieza divertida y acaba decepcionando.",
+    "contexto": "",
     "tono": "mixto",
     "video": "qFbo4HA78PY"
    },
@@ -11269,41 +11285,39 @@
     "fa_votos": 7436,
     "fa_titulo": "Bala perdida",
     "fa_anio": 2025,
-    "fa_titulo_original": null,
     "fa_url": "https://www.filmaffinity.com/es/film258335.html",
     "letterboxd": 3.41,
-    "critica": "Rotten Tomatoes 85%; Metacritic 65. Justin Chang destaca la energía y ambientación neoyorquina, mientras Time Out le concede 3/5 y cuestiona su originalidad.",
+    "critica": "Rotten Tomatoes 85 %, Metacritic 65; enérgica pero poco original.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film258335.html",
-     "https://www.kpbs.org/news/2025/09/05/watching-a-neighbors-cat-turns-lethal-in-caught-stealing",
-     "https://www.timeout.com/movies/caught-stealing-2025",
-     "https://filmdraft.co/movies/caught-stealing-2025/reviews",
-     "https://letterboxd.com/film/caught-stealing/",
-     "https://www.youtube.com/watch?v=qFbo4HA78PY"
-    ]
+     "https://rottentomatoes.com/m/caught_stealing",
+     "https://www.npr.org/2025/09/05/nx-s1-5528749/caught-stealing-review-darren-aronofsky",
+     "https://www.timeout.com/movies/caught-stealing-2025"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Viste una película de Aronofsky, Black Swan (5★), y Austin Butler promedia 4,5★ en dos películas. Su caos criminal neoyorquino también recuerda a Uncut Gems (4,5★).",
+    "texto": "Viste Black Swan (5★) y dos con Butler (Dune: Part Two 5★, Once Upon a Time... in Hollywood 4★).",
     "a_favor": [
-     "Black Swan: 5★",
-     "Austin Butler: media de 4,5★ en 2 películas",
-     "Uncut Gems: 4,5★"
+     "Viste una de Aronofsky: Black Swan, 5★",
+     "Media de 4,5★ en dos con Austin Butler"
     ],
     "en_contra": [
-     "Se aleja del estilo psicológico de Black Swan"
+     "Calvo la ve menor"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [
     {
      "fecha": "2026-12-06",
      "estado": "En observación"
     }
    ],
-   "estado_antes": "En observación",
    "donde_visto": [
-    "Movistar Plus+"
-   ]
+    "Movistar Plus+",
+    "cines"
+   ],
+   "estado_antes": "En observación"
   },
   "lb:akira": {
    "estado": "Imprescindible",
@@ -13676,39 +13690,43 @@
   },
   "sc:may december:2023": {
    "estado": "Probable",
-   "resumen": "Todd Haynes convierte un escándalo sexual en un melodrama incómodo sobre la manipulación, la identidad y la representación. Su humor perverso y la ambigüedad moral de sus personajes sostienen una propuesta ampliamente defendida por la crítica.",
+   "resumen": "Todd Haynes con Portman y Moore, comedia negra sobre un tema tabú: Metacritic 86, nominada al Oscar a guion original y Calvo la vio «maravillosa». FA se queda en 6,1 (6.739 votos).",
    "sensacine": {
-    "linea": "Calvo quedó maravillado en Cannes 2023 por su tratamiento del tabú desde la comedia negra, las actrices y el uso de la música.",
+    "linea": "«Maravillosa»: comedia negra, grandes Portman y Moore.",
+    "contexto": "Sección oficial de Cannes 2023",
     "tono": "entusiasta",
     "video": "PAfYduQZSbo"
    },
    "consenso": {
     "filmaffinity": 6.1,
-    "fa_votos": 6716,
+    "fa_votos": 6739,
     "fa_titulo": "Secretos de un escándalo",
-    "fa_titulo_original": "May December",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film852929.html",
     "letterboxd": null,
-    "critica": "52 de 60 críticas profesionales positivas en FilmAffinity; The Guardian celebra su mezcla de melodrama y humor negro.",
+    "critica": "Metacritic 86, Rotten Tomatoes 90 %; nominada al Oscar a mejor guion original.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film852929.html",
-     "https://www.theguardian.com/film/2023/nov/18/may-december-review-todd-haynes-natatlie-portman-julianne-moore"
-    ]
+     "https://legacy.prod.metacritic.com/movie/may-december/critic-reviews",
+     "https://www.wikipedia.org/wiki/May_December",
+     "https://www.rogerebert.com/reviews/may-december-movie-review-2023"
+    ],
+    "fa_titulo_original": "May December"
    },
    "encaje": {
-    "texto": "Su exploración de la manipulación psicológica y las identidades construidas conecta con Black Swan (5★), aunque desde el melodrama.",
-    "a_favor": [
-     "Black Swan: 5★"
-    ],
-    "en_contra": []
+    "texto": "No hay notas tuyas que se parezcan; crítica muy fuerte, público más tibio.",
+    "a_favor": [],
+    "en_contra": [
+     "Nota de FilmAffinity modesta"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-25",
    "historial": [],
-   "estado_antes": "Imprescindible",
    "donde_visto": [
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": "Imprescindible"
   },
   "sc:color out of space:2019": {
    "estado": "Pasa",
@@ -45839,32 +45857,36 @@
   },
   "sc:river:2024": {
    "estado": "En observación",
-   "resumen": "Slasher de Midnight Madness (TIFF 2026) con Rotten Tomatoes 83 % (12 críticas), pero reseñas que lo ven artesanal más que original. FilmAffinity 6,8 con 240 votos. Terror: tu género fuerte.",
+   "resumen": "Slasher de supervivencia con Jane Levy y Jessica Rothe, estrenado en Toronto: elogios a Levy y a la puesta en escena, pero JoBlo y FandomWire lo ven poco original. FA 6,8 con solo 241 votos.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.8,
-    "fa_votos": 240,
-    "letterboxd": null,
+    "fa_votos": 241,
     "fa_titulo": "River",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film294617.html",
-    "critica": "Rotten Tomatoes 83 % (12 críticas); TheWrap y Dread Central a favor; Fandomwire «convencional».",
+    "letterboxd": null,
+    "critica": "Toronto y Fantastic Fest: críticas mayoritariamente a favor (83 % en RT, 12 críticas), poco original para algunas.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film294617.html",
-     "https://www.thewrap.com/creative-content/movies/river-review-jane-levy-horror-movie/",
-     "https://www.dreadcentral.com/reviews/588425/river-review-a-visceral-and-satisfying-drift-into-the-jaws-of-horror-tiff/",
+     "https://bloody-disgusting.com/reviews/3967317/river-review-jane-levy-makes-a-ferocious-horror-return-in-throwback-slasher-tiff-2026/",
+     "https://rogerebert.com/festivals/tiff-2026-river-stuffed-the-housewife",
      "https://fandomwire.com/river-fantastic-fest-review/"
     ],
-    "fa_titulo_original": null
+    "fa_titulo_original": "River"
    },
    "encaje": {
-    "texto": "Terror a favor en tu historial (36 películas, ligeramente sobre Letterboxd), pero es un slasher, no de autor.",
+    "texto": "No hay notas tuyas que se parezcan; a favor, que sueles valorar el terror de autor.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "Pocos votos todavía"
+    ]
    },
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-25",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "cines"
+   ],
    "estado_antes": null
   },
   "x:lejos de los arboles:2026": {
@@ -50876,13 +50898,50 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:upiro:2026": {
+   "estado": "Pasa",
+   "resumen": "Terror gótico de Óscar Martín (vampirismo en un convento, 1755) que compitió en Sitges. FA 5,2 (107 votos) y Cinemagavia (5,5) la ve demasiado prudente; el final es lo mejor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.2,
+    "fa_votos": 107,
+    "fa_titulo": "Upiro",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film263439.html",
+    "letterboxd": null,
+    "critica": "Sitges 2026, recepción mixta; 5,5/10 en Cinemagavia.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film263439.html",
+     "https://cinemagavia.es/upiro-pelicula-critica-estreno-cine/",
+     "https://en.wikipedia.org/wiki/Upiro"
+    ]
+   },
+   "encaje": {
+    "texto": "Sueles valorar el terror de autor, pero no hay notas tuyas que se parezcan y el consenso es flojo.",
+    "a_favor": [],
+    "en_contra": [
+     "Cine español con recepción tibia"
+    ]
+   },
+   "titulo": "Upiro",
+   "titulo_es": "Upiro",
+   "anio": 2026,
+   "directores": [
+    "Óscar Martín"
+   ],
+   "fecha_cines_es": "2027-02-19",
+   "fecha": "2026-12-25",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-24 07:07",
+ "actualizado": "2026-12-25 07:07",
  "cuenta": {
   "Imprescindible": 321,
   "Probable": 546,
   "En observación": 226,
-  "Pasa": 381
+  "Pasa": 382
  }
 }
