@@ -2319,6 +2319,12 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt0099785": {
+"en": "Home Alone",
+"es": "Solo en casa",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt0100486": {
 "en": "Reversal of Fortune",
 "es": "El misterio Von Bülow",
@@ -5949,6 +5955,7 @@
 "es_pais": false,
 "pais_principal": "GB"
 },
+"tt28324464": {},
 "tt28326501": {
 "en": "The Little Sister",
 "es": "La hija pequeña",
