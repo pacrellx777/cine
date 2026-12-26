@@ -2548,41 +2548,45 @@
   },
   "sc:mission impossible the final reckoning:2025": {
    "estado": "Probable",
-   "resumen": "Mission: Impossible – The Final Reckoning tiene dos grandes secuencias de acción, una inmersión en un submarino y una persecución en biplanos. The Guardian celebró la despedida de Cruise y Calvo disfrutó el cierre, aunque le pesaron la nostalgia y el énfasis en el drama político.",
+   "resumen": "Es la segunda parte de Dead Reckoning: vela después de esa. 80 % en Rotten Tomatoes (427 críticas), pero Calvo, en Cannes, la disfrutó con peros: más drama político y demasiada nostalgia.",
    "sensacine": {
-    "linea": "Calvo la esperaba con ganas en Cannes y, tras verla en el Grand Théâtre Lumière, disfrutó el cierre pese al giro político y al abuso de la nostalgia.",
+    "linea": "Vista en Cannes 2025: la disfrutó por amor a la saga, pese al giro al drama político y el abuso de la nostalgia.",
+    "contexto": "Grand Théâtre Lumière, Festival de Cannes 2025",
     "tono": "mixto",
-    "video": "8jtWmAIZPHw",
-    "videos": [
-     "q0fXHbQbJqM",
-     "8jtWmAIZPHw"
-    ]
+    "video": "8jtWmAIZPHw"
    },
    "consenso": {
     "filmaffinity": 6.5,
-    "fa_votos": 12000,
+    "fa_votos": 12623,
     "letterboxd": null,
-    "critica": "The Guardian celebró el espectáculo y RogerEbert.com cuestionó el peso de la exposición.",
+    "fa_titulo": "Misión imposible: Sentencia final",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film923082.html",
+    "critica": "80 % en Rotten Tomatoes; The Guardian celebra el espectáculo y RogerEbert.com critica el exceso de explicaciones.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film923082.html",
+     "https://www.filmaffinity.com/es/film923082.html",
+     "https://www.rottentomatoes.com/m/mission_impossible_the_final_reckoning",
      "https://www.theguardian.com/film/2025/may/14/mission-impossible-the-final-reckoning-review-tom-cruise-wildly-entertaining-adventure",
      "https://www.rogerebert.com/reviews/mission-impossible-the-final-reckoning-movie-review-2025"
-    ]
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-26",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "Pasa"
     }
    ],
-   "estado_antes": "Pasa",
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:dangerous animals:2025": {
    "estado": "Pasa",
@@ -22526,37 +22530,42 @@
   },
   "sc:mission impossible dead reckoning part one:2023": {
    "estado": "Imprescindible",
-   "resumen": "Una referencia contemporánea del cine de acción por su planificación, sus acrobacias físicas y el control del ritmo. Calvo la incluyó entre sus mejores películas de 2023 y FilmAffinity le concede un 6,9.",
+   "resumen": "Acción real de primera: Metacritic 81, dos nominaciones al Oscar y Calvo la metió en su top de 2023. Es la primera de dos partes: sigue en The Final Reckoning.",
    "sensacine": {
-    "linea": "Entusiasmado con la planificación de la acción real, el humor y el reparto; incluida en su top de 2023.",
+    "linea": "«Brutal»: planificación asombrosa de la acción real, humor y reparto; en su Top 50 de 2023.",
+    "contexto": "Crítica tras el pase de prensa",
     "tono": "entusiasta",
     "video": "K0LNJi4Cqyc"
    },
    "consenso": {
     "filmaffinity": 6.9,
-    "fa_votos": 17238,
+    "fa_votos": 17283,
+    "letterboxd": null,
     "fa_titulo": "Misión imposible: Sentencia mortal - Parte 1",
-    "fa_titulo_original": "Mission: Impossible - Dead Reckoning - Part One",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film945258.html",
-    "letterboxd": null,
-    "critica": "The Guardian le concede 100/100 según Metacritic; dos nominaciones al Oscar por sonido y efectos visuales.",
+    "critica": "Metacritic 81; nominada al Oscar a sonido y efectos visuales.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/reviews/1/945258.html",
-     "https://www.metacritic.com/movie/mission-impossible-dead-reckoning/critic-reviews/"
-    ]
+     "https://www.filmaffinity.com/es/film945258.html",
+     "https://m.imdb.com/title/tt9603212/criticreviews/",
+     "https://rottentomatoes.com/m/mission_impossible_dead_reckoning_part_one",
+     "https://wikipedia.com/wiki/Dead_Reckoning_Part_One"
+    ],
+    "fa_titulo_original": "Mission: Impossible - Dead Reckoning - Part One"
    },
    "encaje": {
-    "texto": "Rebecca Ferguson promedia 4,25★ en dos películas, aunque ambas pertenecen a la saga Dune. La recomendación depende principalmente de su consenso cinematográfico.",
+    "texto": "A Rebecca Ferguson le has visto dos (las dos de Dune): 4,25★ de media.",
     "a_favor": [
-     "Rebecca Ferguson: 4,25★ en 2 películas"
+     "Rebecca Ferguson: 2 películas, 4,25★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-26",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "sc:licorice pizza:2021": {
    "estado": "Imprescindible",
@@ -50935,13 +50944,84 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:remain:2027": {
+   "titulo": "Remain",
+   "titulo_es": "Nunca olvides que te quiero",
+   "anio": 2027,
+   "directores": [
+    "M. Night Shyamalan"
+   ],
+   "fecha_cines_es": "2027-02-05",
+   "estado": "En observación",
+   "resumen": "Thriller de fantasmas de Shyamalan sobre novela de Nicholas Sparks, en cines el 5 de febrero. Primeras reacciones buenas tras su pase sorpresa en Beyond Fest, pero aún sin críticas completas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "fa_titulo": "Nunca olvides que te quiero",
+    "fa_anio": 2027,
+    "fa_url": "https://www.filmaffinity.com/us/film625718.html",
+    "critica": "Primeras reacciones mayormente positivas («lo más sincero de Shyamalan»); falta la crítica formal.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film625718.html",
+     "https://en.wikipedia.org/wiki/Remain_(film)",
+     "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-remain-first-reactions-jake-gyllenhaal-1236716931/",
+     "https://www.ecartelera.com/peliculas/estrenos/"
+    ]
+   },
+   "encaje": {
+    "texto": "Sin datos de encaje. Lleva romance (Sparks), que sueles puntuar bajo.",
+    "a_favor": [],
+    "en_contra": [
+     "Componente romántico"
+    ]
+   },
+   "fecha": "2026-12-26",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "x:brunello: the gracious visionary:2025": {
+   "titulo": "Brunello: The Gracious Visionary",
+   "titulo_es": "Brunello: El estilo de un visionario",
+   "anio": 2025,
+   "directores": [
+    "Giuseppe Tornatore"
+   ],
+   "fecha_cines_es": "2027-01-22",
+   "estado": "Pasa",
+   "resumen": "Retrato de Brunello Cucinelli, el empresario de la moda, encargado por él mismo y firmado por Tornatore. Buena fotografía y música, pero varias críticas lo ven publirreportaje (The Guardian, 2/5).",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Recepción de mixta a negativa: The Guardian 2/5; Film Threat, a favor (8/10).",
+    "fuentes": [
+     "https://rottentomatoes.com/m/brunello_the_gracious_visionary",
+     "https://www.rogerebert.com/reviews/brunello-the-gracious-visionary-movie-review-2026",
+     "https://filmthreat.com/reviews/brunello-the-gracious-visionary/",
+     "https://www.ecartelera.com/peliculas/estrenos/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-26",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-25 07:07",
+ "actualizado": "2026-12-26 07:08",
  "cuenta": {
   "Imprescindible": 321,
   "Probable": 546,
-  "En observación": 226,
-  "Pasa": 382
+  "En observación": 227,
+  "Pasa": 383
  }
 }
