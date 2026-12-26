@@ -2372,6 +2372,12 @@
 "es_pais": false,
 "pais_principal": "DK"
 },
+"tt0104431": {
+"en": "Home Alone 2: Lost in New York",
+"es": "Solo en casa 2: Perdido en Nueva York",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt0105236": {
 "en": "Reservoir Dogs",
 "es": "Reservoir Dogs",
@@ -4540,6 +4546,11 @@
 "pais_principal": "US"
 },
 "tt14137138": {},
+"tt1414513": {
+"en": "Kidsongs: Yankee Doodle Dandy",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt14173636": {
 "en": "The Invite",
 "es": "La invitación",
