@@ -51015,13 +51015,87 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:the end of it:2026": {
+   "titulo": "The End of It",
+   "titulo_es": "The End of It",
+   "anio": 2026,
+   "directores": [
+    "Maria Martínez Bayona"
+   ],
+   "fecha_cines_es": "2027-02-19",
+   "estado": "Pasa",
+   "resumen": "Ciencia ficción sobre una mujer de 250 años que decide morir (Cannes Premiere 2026, con Rebecca Hall). Crítica dividida y 5,6 en FilmAffinity con solo 85 votos: hoy no te compensa.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 85,
+    "letterboxd": null,
+    "fa_titulo": "The End of It",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film578687.html",
+    "critica": "Dividida en Cannes: Screen Daily la elogia; RogerEbert.com y Little White Lies la rechazan.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film578687.html",
+     "https://www.screendaily.com/reviews/the-end-of-it-review-striking-future-set-study-of-mortality-hangs-on-a-layered-performance-from-rebecca-hall/5217046.article",
+     "https://www.rogerebert.com/festivals/cannes-2026-colony-the-end-of-it-roma-elastica",
+     "https://www.lwlies.com/cannes-film-festival/the-end-of-it-first-look-review"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan (ópera prima); decide el consenso.",
+    "a_favor": [
+     "Cannes Premiere 2026"
+    ],
+    "en_contra": [
+     "Crítica dividida"
+    ]
+   },
+   "fecha": "2026-12-27",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "x:narnia: the magician's nephew:2027": {
+   "titulo": "Narnia: The Magician's Nephew",
+   "titulo_es": "Narnia: El sobrino del mago",
+   "anio": 2027,
+   "directores": [
+    "Greta Gerwig"
+   ],
+   "fecha_cines_es": "2027-02-12",
+   "estado": "En observación",
+   "resumen": "La Narnia de Greta Gerwig, con Daniel Craig y Carey Mulligan: cines el 12 de febrero y Netflix el 2 de abril. Fantasía familiar aún sin críticas; espera a las primeras reseñas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin críticas todavía (no estrenada).",
+    "fuentes": [
+     "https://www.narniaweb.com/2026/05/greta-gerwigs-narnia-moved-to-2027-for-full-theatrical-release/",
+     "https://www.imdb.com/title/tt9077514/",
+     "https://cinerama.es/peliculas-mas-esperadas-2027/"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste Lady Bird y Little Women, de Gerwig, sin ponerles nota: no dice si te gusta.",
+    "a_favor": [],
+    "en_contra": [
+     "Fantasía familiar"
+    ]
+   },
+   "fecha": "2026-12-27",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-26 07:08",
+ "actualizado": "2026-12-27 07:07",
  "cuenta": {
   "Imprescindible": 321,
   "Probable": 546,
-  "En observación": 227,
-  "Pasa": 383
+  "En observación": 228,
+  "Pasa": 384
  }
 }
