@@ -7870,30 +7870,34 @@
   },
   "fu:como entrenar a tu dragon:2025": {
    "estado": "Pasa",
-   "resumen": "How to Train Your Dragon tiene un 7,2 en FilmAffinity y un 97 % de público en Rotten Tomatoes. Dean DeBlois recrea en imagen real su aventura animada de 2010, con una recepción popular más fuerte que la crítica.",
+   "resumen": "«How to Train Your Dragon» repite casi escena por escena la versión animada y dura 27 minutos más. Gusta al público (IMDb 7,7), pero para ti es cine familiar sin mirada de autor.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.2,
-    "fa_votos": 9705,
+    "fa_votos": 9741,
     "letterboxd": 3.82,
-    "critica": "Rotten Tomatoes registra un 78 % de 258 críticas y un 97 % de público verificado.",
+    "critica": "Rotten Tomatoes 78 % (258 críticas); se le reprocha que calca la original y no aporta nada (RogerEbert).",
     "fuentes": [
      "https://www.filmaffinity.com/es/film102626.html",
      "https://www.rottentomatoes.com/m/how_to_train_your_dragon_2025",
-     "https://www.filmdraft.co/movies/how-to-train-your-dragon-2025"
-    ]
+     "https://www.rogerebert.com/reviews/how-to-train-your-dragon-movie-review-2025"
+    ],
+    "fa_titulo": "Cómo entrenar a tu dragón",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film102626.html",
+    "fa_titulo_original": "How to Train Your Dragon"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-28",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "cines"
-   ]
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "fu:sorda:2025": {
    "estado": "Probable",
@@ -50593,9 +50597,9 @@
   },
   "sc:peckham hall:2025": {
    "estado": "Pasa",
-   "resumen": "Fackham Hall (Calvo la comenta como «Un muerto a la hora del té») es una parodia de Downton Abbey con 5,2 en FilmAffinity.",
+   "resumen": "«Fackham Hall»: Calvo la pone en su Top del año (46) como parodia al estilo ZAZ, pero el resto se queda lejos: FilmAffinity 5,2 y The Hollywood Reporter 60. Solo si te apetece una comedia de gags.",
    "sensacine": {
-    "linea": "Comedia desternillante al estilo ZAZ en un drama británico de época.",
+    "linea": "Desternillante, recupera el espíritu de los ZAZ; en su Top 46 del año.",
     "contexto": "Top 46 del año 2026",
     "tono": "entusiasta",
     "video": "hoEFaPTvLCE"
@@ -50604,26 +50608,25 @@
     "filmaffinity": 5.2,
     "fa_votos": 979,
     "letterboxd": null,
-    "fa_titulo": "Un muerto a la hora del té",
-    "fa_anio": 2025,
-    "fa_url": "https://www.filmaffinity.com/us/film186336.html",
     "critica": "Crítica media: The Hollywood Reporter 60; gags desiguales.",
     "fuentes": [
      "https://www.filmaffinity.com/us/film186336.html",
-     "https://www.cinemablend.com/movies/critics-seen-fackham-hall-most-are-calling-downton-abbey-spoof-genuinely-guffaw-inducing-comedy",
-     "https://www.filmaffinity.com/us/pro-reviews.php?movie-id=186336"
-    ]
+     "https://www.cinemablend.com/movies/critics-seen-fackham-hall-most-are-calling-downton-abbey-spoof-genuinely-guffaw-inducing-comedy"
+    ],
+    "fa_titulo": "Un muerto a la hora del té",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film186336.html"
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
     "a_favor": [],
-    "en_contra": [
-     "Comercial y público tibio"
-    ]
+    "en_contra": []
    },
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-28",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
    "estado_antes": null
   },
   "sc:jaleos:2026": {
@@ -51089,13 +51092,246 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "fu:a long winter:2026": {
+   "estado": "En observación",
+   "resumen": "«A Long Winter», drama de duelo de Andrew Haigh en los Rockies de los años 50. Metacritic 77 con pocas reseñas (11) y alguna tibia (The Playlist). Sin nota de FilmAffinity todavía.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metacritic 77 (11 críticas); Telluride y Toronto; #18 de 2026 para A.A. Dowd.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film226257.html",
+     "https://en.wikipedia.org/wiki/A_Long_Winter",
+     "https://www.screendaily.com/reviews/a-long-winter-review-a-sheltered-young-man-faces-a-seismic-shift-in-andrew-haighs-masterful-1950s-rocky-mountain-drama/5220349.article",
+     "https://theplaylist.net/?p=492679"
+    ],
+    "fa_titulo": "Un largo invierno",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film226257.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:tony:2026": {
+   "estado": "Probable",
+   "resumen": "«Tony»: un verano del joven Anthony Bourdain, con Dominic Sessa. Muy bien recibida (Rotten Tomatoes 97 %, Letterboxd 3,76), aunque FilmAffinity se queda en 6,3 y Time Out la ve ligera.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.3,
+    "fa_votos": 1149,
+    "letterboxd": 3.76,
+    "critica": "Metacritic 75 (cifra de su estreno); Rotten Tomatoes 97 %.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film622613.html",
+     "https://letterboxd.com/film/tony-2026/",
+     "https://www.cinemablend.com/movies/tony-reviews-a24-anthony-bourdain-biopic-dominic-sessa",
+     "https://www.worldofreel.com/blog/2026/7/29/tony-matt-johnson-directs-another-winner-with-a24s-slice-of-life-anthony-bourdain-biopic"
+    ],
+    "fa_titulo": "Tony",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film622613.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
+  },
+  "fu:the christophers:2025": {
+   "estado": "Probable",
+   "resumen": "«The Christophers»: Soderbergh con Ian McKellen y Michaela Coel, duelo entre un pintor y una falsificadora. Metacritic 79 y #3 del año para A.A. Dowd; algunos la ven una obra menor.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 177,
+    "letterboxd": 3.52,
+    "critica": "Metacritic 79 (42 críticas), Rotten Tomatoes 96 %; The Film Stage la ve prescindible.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film868081.html",
+     "https://en.wikipedia.org/wiki/The_Christophers_(film)",
+     "https://letterboxd.com/film/the-christophers/",
+     "https://thefilmstage.com/tiff-review-steven-soderberghs-the-christophers-is-a-somewhat-dull-actors-showcase"
+    ],
+    "fa_titulo": "The Christophers",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film868081.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:the friend s house is here:2026": {
+   "estado": "En observación",
+   "resumen": "«The Friend's House is Here»: artistas clandestinas en Teherán. Premio especial del jurado en Sundance y #4 de 2026 para A.A. Dowd, pero aún sin nota de FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Metascore 83 (según TV Guide); premio especial del jurado al reparto en Sundance.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film839885.html",
+     "https://www.rogerebert.com/reviews/the-friends-house-is-here-documentary-film-review-2026",
+     "https://www.tvguide.com/movies/the-friends-house-is-here/2060190596/"
+    ],
+    "fa_titulo": "The Friend's House Is Here",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film839885.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:how to divorce during the war:2026": {
+   "estado": "En observación",
+   "resumen": "«How to Divorce During the War»: sátira lituana de un divorcio al empezar la invasión de Ucrania. Premio a la dirección en Sundance, pero críticas divididas (fría y distante) y sin nota de FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Premio a la dirección (World Cinema) en Sundance; de elogios en Cineuropa a 1,5/5 en Outlook.",
+    "fuentes": [
+     "https://www.filmaffinity.com/en/film322391.html",
+     "https://www.sundance.org/?p=75449",
+     "https://cineuropa.org/en/newsdetail/488076",
+     "https://www.outlookindia.com/art-entertainment/movie-review/how-to-divorce-during-the-war-review-clinical-lithuanian-satire-on-liberal-performance-without-bite-or-fury"
+    ],
+    "fa_titulo": "How to Divorce During the War",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/en/film322391.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:the rivals of amziah king:2025": {
+   "estado": "Probable",
+   "resumen": "«The Rivals of Amziah King»: Andrew Patterson mezcla comedia, atraco y western con McConaughey y bluegrass. Rotten Tomatoes 88 % y #10 de A.A. Dowd; The Guardian la ve larga y desordenada.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.2,
+    "fa_votos": 263,
+    "letterboxd": null,
+    "critica": "Rotten Tomatoes 88 % (más de 100 críticas); presentada en SXSW.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film184041.html",
+     "https://screenrant.com/kurt-russell-rivals-of-amziah-king-western-stream-hulu-december-2026/",
+     "https://en.wikipedia.org/wiki/The_Rivals_of_Amziah_King"
+    ],
+    "fa_titulo": "Los rivales de Amziah King",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/us/film184041.html"
+   },
+   "encaje": {
+    "texto": "Solo dos notas tuyas con Rob Morgan, un actor secundario, y por debajo de Letterboxd: pesa poco.",
+    "a_favor": [],
+    "en_contra": [
+     "Rob Morgan: Don't Look Up 3★ y Mudbound 2,5★ (2 películas)"
+    ]
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:it ends:2025": {
+   "estado": "Probable",
+   "resumen": "«It Ends»: debut de terror existencial, unos amigos atrapados en una carretera sin fin. La crítica la elogia (Variety, #6 de A.A. Dowd), pero el público de FilmAffinity la deja en 5,6: apuesta con riesgo.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 5.6,
+    "fa_votos": 602,
+    "letterboxd": null,
+    "critica": "Buena prensa desde SXSW (Variety, Bloody Disgusting 4/5); hay quien la ve inacabada.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film582441.html",
+     "https://variety.com/2025/film/reviews/it-ends-review-1236331979",
+     "https://bloody-disgusting.com/reviews/3857692/it-ends-review-inventive-horror-hangout-movie-gets-existential/",
+     "https://loudandclearreviews.com/it-ends-2025-film-review"
+    ],
+    "fa_titulo": "It Ends",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film582441.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "fu:filipinana:2026": {
+   "estado": "En observación",
+   "resumen": "«Filipiñana»: sátira de clase en un club de golf de Manila. Premio especial del jurado en Sundance y muy cuidada visualmente, aunque algunos la ven fría. Solo 61 votos en FilmAffinity.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.1,
+    "fa_votos": 61,
+    "letterboxd": null,
+    "critica": "Premio especial del jurado en Sundance; elogios en The Wrap y reparos en Cineuropa.",
+    "fuentes": [
+     "https://www.filmaffinity.com/ar/film565215.html",
+     "https://www.bfi.org.uk/sight-and-sound/reviews/filipinana-beautifully-shot-satire-golf-club-class-cuts-deep",
+     "https://cineuropa.org/en/newsdetail/488352"
+    ],
+    "fa_titulo": "Filipiñana",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/ar/film565215.html"
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan: decide el consenso.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "fecha": "2026-12-28",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-27 07:07",
+ "actualizado": "2026-12-28 07:08",
  "cuenta": {
   "Imprescindible": 321,
-  "Probable": 546,
-  "En observación": 228,
+  "Probable": 550,
+  "En observación": 232,
   "Pasa": 384
  }
 }
