@@ -92327,6 +92327,163 @@
      "cita": null
     }
    ]
+  },
+  "8Z4KcxPVapA": {
+   "id": "8Z4KcxPVapA",
+   "titulo": "El arte de contar historias: El montaje",
+   "fecha": "2026-12-29",
+   "publicado": "2026-12-29T18:00:24+00:00",
+   "corto": false,
+   "analizado": "2026-12-29",
+   "modelo": "gemini-3-flash-preview",
+   "tokens": 38111,
+   "habla": "Lume",
+   "resumen": "Un análisis sobre el oficio invisible del montaje cinematográfico, su importancia narrativa y cómo las decisiones en la sala de edición pueden transformar por completo una película.",
+   "peliculas": [
+    {
+     "titulo_es": "Annie Hall",
+     "titulo_original": "Annie Hall",
+     "anio": 1977,
+     "director": "Woody Allen",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Explica cómo la película pasó de ser un thriller sobre un asesinato a una de las mejores comedias románticas gracias al proceso de montaje.",
+     "tono": "positivo",
+     "contexto": "Ejemplo de película que cambió radicalmente en montaje",
+     "estreno_espana": null,
+     "cita": "Lo que tenía alma de verdad era la historia de amor entre Alvy y Annie."
+    },
+    {
+     "titulo_es": "Lawrence de Arabia",
+     "titulo_original": "Lawrence of Arabia",
+     "anio": 1962,
+     "director": "David Lean",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Destaca el famoso 'match cut' de la cerilla como uno de los cortes más brillantes y famosos de la historia del cine.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplo de cortes creativos",
+     "estreno_espana": null,
+     "cita": "Acabó siendo uno de los cortes más famosos de la historia del cine."
+    },
+    {
+     "titulo_es": "Sed de mal",
+     "titulo_original": "Touch of Evil",
+     "anio": 1958,
+     "director": "Orson Welles",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Menciona la versión restaurada de Walter Murch como la más fiel a la visión original de Welles que el estudio mutiló.",
+     "tono": "positivo",
+     "contexto": "Ejemplo de reconstrucción de montaje",
+     "estreno_espana": null,
+     "cita": "Es lo más cerca que estaremos de la película que Orson Welles tenía de verdad en su cabeza."
+    },
+    {
+     "titulo_es": "Psicosis",
+     "titulo_original": "Psycho",
+     "anio": 1960,
+     "director": "Alfred Hitchcock",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Analiza la escena de la ducha como un ejemplo magistral de cómo el montaje sugiere violencia sin mostrarla realmente.",
+     "tono": "positivo",
+     "contexto": "Ejemplo del Efecto Kuleshov y ritmo",
+     "estreno_espana": null,
+     "cita": "Es tu cabeza la que une los trozos y se imagina el resto."
+    },
+    {
+     "titulo_es": "El silencio de los corderos",
+     "titulo_original": "The Silence of the Lambs",
+     "anio": 1991,
+     "director": "Jonathan Demme",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Alaba cómo el montaje se utiliza para engañar deliberadamente al espectador y generar una tensión insoportable.",
+     "tono": "positivo",
+     "contexto": "Uso del montaje para el engaño narrativo",
+     "estreno_espana": null,
+     "cita": "La mentira está en el orden en el que te van poniendo los planos."
+    },
+    {
+     "titulo_es": "Oppenheimer",
+     "titulo_original": "Oppenheimer",
+     "anio": 2023,
+     "director": "Christopher Nolan",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Destaca la labor de Jennifer Lame, quien empezó a montar el mismo día que terminó el rodaje.",
+     "tono": "positivo",
+     "contexto": "Ejemplo de montadora ganadora del Óscar",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "Mad Max: Furia en la carretera",
+     "titulo_original": "Mad Max: Fury Road",
+     "anio": 2015,
+     "director": "George Miller",
+     "tipo": "pelicula",
+     "papel": "principal",
+     "opinion": "Considera su montaje una obra maestra de ritmo y claridad visual a pesar de tener miles de cortes.",
+     "tono": "entusiasta",
+     "contexto": "Ejemplo de ritmo perfecto en acción",
+     "estreno_espana": null,
+     "cita": "Casi todos los planos colocan lo importante en el centro de la imagen."
+    },
+    {
+     "titulo_es": "Venganza 3",
+     "titulo_original": "Taken 3",
+     "anio": 2014,
+     "director": "Olivier Megaton",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "La critica duramente por un montaje excesivo y confuso que hace que una escena simple parezca ridícula.",
+     "tono": "negativo",
+     "contexto": "Comparación de mal montaje con Mad Max",
+     "estreno_espana": null,
+     "cita": "A veces cortar puede resultar absurdo, como en este caso."
+    },
+    {
+     "titulo_es": "2001: Una odisea del espacio",
+     "titulo_original": "2001: A Space Odyssey",
+     "anio": 1968,
+     "director": "Stanley Kubrick",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Resalta cómo la decisión de cambiar la banda sonora por música clásica durante el montaje definió la película.",
+     "tono": "positivo",
+     "contexto": "Influencia de la música en el montaje",
+     "estreno_espana": null,
+     "cita": null
+    },
+    {
+     "titulo_es": "El resplandor",
+     "titulo_original": "The Shining",
+     "anio": 1980,
+     "director": "Stanley Kubrick",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "Menciona el famoso trailer falso que la convierte en comedia familiar para demostrar el poder del montaje.",
+     "tono": "positivo",
+     "contexto": "Ejemplo de cómo el montaje altera el género",
+     "estreno_espana": null,
+     "cita": "El resultado parecía una comedia familiar."
+    },
+    {
+     "titulo_es": "El Señor de los Anillos: Las dos torres",
+     "titulo_original": "The Lord of the Rings: The Two Towers",
+     "anio": 2002,
+     "director": "Peter Jackson",
+     "tipo": "pelicula",
+     "papel": "mencion",
+     "opinion": "La usa para explicar que la emoción y el ritmo son más importantes que los fallos de raccord.",
+     "tono": "mixto",
+     "contexto": "Ejemplo de raccord vs emoción",
+     "estreno_espana": null,
+     "cita": "Pesan mucho más la emoción, la historia y el ritmo."
+    }
+   ]
   }
  }
 }
