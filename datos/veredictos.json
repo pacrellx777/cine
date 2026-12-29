@@ -4209,29 +4209,35 @@
   "os:coward": {
    "titulo": "Coward",
    "estado": "En observación",
-   "resumen": "Lukas Dhont sigue a dos soldados belgas que encuentran refugio en el teatro durante la Primera Guerra Mundial.\nEl premio de interpretación en Cannes y el 3,95 de Letterboxd le dan recorrido, con una crítica más dividida en Metacritic.",
+   "resumen": "Lukas Dhont sigue a un joven soldado belga y el teatro de la tropa en la Primera Guerra Mundial; premio de interpretación masculina en Cannes.\n7,2 en FilmAffinity, aún con solo 401 votos, y prensa dividida (Metacritic 66): espera a que haya más.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.2,
-    "fa_votos": 322,
+    "fa_votos": 401,
     "letterboxd": 3.95,
-    "critica": "Premio a mejor actor en Cannes 2026 y Metacritic 66 (12 reseñas), con opiniones divididas sobre el peso del melodrama.",
+    "fa_titulo": "Cobarde",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film833055.html",
+    "critica": "Premio de interpretación en Cannes y Metacritic 66; Variety la ve lo mejor de Dhont, ABC una decepción tras «Close».",
     "fuentes": [
-     "https://www.filmaffinity.com/es/movie-showtimes.php?id=833055",
-     "https://www.festival-cannes.com/en/f/coward/",
+     "https://www.filmaffinity.com/es/film833055.html",
+     "https://www.filmaffinity.com/cr/pro-reviews.php?movie-id=833055",
      "https://www.metacritic.com/movie/coward/",
-     "https://filmdraft.co/movies/coward/reviews"
-    ]
+     "https://www.festival-cannes.com/en/f/coward/"
+    ],
+    "fa_titulo_original": "Coward"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-29",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": null
   },
   "fu:a man of his time:2026": {
    "titulo": "Notre salut",
@@ -9247,32 +9253,33 @@
   },
   "fu:look back:2026": {
    "estado": "En observación",
-   "resumen": "Hirokazu Kore-eda adapta en imagen real el manga de Tatsuki Fujimoto sobre la amistad, la creación artística y la pérdida. Su 4,00 en Letterboxd y la recepción favorable en Venecia la convierten en una incorporación prometedora.",
+   "resumen": "Kore-eda lleva a imagen real el manga de Tatsuki Fujimoto: dos chicas que dibujan juntas a lo largo de trece años. Compitió en Venecia.\nSin nota de FilmAffinity todavía; The Film Stage la pone entre lo mejor reciente de Kore-eda, The Playlist ve la amistad poco desarrollada.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": null,
     "fa_votos": null,
+    "letterboxd": 4.0,
     "fa_titulo": "Look Back",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/us/film483992.html",
-    "letterboxd": 4.0,
-    "critica": "Rotten Tomatoes 89%; IndieWire elogia las posibilidades expresivas de la adaptación y The Film Stage la sitúa entre las mejores obras de Kore-eda. FilmAffinity tiene ficha, todavía sin nota a la vista.",
+    "critica": "Venecia dividida a favor: AwardsWatch A-, SCMP 4/5; The Playlist, floja en los personajes.",
     "fuentes": [
      "https://www.filmaffinity.com/us/film483992.html",
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=483992",
-     "https://www.filmdraft.co/movies/look-back",
-     "https://www.theguardian.com/film/2026/oct/16/look-back-review-hirokazu-kore-eda"
+     "https://thefilmstage.com/venice-review-hirokazu-koreeda-delivers-one-of-his-best-films-with-look-back/",
+     "https://theplaylist.net/hirokazu-kore-eda-look-back-review-venice-20260907/",
+     "https://awardswatch.com/look-back-review-hirokazu-koreedas-second-effort-of-2026-is-a-tender-sensory-ode-to-youth-a-venice/",
+     "https://www.scmp.com/lifestyle/entertainment/article/3366614/venice-2026-look-back-movie-review-hirokazu-koreeda-explores-childhood-manga-dreams"
     ]
    },
    "encaje": {
-    "texto": "La relación entre la creación artística, los recuerdos y la pérdida tiene afinidad temática con Cinema Paradiso (4,5★).",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-29",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "fu:mr nelson did you kill people:2026": {
    "estado": "En observación",
@@ -50699,21 +50706,23 @@
   },
   "x:i see buildings fall like lightning:2026": {
    "estado": "En observación",
-   "resumen": "Clio Barnard sobre un grupo de amigos en Birmingham; premio del público en la Quincena de Cannes. Muy pocos votos aún y críticas con algún reparo.",
+   "resumen": "Clio Barnard sobre un grupo de amigos en Birmingham: premio del público en la Quincena de Cannes y cinco BIFA, entre ellos dirección.\n6,9 en FilmAffinity con solo 60 votos; Variety y The Hollywood Reporter la ven floja.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 7.0,
-    "fa_votos": 55,
+    "filmaffinity": 6.9,
+    "fa_votos": 60,
     "letterboxd": null,
     "fa_titulo": "Veo caer edificios como rayos",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film149328.html",
-    "critica": "Time Out 4/5 y Screen a favor; The Hollywood Reporter la ve algo plana.",
+    "critica": "Metacritic 77 (9 reseñas); premio del público en la Quincena; Variety la ve torpe.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film149328.html",
-     "https://www.timeout.com/movies/i-see-buildings-fall-like-lightning-review-2026",
-     "https://www.hollywoodreporter.com/movies/movie-reviews/i-see-buildings-fall-like-lightning-clio-barnard-1236586524/"
-    ]
+     "https://en.wikipedia.org/wiki/I_See_Buildings_Fall_Like_Lightning",
+     "https://mundocine.com/noticias/premios/bifa-2026-ganadores",
+     "https://variety.com/2026/film/reviews/i-see-buildings-fall-like-lightning-review-1236756631/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
@@ -50727,7 +50736,7 @@
     "Clio Barnard"
    ],
    "fecha_cines_es": "2027-01-15",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-29",
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
@@ -51327,7 +51336,7 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-28 07:08",
+ "actualizado": "2026-12-29 07:08",
  "cuenta": {
   "Imprescindible": 321,
   "Probable": 550,
