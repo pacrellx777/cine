@@ -4690,6 +4690,7 @@
 "es_pais": false,
 "pais_principal": "JP"
 },
+"tt14761628": {},
 "tt1477834": {
 "en": "Aquaman",
 "es": "Aquaman",
@@ -4933,6 +4934,7 @@
 "es_pais": false,
 "pais_principal": "TH"
 },
+"tt15939222": {},
 "tt1602620": {
 "en": "Amour",
 "es": "Amor",
@@ -5834,6 +5836,12 @@
 "es_pais": false,
 "pais_principal": "GB"
 },
+"tt27706593": {
+"en": "The Rivals of Amziah King",
+"es": "Los rivales de Amziah King",
+"es_pais": false,
+"pais_principal": "US"
+},
 "tt27706987": {
 "en": "Lords of War",
 "es": "Los Señores de la Guerra",
@@ -6034,6 +6042,12 @@
 "es_pais": false,
 "pais_principal": "CN"
 },
+"tt29008225": {
+"en": "Fackham Hall",
+"es": "Un muerto a la hora del té",
+"es_pais": false,
+"pais_principal": "GB"
+},
 "tt2906216": {
 "en": "Dungeons & Dragons: Honor Among Thieves",
 "es": "Dungeons & Dragons: Honor entre ladrones",
@@ -6115,6 +6129,11 @@
 "en": "Soul",
 "es_pais": false,
 "pais_principal": "US"
+},
+"tt29512008": {
+"en": "Filipiñana",
+"es_pais": false,
+"pais_principal": "PH"
 },
 "tt29567915": {
 "en": "Nuremberg",
@@ -6468,6 +6487,7 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt32126621": {},
 "tt32128666": {
 "en": "In His Own Image",
 "es": "La fotógrafa corsa",
@@ -6694,6 +6714,11 @@
 },
 "tt33085567": {
 "en": "River",
+"es_pais": false,
+"pais_principal": "US"
+},
+"tt33095251": {
+"en": "Tony",
 "es_pais": false,
 "pais_principal": "US"
 },
@@ -7426,6 +7451,12 @@
 "es_pais": false,
 "pais_principal": "US"
 },
+"tt38220998": {
+"en": "A Long Winter",
+"es": "Un Largo Invierno",
+"es_pais": false,
+"pais_principal": "GB"
+},
 "tt3829266": {
 "en": "The Predator",
 "es": "Predator",
@@ -8140,6 +8171,7 @@
 "es_pais": true,
 "pais_principal": "CO"
 },
+"tt6449536": {},
 "tt6450804": {
 "en": "Terminator: Dark Fate",
 "es": "Terminator: Destino oscuro",
