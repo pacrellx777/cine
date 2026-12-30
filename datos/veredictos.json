@@ -2821,37 +2821,44 @@
   },
   "sc:is this thing on:2026": {
    "estado": "Probable",
-   "resumen": "En Is This Thing On?, Will Arnett empieza a hacer monólogos mientras se deshace su matrimonio con el personaje de Laura Dern. Calvo destacó los primeros planos que vuelven incómoda la ruptura y The Guardian celebró a los dos protagonistas desde el Festival de Nueva York.",
+   "resumen": "Calvo la defiende con entusiasmo por sus primerísimos planos para filmar una ruptura, y The Film Stage la puso #33 de 2025. El público es más tibio: 6,0 en FilmAffinity (865 votos) y 6,7 en IMDb.",
    "sensacine": {
-    "linea": "En su reseña de estreno, Calvo elogió los primeros planos extremos con los que Bradley Cooper transmite la incomodidad y la intimidad de la separación.",
+    "linea": "Calvo, con la película ya en cines: elogia la ambición formal de Cooper y sus primeros planos extremos",
+    "contexto": "Calvo, con la película ya en cines: elogia la ambición formal de Cooper y sus primeros planos extremos",
     "tono": "entusiasta",
     "video": "ipe-JZly10U"
    },
    "consenso": {
     "filmaffinity": 6.0,
-    "fa_votos": 858,
+    "fa_votos": 865,
     "letterboxd": null,
-    "critica": "The Film Stage la situó en el puesto 33 de 2025. The Guardian destacó la química de Arnett y Dern y RogerEbert.com elogió la atención a sus cambios de ánimo.",
+    "fa_titulo": "Sin conexión",
+    "fa_titulo_original": null,
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film856020.html",
+    "critica": "Metacritic: 34 críticas positivas, 12 mixtas y 0 negativas; se elogia a Will Arnett.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film856020.html",
-     "https://www.theguardian.com/film/2025/oct/10/is-this-thing-on-review-bradley-cooper",
-     "https://www.rogerebert.com/reviews/is-this-thing-on-will-arnett-bradley-cooper-film-review-2025"
+     "https://legacy.prod.metacritic.com/movie/is-this-thing-on/critic-reviews",
+     "https://www.rottentomatoes.com/m/is_this_thing_on"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan (ni de Bradley Cooper ni del reparto); decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [
     {
      "fecha": "2026-12-05",
      "estado": "Pasa"
     }
    ],
-   "estado_antes": "Pasa",
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": "Pasa"
   },
   "sc:all star superman:2025": {
    "estado": "Pasa",
@@ -10150,32 +10157,36 @@
    "donde_visto": []
   },
   "fu:your mother your mother your mother:2026": {
-   "titulo": "Your Mother Your Mother Your Mother",
    "estado": "En observación",
-   "resumen": "Bassam Tariq convierte una película de acción con Mahershala Ali en un relato de duelo, fe musulmana y paternidad. Salió de Toronto con críticas fuertes y tiene un 82 en Metacritic, pero su 5,8 en FilmAffinity se apoya en 189 votos.",
+   "resumen": "La crítica la recibe muy bien (Metacritic 82, RT 95%, con Mahershala Ali muy elogiado), pero FilmAffinity se queda en 5,7 con solo 327 votos. The Film Stage la puso #45 de 2026; señales mezcladas, espera.",
    "sensacine": null,
    "consenso": {
-    "filmaffinity": 5.8,
-    "fa_votos": 189,
+    "filmaffinity": 5.7,
+    "fa_votos": 327,
     "letterboxd": 3.83,
-    "critica": "Metacritic 82 con 36 críticas. Vulture y Screen Daily destacaron cómo integra la violencia y la fe en el retrato familiar.",
+    "fa_titulo": "Your Mother Your Mother Your Mother",
+    "fa_titulo_original": "Your Mother Your Mother Your Mother",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film134458.html",
+    "critica": "Metacritic 82 (37 críticas); RT 95% (168); estreno mundial en Toronto.",
     "fuentes": [
-     "https://www.filmaffinity.com/ar/film134458.html",
-     "https://www.imdb.com/title/tt35856037/criticreviews/",
-     "https://editorial.rottentomatoes.com/article/your-mother-your-mother-your-mother-first-reviews/",
-     "https://www.filmdraft.co/movies/your-mother-your-mother-your-mother/reviews",
-     "https://letterboxd.com/film/your-mother-your-mother-your-mother/"
+     "https://www.filmaffinity.com/es/film134458.html",
+     "https://www.metacritic.com/movie/your-mother-your-mother-your-mother/",
+     "https://www.rottentomatoes.com/m/your_mother_your_mother_your_mother",
+     "https://variety.com/2026/film/reviews/your-mother-your-mother-your-mother-mahershala-ali-1236860755/"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "fu:union town:2026": {
    "titulo": "Union Town",
@@ -11778,39 +11789,50 @@
    ]
   },
   "lb:mad-max-fury-road": {
-   "estado": "Probable",
-   "resumen": "Mad Max: Fury Road (2015), de George Miller: Metacritic 90 y RT 97%. Calvo la usa como estándar de oro del frenesí. Acción pura; ciencia ficción te sale a 3,52 (n=29) y Tom Hardy a 3,5 (n=2), algo por debajo de tu media.",
+   "estado": "Imprescindible",
+   "resumen": "La acción mejor montada de los últimos años: Metacritic 90, 4,17 en Letterboxd y 7,2 en FilmAffinity. Lume (SensaCine) llama a su montaje obra maestra de ritmo y claridad.",
    "sensacine": {
-    "linea": "Estándar de oro del frenesí cinematográfico",
-    "contexto": "Comparaciones de ritmo",
+    "linea": "Lume: su montaje es una obra maestra de ritmo y claridad pese a miles de cortes",
+    "contexto": "Lume: su montaje es una obra maestra de ritmo y claridad pese a miles de cortes",
     "tono": "entusiasta",
-    "video": "VjfhapV2ERc"
+    "video": "8Z4KcxPVapA"
    },
    "consenso": {
     "filmaffinity": 7.2,
     "fa_votos": 73377,
     "letterboxd": 4.17,
-    "critica": "Metacritic 90 (51 reseñas); RT 97%.",
+    "fa_titulo": "Mad Max: Furia en la carretera",
+    "fa_titulo_original": null,
+    "fa_anio": 2015,
+    "fa_url": "https://www.filmaffinity.com/es/film620090.html",
+    "critica": "Metacritic 90 (51 críticas); RT 97%.",
     "fuentes": [
-     "https://www.imdb.com:443/title/tt1392190/criticreviews/",
+     "https://www.filmaffinity.com/es/film620090.html",
+     "https://legacy.prod.metacritic.com/movie/mad-max-fury-road/critic-reviews",
      "https://editorial.rottentomatoes.com/article/critics-consensus-mad-max-fury-road-is-certified-fresh/"
     ]
    },
    "encaje": {
-    "texto": "Aventura 3,78 (n=18); acción 3,75 (n=14).",
+    "texto": "Acción 3,73 (15 películas) y ciencia ficción 3,53 (31); a Tom Hardy solo le tienes 2 películas, media 3,5.",
     "a_favor": [
-     "Aventura 3,78"
+     "Acción: «Oldboy» 5★",
+     "Ciencia ficción: «2001» y «A Clockwork Orange» 5★"
     ],
     "en_contra": [
-     "Ciencia ficción 3,52"
+     "Con Tom Hardy: «Inception» 3★, «Dunkirk» 4★"
     ]
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2026-12-30",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "Probable"
+    }
+   ],
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": "Probable"
   },
   "lb:dog-day-afternoon": {
    "estado": "Imprescindible",
@@ -16004,42 +16026,40 @@
    ]
   },
   "sc:the lord of the rings the two towers:2002": {
-   "titulo": "The Lord of the Rings: The Two Towers",
    "estado": "Imprescindible",
-   "resumen": "Superproducción que marcó un antes y un después en el cine fantástico mediante Gollum, sus efectos visuales y la batalla del Abismo de Helm. Su 8,0 con más de 175.000 votos refleja un consenso extraordinario.",
+   "resumen": "8,0 en FilmAffinity (175.000 votos), 8,8 en IMDb y Metacritic 87. Lume (SensaCine) la considera la mejor de la trilogía, por Gollum y el Abismo de Helm.",
    "sensacine": {
-    "linea": "Lumee la considera la mejor de la trilogía por su complejidad narrativa, sus batallas y la revolución tecnológica de Gollum.",
+    "linea": "Lume, repasando la trilogía: es la mejor, por su narrativa, Gollum y el Abismo de Helm",
+    "contexto": "Lume, repasando la trilogía: es la mejor, por su narrativa, Gollum y el Abismo de Helm",
     "tono": "entusiasta",
     "video": "seBrzBxncoY"
    },
    "consenso": {
     "filmaffinity": 8.0,
-    "fa_votos": 175291,
+    "fa_votos": 175323,
+    "letterboxd": null,
     "fa_titulo": "El señor de los anillos: Las dos torres",
     "fa_titulo_original": "The Lord of the Rings: The Two Towers",
     "fa_anio": 2002,
     "fa_url": "https://www.filmaffinity.com/es/film944222.html",
-    "letterboxd": null,
-    "critica": "Dos Oscar técnicos; Roger Ebert reconoce su espectacularidad, aunque cuestiona algunas decisiones de adaptación.",
+    "critica": "Metacritic 87 (39 críticas); dos Oscar.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film944222.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=100",
+     "https://www.imdb.de/title/tt0167261/criticreviews",
      "https://www.rogerebert.com/reviews/lord-of-the-rings-the-two-towers-2002"
     ]
    },
    "encaje": {
-    "texto": "Su construcción de mundos, ambición audiovisual y épica bélica conectan claramente con Dune: Part Two (5★).",
-    "a_favor": [
-     "Dune: Part Two: 5★."
-    ],
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "sc:my name is alfred hitchcock:2022": {
    "titulo": "My Name Is Alfred Hitchcock",
@@ -16836,37 +16856,39 @@
   },
   "sc:annie hall:1977": {
    "estado": "Imprescindible",
-   "resumen": "Una de las comedias de autor más influyentes del siglo XX. Destacan sus rupturas de la cuarta pared, su estructura fragmentada y su retrato de las neurosis sentimentales, aunque el romance no sea tu terreno.",
+   "resumen": "8,0 en FilmAffinity, Metacritic 92 y 4 Oscar; Calvo la llama una de las grandes obras maestras de Allen. Lume cuenta que nació como thriller y el montaje la convirtió en comedia romántica.",
    "sensacine": {
-    "linea": "Calvo la sitúa entre las grandes obras maestras de Woody Allen del siglo XX.",
+    "linea": "Calvo, repasando a Woody Allen: una de sus grandes obras maestras del siglo XX",
+    "contexto": "Calvo, repasando a Woody Allen: una de sus grandes obras maestras del siglo XX",
     "tono": "entusiasta",
     "video": "gFg4hfYJcq8"
    },
    "consenso": {
     "filmaffinity": 8.0,
-    "fa_votos": 75718,
+    "fa_votos": 75812,
+    "letterboxd": null,
     "fa_titulo": "Annie Hall",
     "fa_titulo_original": "Annie Hall",
     "fa_anio": 1977,
     "fa_url": "https://www.filmaffinity.com/es/film487991.html",
-    "letterboxd": null,
-    "critica": "Cuatro Óscar, incluidos película y dirección; Roger Ebert la incorporó a Great Movies por su riqueza intelectual y narrativa.",
+    "critica": "Metacritic 92 (20 críticas); RT 97%.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/filmimages.php?movie_id=487991",
+     "https://www.filmaffinity.com/es/film487991.html",
+     "https://legacy.prod.metacritic.com/movie/annie-hall-1977/critic-reviews",
      "https://www.rogerebert.com/reviews/great-movie-annie-hall-1977"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Prime Video"
-   ]
+   ],
+   "estado_antes": null
   },
   "sc:las ninas:2020": {
    "estado": "Probable",
@@ -17156,41 +17178,44 @@
   },
   "lb:lawrence-of-arabia": {
    "estado": "Imprescindible",
-   "resumen": "FilmAffinity 8,0 (49.607 votos), Letterboxd 4,42. Calvo: verla en el móvil «merece cadena perpetua»; es para pantalla grande. Épica de David Lean de casi 4 horas.",
+   "resumen": "De lo más alto de tu lista: 8,0 en FilmAffinity, 4,42 en Letterboxd y Metacritic 100 (8 críticas). Lume (SensaCine) destaca el corte de la cerilla, y Calvo dice que verla en el móvil merece prisión.",
    "sensacine": {
-    "linea": "Sostiene de forma tajante que ver esta obra de arte en un teléfono móvil merece prisión perpetua.",
-    "contexto": "Reacción irónica ante las declaraciones de Ted Sarandos",
+    "linea": "Lume: el «match cut» de la cerilla, uno de los cortes más famosos de la historia",
+    "contexto": "Lume: el «match cut» de la cerilla, uno de los cortes más famosos de la historia",
     "tono": "entusiasta",
-    "video": "1Cqmp9bPRM8"
+    "video": "8Z4KcxPVapA"
    },
    "consenso": {
     "filmaffinity": 8.0,
     "fa_votos": 49607,
     "letterboxd": 4.42,
     "fa_titulo": "Lawrence de Arabia",
+    "fa_titulo_original": null,
     "fa_anio": 1962,
     "fa_url": "https://www.filmaffinity.com/es/film953245.html",
-    "critica": "Letterboxd 4,42 (440.879 votos); FilmAffinity 8,0 (49.607).",
+    "critica": "Metacritic 100 (8 críticas); RT 97%.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film953245.html"
-    ],
-    "fa_titulo_original": null
-   },
-   "encaje": {
-    "texto": "Sin notas tuyas de David Lean. Aventura: 3,78; bélico: 3,93.",
-    "a_favor": [
-     "Bélico: 3,93 de media (7 pelis)"
-    ],
-    "en_contra": [
-     "Casi 4 horas"
+     "https://www.filmaffinity.com/es/film953245.html",
+     "https://www.slashfilm.com/1800837/war-movie-lawrence-of-arabia-perfect-metacritic-score",
+     "https://rogerebert.com/reviews/great-movie-lawrence-of-arabia-1962"
     ]
    },
-   "fecha": "2026-12-11",
+   "encaje": {
+    "texto": "Bélico 3,93 (7 películas) y aventura 3,76 (19): encaje correcto, sin notas tuyas de David Lean.",
+    "a_favor": [
+     "Bélico: media 3,93 en 7",
+     "Aventura: «2001» y «Dune: Part Two» 5★"
+    ],
+    "en_contra": [
+     "Histórico: 0,25 bajo Letterboxd (8 películas)"
+    ]
+   },
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Movistar Plus+"
-   ]
+   ],
+   "estado_antes": null
   },
   "lb:the-wages-of-fear": {
    "estado": "Imprescindible",
@@ -18476,76 +18501,81 @@
   },
   "lb:the-silence-of-the-lambs": {
    "estado": "Imprescindible",
-   "resumen": "The Silence of the Lambs es una combinación magistral de investigación criminal, terror psicológico y estudio de personajes. Jonathan Demme convierte la relación entre Clarice Starling y Hannibal Lecter en uno de los grandes duelos interpretativos del cine.",
+   "resumen": "Máximo consenso: 8,2 en FilmAffinity, 4,34 en Letterboxd y Metacritic 86; ganó los 5 Oscar grandes. SensaCine la llama obra maestra, y tu thriller (52) y crimen (29) rondan 3,85.",
    "sensacine": {
-    "linea": "Calvo reivindica su hibridación de géneros, la construcción de Clarice y la interpretación icónica de Anthony Hopkins.",
+    "linea": "Faty Martín: obra maestra que mezcla géneros, con protagonista profunda y un Hopkins icónico",
+    "contexto": "Faty Martín: obra maestra que mezcla géneros, con protagonista profunda y un Hopkins icónico",
     "tono": "entusiasta",
     "video": "g8JcAcrWaqE"
    },
    "consenso": {
     "filmaffinity": 8.2,
-    "fa_votos": 179982,
+    "fa_votos": 180338,
+    "letterboxd": 4.34,
     "fa_titulo": "El silencio de los corderos",
+    "fa_titulo_original": "The Silence of the Lambs",
     "fa_anio": 1991,
     "fa_url": "https://www.filmaffinity.com/es/film768790.html",
-    "letterboxd": 4.34,
-    "critica": "Ganadora de los cinco grandes Oscar; Roger Ebert destaca la identificación emocional con Clarice y la precisión de su suspense.",
+    "critica": "Metacritic 86 (20 críticas); RT 95%.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film768790.html",
+     "https://legacy.prod.metacritic.com/movie/the-silence-of-the-lambs/critic-reviews",
      "https://www.rogerebert.com/reviews/great-movie-the-silence-of-the-lambs-1991"
     ]
    },
    "encaje": {
-    "texto": "Su investigación criminal y su exploración de la oscuridad psicológica conectan especialmente con Memories of Murder (5★).",
+    "texto": "Buen encaje por género: crimen 3,86 (29 películas), thriller 3,84 (52) y terror 3,69 (36).",
     "a_favor": [
-     "Memories of Murder: 5★",
-     "Black Swan: 5★",
-     "Cine criminal: 3.91★",
-     "Thriller: 3.85★"
+     "Crimen: «Memories of Murder» 5★",
+     "Terror: media 3,69, 0,12 sobre Letterboxd"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "lb:saving-private-ryan": {
    "estado": "Imprescindible",
-   "resumen": "Saving Private Ryan transforma el cine bélico mediante su tratamiento físico de la violencia y una reflexión moral sobre el valor de la vida humana. Ganó cinco Óscar y su influencia en el cine bélico es enorme.",
+   "resumen": "Cine bélico mayor: 7,8 en FilmAffinity, 4,26 en Letterboxd y Metacritic 91, y Calvo la llama obra maestra absoluta. A Spielberg le diste 4,5★ a «Jaws» y 4★ a «E.T.».",
    "sensacine": {
-    "linea": "Calvo la considera una obra maestra profundamente antibelicista que convierte la guerra en una experiencia física.",
+    "linea": "Calvo, 22 años después: «obra maestra absoluta», el bélico más despiadado y antibelicista",
+    "contexto": "Calvo, 22 años después: «obra maestra absoluta», el bélico más despiadado y antibelicista",
     "tono": "entusiasta",
     "video": "pD2IdiG4nJk"
    },
    "consenso": {
     "filmaffinity": 7.8,
-    "fa_votos": 145126,
+    "fa_votos": 145235,
+    "letterboxd": 4.26,
     "fa_titulo": "Salvar al soldado Ryan",
+    "fa_titulo_original": "Saving Private Ryan",
     "fa_anio": 1998,
     "fa_url": "https://www.filmaffinity.com/es/film824508.html",
-    "letterboxd": 4.26,
-    "critica": "Cinco Oscar, incluido mejor director; Roger Ebert destaca cómo Spielberg expresa una reflexión filosófica sobre la guerra mediante la acción.",
+    "critica": "Metacritic 91 (38 críticas); cinco Oscar.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film824508.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=509",
+     "https://legacy.prod.metacritic.com/movie/saving-private-ryan/critic-reviews",
      "https://www.rogerebert.com/reviews/saving-private-ryan-1998"
     ]
    },
    "encaje": {
-    "texto": "Su tratamiento inmersivo del combate conecta con Dunkirk (4★) y 1917 (4★). Spielberg promedia 3.75★ en cuatro películas.",
+    "texto": "4 notas a Spielberg (media 3,75) y bélico 3,93 en 7 películas, ambos cerca de la media de Letterboxd.",
     "a_favor": [
-     "Jaws: 4.5★",
-     "Dunkirk: 4★",
-     "1917: 4★",
-     "Cine bélico: 3.93★"
+     "Spielberg: «Jaws» 4,5★, «E.T.» 4★",
+     "Bélico: media 3,93 (7 películas)"
     ],
-    "en_contra": []
+    "en_contra": [
+     "Spielberg: «West Side Story» 3★"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "cines"
+   ],
+   "estado_antes": null
   },
   "lb:the-godfather": {
    "estado": "Imprescindible",
@@ -22206,43 +22236,42 @@
   },
   "sc:oppenheimer:2023": {
    "estado": "Imprescindible",
-   "resumen": "Siete Oscar, incluido mejor película, y un 7,4 en FilmAffinity. Su construcción audiovisual y su dimensión moral la convierten en una referencia del cine contemporáneo, pese a tu menor afinidad con Nolan.",
+   "resumen": "Metacritic 90, 7 Oscar y 7,4 en FilmAffinity; Calvo ve magistrales sus dos primeras horas. Ojo: a Nolan le puntúas 0,58 bajo Letterboxd (4 películas).",
    "sensacine": {
-    "linea": "Destaca el cuidado de la imagen, el celuloide y el formato IMAX como ejemplos de la personalidad cinematográfica de Nolan.",
+    "linea": "Calvo, en plena Barbenheimer: imponente, con dos primeras horas magistrales",
+    "contexto": "Calvo, en plena Barbenheimer: imponente, con dos primeras horas magistrales",
     "tono": "entusiasta",
-    "video": "IvdhsubW7uk"
+    "video": "CtkPD_h-Di8"
    },
    "consenso": {
     "filmaffinity": 7.4,
-    "fa_votos": 49996,
+    "fa_votos": 50078,
+    "letterboxd": null,
     "fa_titulo": "Oppenheimer",
     "fa_titulo_original": "Oppenheimer",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film294474.html",
-    "letterboxd": null,
-    "critica": "Siete Oscar; Peter Bradshaw destaca la extraordinaria dimensión de su retrato psicológico e histórico.",
+    "critica": "Metacritic 90 (69 críticas); RT 93%; siete Oscar.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film294474.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
-     "https://www.theguardian.com/film/2023/jul/19/oppenheimer-review-nolans-atom-bomb-epic-is-flawed-but-extraordinary"
+     "https://legacy.prod.metacritic.com/movie/oppenheimer/critic-reviews",
+     "https://rottentomatoes.com/m/oppenheimer_2023"
     ]
    },
    "encaje": {
-    "texto": "Nolan promedia 3,62★ en cuatro películas, aunque Dunkirk e Interstellar recibieron 4★. Florence Pugh presenta una media de 4,33★ en tres películas.",
+    "texto": "Nolan te convence menos que a la media (3,62 en 4), aunque con Florence Pugh sueles puntuar alto (4,12 en 4).",
     "a_favor": [
-     "Dunkirk (4★)",
-     "Interstellar (4★)",
-     "Florence Pugh: 4,33★ en 3 películas"
+     "Florence Pugh: «Midsommar» y «Dune: Part Two» 5★"
     ],
     "en_contra": [
-     "Christopher Nolan: 0,58 puntos por debajo de Letterboxd",
-     "Inception (3★)"
+     "Nolan: «Inception» 3★, media 3,62 en 4",
+     "Cillian Murphy: media 3,5 en 2"
     ]
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [],
+   "estado_antes": null
   },
   "sc:the matrix resurrections:2021": {
    "estado": "Pasa",
@@ -27919,39 +27948,41 @@
   },
   "sc:argo:2012": {
    "estado": "Probable",
-   "resumen": "Thriller político sobre una operación de rescate en Irán mediante la simulación de un rodaje cinematográfico. Ganó tres Óscar y destaca por la precisión con la que Affleck construye la tensión.",
+   "resumen": "Thriller de rescate muy sólido y ganador de 3 Oscar: 7,2 en FilmAffinity (80.000 votos) y Metacritic 86. SensaCine solo la menciona como ganadora, sin opinar.",
    "sensacine": {
-    "linea": "Calvo la menciona como ganadora del Óscar a mejor película.",
+    "linea": "Calvo la cita como ganadora del Oscar a mejor película, sin opinión",
+    "contexto": "Calvo la cita como ganadora del Oscar a mejor película, sin opinión",
     "tono": "sin opinion",
     "video": "J_BmOXX8bNk"
    },
    "consenso": {
     "filmaffinity": 7.2,
-    "fa_votos": 80679,
+    "fa_votos": 80693,
+    "letterboxd": null,
     "fa_titulo": "Argo",
     "fa_titulo_original": "Argo",
     "fa_anio": 2012,
     "fa_url": "https://www.filmaffinity.com/es/film917469.html",
-    "letterboxd": null,
-    "critica": "Tres Óscar, incluido mejor película; The Guardian y la prensa estadounidense respaldaron su eficaz combinación de suspense y humor.",
+    "critica": "Metacritic 86 (45 críticas); RT 96%.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film917469.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=400",
-     "https://www.theguardian.com/film/2012/nov/08/argo-review"
+     "https://legacy.prod.metacritic.com/movie/argo/critic-reviews",
+     "https://rottentomatoes.com/m/argo_2012"
     ]
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
     "Movistar Plus+",
-    "Prime Video"
-   ]
+    "Prime Video",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "sc:the king of staten island:2020": {
    "estado": "Probable",
@@ -45499,10 +45530,10 @@
   },
   "lb:the-curious-case-of-benjamin-button": {
    "estado": "Pasa",
-   "resumen": "Benjamin Button: FilmAffinity 7,2 con 127.000 votos y 13 nominaciones al Oscar. Pero Fincher te da 3,2★ de media en cinco películas, −0,8 sobre Letterboxd.",
+   "resumen": "Buena nota popular (7,2 en FilmAffinity), pero la crítica es más fría (Metacritic 70, RT 72%). Es Fincher con romance: a 5 suyas les das 3,2 de media.",
    "sensacine": {
-    "linea": "En la edición, se pone de parte de Fincher",
-    "contexto": "Rival de Slumdog Millionaire",
+    "linea": "Calvo se pone de parte de Fincher al recordar la edición de los Oscar",
+    "contexto": "Calvo se pone de parte de Fincher al recordar la edición de los Oscar",
     "tono": "positivo",
     "video": "J_BmOXX8bNk"
    },
@@ -45511,29 +45542,35 @@
     "fa_votos": 126981,
     "letterboxd": 3.71,
     "fa_titulo": "El curioso caso de Benjamin Button",
+    "fa_titulo_original": null,
     "fa_anio": 2008,
     "fa_url": "https://www.filmaffinity.com/es/film360471.html",
-    "critica": "Gran premio de la Academia (13 nominaciones).",
+    "critica": "Metacritic 70 (37 críticas); RT 72%; 13 nominaciones al Oscar.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/film360471.html"
-    ],
-    "fa_titulo_original": null
-   },
-   "encaje": {
-    "texto": "Fincher: cinco películas, media 3,2★.",
-    "a_favor": [
-     "Brad Pitt: media 3,5★"
-    ],
-    "en_contra": [
-     "Fincher: 3,2★ (Gone Girl 4★, Se7en 3,5★, Fight Club 3★, The Killer 2,5★)"
+     "https://www.filmaffinity.com/es/film360471.html",
+     "https://legacy.prod.metacritic.com/movie/the-curious-case-of-benjamin-button/critic-reviews",
+     "https://rottentomatoes.com/m/curious_case_of_benjamin_button",
+     "https://www.imdb.de/title/tt0421715/criticreviews"
     ]
    },
-   "fecha": "2026-12-08",
+   "encaje": {
+    "texto": "Puntúas a Fincher 0,8 por debajo de Letterboxd (5 películas) y el romance 0,47 por debajo (11).",
+    "a_favor": [
+     "Fantasía: «The Lighthouse» y «The Seventh Seal» 5★"
+    ],
+    "en_contra": [
+     "Fincher: media 3,2 en 5 películas",
+     "Romance: media 3,5 en 11",
+     "Brad Pitt: media 3,5 en 4"
+    ]
+   },
+   "fecha": "2026-12-30",
    "historial": [],
-   "estado_antes": null,
    "donde_visto": [
-    "Movistar Plus+"
-   ]
+    "Movistar Plus+",
+    "cines"
+   ],
+   "estado_antes": null
   },
   "lb:two-lovers": {
    "estado": "Probable",
@@ -51336,10 +51373,10 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-29 07:08",
+ "actualizado": "2026-12-30 07:08",
  "cuenta": {
-  "Imprescindible": 321,
-  "Probable": 550,
+  "Imprescindible": 322,
+  "Probable": 549,
   "En observación": 232,
   "Pasa": 384
  }
