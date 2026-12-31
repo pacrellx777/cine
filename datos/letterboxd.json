@@ -1,6 +1,6 @@
 {
  "usuario": "pabloeve",
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "vistas": [
   {
    "slug": "resident-evil-2026",
@@ -1206,6 +1206,14 @@
    "like": false,
    "origen": "diario",
    "fecha": "2026-12-21"
+  },
+  {
+   "slug": "dune-part-three",
+   "nombre": "Dune: Part Three (2026)",
+   "nota": 5.0,
+   "like": false,
+   "origen": "diario",
+   "fecha": "2026-12-30"
   }
  ],
  "watchlist": [
@@ -7988,6 +7996,37 @@
    ],
    "media_lb": 4.12,
    "votos_lb": 99231,
+   "v": 2
+  },
+  {
+   "slug": "dune-part-three",
+   "titulo": "Dune: Part Three",
+   "anio": 2026,
+   "poster": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson",
+    "Isaach de Bankolé",
+    "Charlotte Rampling",
+    "Anya Taylor-Joy"
+   ],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "USA",
+    "United Arab Emirates"
+   ],
+   "media_lb": 4.08,
+   "votos_lb": 1737164,
    "v": 2
   },
   {
