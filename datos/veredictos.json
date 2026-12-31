@@ -7821,36 +7821,39 @@
   },
   "fu:nirvanna the band the show the movie:2025": {
    "estado": "Probable",
-   "resumen": "Comedia absurda canadiense de culto: falso documental y musical. Rotten Tomatoes 95% (128 reseñas) e IMDb 7,6, aunque FilmAffinity es más fría (6,3, 502 votos). Humor muy de nicho, en inglés.",
+   "resumen": "Comedia absurda canadiense de Matt Johnson con viaje en el tiempo a 2008: 95 % en Rotten Tomatoes y nº 12 de 2026 para The Film Stage. FilmAffinity más fría (6,3, 502 votos); humor de nicho.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.3,
     "fa_votos": 502,
     "letterboxd": null,
-    "critica": "Rotten Tomatoes 95% (128 reseñas); Empire: «bonkers, brillante y blisteringly funny»; Time Out 4/5; The Film Stage #12 de 2026.",
+    "fa_titulo": "Nirvanna the Band the Show the Movie",
+    "fa_anio": 2025,
+    "fa_url": "https://www.filmaffinity.com/es/film902126.html",
+    "critica": "95 % en Rotten Tomatoes (128 reseñas), Time Out 4/5, IMDb 7,6; The Film Stage #12 de 2026.",
     "fuentes": [
+     "https://www.filmaffinity.com/es/film902126.html",
      "https://www.rottentomatoes.com/m/nirvanna_the_band_the_show_the_movie",
      "https://www.empireonline.com/movies/reviews/nirvanna-the-band-the-show-the-movie/",
      "https://www.timeout.com/movies/nirvanna-the-band-the-show-the-movie-review-2026"
     ],
-    "fa_titulo": "Nirvanna the Band the Show the Movie",
-    "fa_anio": 2025,
-    "fa_url": "https://www.filmaffinity.com/es/film902126.html",
     "fa_titulo_original": "Nirvanna the Band the Show the Movie"
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decido por el consenso.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-31",
    "historial": [
     {
      "fecha": "2026-12-06",
      "estado": "En observación"
     }
    ],
-   "donde_visto": [],
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
    "estado_antes": "En observación"
   },
   "fu:serpent s path:2024": {
@@ -21826,39 +21829,41 @@
   },
   "sc:armageddon time:2022": {
    "estado": "Probable",
-   "resumen": "James Gray reconstruye su infancia en el Nueva York de Reagan para examinar el racismo, los privilegios y la familia. Calvo defiende especialmente su dimensión autobiográfica y política.",
+   "resumen": "James Gray recrea su infancia en el Nueva York de los 80 para hablar de racismo y privilegio. Competición en Cannes, Metacritic 74 y Calvo entusiasta; FilmAffinity tibia (6,3).",
    "sensacine": {
-    "linea": "Entusiasmado en Cannes 2022 con su memoria familiar, su sensibilidad clásica y su dimensión política.",
+    "linea": "Emotiva y bellísima memoria sobre la familia, la infancia y la pérdida.",
+    "contexto": "Festival de Cannes 2022",
     "tono": "entusiasta",
     "video": "xPMVhnkt59s"
    },
    "consenso": {
     "filmaffinity": 6.3,
-    "fa_votos": 3169,
+    "fa_votos": 3173,
+    "letterboxd": null,
     "fa_titulo": "Armageddon Time",
-    "fa_titulo_original": "Armageddon Time",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film782332.html",
-    "letterboxd": null,
-    "critica": "Competición oficial de Cannes; El País reivindica su mirada ética, mientras The Guardian cuestiona su sentimentalismo.",
+    "critica": "Metacritic 74 (54 críticas) y 77 % en Rotten Tomatoes; The Guardian cuestiona su sentimentalismo.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film782332.html",
+     "https://www.rottentomatoes.com/m/armageddon_time",
      "https://www.theguardian.com/film/2022/may/19/armageddon-time-review-anthony-hopkins-anne-hathaway-trump-reagan-james-gray"
-    ]
+    ],
+    "fa_titulo_original": "Armageddon Time"
    },
    "encaje": {
-    "texto": "Su mirada sobre la infancia, la familia y la desigualdad recuerda temáticamente a 20,000 Species of Bees (4,5★). Anne Hathaway promedia 3,5★.",
-    "a_favor": [
-     "20,000 Species of Bees: 4,5★"
-    ],
+    "texto": "Solo cuenta Anne Hathaway: 3,5★ de media en tres películas tuyas, algo por debajo de Letterboxd.",
+    "a_favor": [],
     "en_contra": [
-     "Anne Hathaway: 3,5★ en tres películas"
+     "Anne Hathaway: 3,5★ de media (3 películas)"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-31",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "sc:the tragedy of macbeth:2021": {
    "estado": "Imprescindible",
@@ -50435,7 +50440,7 @@
   },
   "sc:naza:2026": {
    "estado": "Probable",
-   "resumen": "Documental sobre Gaza de dos directores de No Other Land: premio especial en Venecia, Metacritic 94 y 7,9 en FilmAffinity. Muy dura de ver y con polémica política.",
+   "resumen": "Documental sobre Gaza de Yuval Abraham y Rachel Szor: premio del Jurado en Venecia, Metacritic 94 y 7,9 en FilmAffinity (2.008 votos). Muy duro, sin voces palestinas y con polémica política.",
    "sensacine": {
     "linea": "Documento aterrador y necesario sobre Palestina, difícil de digerir.",
     "contexto": "Top 17 del año 2026",
@@ -50444,26 +50449,30 @@
    },
    "consenso": {
     "filmaffinity": 7.9,
-    "fa_votos": 1616,
+    "fa_votos": 2008,
     "letterboxd": null,
     "fa_titulo": "Naza",
     "fa_anio": 2026,
-    "fa_url": "https://www.filmaffinity.com/us/film105520.html",
-    "critica": "Metacritic 92-94, premio especial del Jurado en Venecia; una tribuna en TheWrap cuestiona sus pruebas.",
+    "fa_url": "https://www.filmaffinity.com/es/film105520.html",
+    "critica": "Metacritic 94 (28 críticas), premio del Jurado en Venecia; RogerEbert.com 3,5/4 y Little White Lies lo ensalza.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film105520.html",
-     "https://www.bfi.org.uk/sight-and-sound/reviews/naza-essential-documentary-from-co-directors-no-other-land-lays-bare-machinery-killing-gaza",
-     "https://www.worldofreel.com/blog/2026/9/10/naza-storms-venice-israel-gaza-doc-automatic-golden-lion-contender"
-    ]
+     "https://www.filmaffinity.com/es/film105520.html",
+     "https://www.rogerebert.com/reviews/naza-film-documentary-review-2026",
+     "https://www.lwlies.com/reviews/naza",
+     "https://www.slantmagazine.com/film/naza-review-yuval-abraham-rachel-szor/"
+    ],
+    "fa_titulo_original": "Naza"
    },
    "encaje": {
     "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-31",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "cines"
+   ],
    "estado_antes": null
   },
   "sc:epic elvis presley in concert:2025": {
@@ -50569,37 +50578,40 @@
   },
   "sc:coyote vs acme:2026": {
    "estado": "Pasa",
-   "resumen": "Muy bien recibida (95 % en Rotten Tomatoes), pero es comedia familiar y FilmAffinity le da 6,6: no es una excepción clara para ti.",
+   "resumen": "Calvo la disfruta mucho y la crítica acompaña (95 % en Rotten Tomatoes, Metacritic 77), pero es comedia familiar y FilmAffinity se queda en 6,6: no llega a excepción para ti.",
    "sensacine": {
-    "linea": "Una de las grandes alegrías del año: slapstick clásico.",
+    "linea": "Una de las grandes alegrías del año: slapstick clásico con mensaje ético.",
     "contexto": "Top 27 del año 2026",
     "tono": "entusiasta",
     "video": "hoEFaPTvLCE"
    },
    "consenso": {
     "filmaffinity": 6.6,
-    "fa_votos": 3530,
+    "fa_votos": 3956,
     "letterboxd": null,
     "fa_titulo": "Coyote vs. Acme",
     "fa_anio": 2026,
     "fa_url": "https://www.filmaffinity.com/es/film523116.html",
-    "critica": "95 % en Rotten Tomatoes y Metacritic 77.",
+    "critica": "95 % en Rotten Tomatoes y Metacritic 77; Empire 4/5.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film523116.html",
      "https://www.cinemablend.com/movies/coyote-vs-acme-reviews-rotten-tomatoes-looney-tunes-record",
      "https://www.rogerebert.com/reviews/coyote-vs-acme-looney-tunes-will-forte-john-cena-film-review-2026"
-    ]
+    ],
+    "fa_titulo_original": "Coyote vs. Acme"
    },
    "encaje": {
-    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "texto": "Poco que te acerque: solo P.J. Byrne, con 3,5★ de media en dos películas.",
     "a_favor": [],
     "en_contra": [
      "Comedia familiar"
     ]
    },
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-31",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "cines"
+   ],
    "estado_antes": null
   },
   "sc:ella mckay:2025": {
@@ -50675,7 +50687,7 @@
   },
   "sc:jaleos:2026": {
    "estado": "En observación",
-   "resumen": "Documental de flamenco que Calvo llama la mejor española del año (5ª global) y 7,4 en FilmAffinity, pero con solo ~118 votos.",
+   "resumen": "Documental de Isaki Lacuesta sobre el flamenco que Calvo pone como la mejor española del año (nº 5 global). 7,4 en FilmAffinity, pero con solo 123 votos; alguna reseña lo ve muy denso.",
    "sensacine": {
     "linea": "La mejor española del año: flamenco como resistencia e historia viva.",
     "contexto": "Top 5 del año 2026",
@@ -50684,26 +50696,30 @@
    },
    "consenso": {
     "filmaffinity": 7.4,
-    "fa_votos": 118,
+    "fa_votos": 123,
     "letterboxd": null,
     "fa_titulo": "Jaleos",
     "fa_anio": 2026,
-    "fa_url": "https://www.filmaffinity.com/us/film897230.html",
-    "critica": "Estrenada en San Sebastián y nominada al Goya a documental; Ara la ve magnífica.",
+    "fa_url": "https://www.filmaffinity.com/es/film897230.html",
+    "critica": "Vista en San Sebastián y nominada al Goya documental; reseñas favorables, con pegas por su densidad.",
     "fuentes": [
-     "https://www.filmaffinity.com/us/film897230.html",
-     "https://es.ara.cat/cultura/cine/isaki-lacuesta-cataluna-forma-parte-origen-flamenco-minuto_1_5908477.html",
-     "https://decine21.com/peliculas/jaleos-52555"
-    ]
+     "https://www.filmaffinity.com/es/film897230.html",
+     "https://cinemagavia.es/jaleos-documental-critica-estreno-cine/",
+     "https://www.nestorjuez.com/jaleos/",
+     "https://cineconn.es/critica-de-jaleos-documental-flamenco-isaki-lacuesta/"
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
     "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-31",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "cines"
+   ],
    "estado_antes": null
   },
   "sc:esta soledad:2026": {
@@ -51371,13 +51387,44 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:slayground:2027": {
+   "estado": "En observación",
+   "resumen": "Terror y persecución de Jeremy Saulnier (Green Room) con A24: un actor de una atracción de Halloween despierta rodeado de cadáveres. Música de Reznor y Ross; aún sin críticas.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": null,
+    "critica": "Sin reseñas todavía; estreno en EE. UU. el 29 de enero de 2027.",
+    "fuentes": [
+     "https://www.abandomoviez.net/noticia.php?film=47773",
+     "https://thewrap.com/creative-content/movies/slayground-teaser-trailer-jeremy-saulnier-a24"
+    ]
+   },
+   "encaje": {
+    "texto": "Viste Green Room, pero sin ponerle nota: no hay base para saber si Saulnier te va.",
+    "a_favor": [],
+    "en_contra": []
+   },
+   "titulo": "Slayground",
+   "titulo_es": "Slayground",
+   "anio": 2027,
+   "directores": [
+    "Jeremy Saulnier"
+   ],
+   "fecha_cines_es": "2027-02-19",
+   "fecha": "2026-12-31",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2026-12-30 07:08",
+ "actualizado": "2026-12-31 07:08",
  "cuenta": {
   "Imprescindible": 322,
   "Probable": 549,
-  "En observación": 232,
+  "En observación": 233,
   "Pasa": 384
  }
 }
