@@ -85,37 +85,48 @@
    "estado_antes": "Pasa"
   },
   "sc:ink:2026": {
-   "estado": "En observación",
-   "resumen": "Ink convierte el nacimiento del tabloide de Rupert Murdoch en un thriller de redacción con el ritmo que Calvo celebró en Venecia.\nTus 4★ a las dos películas de Boyle dan motivos para seguirla, aunque las reseñas discrepan sobre si el estilo ayuda a la sátira.",
+   "estado": "Probable",
+   "resumen": "A Calvo le gustó mucho más de lo esperado y pusiste 4★ a las dos de Danny Boyle que has puntuado. No es imprescindible: la crítica (Metacritic 71) discute sus excesos de estilo.",
    "sensacine": {
-    "linea": "Calvo salió entusiasmado de la inauguración de Venecia por el ritmo y la puesta en escena de Boyle.",
+    "linea": "«Una película superdinámica, con un flow tremendo»; de lo mejor de Boyle.",
+    "contexto": "Vista en Venecia, como inaugural",
     "tono": "entusiasta",
     "video": "lbs41o15WCk"
    },
    "consenso": {
-    "filmaffinity": 6.6,
-    "fa_votos": 96,
+    "filmaffinity": 6.5,
+    "fa_votos": 136,
     "letterboxd": 3.43,
-    "critica": "Rotten Tomatoes 72% en 68 reseñas, con elogios para Jack O’Connell y reservas sobre la irregularidad de la sátira.",
+    "fa_titulo": "Ink. El escándalo es noticia",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film527623.html",
+    "critica": "74 % en Rotten Tomatoes (128 reseñas) y Metacritic 71: elogios a Jack O'Connell, reparos al estilo.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film527623.html",
-     "https://www.rottentomatoes.com/m/ink_2026",
-     "https://www.filmdraft.co/movies/ink"
-    ]
+     "https://en.wikipedia.org/wiki/Ink_(2026_film)",
+     "https://deadline.com/2026/09/ink-reviews-what-critics-saying-danny-boyle-the-sun-1237066043/"
+    ],
+    "fa_titulo_original": "Ink"
    },
    "encaje": {
-    "texto": "Las dos películas que has puntuado de Danny Boyle tienen 4★: 28 Years Later y Slumdog Millionaire.",
+    "texto": "Buen encaje por Boyle; con O'Connell estás en tu media.",
     "a_favor": [
-     "Danny Boyle: 4★ de media en 2 películas."
+     "Danny Boyle: 2 notas, media 4★ (28 Years Later, Slumdog Millionaire)",
+     "Jack O'Connell: 2 notas, media 3,75★"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
-   "historial": [],
-   "estado_antes": null,
+   "fecha": "2027-01-01",
+   "historial": [
+    {
+     "fecha": "2026-12-06",
+     "estado": "En observación"
+    }
+   ],
    "donde_visto": [
     "cines"
-   ]
+   ],
+   "estado_antes": "En observación"
   },
   "sc:wild horse nine:2026": {
    "estado": "Imprescindible",
@@ -4214,9 +4225,8 @@
    "donde_visto": []
   },
   "os:coward": {
-   "titulo": "Coward",
    "estado": "En observación",
-   "resumen": "Lukas Dhont sigue a un joven soldado belga y el teatro de la tropa en la Primera Guerra Mundial; premio de interpretación masculina en Cannes.\n7,2 en FilmAffinity, aún con solo 401 votos, y prensa dividida (Metacritic 66): espera a que haya más.",
+   "resumen": "Lo nuevo de Lukas Dhont, premio de actor en Cannes y 3,95 en Letterboxd. La prensa se divide (Metacritic 66) y en FilmAffinity aún tiene pocos votos (401).",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 7.2,
@@ -4228,9 +4238,9 @@
     "critica": "Premio de interpretación en Cannes y Metacritic 66; Variety la ve lo mejor de Dhont, ABC una decepción tras «Close».",
     "fuentes": [
      "https://www.filmaffinity.com/es/film833055.html",
-     "https://www.filmaffinity.com/cr/pro-reviews.php?movie-id=833055",
      "https://www.metacritic.com/movie/coward/",
-     "https://www.festival-cannes.com/en/f/coward/"
+     "https://www.festival-cannes.com/en/f/coward/",
+     "https://www.locoporelcine.com/coward-cobarde-la-cobardia-es-elegir-no-vivir/"
     ],
     "fa_titulo_original": "Coward"
    },
@@ -4239,7 +4249,7 @@
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-29",
+   "fecha": "2027-01-01",
    "historial": [],
    "donde_visto": [
     "cines"
@@ -8079,29 +8089,37 @@
   },
   "fu:hard truths:2024": {
    "estado": "Probable",
-   "resumen": "Hard Truths tiene 88 en Metacritic y pasó por San Sebastián. La razón para verla es Marianne Jean-Baptiste como Pansy, una mujer cuya hostilidad cotidiana sostiene el retrato familiar de Mike Leigh.",
+   "resumen": "Mike Leigh en gran forma: Metacritic 88 y Marianne Jean-Baptiste muy elogiada (2 nominaciones al BAFTA). Es drama de personajes y en FilmAffinity se queda en 6,2.",
    "sensacine": null,
    "consenso": {
     "filmaffinity": 6.2,
-    "fa_votos": 1332,
+    "fa_votos": 1346,
     "letterboxd": 3.83,
-    "critica": "Metacritic 88 y 95 % en Rotten Tomatoes. FilmAffinity recoge 44 críticas profesionales positivas de 48.",
+    "fa_titulo": "Mi única familia",
+    "fa_anio": 2024,
+    "fa_url": "https://www.filmaffinity.com/es/film506370.html",
+    "critica": "Metacritic 88 y top 50 de 2025 de Sight and Sound (#42); lo más alabado, Jean-Baptiste.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film506370.html",
-     "https://cinematopedia.com/p/mi-unica-familia-2024.html",
-     "https://www.cinelandia.es/hardtruths",
-     "https://filmdraft.co/movies/hard-truths-2024"
-    ]
+     "https://www.rogerebert.com/reviews/hard-truths-film-review-2024",
+     "https://rottentomatoes.com/m/hard_truths",
+     "https://imdb.com/title/tt11891850"
+    ],
+    "fa_titulo_original": "Hard Truths"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
-    "en_contra": []
+    "en_contra": [
+     "FilmAffinity 6,2: el público español es más frío que la crítica"
+    ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "fu:one of them days:2025": {
    "estado": "En observación",
@@ -21166,39 +21184,41 @@
   },
   "sc:elvis:2022": {
    "estado": "Probable",
-   "resumen": "Baz Luhrmann construye una biografía musical mediante un montaje frenético y una estética deliberadamente excesiva. El protagonismo de Austin Butler, las ocho nominaciones al Oscar y el entusiasmo de Calvo elevan su interés.",
+   "resumen": "Calvo la cuenta entre los mejores biopics musicales que ha visto, y a Austin Butler le has visto dos con media de 4,5★. La crítica se divide por el montaje de Luhrmann (Metacritic 64).",
    "sensacine": {
-    "linea": "En Cannes 2022 la situó entre los mejores biopics musicales que había visto y elogió especialmente a Austin Butler.",
+    "linea": "«De los mejores biopics musicales que yo he visto en mi vida».",
+    "contexto": "Festival de Cannes 2022",
     "tono": "entusiasta",
     "video": "BI6Gew01tXE"
    },
    "consenso": {
     "filmaffinity": 6.8,
-    "fa_votos": 24257,
+    "fa_votos": 24436,
+    "letterboxd": null,
     "fa_titulo": "Elvis",
-    "fa_titulo_original": "Elvis",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film589077.html",
-    "letterboxd": null,
-    "critica": "Ocho nominaciones al Oscar y BAFTA a Austin Butler; Peter Bradshaw fue crítico con su montaje excesivo y su tratamiento del músico.",
+    "critica": "Metacritic 64 y 8 nominaciones al Oscar: Butler convence a casi todos, el estilo no.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film589077.html",
-     "https://www.filmaffinity.com/es/userlist.php?list_id=1001&page=8&swv=1&user_id=173436",
+     "https://legacy.prod.metacritic.com/movie/elvis/critic-reviews",
      "https://www.theguardian.com/film/2022/may/25/elvis-review-baz-luhrmann-cannes-presley"
-    ]
+    ],
+    "fa_titulo_original": "Elvis"
    },
    "encaje": {
-    "texto": "Austin Butler tiene una media tuya de 4,5★ en dos películas: Dune: Part Two (5★) y Once Upon a Time... in Hollywood (4★).",
+    "texto": "Butler suma; no hay notas tuyas de Luhrmann.",
     "a_favor": [
-     "Austin Butler: media de 4,5★",
-     "Puesta en escena de fuerte personalidad"
+     "Austin Butler: 2 notas, media 4,5★ (Dune: Part Two, Once Upon a Time... in Hollywood)"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:xuan ya zhi shang:2021": {
    "estado": "Pasa",
@@ -21387,40 +21407,44 @@
   },
   "sc:bones and all:2022": {
    "estado": "Imprescindible",
-   "resumen": "Guadagnino convierte el canibalismo en una historia de amor, adicción y marginalidad. Ganó el premio a mejor dirección en Venecia y es la película favorita de Calvo de su director.",
+   "resumen": "Romance caníbal de Guadagnino, premio a la dirección en Venecia (Metacritic 74) y la favorita de Calvo en su filmografía. Con Chalamet tienes una media de 4,62★.",
    "sensacine": {
-    "linea": "Entusiasmado con su sensibilidad romántica, violencia y dominio de la puesta en escena desde Venecia 2022.",
+    "linea": "Su favorita de Guadagnino: «una historia de amor preciosa llena de sangre».",
+    "contexto": "Venecia 2022",
     "tono": "entusiasta",
-    "video": "4D3ihNjkhdM"
+    "video": "bAjsY4dWYRI"
    },
    "consenso": {
     "filmaffinity": 6.3,
-    "fa_votos": 6056,
+    "fa_votos": 6065,
+    "letterboxd": null,
     "fa_titulo": "Hasta los huesos: Bones and All",
-    "fa_titulo_original": "Bones and All",
     "fa_anio": 2022,
     "fa_url": "https://www.filmaffinity.com/es/film147735.html",
-    "letterboxd": null,
-    "critica": "The Guardian elogia su radical combinación de romanticismo y horror; León de Plata a mejor dirección en Venecia.",
+    "critica": "León de Plata a la dirección en Venecia; Metacritic 74 y 81 % en Rotten Tomatoes.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film147735.html",
-     "https://www.theguardian.com/film/2022/sep/02/bones-and-all-review-luca-guadagnino-timothee-chalamet-venice-film-festival"
-    ]
+     "https://legacy.prod.metacritic.com/movie/bones-and-all/critic-reviews",
+     "https://www.wikipedia.com/wiki/Bones_and_All"
+    ],
+    "fa_titulo_original": "Bones and All"
    },
    "encaje": {
-    "texto": "Chalamet promedia 4,5★ en tres películas. Su combinación de violencia y relaciones destructivas conecta con Midsommar (5★), aunque aquí predomina el romance.",
+    "texto": "Chalamet pesa mucho a favor; es terror romántico de autor.",
     "a_favor": [
-     "Timothée Chalamet: 4,5★ en tres películas",
-     "Terror de autor"
+     "Timothée Chalamet: 4 notas, media 4,62★",
+     "Mark Rylance: 4 notas, media 3,62★"
     ],
     "en_contra": [
-     "Componente romántico"
+     "El romance suele bajar en tus notas"
     ]
    },
-   "fecha": "2026-12-06",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:halloween kills:2021": {
    "estado": "Pasa",
@@ -24257,35 +24281,39 @@
   },
   "sc:the mule:2018": {
    "estado": "Probable",
-   "resumen": "Clint Eastwood firma un relato criminal crepuscular sobre un anciano que intenta reconciliarse con sus errores familiares. Su 6,6 en FilmAffinity y la reivindicación de Calvo respaldan una propuesta de clasicismo cinematográfico.",
+   "resumen": "Calvo quedó encantado: Eastwood clásico, sin grasa, con un antihéroe incorrecto. La crítica de EE. UU. es más tibia (Metacritic 58).",
    "sensacine": {
-    "linea": "Calvo elogia su economía narrativa, su antihéroe políticamente incorrecto y su condición de relato de redención.",
+    "linea": "«Me ha parecido una peli muy, muy, muy buena»: Eastwood en plena maestría clásica.",
+    "contexto": null,
     "tono": "entusiasta",
     "video": "b5Xtqd8fvFM"
    },
    "consenso": {
     "filmaffinity": 6.6,
-    "fa_votos": 30241,
+    "fa_votos": 30300,
+    "letterboxd": null,
     "fa_titulo": "Mula",
-    "fa_titulo_original": "The Mule",
     "fa_anio": 2018,
     "fa_url": "https://www.filmaffinity.com/es/film817075.html",
-    "letterboxd": null,
-    "critica": "Wendy Ide reconoce en The Guardian la coherencia entre el estilo clásico de Eastwood y su protagonista, aunque cuestiona su ritmo pausado.",
+    "critica": "Metacritic 58 y en torno a 69 % en Rotten Tomatoes: oficio reconocido, ritmo discutido.",
     "fuentes": [
-     "https://www.filmaffinity.com/es/filmimages.php?movie_id=817075",
+     "https://www.filmaffinity.com/es/film817075.html",
+     "https://legacy.prod.metacritic.com/movie/the-mule-2018/critic-reviews",
      "https://www.theguardian.com/film/2019/jan/27/the-mule-review-clint-eastwood"
-    ]
+    ],
+    "fa_titulo_original": "The Mule"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:toy story 4:2019": {
    "estado": "Pasa",
@@ -31300,37 +31328,40 @@
    "donde_visto": []
   },
   "sc:bottoms:2023": {
-   "titulo": "Bottoms",
    "estado": "Pasa",
-   "resumen": "Comedia adolescente que subvierte las convenciones del género mediante violencia absurda, humor sexual y sátira. Tiene un 5,8 en FilmAffinity, pero Calvo la defiende con entusiasmo y la crítica especializada es muy favorable. (Revisado el 11-dic: de «Probable» a «Pasa»: comedia adolescente con FilmAffinity 5,8; lejos de tu perfil.)",
+   "resumen": "Comedia gamberra de instituto que Calvo metió en su top de 2023 y la prensa recibió bien (Metacritic 74). En FilmAffinity no llega al 6: solo si te apetece humor muy bruto.",
    "sensacine": {
-    "linea": "Celebra su humor gamberro, sus gags y la disparatada premisa del club de lucha.",
+    "linea": "Gags tronchantes y chistes sexuales muy brutos sobre un club de lucha lésbico.",
+    "contexto": "Top 50 de 2023",
     "tono": "entusiasta",
     "video": "PdjtOnDssec"
    },
    "consenso": {
-    "filmaffinity": 5.8,
-    "fa_votos": 3635,
+    "filmaffinity": 5.9,
+    "fa_votos": 3669,
+    "letterboxd": null,
     "fa_titulo": "El club de las luchadoras",
-    "fa_titulo_original": "Bottoms",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film468758.html",
-    "letterboxd": null,
-    "critica": "24 críticas profesionales positivas, tres mixtas y ninguna negativa en FilmAffinity; The Guardian defiende su irreverencia cómica.",
+    "critica": "Metacritic 74 y 91 % en Rotten Tomatoes tras estrenarse en SXSW; FilmAffinity 5,9.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film468758.html",
-     "https://www.theguardian.com/film/2023/nov/05/bottoms-review-lesbian-high-schoolers-start-a-fight-club-in-gleeful-black-comedy-emma-seligman-rachel-sennott-ayo-edebiri"
-    ]
+     "https://rottentomatoes.com/m/bottoms",
+     "https://legacy.prod.metacritic.com/movie/bottoms/critic-reviews"
+    ],
+    "fa_titulo_original": "Bottoms"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:suzume no tojimari:2022": {
    "titulo": "Suzume no Tojimari",
@@ -31889,38 +31920,39 @@
   },
   "sc:judgment at nuremberg:1961": {
    "estado": "Imprescindible",
-   "resumen": "Uno de los grandes dramas judiciales del cine, centrado en la responsabilidad moral y jurídica de quienes colaboraron con el nazismo. Sus dilemas éticos, sus diálogos y su reparto excepcional ofrecen un encaje muy claro contigo.",
+   "resumen": "Gran clásico judicial sobre la culpa colectiva: 8,2 en FilmAffinity y 2 Oscar de 11 nominaciones. Calvo destaca a un Maximilian Schell «tremendo».",
    "sensacine": {
-    "linea": "Calvo destaca la extraordinaria interpretación de Maximilian Schell, ganadora del Óscar.",
+    "linea": "«Maximilian Schell está tremendo».",
+    "contexto": "Sobre su Óscar",
     "tono": "entusiasta",
     "video": "9UdWEB6czXY"
    },
    "consenso": {
     "filmaffinity": 8.2,
-    "fa_votos": 14903,
+    "fa_votos": 14974,
+    "letterboxd": null,
     "fa_titulo": "¿Vencedores o vencidos? (El juicio de Nuremberg)",
-    "fa_titulo_original": "Judgment at Nuremberg",
     "fa_anio": 1961,
     "fa_url": "https://www.filmaffinity.com/es/film192148.html",
-    "letterboxd": null,
-    "critica": "Dos Óscar y once nominaciones; Bosley Crowther destacó en The New York Times la fuerza de su argumentación sobre la responsabilidad colectiva.",
+    "critica": "11 nominaciones y 2 Óscar; más del 90 % en Rotten Tomatoes (Metacritic 60, solo 7 reseñas).",
     "fuentes": [
-     "https://www.filmaffinity.com/es/filmimages.php?movie_id=192148",
-     "https://every.film/movie/judgment-at-nuremberg/reviews"
-    ]
+     "https://www.filmaffinity.com/es/film192148.html",
+     "https://legacy.prod.metacritic.com/movie/judgment-at-nuremberg/critic-reviews",
+     "https://en.wikipedia.com/wiki/Judgment_at_Nuremberg"
+    ],
+    "fa_titulo_original": "Judgment at Nuremberg"
    },
    "encaje": {
-    "texto": "Encaje directo con 12 Angry Men (5★) por su estructura judicial, sus enfrentamientos dialécticos y sus dilemas sobre la justicia.",
-    "a_favor": [
-     "12 Angry Men (5★)",
-     "Conflictos morales y dramas judiciales."
-    ],
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
+    "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:on golden pond:1981": {
    "estado": "Probable",
@@ -34507,39 +34539,44 @@
   },
   "sc:cry macho:2021": {
    "estado": "Pasa",
-   "resumen": "Western crepuscular en el que Clint Eastwood cuestiona su propia imagen de masculinidad, con una puesta en escena clásica. Tiene un 5,2 en FilmAffinity.",
+   "resumen": "Eastwood menor: el propio Calvo la llama sencillita y naíf, aunque la disfrutó. Con 5,2 en FilmAffinity y Metacritic 58, no es prioridad.",
    "sensacine": {
-    "linea": "Calvo aprecia profundamente su elegancia y nostalgia, aunque reconoce su ingenuidad y sencillez narrativa.",
+    "linea": "Sencilla y naíf, pero «una película que te abraza».",
+    "contexto": null,
     "tono": "positivo",
     "video": "3yheY7SZlhE"
    },
    "consenso": {
     "filmaffinity": 5.2,
-    "fa_votos": 10200,
-    "fa_titulo": "Cry Macho",
-    "fa_titulo_original": "Cry Macho",
-    "fa_anio": 2021,
-    "fa_url": "https://www.filmaffinity.com/ar/film724944.html",
+    "fa_votos": 10207,
     "letterboxd": null,
-    "critica": "30 críticas profesionales positivas de 50 recogidas por FilmAffinity; reivindicada por la revisión del mito cinematográfico de Eastwood.",
+    "fa_titulo": "Cry Macho",
+    "fa_anio": 2021,
+    "fa_url": "https://www.filmaffinity.com/es/film724944.html",
+    "critica": "Metacritic 58 y 57 % en Rotten Tomatoes: crítica dividida, ritmo y guion flojos.",
     "fuentes": [
-     "https://www.filmaffinity.com/ar/film724944.html"
-    ]
+     "https://www.filmaffinity.com/es/film724944.html",
+     "https://legacy.prod.metacritic.com/movie/cry-macho/critic-reviews",
+     "https://static.rottentomatoes.com/m/cry_macho"
+    ],
+    "fa_titulo_original": "Cry Macho"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [
     {
      "fecha": "2026-12-07",
      "estado": "Probable"
     }
    ],
-   "estado_antes": "Probable",
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": "Probable"
   },
   "sc:venom the last dance:2024": {
    "estado": "Pasa",
@@ -35184,9 +35221,10 @@
   },
   "sc:the flash:2023": {
    "estado": "Pasa",
-   "resumen": "The Flash: FilmAffinity 5,9 (14.977 votos). Calvo la llama «despropósito» que funciona, con CGI espantoso y exceso de fan service; The Guardian y Time Out critican sus efectos. Marvel/DC comercial sin interés de autor.",
+   "resumen": "Superhéroes de franquicia: Calvo la ve un despropósito que a ratos funciona, con efectos digitales «espantosos». Metacritic 55.",
    "sensacine": {
-    "linea": "Calvo: «un despropósito pero funciona»; CGI espantoso y fan service, pero comedia y drama sorprendentemente eficaces.",
+    "linea": "Un despropósito que funciona: CGI espantoso y mucho fan service, pero divertida.",
+    "contexto": "Tras verla",
     "tono": "mixto",
     "video": "YZzA7bquexU"
    },
@@ -35197,24 +35235,26 @@
     "fa_titulo": "Flash",
     "fa_anio": 2023,
     "fa_url": "https://www.filmaffinity.com/es/film325218.html",
-    "critica": "The Guardian y Time Out cuestionan los efectos digitales y la acumulación de franquicia.",
+    "critica": "Metacritic 55: se critican los efectos y la acumulación de franquicia.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film325218.html",
-     "https://www.theguardian.com/film/2023/jun/18/the-flash-review-ezra-miller-michael-keaton-dc-comics",
-     "https://www.timeout.com/movies/the-flash-2023"
+     "https://legacy.prod.metacritic.com/movie/the-flash/critic-reviews",
+     "https://www.theguardian.com/film/2023/jun/18/the-flash-review-ezra-miller-michael-keaton-dc-comics"
     ],
     "fa_titulo_original": "The Flash"
    },
    "encaje": {
-    "texto": "Michael Keaton te sale a 3,5★ en 2 películas, por debajo de Letterboxd (-0,57); no hay más señales a favor.",
+    "texto": "Encaje flojo: con Michael Keaton puntúas por debajo de Letterboxd.",
     "a_favor": [],
     "en_contra": [
-     "Keaton: media 3,5 en 2"
+     "Michael Keaton: 2 notas, media 3,5★ (0,57 bajo Letterboxd)"
     ]
    },
-   "fecha": "2026-12-19",
+   "fecha": "2027-01-01",
    "historial": [],
-   "donde_visto": [],
+   "donde_visto": [
+    "Prime Video"
+   ],
    "estado_antes": null
   },
   "sc:black panther wakanda forever:2022": {
@@ -35824,38 +35864,40 @@
    "donde_visto": []
   },
   "sc:birds of prey:2020": {
-   "titulo": "Birds of Prey",
    "estado": "Pasa",
-   "resumen": "Cathy Yan imprime una estética pop y una narrativa fragmentada a las aventuras de Harley Quinn. Tiene defensores, pero un 4,7 en FilmAffinity y mucha dependencia del espectáculo superheroico.",
+   "resumen": "Acción de cómic que Calvo encontró libre y divertida, pero con final alargado. Un 4,7 en FilmAffinity y Metacritic 60 no la suben.",
    "sensacine": {
-    "linea": "Calvo celebra su libertad estilística, sus diálogos y su acción gamberra, aunque considera demasiado largo el desenlace.",
+    "linea": "Libre y divertida, con acción macarra; el final se alarga.",
+    "contexto": "En su estreno",
     "tono": "positivo",
     "video": "1lGhAIyH8Dc"
    },
    "consenso": {
     "filmaffinity": 4.7,
-    "fa_votos": 14065,
+    "fa_votos": 14078,
+    "letterboxd": null,
     "fa_titulo": "Aves de presa (y la fantabulosa emancipación de Harley Quinn)",
-    "fa_titulo_original": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
     "fa_anio": 2020,
     "fa_url": "https://www.filmaffinity.com/es/film595226.html",
-    "letterboxd": null,
-    "critica": "The Guardian defiende la dirección de Cathy Yan y la interpretación de Margot Robbie; recepción popular española claramente negativa.",
+    "critica": "Metacritic 60 y 79 % en Rotten Tomatoes; el público de FilmAffinity la suspende (4,7).",
     "fuentes": [
      "https://www.filmaffinity.com/es/film595226.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=130",
-     "https://www.theguardian.com/film/2020/feb/08/birds-of-prey-and-the-fantabulous-emancipation-of-harley-quinn-review-margot-robbie"
-    ]
+     "https://legacy.prod.metacritic.com/movie/birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/critic-reviews",
+     "https://www.rottentomatoes.com/m/birds_of_prey_2020"
+    ],
+    "fa_titulo_original": "Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn)"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:yesterday:2019": {
    "titulo": "Yesterday",
@@ -38051,39 +38093,36 @@
   },
   "sc:capote:2005": {
    "estado": "Probable",
-   "resumen": "Bennett Miller aborda la relación entre el crimen, la creación artística y la explotación del sufrimiento ajeno mediante un biopic psicológico sobrio. Philip Seymour Hoffman ganó el Óscar por su interpretación.",
-   "sensacine": {
-    "linea": "Calvo recuerda el Óscar de Philip Seymour Hoffman por encarnar a Truman Capote.",
-    "tono": "sin opinion",
-    "video": "9UdWEB6czXY"
-   },
+   "resumen": "Biopic sobrio y muy bien valorado (Metacritic 88) con el Óscar de Philip Seymour Hoffman. SensaCine no la juzga.",
+   "sensacine": null,
    "consenso": {
     "filmaffinity": 6.6,
-    "fa_votos": 27451,
+    "fa_votos": 27465,
+    "letterboxd": null,
     "fa_titulo": "Truman Capote",
-    "fa_titulo_original": "Capote",
     "fa_anio": 2005,
     "fa_url": "https://www.filmaffinity.com/es/film620342.html",
-    "letterboxd": null,
-    "critica": "Mejor película para la Sociedad Nacional de Críticos estadounidense; Roger Ebert destaca el conflicto ético de Capote.",
+    "critica": "Metacritic 88, 89 % en Rotten Tomatoes y Óscar a Hoffman.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film620342.html",
-     "https://www.filmaffinity.com/es/listtopmovies.php?list_id=112",
-     "https://www.rogerebert.com/reviews/capote-2005"
-    ]
+     "https://legacy.prod.metacritic.com/movie/capote/critic-reviews",
+     "https://www.Wikipedia.com/wiki/Capote_(film)"
+    ],
+    "fa_titulo_original": "Capote"
    },
    "encaje": {
-    "texto": "Catherine Keener promedia 4★ en dos películas. Su exploración psicológica del crimen conecta parcialmente con Memories of Murder (5★).",
+    "texto": "Algo a favor por Catherine Keener; nada de Bennett Miller.",
     "a_favor": [
-     "Catherine Keener: 4★ en dos películas",
-     "Ambigüedad moral y exploración del crimen"
+     "Catherine Keener: 2 notas, media 4★ (Get Out, Joker: Folie à Deux)"
     ],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:milk:2008": {
    "estado": "Probable",
@@ -40691,35 +40730,39 @@
   },
   "sc:rifkin s festival:2020": {
    "estado": "Pasa",
-   "resumen": "Woody Allen homenajea a Bergman, Fellini y otros clásicos mediante una comedia sentimental ambientada en San Sebastián. Predominan la nostalgia cinéfila y el romanticismo sobre la innovación artística.",
+   "resumen": "Woody Allen menor: Calvo la llama floja y descuidada, aunque simpática con San Sebastián. Metacritic 44 y 5,5 en FilmAffinity.",
    "sensacine": {
-    "linea": "Calvo considera floja y visualmente descuidada la película, aunque disfruta de sus referencias cinéfilas en San Sebastián 2020.",
+    "linea": "«Una película floja de Woody Allen», con guiños cinéfilos simpáticos.",
+    "contexto": "Inauguración de San Sebastián 2020",
     "tono": "mixto",
     "video": "gFg4hfYJcq8"
    },
    "consenso": {
     "filmaffinity": 5.5,
-    "fa_votos": 5331,
+    "fa_votos": 5371,
+    "letterboxd": null,
     "fa_titulo": "Rifkin's Festival",
-    "fa_titulo_original": "Rifkin's Festival",
     "fa_anio": 2020,
     "fa_url": "https://www.filmaffinity.com/es/film761443.html",
-    "letterboxd": null,
-    "critica": "Inauguró San Sebastián; Fotogramas le concede cuatro estrellas, pero numerosos críticos la consideran una obra menor de Allen.",
+    "critica": "Metacritic 44 (16 reseñas) y 41 % en Rotten Tomatoes: obra menor.",
     "fuentes": [
-     "https://www.filmaffinity.com/ar/film761443.html",
-     "https://www.filmaffinity.com/es/pro-reviews.php?movie-id=761443"
-    ]
+     "https://www.filmaffinity.com/es/film761443.html",
+     "https://legacy.prod.metacritic.com/movie/rifkins-festival/critic-reviews",
+     "https://theplaylist.net/rifkins-festival-review-20220204/"
+    ],
+    "fa_titulo_original": "Rifkin's Festival"
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso.",
     "a_favor": [],
     "en_contra": []
    },
-   "fecha": "2026-12-07",
+   "fecha": "2027-01-01",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Prime Video"
+   ],
+   "estado_antes": null
   },
   "sc:bardo falsa cronica de unas cuantas verdades:2022": {
    "estado": "Probable",
@@ -51420,11 +51463,11 @@
    "estado_antes": null
   }
  },
- "actualizado": "2026-12-31 07:08",
+ "actualizado": "2027-01-01 07:08",
  "cuenta": {
   "Imprescindible": 322,
-  "Probable": 549,
-  "En observación": 233,
+  "Probable": 550,
+  "En observación": 232,
   "Pasa": 384
  }
 }
