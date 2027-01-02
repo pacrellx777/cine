@@ -1,6 +1,6 @@
 # Películas descartadas de la app de cine
 
-Actualizado 2026-12-11 02:16. No están en JustWatch ni en TMDB, son series o no se sabe cuáles son.
+Actualizado 2027-01-02 10:31. No están en JustWatch ni en TMDB, son series o no se sabe cuáles son.
 Lo hace `~/cine/rescate.py` el día 2 de cada mes. Para recuperar una, dile a Claude el título bien escrito.
 
 | Película | Año | Por qué | Desde |
@@ -16,13 +16,18 @@ Lo hace `~/cine/rescate.py` el día 2 de cada mes. Para recuperar una, dile a Cl
 | Clarissa | 2026 | la IA no sabe cuál es | 2026-12-11 |
 | Double Freedom | 2026 | la IA no sabe cuál es | 2026-12-11 |
 | Hold onto Me | 2026 | la IA no sabe cuál es | 2026-12-11 |
+| How to Divorce During the War | 2026 | la IA no sabe cuál es | 2027-01-02 |
+| It Ends | 2025 | la IA no sabe cuál es | 2027-01-02 |
 | Maddie's Secret | 2025 | la IA no sabe cuál es | 2026-12-11 |
 | Misty Green | 2026 | la IA no sabe cuál es | 2026-12-11 |
 | Night Nurse | 2026 | la IA no sabe cuál es | 2026-12-11 |
 | Our Land | 2025 | la IA no sabe cuál es | 2026-12-11 |
 | Pin de Fartie | 2025 | la IA no sabe cuál es | 2026-12-11 |
 | Shame and Money | 2026 | la IA no sabe cuál es | 2026-12-11 |
+| The Christophers | 2025 | la IA no sabe cuál es | 2027-01-02 |
+| The Friend's House is Here | 2026 | la IA no sabe cuál es | 2027-01-02 |
 | The Last One for the Road | 2025 | la IA no sabe cuál es | 2026-12-11 |
+| Two Seasons, Two Strangers | 2025 | la IA no sabe cuál es | 2027-01-02 |
 | Union Town | 2026 | la IA no sabe cuál es | 2026-12-11 |
 | Biografía de Jorge Luis Borges | 2022 | no aparece en JustWatch ni en TMDB (buscada como «Biografía de Jorge Luis Borges», 2024) | 2026-12-11 |
 | Life of Jorge Luis Borges | 2026 | no aparece en JustWatch ni en TMDB (buscada como «Biografía de Jorge Luis Borges», 2024) | 2026-12-11 |

@@ -1252,6 +1252,28 @@
    "por": "tmdb",
    "antes": "To a Land Unknown",
    "tmdb": 1214052
+  },
+  "fu:dau:2026": {
+   "titulo": "ДАУ",
+   "anio": 2019,
+   "directores": [
+    "Ilya Khrzhanovskiy"
+   ],
+   "fecha": "2027-01-02",
+   "por": "tmdb",
+   "antes": "DAU",
+   "tmdb": 1073100
+  },
+  "fu:apocalypse in the tropics:2024": {
+   "titulo": "Apocalipse nos Trópicos",
+   "anio": 2024,
+   "directores": [
+    "Petra Costa"
+   ],
+   "fecha": "2027-01-02",
+   "por": "justwatch",
+   "antes": "Apocalypse in the Tropics",
+   "tmdb": "1320400"
   }
  },
  "descartadas": {
@@ -1520,7 +1542,42 @@
    "fecha": "2026-12-11",
    "ia": "",
    "motivo": "la IA no sabe cuál es"
+  },
+  "fu:two seasons two strangers:2025": {
+   "titulo": "Two Seasons, Two Strangers",
+   "anio": 2025,
+   "fecha": "2027-01-02",
+   "ia": "No identificada con certeza en TMDB/IMDb",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:the christophers:2025": {
+   "titulo": "The Christophers",
+   "anio": 2025,
+   "fecha": "2027-01-02",
+   "ia": "No identificada con certeza en TMDB/IMDb",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:the friend s house is here:2026": {
+   "titulo": "The Friend's House is Here",
+   "anio": 2026,
+   "fecha": "2027-01-02",
+   "ia": "No identificada con certeza en TMDB/IMDb",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:it ends:2025": {
+   "titulo": "It Ends",
+   "anio": 2025,
+   "fecha": "2027-01-02",
+   "ia": "Título ambiguo, no identificada con certeza",
+   "motivo": "la IA no sabe cuál es"
+  },
+  "fu:how to divorce during the war:2026": {
+   "titulo": "How to Divorce During the War",
+   "anio": 2026,
+   "fecha": "2027-01-02",
+   "ia": "No identificada con certeza en TMDB/IMDb",
+   "motivo": "la IA no sabe cuál es"
   }
  },
- "actualizado": "2026-12-11 02:16"
+ "actualizado": "2027-01-02 10:31"
 }
