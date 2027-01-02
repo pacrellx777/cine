@@ -3228,32 +3228,43 @@
   },
   "lb:the-searchers": {
    "estado": "Imprescindible",
-   "resumen": "The Searchers tiene un 8,0 en FilmAffinity y uno de los papeles de John Wayne que más valora Roger Ebert. La búsqueda de una sobrina secuestrada se convierte en un western sobre el racismo y la obsesión del hombre que dice querer rescatarla.",
+   "resumen": "The Searchers: 8,0 en FilmAffinity (35.135 votos) y 7.ª en la encuesta de Sight and Sound de 2012. Calvo la llama «modernidad radical vestida como western clásico»; no tienes notas parecidas, manda el consenso.",
    "sensacine": {
-    "linea": "Mencionada como referente clásico recomendado y como ejemplo al hablar de formatos de rodaje.",
-    "tono": "sin opinion",
-    "video": "001WdGkvQqk"
+    "linea": "«Modernidad radical vestida como western clásico»: varias capas y un protagonista imposible pero fascinante.",
+    "contexto": "Calvo, en vídeo sobre la película",
+    "tono": "entusiasta",
+    "video": "U9zd4IZOQTI"
    },
    "consenso": {
-    "filmaffinity": 8,
+    "filmaffinity": 8.0,
     "fa_votos": 35135,
     "letterboxd": 3.94,
-    "critica": "El BFI destaca su peso en la encuesta de Sight and Sound. Ebert elogia a Wayne y discute cómo la película representa el racismo de su protagonista.",
+    "fa_titulo": "Centauros del desierto",
+    "fa_anio": 1956,
+    "fa_url": "https://www.filmaffinity.com/es/film591096.html",
+    "critica": "Metacritic 94; 5.ª en Sight and Sound 1992 y 7.ª en 2012.",
     "fuentes": [
      "https://www.filmaffinity.com/es/film591096.html",
+     "https://www.imdb.com/title/tt0049730/criticreviews/",
      "https://www.bfi.org.uk/film/cc32fc72-48ae-5450-886d-0d032a6986c5/the-searchers",
      "https://www.rogerebert.com/reviews/great-movie-the-searchers-1956"
-    ]
+    ],
+    "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "No hay notas tuyas comparables.",
-    "a_favor": [],
+    "texto": "No hay notas tuyas que se parezcan (John Ford, reparto); pesa el consenso y el entusiasmo de Calvo.",
+    "a_favor": [
+     "SensaCine entusiasta",
+     "8,0 en FilmAffinity con 35.135 votos"
+    ],
     "en_contra": []
    },
-   "fecha": "2026-12-06",
+   "fecha": "2027-01-02",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:dream-scenario": {
    "estado": "Probable",
@@ -46612,10 +46623,10 @@
   },
   "lb:barry-lyndon": {
    "estado": "Imprescindible",
-   "resumen": "Kubrick, tu director más alto: Rotten Tomatoes 97 %, Letterboxd 4,42 y Calvo la llama «obra total» rodada a la luz de las velas. Es largo y pausado.",
+   "resumen": "Barry Lyndon es Kubrick, al que has puesto 5★ en las tres que has visto (The Shining, A Clockwork Orange, 2001). 4,42 en Letterboxd; ojo, dura unas tres horas y es pausada.",
    "sensacine": {
-    "linea": "La califica como una magnífica obra total rodada a la luz de las velas. (Mencionada como la película anterior de Kubrick cuyo relativo fracaso comercial le impulsó a hacer terror)",
-    "contexto": "Mencionada como la película anterior de Kubrick cuyo relativo fracaso comercial le impulsó a hacer terror",
+    "linea": "«Magnífica obra total», rodada a la luz de las velas.",
+    "contexto": "Calvo la menciona como la anterior de Kubrick, cuyo flojo taquillaje le llevó al terror",
     "tono": "entusiasta",
     "video": "2C-_1iYSr98"
    },
@@ -46626,24 +46637,30 @@
     "fa_titulo": "Barry Lyndon",
     "fa_anio": 1975,
     "fa_url": "https://www.filmaffinity.com/es/film921503.html",
-    "critica": "Rotten Tomatoes 97 %: vida hueca filmada con pulso pictórico; FilmAffinity 7,9, Letterboxd 4,42.",
+    "critica": "Metacritic 89; 4 Oscar; fría acogida en 1975 y hoy reivindicada.",
     "fuentes": [
-     "https://www.rottentomatoes.com/m/barry_lyndon_1975",
+     "https://www.filmaffinity.com/es/film921503.html",
+     "https://www.imdb.com/title/tt0072684/criticreviews",
+     "https://www.rogerebert.com/reviews/barry-lyndon-1975",
      "https://letterboxd.com/film/barry-lyndon/"
     ],
     "fa_titulo_original": null
    },
    "encaje": {
-    "texto": "Kubrick: tu media queda 0,82 sobre Letterboxd en 3 películas.",
+    "texto": "Kubrick es lo que más te sube: 5★ de media en 3 películas, +0,82 sobre Letterboxd. En drama histórico puntúas algo por debajo de la media.",
     "a_favor": [
-     "Kubrick +0,82 en 3 películas"
+     "Stanley Kubrick: 3 de 3 con 5★"
     ],
-    "en_contra": []
+    "en_contra": [
+     "History: 3,69 de media tuya (8 películas)"
+    ]
    },
-   "fecha": "2026-12-09",
+   "fecha": "2027-01-02",
    "historial": [],
-   "estado_antes": null,
-   "donde_visto": []
+   "donde_visto": [
+    "Movistar Plus+"
+   ],
+   "estado_antes": null
   },
   "lb:the-passion-of-joan-of-arc": {
    "estado": "Probable",
@@ -51461,13 +51478,93 @@
    "historial": [],
    "donde_visto": [],
    "estado_antes": null
+  },
+  "x:jupiter:2026": {
+   "titulo": "Jupiter",
+   "titulo_es": "Jupiter",
+   "anio": 2026,
+   "directores": [
+    "Alexandre Smia"
+   ],
+   "fecha_cines_es": "2027-01-22",
+   "estado": "En observación",
+   "resumen": "Jupiter: thriller político francés sobre un presidente (Denis Ménochet) ante una crisis nuclear; ópera prima, fuera de concurso en Venecia. Crítica dividida: Variety lo ve como un piloto de televisión.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": null,
+    "fa_votos": null,
+    "letterboxd": 3.16,
+    "fa_titulo": "Jupiter",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/es/film234898.html",
+    "critica": "Venecia: elogian a Ménochet y la tensión; Variety la ve pequeña y sin corazón.",
+    "fuentes": [
+     "https://www.filmaffinity.com/es/film234898.html",
+     "https://variety.com/2026/film/reviews/jupiter-review-1236847030/",
+     "https://cineuropa.org/en/newsdetail/494834/",
+     "https://letterboxd.com/film/jupiter-2026/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, de momento mezclado.",
+    "a_favor": [
+     "Estreno en Venecia"
+    ],
+    "en_contra": [
+     "Crítica dividida"
+    ]
+   },
+   "fecha": "2027-01-02",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
+  },
+  "x:ach, diese lucke, diese entsetzliche lucke:2026": {
+   "titulo": "Ach, diese Lücke, diese entsetzliche Lücke",
+   "titulo_es": "La casa de mis abuelos",
+   "anio": 2026,
+   "directores": [
+    "Simon Verhoeven"
+   ],
+   "fecha_cines_es": "2027-01-06",
+   "estado": "En observación",
+   "resumen": "Ach, diese Lücke, diese entsetzliche Lücke: comedia dramática alemana sobre un aspirante a actor que vive con sus abuelos. Premio alemán a director y actor secundario, 3,63 en Letterboxd; en FilmAffinity aún solo 25 votos.",
+   "sensacine": null,
+   "consenso": {
+    "filmaffinity": 6.9,
+    "fa_votos": 25,
+    "letterboxd": 3.63,
+    "fa_titulo": "La casa de mis abuelos",
+    "fa_anio": 2026,
+    "fa_url": "https://www.filmaffinity.com/us/film849125.html",
+    "critica": "Filmstarts 4,5/5, epd Film 3/5; 1,3 millones de espectadores en Alemania.",
+    "fuentes": [
+     "https://www.filmaffinity.com/us/film849125.html",
+     "https://www.filmstarts.de/kritiken/325845/kritik.html",
+     "https://www.epd-film.de/filmkritiken/ach-diese-luecke-diese-entsetzliche-luecke",
+     "https://letterboxd.com/film/ach-diese-lucke-diese-entsetzliche-lucke/"
+    ]
+   },
+   "encaje": {
+    "texto": "No hay notas tuyas que se parezcan; decide el consenso, aún con poca muestra en España.",
+    "a_favor": [
+     "Premios del cine alemán"
+    ],
+    "en_contra": [
+     "Comedia familiar, no es tu línea de autor extremo o de género"
+    ]
+   },
+   "fecha": "2027-01-02",
+   "historial": [],
+   "donde_visto": [],
+   "estado_antes": null
   }
  },
- "actualizado": "2027-01-01 07:08",
+ "actualizado": "2027-01-02 07:08",
  "cuenta": {
   "Imprescindible": 322,
   "Probable": 550,
-  "En observación": 232,
+  "En observación": 234,
   "Pasa": 384
  }
 }
